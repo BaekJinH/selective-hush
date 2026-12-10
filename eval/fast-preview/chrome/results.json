@@ -1,0 +1,580 @@
+{
+  "archive": "selective-hush-0.7.0.1-fast-preview.zip",
+  "archiveSha256": "68edf0f60560b7ef3d83784d898abe2e03501dbeacaf3b4c6f6a8d56296cf0ad",
+  "inputManifestSha256": "965bcd8ea90e76eec67f6c3cf12463670e14a07d768d8aaadf0943d7ec3e98e7",
+  "initialSettings": {
+    "preset": "startle",
+    "rules": {
+      "scream": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.05,
+        "sensitivity": "med"
+      },
+      "gunshot": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.26171875000000006,
+        "sensitivity": "med"
+      },
+      "explosion": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.19921875000000003,
+        "sensitivity": "med"
+      },
+      "chewing": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.14843750000000003,
+        "sensitivity": "med"
+      },
+      "dog_bark": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.14843750000000003,
+        "sensitivity": "med"
+      },
+      "siren": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.10937500000000001,
+        "sensitivity": "med"
+      },
+      "baby_cry": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.05,
+        "sensitivity": "med"
+      },
+      "glass_break": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.14843750000000003,
+        "sensitivity": "med"
+      }
+    },
+    "preDelayMs": 0,
+    "guard": true,
+    "overlay": true,
+    "peakEnabled": true,
+    "peakMute": false,
+    "peakCeiling": 0.25
+  },
+  "browser": {
+    "protocolVersion": "1.3",
+    "product": "Chrome/157.0.8103.79",
+    "revision": "@6dc9bc3bdaea5c35ed6d41fceab2f7a3a2227c4f",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+    "jsVersion": "15.7.112.43"
+  },
+  "offlineDuringCapture": true,
+  "records": [
+    {
+      "mode": "default",
+      "scene": "compound",
+      "captureSha256": "2b150e7b69554b69ca97308c804ff3cf49cb62c0a2fa6d8bcb54866543348a82",
+      "assumedInternalDelaySamples": 96,
+      "sampleRate": 48000,
+      "globalDrySourceCorr": 0.9999974714987951,
+      "events": {
+        "gunshot": 3,
+        "explosion": 1
+      },
+      "guardEvents": 0,
+      "metrics": {
+        "dryPeak": 0.912375271320343,
+        "wetPeak": 0.25,
+        "maxAbsWetDry": 0.8748752698302269,
+        "overallGainDb": -16.20103511159266,
+        "eventGainDb": -17.506677240723846,
+        "firstOverCeilingMs": 1401.8541666666665,
+        "firstOverCeilingDry": 0.2870609164237976,
+        "firstOverCeilingWet": 0.15701815485954285,
+        "aboveCeilingInputSamples": 15419,
+        "aboveCeilingOutputSamples": 0,
+        "maxWetOnAboveCeilingInput": 0.25,
+        "first20pct10msFrameFromEventMs": 30.0,
+        "energetic10msFrames": 600,
+        "energetic10msFramesUnderMinus3dB": 307,
+        "leadGainDb": 0.0,
+        "tailGainDb": -0.41956214131624203,
+        "gainReconstructionRmsError": 1.738804435707649e-14,
+        "drySourceRegistration": 0.9999962062577518,
+        "targetActiveSec": 2.09,
+        "overlapStemGainDb": {
+          "target": -17.641024296513873,
+          "speech": -11.614688135073926,
+          "music": -12.051304667231815
+        }
+      }
+    },
+    {
+      "mode": "default",
+      "scene": "cannon",
+      "captureSha256": "6f7b907f9fa95f1d689908b7328e27e06038fdff4e5a8cb08b6160c98aeb9221",
+      "assumedInternalDelaySamples": 96,
+      "sampleRate": 48000,
+      "globalDrySourceCorr": 0.9988167727967677,
+      "events": {
+        "explosion": 1
+      },
+      "guardEvents": 0,
+      "metrics": {
+        "dryPeak": 0.8658789396286011,
+        "wetPeak": 0.22501476109027863,
+        "maxAbsWetDry": 0.828378938138485,
+        "overallGainDb": -20.405724409796075,
+        "eventGainDb": -20.405724409845934,
+        "firstOverCeilingMs": 1031.375,
+        "firstOverCeilingDry": 0.32885876297950745,
+        "firstOverCeilingWet": 0.18921123445034027,
+        "aboveCeilingInputSamples": 3570,
+        "aboveCeilingOutputSamples": 0,
+        "maxWetOnAboveCeilingInput": 0.22501476109027863,
+        "first20pct10msFrameFromEventMs": 40.0,
+        "energetic10msFrames": 330,
+        "energetic10msFramesUnderMinus3dB": 327
+      }
+    },
+    {
+      "mode": "default",
+      "scene": "loud-speech",
+      "captureSha256": "74d5c3b1b9b10f651e60aeb0760d9ca752a87325c99106a741fcae0e763436d5",
+      "assumedInternalDelaySamples": 96,
+      "sampleRate": 48000,
+      "globalDrySourceCorr": 0.999801519861511,
+      "events": {},
+      "guardEvents": 0,
+      "metrics": {
+        "dryPeak": 0.8417208194732666,
+        "wetPeak": 0.25,
+        "maxAbsWetDry": 0.5917208194732666,
+        "overallGainDb": -4.019318164748586,
+        "eventGainDb": -4.019318164748586,
+        "firstOverCeilingMs": 1125.1458333333333,
+        "firstOverCeilingDry": 0.25988373160362244,
+        "firstOverCeilingWet": 0.22802913188934326,
+        "aboveCeilingInputSamples": 13855,
+        "aboveCeilingOutputSamples": 0,
+        "maxWetOnAboveCeilingInput": 0.25,
+        "first20pct10msFrameFromEventMs": null,
+        "energetic10msFrames": 600,
+        "energetic10msFramesUnderMinus3dB": 191
+      }
+    },
+    {
+      "mode": "default",
+      "scene": "loud-music",
+      "captureSha256": "affaad9c6473bea2ee3405a5d1b119a036128216bb03dfd31e9fbfebfbc4a884",
+      "assumedInternalDelaySamples": 96,
+      "sampleRate": 48000,
+      "globalDrySourceCorr": 0.9976497541520896,
+      "events": {},
+      "guardEvents": 1,
+      "metrics": {
+        "dryPeak": 0.8233440518379211,
+        "wetPeak": 0.25,
+        "maxAbsWetDry": 0.785844050347805,
+        "overallGainDb": -7.958268539275418,
+        "eventGainDb": -7.958268539275418,
+        "firstOverCeilingMs": 7.5625,
+        "firstOverCeilingDry": 0.2503058612346649,
+        "firstOverCeilingWet": 0.16457918286323547,
+        "aboveCeilingInputSamples": 38366,
+        "aboveCeilingOutputSamples": 0,
+        "maxWetOnAboveCeilingInput": 0.25,
+        "first20pct10msFrameFromEventMs": 30.0,
+        "energetic10msFrames": 600,
+        "energetic10msFramesUnderMinus3dB": 368
+      }
+    },
+    {
+      "mode": "bypass",
+      "scene": "compound",
+      "captureSha256": "4959469162c7af9c7d026f4b21ae8d0a7ff746084d2617e6a8aa0582b7de2b2a",
+      "assumedInternalDelaySamples": 96,
+      "sampleRate": 48000,
+      "globalDrySourceCorr": 0.9963603632940504,
+      "events": {},
+      "guardEvents": 0,
+      "metrics": {
+        "dryPeak": 0.9139174222946167,
+        "wetPeak": 0.9139174222946167,
+        "maxAbsWetDry": 0.0,
+        "overallGainDb": 0.0,
+        "eventGainDb": 0.0,
+        "firstOverCeilingMs": 1401.875,
+        "firstOverCeilingDry": 0.30167922377586365,
+        "firstOverCeilingWet": 0.30167922377586365,
+        "aboveCeilingInputSamples": 15401,
+        "aboveCeilingOutputSamples": 15401,
+        "maxWetOnAboveCeilingInput": 0.9139174222946167,
+        "first20pct10msFrameFromEventMs": null,
+        "energetic10msFrames": 600,
+        "energetic10msFramesUnderMinus3dB": 0,
+        "leadGainDb": 0.0,
+        "tailGainDb": 0.0,
+        "gainReconstructionRmsError": 0.0,
+        "drySourceRegistration": 0.9963596885390407,
+        "targetActiveSec": 2.09,
+        "overlapStemGainDb": {
+          "target": 0.0,
+          "speech": 0.0,
+          "music": 0.0
+        }
+      }
+    },
+    {
+      "mode": "mute",
+      "scene": "compound",
+      "captureSha256": "2e3caf53680ebe3182e427aa1320ed3e301d6c989186e4e66d85326d3b769d1d",
+      "assumedInternalDelaySamples": 96,
+      "sampleRate": 48000,
+      "globalDrySourceCorr": 0.9980854303902664,
+      "events": {},
+      "guardEvents": 0,
+      "metrics": {
+        "dryPeak": 0.90584397315979,
+        "wetPeak": 0.16027094423770905,
+        "maxAbsWetDry": 0.90584397315979,
+        "overallGainDb": -17.687402546619847,
+        "eventGainDb": -20.866283833676796,
+        "firstOverCeilingMs": 1401.8333333333333,
+        "firstOverCeilingDry": 0.2550952136516571,
+        "firstOverCeilingWet": 0.0,
+        "aboveCeilingInputSamples": 15437,
+        "aboveCeilingOutputSamples": 0,
+        "maxWetOnAboveCeilingInput": 0.0,
+        "first20pct10msFrameFromEventMs": 0.0,
+        "energetic10msFrames": 600,
+        "energetic10msFramesUnderMinus3dB": 192,
+        "leadGainDb": 0.0,
+        "tailGainDb": -2.4246239787328054e-09,
+        "gainReconstructionRmsError": 1.988091996752685e-15,
+        "drySourceRegistration": 0.9980848151979727,
+        "targetActiveSec": 2.09,
+        "overlapStemGainDb": {
+          "target": -21.711255206494272,
+          "speech": -10.775605571072337,
+          "music": -15.088341270816327
+        }
+      }
+    },
+    {
+      "mode": "classifier",
+      "scene": "quiet-cannon",
+      "captureSha256": "29edcca765871f88436a2ff7d6ff74247ff03923ee311c27f7c1e989e2fb75e4",
+      "assumedInternalDelaySamples": 96,
+      "sampleRate": 48000,
+      "globalDrySourceCorr": 0.9989011519173757,
+      "events": {
+        "gunshot": 1,
+        "explosion": 1
+      },
+      "guardEvents": 0,
+      "metrics": {
+        "dryPeak": 0.12273174524307251,
+        "wetPeak": 0.12273174524307251,
+        "maxAbsWetDry": 0.10432198271155357,
+        "overallGainDb": -7.3156804646745535,
+        "eventGainDb": -7.315680464655796,
+        "firstOverCeilingMs": null,
+        "firstOverCeilingDry": null,
+        "firstOverCeilingWet": null,
+        "aboveCeilingInputSamples": 0,
+        "aboveCeilingOutputSamples": 0,
+        "maxWetOnAboveCeilingInput": null,
+        "first20pct10msFrameFromEventMs": 420.0,
+        "energetic10msFrames": 330,
+        "energetic10msFramesUnderMinus3dB": 289
+      }
+    },
+    {
+      "mode": "classifier",
+      "scene": "quiet-baby_cry",
+      "captureSha256": "b2dd7b3d5893a8170ca8e6a3d360c88fa0feb6775f246e24c1bcb06432ee4258",
+      "assumedInternalDelaySamples": 96,
+      "sampleRate": 48000,
+      "globalDrySourceCorr": 0.9985243625316245,
+      "events": {
+        "scream": 2,
+        "siren": 1
+      },
+      "guardEvents": 0,
+      "metrics": {
+        "dryPeak": 0.11984358727931976,
+        "wetPeak": 0.11939608305692673,
+        "maxAbsWetDry": 0.029805037193000317,
+        "overallGainDb": -0.07319971909940015,
+        "eventGainDb": -0.07319971909966272,
+        "firstOverCeilingMs": null,
+        "firstOverCeilingDry": null,
+        "firstOverCeilingWet": null,
+        "aboveCeilingInputSamples": 0,
+        "aboveCeilingOutputSamples": 0,
+        "maxWetOnAboveCeilingInput": null,
+        "first20pct10msFrameFromEventMs": 150.0,
+        "energetic10msFrames": 139,
+        "energetic10msFramesUnderMinus3dB": 31
+      }
+    },
+    {
+      "mode": "classifier",
+      "scene": "quiet-chewing",
+      "captureSha256": "f8717b0367f552a1b97fe9673e29c4533118fe5d181fa0b7a1d52feea6a09c85",
+      "assumedInternalDelaySamples": 96,
+      "sampleRate": 48000,
+      "globalDrySourceCorr": 1.0000001144787516,
+      "events": {
+        "chewing": 1
+      },
+      "guardEvents": 0,
+      "metrics": {
+        "dryPeak": 0.1219174787402153,
+        "wetPeak": 0.06088399887084961,
+        "maxAbsWetDry": 0.10362985543906689,
+        "overallGainDb": -6.616373703567058,
+        "eventGainDb": -6.616373703568624,
+        "firstOverCeilingMs": null,
+        "firstOverCeilingDry": null,
+        "firstOverCeilingWet": null,
+        "aboveCeilingInputSamples": 0,
+        "aboveCeilingOutputSamples": 0,
+        "maxWetOnAboveCeilingInput": null,
+        "first20pct10msFrameFromEventMs": 660.0,
+        "energetic10msFrames": 164,
+        "energetic10msFramesUnderMinus3dB": 128
+      }
+    },
+    {
+      "mode": "classifier",
+      "scene": "quiet-dog_bark",
+      "captureSha256": "4128b1b094739f6d8f11063c8e23d0e91f848d45340ba27b8a73eb87659b6f50",
+      "assumedInternalDelaySamples": 96,
+      "sampleRate": 48000,
+      "globalDrySourceCorr": 0.9973903985112567,
+      "events": {
+        "glass_break": 1
+      },
+      "guardEvents": 0,
+      "metrics": {
+        "dryPeak": 0.11992213129997253,
+        "wetPeak": 0.11992213129997253,
+        "maxAbsWetDry": 3.926455974578857e-06,
+        "overallGainDb": -6.513048473989108e-05,
+        "eventGainDb": -6.513048474664142e-05,
+        "firstOverCeilingMs": null,
+        "firstOverCeilingDry": null,
+        "firstOverCeilingWet": null,
+        "aboveCeilingInputSamples": 0,
+        "aboveCeilingOutputSamples": 0,
+        "maxWetOnAboveCeilingInput": null,
+        "first20pct10msFrameFromEventMs": null,
+        "energetic10msFrames": 200,
+        "energetic10msFramesUnderMinus3dB": 0
+      }
+    },
+    {
+      "mode": "classifier",
+      "scene": "quiet-explosion",
+      "captureSha256": "3a7b60f40b826427765002354fe4b25b9a4ac90343945b8d6f46ace560c4c32b",
+      "assumedInternalDelaySamples": 96,
+      "sampleRate": 48000,
+      "globalDrySourceCorr": 1.0000002394564755,
+      "events": {
+        "explosion": 1
+      },
+      "guardEvents": 0,
+      "metrics": {
+        "dryPeak": 0.11987368762493134,
+        "wetPeak": 0.11985726654529572,
+        "maxAbsWetDry": 0.013786995317786932,
+        "overallGainDb": -0.14174399745533953,
+        "eventGainDb": -0.14174399745363497,
+        "firstOverCeilingMs": null,
+        "firstOverCeilingDry": null,
+        "firstOverCeilingWet": null,
+        "aboveCeilingInputSamples": 0,
+        "aboveCeilingOutputSamples": 0,
+        "maxWetOnAboveCeilingInput": null,
+        "first20pct10msFrameFromEventMs": 1170.0,
+        "energetic10msFrames": 183,
+        "energetic10msFramesUnderMinus3dB": 71
+      }
+    },
+    {
+      "mode": "classifier",
+      "scene": "quiet-glass_break",
+      "captureSha256": "027a7816ad752f62c1c41736c9aaed44dd8f0ee27dbae4f4a1a1706e875f1375",
+      "assumedInternalDelaySamples": 96,
+      "sampleRate": 48000,
+      "globalDrySourceCorr": 0.836949648974927,
+      "events": {
+        "glass_break": 4
+      },
+      "guardEvents": 0,
+      "metrics": {
+        "dryPeak": 0.11980988830327988,
+        "wetPeak": 0.11980988830327988,
+        "maxAbsWetDry": 0.07731988839805126,
+        "overallGainDb": -1.56039077854067,
+        "eventGainDb": -1.5603907785406883,
+        "firstOverCeilingMs": null,
+        "firstOverCeilingDry": null,
+        "firstOverCeilingWet": null,
+        "aboveCeilingInputSamples": 0,
+        "aboveCeilingOutputSamples": 0,
+        "maxWetOnAboveCeilingInput": null,
+        "first20pct10msFrameFromEventMs": 270.0,
+        "energetic10msFrames": 54,
+        "energetic10msFramesUnderMinus3dB": 32
+      }
+    },
+    {
+      "mode": "classifier",
+      "scene": "quiet-gunshot",
+      "captureSha256": "93aaecb5e5d223e6a2a2b9736c96927832df324791f57b3d4661d4f3bac55d73",
+      "assumedInternalDelaySamples": 96,
+      "sampleRate": 48000,
+      "globalDrySourceCorr": 1.000000190639771,
+      "events": {
+        "gunshot": 1,
+        "explosion": 2
+      },
+      "guardEvents": 0,
+      "metrics": {
+        "dryPeak": 0.12034112960100174,
+        "wetPeak": 0.12034112960100174,
+        "maxAbsWetDry": 0.0012778948002960533,
+        "overallGainDb": -0.00047494075437213803,
+        "eventGainDb": -0.00047494075437213803,
+        "firstOverCeilingMs": null,
+        "firstOverCeilingDry": null,
+        "firstOverCeilingWet": null,
+        "aboveCeilingInputSamples": 0,
+        "aboveCeilingOutputSamples": 0,
+        "maxWetOnAboveCeilingInput": null,
+        "first20pct10msFrameFromEventMs": null,
+        "energetic10msFrames": 62,
+        "energetic10msFramesUnderMinus3dB": 0
+      }
+    },
+    {
+      "mode": "classifier",
+      "scene": "quiet-scream",
+      "captureSha256": "983143caf0e633bcd1cfacb99e984171b2a9dbf0c5f97a5770ef44b96f3e7764",
+      "assumedInternalDelaySamples": 96,
+      "sampleRate": 48000,
+      "globalDrySourceCorr": 1.0000002181252148,
+      "events": {
+        "scream": 1
+      },
+      "guardEvents": 0,
+      "metrics": {
+        "dryPeak": 0.12027311325073242,
+        "wetPeak": 0.12027311325073242,
+        "maxAbsWetDry": 0.005036620190367103,
+        "overallGainDb": -0.008811472734646789,
+        "eventGainDb": -0.008811472734530954,
+        "firstOverCeilingMs": null,
+        "firstOverCeilingDry": null,
+        "firstOverCeilingWet": null,
+        "aboveCeilingInputSamples": 0,
+        "aboveCeilingOutputSamples": 0,
+        "maxWetOnAboveCeilingInput": null,
+        "first20pct10msFrameFromEventMs": 1530.0,
+        "energetic10msFrames": 88,
+        "energetic10msFramesUnderMinus3dB": 23
+      }
+    },
+    {
+      "mode": "classifier",
+      "scene": "quiet-siren",
+      "captureSha256": "c81769c73d810447fa9e457158d9e11259c1ff0abed1a686780e29028b300ae7",
+      "assumedInternalDelaySamples": 96,
+      "sampleRate": 48000,
+      "globalDrySourceCorr": 0.9999999824256988,
+      "events": {
+        "siren": 3
+      },
+      "guardEvents": 0,
+      "metrics": {
+        "dryPeak": 0.12008259445428848,
+        "wetPeak": 0.11782018095254898,
+        "maxAbsWetDry": 0.10175800323486328,
+        "overallGainDb": -5.063070592355427,
+        "eventGainDb": -5.063070592381301,
+        "firstOverCeilingMs": null,
+        "firstOverCeilingDry": null,
+        "firstOverCeilingWet": null,
+        "aboveCeilingInputSamples": 0,
+        "aboveCeilingOutputSamples": 0,
+        "maxWetOnAboveCeilingInput": null,
+        "first20pct10msFrameFromEventMs": 410.0,
+        "energetic10msFrames": 200,
+        "energetic10msFramesUnderMinus3dB": 163
+      }
+    },
+    {
+      "mode": "no-rules",
+      "scene": "loud-speech",
+      "captureSha256": "3cfdef20ac2f99f57baf2e90b2190e6ec93f11dfc9bae242684c03f5f7cc93ee",
+      "assumedInternalDelaySamples": 96,
+      "sampleRate": 48000,
+      "globalDrySourceCorr": 1.0000002388544795,
+      "events": {},
+      "guardEvents": 0,
+      "metrics": {
+        "dryPeak": 0.821627676486969,
+        "wetPeak": 0.821627676486969,
+        "maxAbsWetDry": 4.900991916656494e-05,
+        "overallGainDb": -1.996538545250662e-05,
+        "eventGainDb": -1.996538545250662e-05,
+        "firstOverCeilingMs": 1125.1458333333333,
+        "firstOverCeilingDry": 0.25091391801834106,
+        "firstOverCeilingWet": 0.25091391801834106,
+        "aboveCeilingInputSamples": 13845,
+        "aboveCeilingOutputSamples": 13845,
+        "maxWetOnAboveCeilingInput": 0.821627676486969,
+        "first20pct10msFrameFromEventMs": null,
+        "energetic10msFrames": 600,
+        "energetic10msFramesUnderMinus3dB": 0
+      }
+    },
+    {
+      "mode": "speech",
+      "scene": "loud-speech",
+      "captureSha256": "5c76cf20acda4ab2e932718fe87337036f57bf79a640ea658276b7c5aece404f",
+      "assumedInternalDelaySamples": 96,
+      "sampleRate": 48000,
+      "globalDrySourceCorr": 1.0000002388544795,
+      "events": {},
+      "guardEvents": 0,
+      "metrics": {
+        "dryPeak": 0.821627676486969,
+        "wetPeak": 0.46383464336395264,
+        "maxAbsWetDry": 0.698383517563343,
+        "overallGainDb": -6.9202021000979395,
+        "eventGainDb": -6.9202021000979395,
+        "firstOverCeilingMs": 1125.1458333333333,
+        "firstOverCeilingDry": 0.25091391801834106,
+        "firstOverCeilingWet": 0.25091391801834106,
+        "aboveCeilingInputSamples": 13845,
+        "aboveCeilingOutputSamples": 1398,
+        "maxWetOnAboveCeilingInput": 0.46383464336395264,
+        "first20pct10msFrameFromEventMs": 1460.0,
+        "energetic10msFrames": 600,
+        "energetic10msFramesUnderMinus3dB": 356
+      }
+    }
+  ]
+}

@@ -1,0 +1,430 @@
+{
+  "archive": "selective-hush-components-0.8.1.0.zip",
+  "sha256": "faa90548d5aff0c18fe668082e5cab2b8c871e7666c16dccf9fa27a6d7d66b1f",
+  "inputManifestSha256": "6510e9cce3aa065b2ff2eff158fa4b4ed370bc54ab4a5bbf1deec06551770909",
+  "captures": [
+    {
+      "mode": "reduce",
+      "scene": "burst",
+      "delaySamples": 512,
+      "takes": [
+        {
+          "file": "reduce-burst-1.npz",
+          "sha256": "4bcc4efc5ce98c1252ca3c0a9e13b5d0bb14be8bfe1738180f93ce4e3811652a",
+          "dryInitialCorr": 1.0000002239564485,
+          "registration": {
+            "method": "constant-dry-offset",
+            "correlation": 0.9999999941795779,
+            "pooledCorrelation": 0.9999999941795779,
+            "minimumEnergetic100msCorrelation": 0.9999999443925807,
+            "centers": [
+              0,
+              191999
+            ],
+            "offsets": [
+              -1.1872169747295658e-08,
+              -1.1872169747295658e-08
+            ],
+            "maxAbsOffsetSamples": 1.1872169747295658e-08
+          }
+        }
+      ]
+    },
+    {
+      "mode": "reduce",
+      "scene": "clean-bed",
+      "delaySamples": 512,
+      "takes": [
+        {
+          "file": "reduce-clean-bed-1.npz",
+          "sha256": "99df5ddefe6a86aa0cb6301024bcded1ddefdbf8406118140a1f15770b91a216",
+          "dryInitialCorr": 1.0000001148978226,
+          "registration": {
+            "method": "constant-dry-offset",
+            "correlation": 0.9999999983086698,
+            "pooledCorrelation": 0.9999999983086698,
+            "minimumEnergetic100msCorrelation": 0.9999999507306792,
+            "centers": [
+              0,
+              191999
+            ],
+            "offsets": [
+              -1.4040000828607901e-09,
+              -1.4040000828607901e-09
+            ],
+            "maxAbsOffsetSamples": 1.4040000828607901e-09
+          }
+        }
+      ]
+    },
+    {
+      "mode": "reduce",
+      "scene": "isolated-burst",
+      "delaySamples": 512,
+      "takes": [
+        {
+          "file": "reduce-isolated-burst-1.npz",
+          "sha256": "1a98d5fefc1aecd0ca08b1db52f8a31f31987e24623128c2195bc315560cc21a",
+          "dryInitialCorr": 1.0000001959747202,
+          "registration": {
+            "method": "constant-dry-offset",
+            "correlation": 0.9999999893122332,
+            "pooledCorrelation": 0.9999999893122332,
+            "minimumEnergetic100msCorrelation": 0.9999999542433999,
+            "centers": [
+              0,
+              191999
+            ],
+            "offsets": [
+              -2.294115158951726e-08,
+              -2.294115158951726e-08
+            ],
+            "maxAbsOffsetSamples": 2.294115158951726e-08
+          }
+        }
+      ]
+    },
+    {
+      "mode": "reduce",
+      "scene": "artillery",
+      "delaySamples": 512,
+      "takes": [
+        {
+          "file": "reduce-artillery-1.npz",
+          "sha256": "1099fd2fd238ce6fbd884592c6dba0ba4a62cb68d824fdfb5b97b148f4c4d23a",
+          "dryInitialCorr": 0.999999336591161,
+          "registration": {
+            "method": "constant-dry-offset",
+            "correlation": 0.9999990457230331,
+            "pooledCorrelation": 0.9999990457230331,
+            "minimumEnergetic100msCorrelation": 0.9999974974773449,
+            "centers": [
+              0,
+              191999
+            ],
+            "offsets": [
+              9.582732107826786e-10,
+              9.582732107826786e-10
+            ],
+            "maxAbsOffsetSamples": 9.582732107826786e-10
+          }
+        }
+      ]
+    },
+    {
+      "mode": "reduce",
+      "scene": "isolated-cannon",
+      "delaySamples": 512,
+      "takes": [
+        {
+          "file": "reduce-isolated-cannon-1.npz",
+          "sha256": "eebd2a56a714193ea0f58df67e7c412bbc54058be1e67459a06bc41337ad276b",
+          "dryInitialCorr": 1.0000004615256688,
+          "registration": {
+            "method": "constant-dry-offset",
+            "correlation": 0.9999999869397306,
+            "pooledCorrelation": 0.9999999869397306,
+            "minimumEnergetic100msCorrelation": 0.9999976710516767,
+            "centers": [
+              0,
+              191999
+            ],
+            "offsets": [
+              -1.5363184777128502e-07,
+              -1.5363184777128502e-07
+            ],
+            "maxAbsOffsetSamples": 1.5363184777128502e-07
+          }
+        }
+      ]
+    },
+    {
+      "mode": "reduce",
+      "scene": "casings",
+      "delaySamples": 512,
+      "takes": [
+        {
+          "file": "reduce-casings-1.npz",
+          "sha256": "c495d8065df59820ef2d2a30b1e54699aa94c768e9097eadb3c593e078a3edb2",
+          "dryInitialCorr": 0.9999993031232336,
+          "registration": {
+            "method": "constant-dry-offset",
+            "correlation": 0.9999991783963825,
+            "pooledCorrelation": 0.9999991783963825,
+            "minimumEnergetic100msCorrelation": 0.999997183662408,
+            "centers": [
+              0,
+              191999
+            ],
+            "offsets": [
+              -1.8047991157121857e-09,
+              -1.8047991157121857e-09
+            ],
+            "maxAbsOffsetSamples": 1.8047991157121857e-09
+          }
+        }
+      ]
+    },
+    {
+      "mode": "mute",
+      "scene": "burst",
+      "delaySamples": 512,
+      "takes": [
+        {
+          "file": "mute-burst-1.npz",
+          "sha256": "b1476bb14c532a80d39b2a4281bf32f274f8c74b38a0ea5c00b4dbaf1f968216",
+          "dryInitialCorr": 1.0000002239564485,
+          "registration": {
+            "method": "constant-dry-offset",
+            "correlation": 0.9999999941795779,
+            "pooledCorrelation": 0.9999999941795779,
+            "minimumEnergetic100msCorrelation": 0.9999999443925807,
+            "centers": [
+              0,
+              191999
+            ],
+            "offsets": [
+              -1.1872332728035673e-08,
+              -1.1872332728035673e-08
+            ],
+            "maxAbsOffsetSamples": 1.1872332728035673e-08
+          }
+        }
+      ]
+    },
+    {
+      "mode": "mute",
+      "scene": "clean-bed",
+      "delaySamples": 512,
+      "takes": [
+        {
+          "file": "mute-clean-bed-1.npz",
+          "sha256": "693ae197f59e24995b26c9e1caea45f139d02674356453b869096d45a3449738",
+          "dryInitialCorr": 1.0000001148978226,
+          "registration": {
+            "method": "constant-dry-offset",
+            "correlation": 0.9999999983086698,
+            "pooledCorrelation": 0.9999999983086698,
+            "minimumEnergetic100msCorrelation": 0.9999999507306792,
+            "centers": [
+              0,
+              191999
+            ],
+            "offsets": [
+              -1.4040000828607901e-09,
+              -1.4040000828607901e-09
+            ],
+            "maxAbsOffsetSamples": 1.4040000828607901e-09
+          }
+        }
+      ]
+    },
+    {
+      "mode": "mute",
+      "scene": "isolated-burst",
+      "delaySamples": 512,
+      "takes": [
+        {
+          "file": "mute-isolated-burst-1.npz",
+          "sha256": "edb8504758ac0bd58d09e7142af6279e5f58b1b51c171e149595089321e9ecb0",
+          "dryInitialCorr": 1.0000001959747202,
+          "registration": {
+            "method": "constant-dry-offset",
+            "correlation": 0.9999999893122332,
+            "pooledCorrelation": 0.9999999893122332,
+            "minimumEnergetic100msCorrelation": 0.9999999542433999,
+            "centers": [
+              0,
+              191999
+            ],
+            "offsets": [
+              -2.294115158951726e-08,
+              -2.294115158951726e-08
+            ],
+            "maxAbsOffsetSamples": 2.294115158951726e-08
+          }
+        }
+      ]
+    },
+    {
+      "mode": "mute",
+      "scene": "artillery",
+      "delaySamples": 512,
+      "takes": [
+        {
+          "file": "mute-artillery-1.npz",
+          "sha256": "c70584ff181d44d98c2cb5aea696ec02ea366f9b24760ef8cb446141fe4ad326",
+          "dryInitialCorr": 0.999999336591161,
+          "registration": {
+            "method": "constant-dry-offset",
+            "correlation": 0.9999990457230331,
+            "pooledCorrelation": 0.9999990457230331,
+            "minimumEnergetic100msCorrelation": 0.9999974974773449,
+            "centers": [
+              0,
+              191999
+            ],
+            "offsets": [
+              9.582732107826786e-10,
+              9.582732107826786e-10
+            ],
+            "maxAbsOffsetSamples": 9.582732107826786e-10
+          }
+        }
+      ]
+    },
+    {
+      "mode": "mute",
+      "scene": "isolated-cannon",
+      "delaySamples": 512,
+      "takes": [
+        {
+          "file": "mute-isolated-cannon-1.npz",
+          "sha256": "b6b9780fc983c09a64e9b3acac5d1ee834a14b0f5fd2b71e74a99c490b72b86c",
+          "dryInitialCorr": 1.0000004615256688,
+          "registration": {
+            "method": "constant-dry-offset",
+            "correlation": 0.9999999869397306,
+            "pooledCorrelation": 0.9999999869397306,
+            "minimumEnergetic100msCorrelation": 0.9999976710516767,
+            "centers": [
+              0,
+              191999
+            ],
+            "offsets": [
+              -1.5363184777128502e-07,
+              -1.5363184777128502e-07
+            ],
+            "maxAbsOffsetSamples": 1.5363184777128502e-07
+          }
+        }
+      ]
+    },
+    {
+      "mode": "mute",
+      "scene": "casings",
+      "delaySamples": 512,
+      "takes": [
+        {
+          "file": "mute-casings-1.npz",
+          "sha256": "ad0854b1834f4f15876076241622a1bdb8a5f178147c2cd2a8bc2181b3b23206",
+          "dryInitialCorr": 0.9999993031232336,
+          "registration": {
+            "method": "constant-dry-offset",
+            "correlation": 0.9999991783963825,
+            "pooledCorrelation": 0.9999991783963825,
+            "minimumEnergetic100msCorrelation": 0.999997183662408,
+            "centers": [
+              0,
+              191999
+            ],
+            "offsets": [
+              -1.8047991157121857e-09,
+              -1.8047991157121857e-09
+            ],
+            "maxAbsOffsetSamples": 1.8047991157121857e-09
+          }
+        }
+      ]
+    }
+  ],
+  "browser": "157.0.8103.79",
+  "initialState": {
+    "settings": {
+      "preset": "startle",
+      "rules": {
+        "scream": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.05,
+          "sensitivity": "med"
+        },
+        "gunshot": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.26171875000000006,
+          "sensitivity": "med"
+        },
+        "explosion": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.19921875000000003,
+          "sensitivity": "med"
+        },
+        "chewing": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.14843750000000003,
+          "sensitivity": "med"
+        },
+        "dog_bark": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.14843750000000003,
+          "sensitivity": "med"
+        },
+        "siren": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.10937500000000001,
+          "sensitivity": "med"
+        },
+        "baby_cry": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.05,
+          "sensitivity": "med"
+        },
+        "glass_break": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.14843750000000003,
+          "sensitivity": "med"
+        }
+      },
+      "preDelayMs": 0,
+      "guard": true,
+      "overlay": true
+    },
+    "status": {
+      "active": true,
+      "reason": "pass",
+      "last": null,
+      "bypassed": false,
+      "counts": {},
+      "guardCount": 0,
+      "events": [],
+      "currentEvent": null,
+      "recoveryUntil": 0,
+      "ready": true,
+      "armed": true,
+      "editing": false,
+      "differenceRms": 0,
+      "levels": {
+        "gunshot": 0.15,
+        "explosion": 0.15,
+        "fragment": 0.15,
+        "glass_break": 1,
+        "dog_bark": 1,
+        "scream": 1,
+        "chewing": 1,
+        "siren": 1,
+        "baby_cry": 1
+      },
+      "latencySamples": 512,
+      "sampleRate": 48000,
+      "editedRuns": 0,
+      "sessionId": "666521b5-2915-48c3-a8e9-b3a1574d113b"
+    }
+  },
+  "offlineDuringCapture": true,
+  "pageErrors": []
+}

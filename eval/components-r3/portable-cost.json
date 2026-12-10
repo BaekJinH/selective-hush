@@ -1,0 +1,41 @@
+{
+  "processor": "Intel(R) Core(TM) i9-10900K CPU @ 3.70GHz",
+  "node": "v22.20.0",
+  "sampleRate": 48000,
+  "blockSamples": 128,
+  "fftSamples": 512,
+  "stereo": true,
+  "selected": [
+    "gunshot",
+    "explosion",
+    "fragment",
+    "dog_bark"
+  ],
+  "method": "Node synchronous warmed stereo engine microbenchmark, no browser/capture/worker or custom reference. JS process wall time over simulated playback duration.",
+  "trials": [
+    {
+      "audioSeconds": 8,
+      "elapsedMs": 1305.9168,
+      "singleThreadRealTimeFraction": 0.16323959999999998,
+      "p95BlockMs": 0.9981000000000222,
+      "p99BlockMs": 1.3182000000000471,
+      "maxBlockMs": 1.7112999999999374
+    },
+    {
+      "audioSeconds": 8,
+      "elapsedMs": 1294.4651000000001,
+      "singleThreadRealTimeFraction": 0.1618081375,
+      "p95BlockMs": 0.9547999999999774,
+      "p99BlockMs": 1.4703999999996995,
+      "maxBlockMs": 1.8718999999996413
+    },
+    {
+      "audioSeconds": 8,
+      "elapsedMs": 1245.5074,
+      "singleThreadRealTimeFraction": 0.155688425,
+      "p95BlockMs": 0.8969999999999345,
+      "p99BlockMs": 0.9943999999995867,
+      "maxBlockMs": 1.4010000000002947
+    }
+  ]
+}

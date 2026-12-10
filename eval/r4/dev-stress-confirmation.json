@@ -1,0 +1,327 @@
+{
+  "split": "r4-dev-mixed",
+  "purpose": "Pre-freeze confirmation ablation on the new development stress partition",
+  "branchDefaults": {
+    "rules": {
+      "scream": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.05
+      },
+      "gunshot": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.26171875000000006
+      },
+      "explosion": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.19921875000000003
+      },
+      "chewing": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.14843750000000003
+      },
+      "dog_bark": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.14843750000000003
+      },
+      "siren": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.10937500000000001
+      },
+      "baby_cry": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.05
+      },
+      "glass_break": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.14843750000000003
+      }
+    },
+    "transientGuard": {
+      "enabled": true,
+      "riseDb": 24,
+      "hfRatio": 0.55,
+      "minDbfs": -18,
+      "holdUntilClassifiedMs": 1100,
+      "impact": {
+        "minDbfs": -18,
+        "riseDb": 15,
+        "corroboration": {
+          "localRiseDb": 27,
+          "highRiseDb": 18
+        }
+      },
+      "attackMs": 7
+    },
+    "confirmation": {
+      "otherWindows": 1,
+      "familyWindows": 5,
+      "instantMargin": 0.2,
+      "maxGapMs": 150
+    },
+    "attackMs": 15,
+    "holdMs": 250,
+    "detectionEndOffsetMs": 500,
+    "releaseMs": 300,
+    "safeLevel": 0.2
+  },
+  "modification": "Replace only confirmation.familyWindows for each fresh engine. Candidate counts 5 and 3, with 2 diagnostic.",
+  "classifierWindows": 5336,
+  "trials": [
+    {
+      "familyWindows": 5,
+      "pooled": {
+        "clips": 80,
+        "reached": 34,
+        "within150": 2,
+        "medianReachedMs": 838,
+        "medianAllMs": null,
+        "misses": 46,
+        "alreadyAtTargetAtOnset": 1,
+        "eventMs": 340980.6875,
+        "msAtTarget": 53528.133649149706,
+        "msReduced": 81802.73714412274,
+        "eventTimeAtTargetPercent": 15.698288968095797,
+        "eventTimeReducedPercent": 23.99043117188939,
+        "medianClipTimeAtTargetPercent": 0
+      },
+      "byClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 15,
+          "within150": 0,
+          "medianReachedMs": 856,
+          "medianAllMs": 957.5,
+          "misses": 5,
+          "alreadyAtTargetAtOnset": 0,
+          "eventMs": 79460.75,
+          "msAtTarget": 16861.22818149711,
+          "msReduced": 25021.524470971945,
+          "eventTimeAtTargetPercent": 21.219568379982707,
+          "eventTimeReducedPercent": 31.489162222823147,
+          "medianClipTimeAtTargetPercent": 18.89533153582365
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 4,
+          "within150": 2,
+          "medianReachedMs": 302,
+          "medianAllMs": null,
+          "misses": 16,
+          "alreadyAtTargetAtOnset": 1,
+          "eventMs": 71389.3125,
+          "msAtTarget": 12997.99001642227,
+          "msReduced": 20606.882871198828,
+          "eventTimeAtTargetPercent": 18.20719315152709,
+          "eventTimeReducedPercent": 28.865501220786836,
+          "medianClipTimeAtTargetPercent": 0
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 7,
+          "within150": 0,
+          "medianReachedMs": 2894,
+          "medianAllMs": null,
+          "misses": 13,
+          "alreadyAtTargetAtOnset": 0,
+          "eventMs": 108573.875,
+          "msAtTarget": 14608.130536342802,
+          "msReduced": 23303.01077755685,
+          "eventTimeAtTargetPercent": 13.454553902900491,
+          "eventTimeReducedPercent": 21.46281578101256,
+          "medianClipTimeAtTargetPercent": 0
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 8,
+          "within150": 0,
+          "medianReachedMs": 756.5,
+          "medianAllMs": null,
+          "misses": 12,
+          "alreadyAtTargetAtOnset": 0,
+          "eventMs": 81556.75,
+          "msAtTarget": 9060.784914887528,
+          "msReduced": 12871.319024395143,
+          "eventTimeAtTargetPercent": 11.109791543787031,
+          "eventTimeReducedPercent": 15.782040143084593,
+          "medianClipTimeAtTargetPercent": 0
+        }
+      }
+    },
+    {
+      "familyWindows": 3,
+      "pooled": {
+        "clips": 80,
+        "reached": 34,
+        "within150": 2,
+        "medianReachedMs": 796.5,
+        "medianAllMs": null,
+        "misses": 46,
+        "alreadyAtTargetAtOnset": 1,
+        "eventMs": 340980.6875,
+        "msAtTarget": 53930.462762554904,
+        "msReduced": 82252.94323223605,
+        "eventTimeAtTargetPercent": 15.816280727791924,
+        "eventTimeReducedPercent": 24.122463895330156,
+        "medianClipTimeAtTargetPercent": 0
+      },
+      "byClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 15,
+          "within150": 0,
+          "medianReachedMs": 767,
+          "medianAllMs": 937,
+          "misses": 5,
+          "alreadyAtTargetAtOnset": 0,
+          "eventMs": 79460.75,
+          "msAtTarget": 17263.55729490231,
+          "msReduced": 25471.730559085263,
+          "eventTimeAtTargetPercent": 21.725892714204576,
+          "eventTimeReducedPercent": 32.055738913973585,
+          "medianClipTimeAtTargetPercent": 18.89533153582365
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 4,
+          "within150": 2,
+          "medianReachedMs": 302,
+          "medianAllMs": null,
+          "misses": 16,
+          "alreadyAtTargetAtOnset": 1,
+          "eventMs": 71389.3125,
+          "msAtTarget": 12997.99001642227,
+          "msReduced": 20606.882871198828,
+          "eventTimeAtTargetPercent": 18.20719315152709,
+          "eventTimeReducedPercent": 28.865501220786836,
+          "medianClipTimeAtTargetPercent": 0
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 7,
+          "within150": 0,
+          "medianReachedMs": 2894,
+          "medianAllMs": null,
+          "misses": 13,
+          "alreadyAtTargetAtOnset": 0,
+          "eventMs": 108573.875,
+          "msAtTarget": 14608.130536342802,
+          "msReduced": 23303.01077755685,
+          "eventTimeAtTargetPercent": 13.454553902900491,
+          "eventTimeReducedPercent": 21.46281578101256,
+          "medianClipTimeAtTargetPercent": 0
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 8,
+          "within150": 0,
+          "medianReachedMs": 756.5,
+          "medianAllMs": null,
+          "misses": 12,
+          "alreadyAtTargetAtOnset": 0,
+          "eventMs": 81556.75,
+          "msAtTarget": 9060.784914887528,
+          "msReduced": 12871.319024395143,
+          "eventTimeAtTargetPercent": 11.109791543787031,
+          "eventTimeReducedPercent": 15.782040143084593,
+          "medianClipTimeAtTargetPercent": 0
+        }
+      }
+    },
+    {
+      "familyWindows": 2,
+      "pooled": {
+        "clips": 80,
+        "reached": 34,
+        "within150": 2,
+        "medianReachedMs": 778,
+        "medianAllMs": null,
+        "misses": 46,
+        "alreadyAtTargetAtOnset": 1,
+        "eventMs": 340980.6875,
+        "msAtTarget": 54432.294591680096,
+        "msReduced": 82652.94323223617,
+        "eventTimeAtTargetPercent": 15.963453822199268,
+        "eventTimeReducedPercent": 24.239772591882105,
+        "medianClipTimeAtTargetPercent": 0
+      },
+      "byClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 15,
+          "within150": 0,
+          "medianReachedMs": 716,
+          "medianAllMs": 937,
+          "misses": 5,
+          "alreadyAtTargetAtOnset": 0,
+          "eventMs": 79460.75,
+          "msAtTarget": 17765.3891240275,
+          "msReduced": 25871.73055908538,
+          "eventTimeAtTargetPercent": 22.357439520804295,
+          "eventTimeReducedPercent": 32.55913209865925,
+          "medianClipTimeAtTargetPercent": 18.89533153582365
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 4,
+          "within150": 2,
+          "medianReachedMs": 302,
+          "medianAllMs": null,
+          "misses": 16,
+          "alreadyAtTargetAtOnset": 1,
+          "eventMs": 71389.3125,
+          "msAtTarget": 12997.99001642227,
+          "msReduced": 20606.882871198828,
+          "eventTimeAtTargetPercent": 18.20719315152709,
+          "eventTimeReducedPercent": 28.865501220786836,
+          "medianClipTimeAtTargetPercent": 0
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 7,
+          "within150": 0,
+          "medianReachedMs": 2894,
+          "medianAllMs": null,
+          "misses": 13,
+          "alreadyAtTargetAtOnset": 0,
+          "eventMs": 108573.875,
+          "msAtTarget": 14608.130536342802,
+          "msReduced": 23303.01077755685,
+          "eventTimeAtTargetPercent": 13.454553902900491,
+          "eventTimeReducedPercent": 21.46281578101256,
+          "medianClipTimeAtTargetPercent": 0
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 8,
+          "within150": 0,
+          "medianReachedMs": 756.5,
+          "medianAllMs": null,
+          "misses": 12,
+          "alreadyAtTargetAtOnset": 0,
+          "eventMs": 81556.75,
+          "msAtTarget": 9060.784914887528,
+          "msReduced": 12871.319024395143,
+          "eventTimeAtTargetPercent": 11.109791543787031,
+          "eventTimeReducedPercent": 15.782040143084593,
+          "medianClipTimeAtTargetPercent": 0
+        }
+      }
+    }
+  ]
+}

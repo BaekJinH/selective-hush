@@ -1,0 +1,12 @@
+{
+  "fastName":{"message":"Selective Hush · Fast Sound Controls"},
+  "peakTitle":{"message":"Reduce loud sounds immediately"},
+  "peakHelp":{"message":"When a peak exceeds the ceiling, the entire tab gets quieter, including dialogue and music."},
+  "peakCeiling":{"message":"Peak ceiling"},
+  "peakMute":{"message":"Mute the tab when peaks exceed the ceiling"},
+  "peakGain":{"message":"Recent peak reduction"},
+  "peakMuted":{"message":"Recent peak reduction · muted"},
+  "peakStarting":{"message":"Starting peak control"},
+  "peakFaultMuted":{"message":"Peak control failed · tab muted"},
+  "peakFallback":{"message":"Peak control failed · playing at fixed gain"}
+}

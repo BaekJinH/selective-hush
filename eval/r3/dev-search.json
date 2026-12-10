@@ -1,0 +1,3947 @@
+{
+  "baseline": {
+    "attackMs": 15,
+    "negative": {
+      "episodes": 2,
+      "per10min": 0.8333333333333334,
+      "duty": 0.002701388888888889,
+      "maxClipDuty": 0.03241666666666667
+    },
+    "clean": {
+      "pooled": {
+        "clips": 40,
+        "reached": 35,
+        "within150": 11,
+        "medianReachedMs": 196,
+        "medianAllMs": 211
+      },
+      "byClass": {
+        "scream": {
+          "clips": 10,
+          "reached": 10,
+          "within150": 0,
+          "medianReachedMs": 215,
+          "medianAllMs": 215
+        },
+        "gunshot": {
+          "clips": 10,
+          "reached": 8,
+          "within150": 3,
+          "medianReachedMs": 201,
+          "medianAllMs": 260
+        },
+        "explosion": {
+          "clips": 10,
+          "reached": 8,
+          "within150": 0,
+          "medianReachedMs": 261.5,
+          "medianAllMs": 307
+        },
+        "glass_break": {
+          "clips": 10,
+          "reached": 9,
+          "within150": 8,
+          "medianReachedMs": 67,
+          "medianAllMs": 86
+        }
+      }
+    },
+    "mixed": {
+      "pooled": {
+        "clips": 40,
+        "reached": 23,
+        "within150": 2,
+        "medianReachedMs": 563,
+        "medianAllMs": 945
+      },
+      "byClass": {
+        "scream": {
+          "clips": 10,
+          "reached": 10,
+          "within150": 0,
+          "medianReachedMs": 654.5,
+          "medianAllMs": 654.5
+        },
+        "gunshot": {
+          "clips": 10,
+          "reached": 2,
+          "within150": 0,
+          "medianReachedMs": 509.5,
+          "medianAllMs": null
+        },
+        "explosion": {
+          "clips": 10,
+          "reached": 3,
+          "within150": 0,
+          "medianReachedMs": 359,
+          "medianAllMs": null
+        },
+        "glass_break": {
+          "clips": 10,
+          "reached": 8,
+          "within150": 2,
+          "medianReachedMs": 410.5,
+          "medianAllMs": 540
+        }
+      }
+    }
+  },
+  "attackOnly": {
+    "attackMs": 7,
+    "negative": {
+      "episodes": 2,
+      "per10min": 0.8333333333333334,
+      "duty": 0.002701388888888889,
+      "maxClipDuty": 0.03241666666666667
+    },
+    "clean": {
+      "pooled": {
+        "clips": 40,
+        "reached": 35,
+        "within150": 15,
+        "medianReachedMs": 171,
+        "medianAllMs": 186
+      },
+      "byClass": {
+        "scream": {
+          "clips": 10,
+          "reached": 10,
+          "within150": 1,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 10,
+          "reached": 8,
+          "within150": 3,
+          "medianReachedMs": 176,
+          "medianAllMs": 235
+        },
+        "explosion": {
+          "clips": 10,
+          "reached": 8,
+          "within150": 2,
+          "medianReachedMs": 236.5,
+          "medianAllMs": 282
+        },
+        "glass_break": {
+          "clips": 10,
+          "reached": 9,
+          "within150": 9,
+          "medianReachedMs": 42,
+          "medianAllMs": 61
+        }
+      }
+    },
+    "mixed": {
+      "pooled": {
+        "clips": 40,
+        "reached": 23,
+        "within150": 3,
+        "medianReachedMs": 538,
+        "medianAllMs": 920
+      },
+      "byClass": {
+        "scream": {
+          "clips": 10,
+          "reached": 10,
+          "within150": 1,
+          "medianReachedMs": 629.5,
+          "medianAllMs": 629.5
+        },
+        "gunshot": {
+          "clips": 10,
+          "reached": 2,
+          "within150": 0,
+          "medianReachedMs": 484.5,
+          "medianAllMs": null
+        },
+        "explosion": {
+          "clips": 10,
+          "reached": 3,
+          "within150": 0,
+          "medianReachedMs": 334,
+          "medianAllMs": null
+        },
+        "glass_break": {
+          "clips": 10,
+          "reached": 8,
+          "within150": 2,
+          "medianReachedMs": 385.5,
+          "medianAllMs": 515
+        }
+      }
+    }
+  },
+  "selected": {
+    "impact": {
+      "minDbfs": -14,
+      "riseDb": 12
+    },
+    "attackMs": 7,
+    "negative": {
+      "episodes": 3,
+      "per10min": 1.25,
+      "duty": 0.00459375,
+      "maxClipDuty": 0.04541666666666667
+    },
+    "clean": {
+      "pooled": {
+        "clips": 40,
+        "reached": 37,
+        "within150": 24,
+        "medianReachedMs": 80,
+        "medianAllMs": 111
+      },
+      "byClass": {
+        "scream": {
+          "clips": 10,
+          "reached": 10,
+          "within150": 1,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 10,
+          "reached": 8,
+          "within150": 6,
+          "medianReachedMs": 35,
+          "medianAllMs": 37.5
+        },
+        "explosion": {
+          "clips": 10,
+          "reached": 10,
+          "within150": 8,
+          "medianReachedMs": 34,
+          "medianAllMs": 34
+        },
+        "glass_break": {
+          "clips": 10,
+          "reached": 9,
+          "within150": 9,
+          "medianReachedMs": 42,
+          "medianAllMs": 61
+        }
+      }
+    },
+    "mixed": {
+      "pooled": {
+        "clips": 40,
+        "reached": 26,
+        "within150": 7,
+        "medianReachedMs": 357,
+        "medianAllMs": 706.5
+      },
+      "byClass": {
+        "scream": {
+          "clips": 10,
+          "reached": 10,
+          "within150": 1,
+          "medianReachedMs": 629.5,
+          "medianAllMs": 629.5
+        },
+        "gunshot": {
+          "clips": 10,
+          "reached": 2,
+          "within150": 1,
+          "medianReachedMs": 122,
+          "medianAllMs": null
+        },
+        "explosion": {
+          "clips": 10,
+          "reached": 6,
+          "within150": 3,
+          "medianReachedMs": 181,
+          "medianAllMs": 548.5
+        },
+        "glass_break": {
+          "clips": 10,
+          "reached": 8,
+          "within150": 2,
+          "medianReachedMs": 385.5,
+          "medianAllMs": 515
+        }
+      }
+    }
+  },
+  "trials": [
+    {
+      "impact": {
+        "minDbfs": -18,
+        "riseDb": 6
+      },
+      "attackMs": 7,
+      "negative": {
+        "episodes": 27,
+        "per10min": 11.25,
+        "duty": 0.05985069444444444,
+        "maxClipDuty": 0.8331666666666667
+      },
+      "clean": {
+        "pooled": {
+          "clips": 40,
+          "reached": 38,
+          "within150": 26,
+          "medianReachedMs": 51,
+          "medianAllMs": 70
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 190,
+            "medianAllMs": 190
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 9,
+            "within150": 7,
+            "medianReachedMs": 35,
+            "medianAllMs": 37.5
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 9,
+            "medianReachedMs": 32.5,
+            "medianAllMs": 32.5
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 9,
+            "within150": 9,
+            "medianReachedMs": 42,
+            "medianAllMs": 61
+          }
+        }
+      },
+      "mixed": {
+        "pooled": {
+          "clips": 40,
+          "reached": 30,
+          "within150": 12,
+          "medianReachedMs": 244,
+          "medianAllMs": 562.5
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 629.5,
+            "medianAllMs": 629.5
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 5,
+            "within150": 4,
+            "medianReachedMs": 4,
+            "medianAllMs": null
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 7,
+            "within150": 5,
+            "medianReachedMs": 39,
+            "medianAllMs": 197.5
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 2,
+            "medianReachedMs": 385.5,
+            "medianAllMs": 515
+          }
+        }
+      }
+    },
+    {
+      "impact": {
+        "minDbfs": -18,
+        "riseDb": 9
+      },
+      "attackMs": 7,
+      "negative": {
+        "episodes": 23,
+        "per10min": 9.583333333333334,
+        "duty": 0.03748263888888889,
+        "maxClipDuty": 0.5105833333333333
+      },
+      "clean": {
+        "pooled": {
+          "clips": 40,
+          "reached": 38,
+          "within150": 26,
+          "medianReachedMs": 51,
+          "medianAllMs": 70
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 190,
+            "medianAllMs": 190
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 9,
+            "within150": 7,
+            "medianReachedMs": 35,
+            "medianAllMs": 37.5
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 9,
+            "medianReachedMs": 32.5,
+            "medianAllMs": 32.5
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 9,
+            "within150": 9,
+            "medianReachedMs": 42,
+            "medianAllMs": 61
+          }
+        }
+      },
+      "mixed": {
+        "pooled": {
+          "clips": 40,
+          "reached": 27,
+          "within150": 9,
+          "medianReachedMs": 349,
+          "medianAllMs": 646
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 629.5,
+            "medianAllMs": 629.5
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 3,
+            "within150": 2,
+            "medianReachedMs": 57,
+            "medianAllMs": null
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 6,
+            "within150": 4,
+            "medianReachedMs": 88,
+            "medianAllMs": 548.5
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 2,
+            "medianReachedMs": 385.5,
+            "medianAllMs": 515
+          }
+        }
+      }
+    },
+    {
+      "impact": {
+        "minDbfs": -18,
+        "riseDb": 12
+      },
+      "attackMs": 7,
+      "negative": {
+        "episodes": 7,
+        "per10min": 2.9166666666666665,
+        "duty": 0.009996527777777778,
+        "maxClipDuty": 0.04541666666666667
+      },
+      "clean": {
+        "pooled": {
+          "clips": 40,
+          "reached": 38,
+          "within150": 26,
+          "medianReachedMs": 51,
+          "medianAllMs": 70
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 190,
+            "medianAllMs": 190
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 9,
+            "within150": 7,
+            "medianReachedMs": 35,
+            "medianAllMs": 37.5
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 9,
+            "medianReachedMs": 32.5,
+            "medianAllMs": 32.5
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 9,
+            "within150": 9,
+            "medianReachedMs": 42,
+            "medianAllMs": 61
+          }
+        }
+      },
+      "mixed": {
+        "pooled": {
+          "clips": 40,
+          "reached": 26,
+          "within150": 7,
+          "medianReachedMs": 357,
+          "medianAllMs": 706.5
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 629.5,
+            "medianAllMs": 629.5
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 2,
+            "within150": 1,
+            "medianReachedMs": 117,
+            "medianAllMs": null
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 6,
+            "within150": 3,
+            "medianReachedMs": 181,
+            "medianAllMs": 548.5
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 2,
+            "medianReachedMs": 385.5,
+            "medianAllMs": 515
+          }
+        }
+      }
+    },
+    {
+      "impact": {
+        "minDbfs": -18,
+        "riseDb": 15
+      },
+      "attackMs": 7,
+      "negative": {
+        "episodes": 7,
+        "per10min": 2.9166666666666665,
+        "duty": 0.009996527777777778,
+        "maxClipDuty": 0.04541666666666667
+      },
+      "clean": {
+        "pooled": {
+          "clips": 40,
+          "reached": 38,
+          "within150": 26,
+          "medianReachedMs": 51,
+          "medianAllMs": 70
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 190,
+            "medianAllMs": 190
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 9,
+            "within150": 7,
+            "medianReachedMs": 35,
+            "medianAllMs": 37.5
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 9,
+            "medianReachedMs": 32.5,
+            "medianAllMs": 32.5
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 9,
+            "within150": 9,
+            "medianReachedMs": 42,
+            "medianAllMs": 61
+          }
+        }
+      },
+      "mixed": {
+        "pooled": {
+          "clips": 40,
+          "reached": 25,
+          "within150": 6,
+          "medianReachedMs": 365,
+          "medianAllMs": 792
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 629.5,
+            "medianAllMs": 629.5
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 2,
+            "within150": 1,
+            "medianReachedMs": 117,
+            "medianAllMs": null
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 5,
+            "within150": 2,
+            "medianReachedMs": 221,
+            "medianAllMs": null
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 2,
+            "medianReachedMs": 385.5,
+            "medianAllMs": 515
+          }
+        }
+      }
+    },
+    {
+      "impact": {
+        "minDbfs": -18,
+        "riseDb": 18
+      },
+      "attackMs": 7,
+      "negative": {
+        "episodes": 6,
+        "per10min": 2.5,
+        "duty": 0.008638888888888889,
+        "maxClipDuty": 0.04525
+      },
+      "clean": {
+        "pooled": {
+          "clips": 40,
+          "reached": 38,
+          "within150": 26,
+          "medianReachedMs": 51,
+          "medianAllMs": 70
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 190,
+            "medianAllMs": 190
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 9,
+            "within150": 7,
+            "medianReachedMs": 35,
+            "medianAllMs": 37.5
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 9,
+            "medianReachedMs": 32.5,
+            "medianAllMs": 32.5
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 9,
+            "within150": 9,
+            "medianReachedMs": 42,
+            "medianAllMs": 61
+          }
+        }
+      },
+      "mixed": {
+        "pooled": {
+          "clips": 40,
+          "reached": 24,
+          "within150": 5,
+          "medianReachedMs": 393.5,
+          "medianAllMs": 879.5
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 629.5,
+            "medianAllMs": 629.5
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 2,
+            "within150": 1,
+            "medianReachedMs": 117,
+            "medianAllMs": null
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 4,
+            "within150": 1,
+            "medianReachedMs": 237.5,
+            "medianAllMs": null
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 2,
+            "medianReachedMs": 385.5,
+            "medianAllMs": 515
+          }
+        }
+      }
+    },
+    {
+      "impact": {
+        "minDbfs": -18,
+        "riseDb": 21
+      },
+      "attackMs": 7,
+      "negative": {
+        "episodes": 4,
+        "per10min": 1.6666666666666667,
+        "duty": 0.005402777777777778,
+        "maxClipDuty": 0.03241666666666667
+      },
+      "clean": {
+        "pooled": {
+          "clips": 40,
+          "reached": 38,
+          "within150": 26,
+          "medianReachedMs": 51,
+          "medianAllMs": 70
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 190,
+            "medianAllMs": 190
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 9,
+            "within150": 7,
+            "medianReachedMs": 35,
+            "medianAllMs": 37.5
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 9,
+            "medianReachedMs": 32.5,
+            "medianAllMs": 32.5
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 9,
+            "within150": 9,
+            "medianReachedMs": 42,
+            "medianAllMs": 61
+          }
+        }
+      },
+      "mixed": {
+        "pooled": {
+          "clips": 40,
+          "reached": 24,
+          "within150": 5,
+          "medianReachedMs": 393.5,
+          "medianAllMs": 879.5
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 629.5,
+            "medianAllMs": 629.5
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 2,
+            "within150": 1,
+            "medianReachedMs": 117,
+            "medianAllMs": null
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 4,
+            "within150": 1,
+            "medianReachedMs": 237.5,
+            "medianAllMs": null
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 2,
+            "medianReachedMs": 385.5,
+            "medianAllMs": 515
+          }
+        }
+      }
+    },
+    {
+      "impact": {
+        "minDbfs": -16,
+        "riseDb": 6
+      },
+      "attackMs": 7,
+      "negative": {
+        "episodes": 14,
+        "per10min": 5.833333333333333,
+        "duty": 0.04146875,
+        "maxClipDuty": 0.8331666666666667
+      },
+      "clean": {
+        "pooled": {
+          "clips": 40,
+          "reached": 37,
+          "within150": 26,
+          "medianReachedMs": 42,
+          "medianAllMs": 80
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 190,
+            "medianAllMs": 190
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 7,
+            "medianReachedMs": 35,
+            "medianAllMs": 37.5
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 9,
+            "medianReachedMs": 34,
+            "medianAllMs": 34
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 9,
+            "within150": 9,
+            "medianReachedMs": 42,
+            "medianAllMs": 61
+          }
+        }
+      },
+      "mixed": {
+        "pooled": {
+          "clips": 40,
+          "reached": 29,
+          "within150": 11,
+          "medianReachedMs": 254,
+          "medianAllMs": 597.5
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 629.5,
+            "medianAllMs": 629.5
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 4,
+            "within150": 3,
+            "medianReachedMs": 55.5,
+            "medianAllMs": null
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 7,
+            "within150": 5,
+            "medianReachedMs": 39,
+            "medianAllMs": 197.5
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 2,
+            "medianReachedMs": 385.5,
+            "medianAllMs": 515
+          }
+        }
+      }
+    },
+    {
+      "impact": {
+        "minDbfs": -16,
+        "riseDb": 9
+      },
+      "attackMs": 7,
+      "negative": {
+        "episodes": 15,
+        "per10min": 6.25,
+        "duty": 0.026677083333333334,
+        "maxClipDuty": 0.5105833333333333
+      },
+      "clean": {
+        "pooled": {
+          "clips": 40,
+          "reached": 37,
+          "within150": 26,
+          "medianReachedMs": 42,
+          "medianAllMs": 80
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 190,
+            "medianAllMs": 190
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 7,
+            "medianReachedMs": 35,
+            "medianAllMs": 37.5
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 9,
+            "medianReachedMs": 34,
+            "medianAllMs": 34
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 9,
+            "within150": 9,
+            "medianReachedMs": 42,
+            "medianAllMs": 61
+          }
+        }
+      },
+      "mixed": {
+        "pooled": {
+          "clips": 40,
+          "reached": 27,
+          "within150": 9,
+          "medianReachedMs": 349,
+          "medianAllMs": 646
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 629.5,
+            "medianAllMs": 629.5
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 3,
+            "within150": 2,
+            "medianReachedMs": 57,
+            "medianAllMs": null
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 6,
+            "within150": 4,
+            "medianReachedMs": 88,
+            "medianAllMs": 548.5
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 2,
+            "medianReachedMs": 385.5,
+            "medianAllMs": 515
+          }
+        }
+      }
+    },
+    {
+      "impact": {
+        "minDbfs": -16,
+        "riseDb": 12
+      },
+      "attackMs": 7,
+      "negative": {
+        "episodes": 4,
+        "per10min": 1.6666666666666667,
+        "duty": 0.005944444444444444,
+        "maxClipDuty": 0.04541666666666667
+      },
+      "clean": {
+        "pooled": {
+          "clips": 40,
+          "reached": 37,
+          "within150": 25,
+          "medianReachedMs": 42,
+          "medianAllMs": 91.5
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 190,
+            "medianAllMs": 190
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 7,
+            "medianReachedMs": 35,
+            "medianAllMs": 37.5
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 8,
+            "medianReachedMs": 34,
+            "medianAllMs": 34
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 9,
+            "within150": 9,
+            "medianReachedMs": 42,
+            "medianAllMs": 61
+          }
+        }
+      },
+      "mixed": {
+        "pooled": {
+          "clips": 40,
+          "reached": 26,
+          "within150": 7,
+          "medianReachedMs": 357,
+          "medianAllMs": 706.5
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 629.5,
+            "medianAllMs": 629.5
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 2,
+            "within150": 1,
+            "medianReachedMs": 117,
+            "medianAllMs": null
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 6,
+            "within150": 3,
+            "medianReachedMs": 181,
+            "medianAllMs": 548.5
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 2,
+            "medianReachedMs": 385.5,
+            "medianAllMs": 515
+          }
+        }
+      }
+    },
+    {
+      "impact": {
+        "minDbfs": -16,
+        "riseDb": 15
+      },
+      "attackMs": 7,
+      "negative": {
+        "episodes": 4,
+        "per10min": 1.6666666666666667,
+        "duty": 0.005944444444444444,
+        "maxClipDuty": 0.04541666666666667
+      },
+      "clean": {
+        "pooled": {
+          "clips": 40,
+          "reached": 37,
+          "within150": 25,
+          "medianReachedMs": 42,
+          "medianAllMs": 91.5
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 190,
+            "medianAllMs": 190
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 7,
+            "medianReachedMs": 35,
+            "medianAllMs": 37.5
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 8,
+            "medianReachedMs": 34,
+            "medianAllMs": 34
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 9,
+            "within150": 9,
+            "medianReachedMs": 42,
+            "medianAllMs": 61
+          }
+        }
+      },
+      "mixed": {
+        "pooled": {
+          "clips": 40,
+          "reached": 25,
+          "within150": 6,
+          "medianReachedMs": 365,
+          "medianAllMs": 792
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 629.5,
+            "medianAllMs": 629.5
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 2,
+            "within150": 1,
+            "medianReachedMs": 117,
+            "medianAllMs": null
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 5,
+            "within150": 2,
+            "medianReachedMs": 221,
+            "medianAllMs": null
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 2,
+            "medianReachedMs": 385.5,
+            "medianAllMs": 515
+          }
+        }
+      }
+    },
+    {
+      "impact": {
+        "minDbfs": -16,
+        "riseDb": 18
+      },
+      "attackMs": 7,
+      "negative": {
+        "episodes": 4,
+        "per10min": 1.6666666666666667,
+        "duty": 0.0059375,
+        "maxClipDuty": 0.04525
+      },
+      "clean": {
+        "pooled": {
+          "clips": 40,
+          "reached": 37,
+          "within150": 25,
+          "medianReachedMs": 42,
+          "medianAllMs": 91.5
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 190,
+            "medianAllMs": 190
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 7,
+            "medianReachedMs": 35,
+            "medianAllMs": 37.5
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 8,
+            "medianReachedMs": 34,
+            "medianAllMs": 34
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 9,
+            "within150": 9,
+            "medianReachedMs": 42,
+            "medianAllMs": 61
+          }
+        }
+      },
+      "mixed": {
+        "pooled": {
+          "clips": 40,
+          "reached": 24,
+          "within150": 5,
+          "medianReachedMs": 393.5,
+          "medianAllMs": 879.5
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 629.5,
+            "medianAllMs": 629.5
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 2,
+            "within150": 1,
+            "medianReachedMs": 117,
+            "medianAllMs": null
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 4,
+            "within150": 1,
+            "medianReachedMs": 237.5,
+            "medianAllMs": null
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 2,
+            "medianReachedMs": 385.5,
+            "medianAllMs": 515
+          }
+        }
+      }
+    },
+    {
+      "impact": {
+        "minDbfs": -16,
+        "riseDb": 21
+      },
+      "attackMs": 7,
+      "negative": {
+        "episodes": 3,
+        "per10min": 1.25,
+        "duty": 0.004052083333333334,
+        "maxClipDuty": 0.03241666666666667
+      },
+      "clean": {
+        "pooled": {
+          "clips": 40,
+          "reached": 37,
+          "within150": 25,
+          "medianReachedMs": 42,
+          "medianAllMs": 91.5
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 190,
+            "medianAllMs": 190
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 7,
+            "medianReachedMs": 35,
+            "medianAllMs": 37.5
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 8,
+            "medianReachedMs": 34,
+            "medianAllMs": 34
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 9,
+            "within150": 9,
+            "medianReachedMs": 42,
+            "medianAllMs": 61
+          }
+        }
+      },
+      "mixed": {
+        "pooled": {
+          "clips": 40,
+          "reached": 24,
+          "within150": 5,
+          "medianReachedMs": 393.5,
+          "medianAllMs": 879.5
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 629.5,
+            "medianAllMs": 629.5
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 2,
+            "within150": 1,
+            "medianReachedMs": 117,
+            "medianAllMs": null
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 4,
+            "within150": 1,
+            "medianReachedMs": 237.5,
+            "medianAllMs": null
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 2,
+            "medianReachedMs": 385.5,
+            "medianAllMs": 515
+          }
+        }
+      }
+    },
+    {
+      "impact": {
+        "minDbfs": -14,
+        "riseDb": 6
+      },
+      "attackMs": 7,
+      "negative": {
+        "episodes": 12,
+        "per10min": 5,
+        "duty": 0.03690625,
+        "maxClipDuty": 0.8209166666666666
+      },
+      "clean": {
+        "pooled": {
+          "clips": 40,
+          "reached": 37,
+          "within150": 25,
+          "medianReachedMs": 80,
+          "medianAllMs": 91.5
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 190,
+            "medianAllMs": 190
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 6,
+            "medianReachedMs": 35,
+            "medianAllMs": 37.5
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 9,
+            "medianReachedMs": 34,
+            "medianAllMs": 34
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 9,
+            "within150": 9,
+            "medianReachedMs": 42,
+            "medianAllMs": 61
+          }
+        }
+      },
+      "mixed": {
+        "pooled": {
+          "clips": 40,
+          "reached": 29,
+          "within150": 10,
+          "medianReachedMs": 254,
+          "medianAllMs": 597.5
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 629.5,
+            "medianAllMs": 629.5
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 4,
+            "within150": 3,
+            "medianReachedMs": 55.5,
+            "medianAllMs": null
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 7,
+            "within150": 4,
+            "medianReachedMs": 141,
+            "medianAllMs": 237.5
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 2,
+            "medianReachedMs": 385.5,
+            "medianAllMs": 515
+          }
+        }
+      }
+    },
+    {
+      "impact": {
+        "minDbfs": -14,
+        "riseDb": 9
+      },
+      "attackMs": 7,
+      "negative": {
+        "episodes": 13,
+        "per10min": 5.416666666666667,
+        "duty": 0.023663194444444445,
+        "maxClipDuty": 0.5030833333333333
+      },
+      "clean": {
+        "pooled": {
+          "clips": 40,
+          "reached": 37,
+          "within150": 25,
+          "medianReachedMs": 80,
+          "medianAllMs": 91.5
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 190,
+            "medianAllMs": 190
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 6,
+            "medianReachedMs": 35,
+            "medianAllMs": 37.5
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 9,
+            "medianReachedMs": 34,
+            "medianAllMs": 34
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 9,
+            "within150": 9,
+            "medianReachedMs": 42,
+            "medianAllMs": 61
+          }
+        }
+      },
+      "mixed": {
+        "pooled": {
+          "clips": 40,
+          "reached": 27,
+          "within150": 8,
+          "medianReachedMs": 349,
+          "medianAllMs": 646
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 629.5,
+            "medianAllMs": 629.5
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 3,
+            "within150": 2,
+            "medianReachedMs": 57,
+            "medianAllMs": null
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 6,
+            "within150": 3,
+            "medianReachedMs": 181,
+            "medianAllMs": 548.5
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 2,
+            "medianReachedMs": 385.5,
+            "medianAllMs": 515
+          }
+        }
+      }
+    },
+    {
+      "impact": {
+        "minDbfs": -14,
+        "riseDb": 12
+      },
+      "attackMs": 7,
+      "negative": {
+        "episodes": 3,
+        "per10min": 1.25,
+        "duty": 0.00459375,
+        "maxClipDuty": 0.04541666666666667
+      },
+      "clean": {
+        "pooled": {
+          "clips": 40,
+          "reached": 37,
+          "within150": 24,
+          "medianReachedMs": 80,
+          "medianAllMs": 111
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 190,
+            "medianAllMs": 190
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 6,
+            "medianReachedMs": 35,
+            "medianAllMs": 37.5
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 8,
+            "medianReachedMs": 34,
+            "medianAllMs": 34
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 9,
+            "within150": 9,
+            "medianReachedMs": 42,
+            "medianAllMs": 61
+          }
+        }
+      },
+      "mixed": {
+        "pooled": {
+          "clips": 40,
+          "reached": 26,
+          "within150": 7,
+          "medianReachedMs": 357,
+          "medianAllMs": 706.5
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 629.5,
+            "medianAllMs": 629.5
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 2,
+            "within150": 1,
+            "medianReachedMs": 122,
+            "medianAllMs": null
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 6,
+            "within150": 3,
+            "medianReachedMs": 181,
+            "medianAllMs": 548.5
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 2,
+            "medianReachedMs": 385.5,
+            "medianAllMs": 515
+          }
+        }
+      }
+    },
+    {
+      "impact": {
+        "minDbfs": -14,
+        "riseDb": 15
+      },
+      "attackMs": 7,
+      "negative": {
+        "episodes": 3,
+        "per10min": 1.25,
+        "duty": 0.00459375,
+        "maxClipDuty": 0.04541666666666667
+      },
+      "clean": {
+        "pooled": {
+          "clips": 40,
+          "reached": 37,
+          "within150": 24,
+          "medianReachedMs": 80,
+          "medianAllMs": 111
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 190,
+            "medianAllMs": 190
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 6,
+            "medianReachedMs": 35,
+            "medianAllMs": 37.5
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 8,
+            "medianReachedMs": 34,
+            "medianAllMs": 34
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 9,
+            "within150": 9,
+            "medianReachedMs": 42,
+            "medianAllMs": 61
+          }
+        }
+      },
+      "mixed": {
+        "pooled": {
+          "clips": 40,
+          "reached": 25,
+          "within150": 6,
+          "medianReachedMs": 365,
+          "medianAllMs": 792
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 629.5,
+            "medianAllMs": 629.5
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 2,
+            "within150": 1,
+            "medianReachedMs": 122,
+            "medianAllMs": null
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 5,
+            "within150": 2,
+            "medianReachedMs": 221,
+            "medianAllMs": null
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 2,
+            "medianReachedMs": 385.5,
+            "medianAllMs": 515
+          }
+        }
+      }
+    },
+    {
+      "impact": {
+        "minDbfs": -14,
+        "riseDb": 18
+      },
+      "attackMs": 7,
+      "negative": {
+        "episodes": 3,
+        "per10min": 1.25,
+        "duty": 0.004586805555555556,
+        "maxClipDuty": 0.04525
+      },
+      "clean": {
+        "pooled": {
+          "clips": 40,
+          "reached": 37,
+          "within150": 24,
+          "medianReachedMs": 80,
+          "medianAllMs": 111
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 190,
+            "medianAllMs": 190
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 6,
+            "medianReachedMs": 35,
+            "medianAllMs": 37.5
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 8,
+            "medianReachedMs": 34,
+            "medianAllMs": 34
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 9,
+            "within150": 9,
+            "medianReachedMs": 42,
+            "medianAllMs": 61
+          }
+        }
+      },
+      "mixed": {
+        "pooled": {
+          "clips": 40,
+          "reached": 24,
+          "within150": 5,
+          "medianReachedMs": 393.5,
+          "medianAllMs": 879.5
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 629.5,
+            "medianAllMs": 629.5
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 2,
+            "within150": 1,
+            "medianReachedMs": 122,
+            "medianAllMs": null
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 4,
+            "within150": 1,
+            "medianReachedMs": 237.5,
+            "medianAllMs": null
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 2,
+            "medianReachedMs": 385.5,
+            "medianAllMs": 515
+          }
+        }
+      }
+    },
+    {
+      "impact": {
+        "minDbfs": -14,
+        "riseDb": 21
+      },
+      "attackMs": 7,
+      "negative": {
+        "episodes": 2,
+        "per10min": 0.8333333333333334,
+        "duty": 0.002701388888888889,
+        "maxClipDuty": 0.03241666666666667
+      },
+      "clean": {
+        "pooled": {
+          "clips": 40,
+          "reached": 37,
+          "within150": 24,
+          "medianReachedMs": 80,
+          "medianAllMs": 111
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 190,
+            "medianAllMs": 190
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 6,
+            "medianReachedMs": 35,
+            "medianAllMs": 37.5
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 8,
+            "medianReachedMs": 34,
+            "medianAllMs": 34
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 9,
+            "within150": 9,
+            "medianReachedMs": 42,
+            "medianAllMs": 61
+          }
+        }
+      },
+      "mixed": {
+        "pooled": {
+          "clips": 40,
+          "reached": 24,
+          "within150": 5,
+          "medianReachedMs": 393.5,
+          "medianAllMs": 879.5
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 629.5,
+            "medianAllMs": 629.5
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 2,
+            "within150": 1,
+            "medianReachedMs": 122,
+            "medianAllMs": null
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 4,
+            "within150": 1,
+            "medianReachedMs": 237.5,
+            "medianAllMs": null
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 2,
+            "medianReachedMs": 385.5,
+            "medianAllMs": 515
+          }
+        }
+      }
+    },
+    {
+      "impact": {
+        "minDbfs": -12,
+        "riseDb": 6
+      },
+      "attackMs": 7,
+      "negative": {
+        "episodes": 12,
+        "per10min": 5,
+        "duty": 0.03690625,
+        "maxClipDuty": 0.8209166666666666
+      },
+      "clean": {
+        "pooled": {
+          "clips": 40,
+          "reached": 37,
+          "within150": 23,
+          "medianReachedMs": 103,
+          "medianAllMs": 126.5
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 190,
+            "medianAllMs": 190
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 6,
+            "medianReachedMs": 35,
+            "medianAllMs": 37.5
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 7,
+            "medianReachedMs": 38.5,
+            "medianAllMs": 38.5
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 9,
+            "within150": 9,
+            "medianReachedMs": 42,
+            "medianAllMs": 61
+          }
+        }
+      },
+      "mixed": {
+        "pooled": {
+          "clips": 40,
+          "reached": 28,
+          "within150": 9,
+          "medianReachedMs": 321.5,
+          "medianAllMs": 614
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 629.5,
+            "medianAllMs": 629.5
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 3,
+            "within150": 2,
+            "medianReachedMs": 54,
+            "medianAllMs": null
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 7,
+            "within150": 4,
+            "medianReachedMs": 141,
+            "medianAllMs": 237.5
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 2,
+            "medianReachedMs": 385.5,
+            "medianAllMs": 515
+          }
+        }
+      }
+    },
+    {
+      "impact": {
+        "minDbfs": -12,
+        "riseDb": 9
+      },
+      "attackMs": 7,
+      "negative": {
+        "episodes": 14,
+        "per10min": 5.833333333333333,
+        "duty": 0.023305555555555555,
+        "maxClipDuty": 0.4945
+      },
+      "clean": {
+        "pooled": {
+          "clips": 40,
+          "reached": 37,
+          "within150": 23,
+          "medianReachedMs": 103,
+          "medianAllMs": 126.5
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 190,
+            "medianAllMs": 190
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 6,
+            "medianReachedMs": 35,
+            "medianAllMs": 37.5
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 7,
+            "medianReachedMs": 38.5,
+            "medianAllMs": 38.5
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 9,
+            "within150": 9,
+            "medianReachedMs": 42,
+            "medianAllMs": 61
+          }
+        }
+      },
+      "mixed": {
+        "pooled": {
+          "clips": 40,
+          "reached": 26,
+          "within150": 7,
+          "medianReachedMs": 357,
+          "medianAllMs": 706.5
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 629.5,
+            "medianAllMs": 629.5
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 2,
+            "within150": 1,
+            "medianReachedMs": 147,
+            "medianAllMs": null
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 6,
+            "within150": 3,
+            "medianReachedMs": 181,
+            "medianAllMs": 548.5
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 2,
+            "medianReachedMs": 385.5,
+            "medianAllMs": 515
+          }
+        }
+      }
+    },
+    {
+      "impact": {
+        "minDbfs": -12,
+        "riseDb": 12
+      },
+      "attackMs": 7,
+      "negative": {
+        "episodes": 3,
+        "per10min": 1.25,
+        "duty": 0.004052083333333334,
+        "maxClipDuty": 0.03241666666666667
+      },
+      "clean": {
+        "pooled": {
+          "clips": 40,
+          "reached": 37,
+          "within150": 23,
+          "medianReachedMs": 103,
+          "medianAllMs": 126.5
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 190,
+            "medianAllMs": 190
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 6,
+            "medianReachedMs": 35,
+            "medianAllMs": 37.5
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 7,
+            "medianReachedMs": 38.5,
+            "medianAllMs": 38.5
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 9,
+            "within150": 9,
+            "medianReachedMs": 42,
+            "medianAllMs": 61
+          }
+        }
+      },
+      "mixed": {
+        "pooled": {
+          "clips": 40,
+          "reached": 26,
+          "within150": 7,
+          "medianReachedMs": 357,
+          "medianAllMs": 706.5
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 629.5,
+            "medianAllMs": 629.5
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 2,
+            "within150": 1,
+            "medianReachedMs": 147,
+            "medianAllMs": null
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 6,
+            "within150": 3,
+            "medianReachedMs": 181,
+            "medianAllMs": 548.5
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 2,
+            "medianReachedMs": 385.5,
+            "medianAllMs": 515
+          }
+        }
+      }
+    },
+    {
+      "impact": {
+        "minDbfs": -12,
+        "riseDb": 15
+      },
+      "attackMs": 7,
+      "negative": {
+        "episodes": 3,
+        "per10min": 1.25,
+        "duty": 0.004052083333333334,
+        "maxClipDuty": 0.03241666666666667
+      },
+      "clean": {
+        "pooled": {
+          "clips": 40,
+          "reached": 37,
+          "within150": 23,
+          "medianReachedMs": 103,
+          "medianAllMs": 126.5
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 190,
+            "medianAllMs": 190
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 6,
+            "medianReachedMs": 35,
+            "medianAllMs": 37.5
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 7,
+            "medianReachedMs": 38.5,
+            "medianAllMs": 38.5
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 9,
+            "within150": 9,
+            "medianReachedMs": 42,
+            "medianAllMs": 61
+          }
+        }
+      },
+      "mixed": {
+        "pooled": {
+          "clips": 40,
+          "reached": 25,
+          "within150": 6,
+          "medianReachedMs": 365,
+          "medianAllMs": 792
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 629.5,
+            "medianAllMs": 629.5
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 2,
+            "within150": 1,
+            "medianReachedMs": 147,
+            "medianAllMs": null
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 5,
+            "within150": 2,
+            "medianReachedMs": 221,
+            "medianAllMs": null
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 2,
+            "medianReachedMs": 385.5,
+            "medianAllMs": 515
+          }
+        }
+      }
+    },
+    {
+      "impact": {
+        "minDbfs": -12,
+        "riseDb": 18
+      },
+      "attackMs": 7,
+      "negative": {
+        "episodes": 3,
+        "per10min": 1.25,
+        "duty": 0.004052083333333334,
+        "maxClipDuty": 0.03241666666666667
+      },
+      "clean": {
+        "pooled": {
+          "clips": 40,
+          "reached": 37,
+          "within150": 23,
+          "medianReachedMs": 103,
+          "medianAllMs": 126.5
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 190,
+            "medianAllMs": 190
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 6,
+            "medianReachedMs": 35,
+            "medianAllMs": 37.5
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 7,
+            "medianReachedMs": 38.5,
+            "medianAllMs": 38.5
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 9,
+            "within150": 9,
+            "medianReachedMs": 42,
+            "medianAllMs": 61
+          }
+        }
+      },
+      "mixed": {
+        "pooled": {
+          "clips": 40,
+          "reached": 24,
+          "within150": 5,
+          "medianReachedMs": 393.5,
+          "medianAllMs": 879.5
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 629.5,
+            "medianAllMs": 629.5
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 2,
+            "within150": 1,
+            "medianReachedMs": 147,
+            "medianAllMs": null
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 4,
+            "within150": 1,
+            "medianReachedMs": 237.5,
+            "medianAllMs": null
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 2,
+            "medianReachedMs": 385.5,
+            "medianAllMs": 515
+          }
+        }
+      }
+    },
+    {
+      "impact": {
+        "minDbfs": -12,
+        "riseDb": 21
+      },
+      "attackMs": 7,
+      "negative": {
+        "episodes": 2,
+        "per10min": 0.8333333333333334,
+        "duty": 0.002701388888888889,
+        "maxClipDuty": 0.03241666666666667
+      },
+      "clean": {
+        "pooled": {
+          "clips": 40,
+          "reached": 37,
+          "within150": 23,
+          "medianReachedMs": 103,
+          "medianAllMs": 126.5
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 190,
+            "medianAllMs": 190
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 6,
+            "medianReachedMs": 35,
+            "medianAllMs": 37.5
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 7,
+            "medianReachedMs": 38.5,
+            "medianAllMs": 38.5
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 9,
+            "within150": 9,
+            "medianReachedMs": 42,
+            "medianAllMs": 61
+          }
+        }
+      },
+      "mixed": {
+        "pooled": {
+          "clips": 40,
+          "reached": 24,
+          "within150": 5,
+          "medianReachedMs": 393.5,
+          "medianAllMs": 879.5
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 629.5,
+            "medianAllMs": 629.5
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 2,
+            "within150": 1,
+            "medianReachedMs": 147,
+            "medianAllMs": null
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 4,
+            "within150": 1,
+            "medianReachedMs": 237.5,
+            "medianAllMs": null
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 2,
+            "medianReachedMs": 385.5,
+            "medianAllMs": 515
+          }
+        }
+      }
+    },
+    {
+      "impact": {
+        "minDbfs": -10,
+        "riseDb": 6
+      },
+      "attackMs": 7,
+      "negative": {
+        "episodes": 12,
+        "per10min": 5,
+        "duty": 0.02837847222222222,
+        "maxClipDuty": 0.61625
+      },
+      "clean": {
+        "pooled": {
+          "clips": 40,
+          "reached": 37,
+          "within150": 22,
+          "medianReachedMs": 119,
+          "medianAllMs": 136
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 190,
+            "medianAllMs": 190
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 6,
+            "medianReachedMs": 37.5,
+            "medianAllMs": 42.5
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 6,
+            "medianReachedMs": 94,
+            "medianAllMs": 94
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 9,
+            "within150": 9,
+            "medianReachedMs": 42,
+            "medianAllMs": 61
+          }
+        }
+      },
+      "mixed": {
+        "pooled": {
+          "clips": 40,
+          "reached": 27,
+          "within150": 7,
+          "medianReachedMs": 349,
+          "medianAllMs": 646
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 629.5,
+            "medianAllMs": 629.5
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 2,
+            "within150": 1,
+            "medianReachedMs": 147,
+            "medianAllMs": null
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 7,
+            "within150": 3,
+            "medianReachedMs": 151,
+            "medianAllMs": 237.5
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 2,
+            "medianReachedMs": 385.5,
+            "medianAllMs": 515
+          }
+        }
+      }
+    },
+    {
+      "impact": {
+        "minDbfs": -10,
+        "riseDb": 9
+      },
+      "attackMs": 7,
+      "negative": {
+        "episodes": 12,
+        "per10min": 5,
+        "duty": 0.02013888888888889,
+        "maxClipDuty": 0.4185
+      },
+      "clean": {
+        "pooled": {
+          "clips": 40,
+          "reached": 37,
+          "within150": 22,
+          "medianReachedMs": 119,
+          "medianAllMs": 136
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 190,
+            "medianAllMs": 190
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 6,
+            "medianReachedMs": 37.5,
+            "medianAllMs": 42.5
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 6,
+            "medianReachedMs": 94,
+            "medianAllMs": 94
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 9,
+            "within150": 9,
+            "medianReachedMs": 42,
+            "medianAllMs": 61
+          }
+        }
+      },
+      "mixed": {
+        "pooled": {
+          "clips": 40,
+          "reached": 26,
+          "within150": 6,
+          "medianReachedMs": 357,
+          "medianAllMs": 706.5
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 629.5,
+            "medianAllMs": 629.5
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 2,
+            "within150": 1,
+            "medianReachedMs": 147,
+            "medianAllMs": null
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 6,
+            "within150": 2,
+            "medianReachedMs": 186,
+            "medianAllMs": 548.5
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 2,
+            "medianReachedMs": 385.5,
+            "medianAllMs": 515
+          }
+        }
+      }
+    },
+    {
+      "impact": {
+        "minDbfs": -10,
+        "riseDb": 12
+      },
+      "attackMs": 7,
+      "negative": {
+        "episodes": 2,
+        "per10min": 0.8333333333333334,
+        "duty": 0.002701388888888889,
+        "maxClipDuty": 0.03241666666666667
+      },
+      "clean": {
+        "pooled": {
+          "clips": 40,
+          "reached": 37,
+          "within150": 22,
+          "medianReachedMs": 119,
+          "medianAllMs": 136
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 190,
+            "medianAllMs": 190
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 6,
+            "medianReachedMs": 37.5,
+            "medianAllMs": 42.5
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 6,
+            "medianReachedMs": 94,
+            "medianAllMs": 94
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 9,
+            "within150": 9,
+            "medianReachedMs": 42,
+            "medianAllMs": 61
+          }
+        }
+      },
+      "mixed": {
+        "pooled": {
+          "clips": 40,
+          "reached": 26,
+          "within150": 6,
+          "medianReachedMs": 357,
+          "medianAllMs": 706.5
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 629.5,
+            "medianAllMs": 629.5
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 2,
+            "within150": 1,
+            "medianReachedMs": 147,
+            "medianAllMs": null
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 6,
+            "within150": 2,
+            "medianReachedMs": 186,
+            "medianAllMs": 548.5
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 2,
+            "medianReachedMs": 385.5,
+            "medianAllMs": 515
+          }
+        }
+      }
+    },
+    {
+      "impact": {
+        "minDbfs": -10,
+        "riseDb": 15
+      },
+      "attackMs": 7,
+      "negative": {
+        "episodes": 2,
+        "per10min": 0.8333333333333334,
+        "duty": 0.002701388888888889,
+        "maxClipDuty": 0.03241666666666667
+      },
+      "clean": {
+        "pooled": {
+          "clips": 40,
+          "reached": 37,
+          "within150": 22,
+          "medianReachedMs": 119,
+          "medianAllMs": 136
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 190,
+            "medianAllMs": 190
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 6,
+            "medianReachedMs": 37.5,
+            "medianAllMs": 42.5
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 6,
+            "medianReachedMs": 94,
+            "medianAllMs": 94
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 9,
+            "within150": 9,
+            "medianReachedMs": 42,
+            "medianAllMs": 61
+          }
+        }
+      },
+      "mixed": {
+        "pooled": {
+          "clips": 40,
+          "reached": 25,
+          "within150": 5,
+          "medianReachedMs": 365,
+          "medianAllMs": 792
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 629.5,
+            "medianAllMs": 629.5
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 2,
+            "within150": 1,
+            "medianReachedMs": 147,
+            "medianAllMs": null
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 5,
+            "within150": 1,
+            "medianReachedMs": 221,
+            "medianAllMs": null
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 2,
+            "medianReachedMs": 385.5,
+            "medianAllMs": 515
+          }
+        }
+      }
+    },
+    {
+      "impact": {
+        "minDbfs": -10,
+        "riseDb": 18
+      },
+      "attackMs": 7,
+      "negative": {
+        "episodes": 2,
+        "per10min": 0.8333333333333334,
+        "duty": 0.002701388888888889,
+        "maxClipDuty": 0.03241666666666667
+      },
+      "clean": {
+        "pooled": {
+          "clips": 40,
+          "reached": 37,
+          "within150": 22,
+          "medianReachedMs": 119,
+          "medianAllMs": 136
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 190,
+            "medianAllMs": 190
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 6,
+            "medianReachedMs": 37.5,
+            "medianAllMs": 42.5
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 6,
+            "medianReachedMs": 94,
+            "medianAllMs": 94
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 9,
+            "within150": 9,
+            "medianReachedMs": 42,
+            "medianAllMs": 61
+          }
+        }
+      },
+      "mixed": {
+        "pooled": {
+          "clips": 40,
+          "reached": 24,
+          "within150": 4,
+          "medianReachedMs": 393.5,
+          "medianAllMs": 879.5
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 629.5,
+            "medianAllMs": 629.5
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 2,
+            "within150": 1,
+            "medianReachedMs": 147,
+            "medianAllMs": null
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 4,
+            "within150": 0,
+            "medianReachedMs": 237.5,
+            "medianAllMs": null
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 2,
+            "medianReachedMs": 385.5,
+            "medianAllMs": 515
+          }
+        }
+      }
+    },
+    {
+      "impact": {
+        "minDbfs": -10,
+        "riseDb": 21
+      },
+      "attackMs": 7,
+      "negative": {
+        "episodes": 2,
+        "per10min": 0.8333333333333334,
+        "duty": 0.002701388888888889,
+        "maxClipDuty": 0.03241666666666667
+      },
+      "clean": {
+        "pooled": {
+          "clips": 40,
+          "reached": 37,
+          "within150": 22,
+          "medianReachedMs": 119,
+          "medianAllMs": 136
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 190,
+            "medianAllMs": 190
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 6,
+            "medianReachedMs": 37.5,
+            "medianAllMs": 42.5
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 6,
+            "medianReachedMs": 94,
+            "medianAllMs": 94
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 9,
+            "within150": 9,
+            "medianReachedMs": 42,
+            "medianAllMs": 61
+          }
+        }
+      },
+      "mixed": {
+        "pooled": {
+          "clips": 40,
+          "reached": 24,
+          "within150": 4,
+          "medianReachedMs": 393.5,
+          "medianAllMs": 879.5
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 629.5,
+            "medianAllMs": 629.5
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 2,
+            "within150": 1,
+            "medianReachedMs": 147,
+            "medianAllMs": null
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 4,
+            "within150": 0,
+            "medianReachedMs": 237.5,
+            "medianAllMs": null
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 2,
+            "medianReachedMs": 385.5,
+            "medianAllMs": 515
+          }
+        }
+      }
+    },
+    {
+      "impact": {
+        "minDbfs": -8,
+        "riseDb": 6
+      },
+      "attackMs": 7,
+      "negative": {
+        "episodes": 10,
+        "per10min": 4.166666666666667,
+        "duty": 0.013743055555555555,
+        "maxClipDuty": 0.265
+      },
+      "clean": {
+        "pooled": {
+          "clips": 40,
+          "reached": 37,
+          "within150": 21,
+          "medianReachedMs": 134,
+          "medianAllMs": 140.5
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 190,
+            "medianAllMs": 190
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 6,
+            "medianReachedMs": 37.5,
+            "medianAllMs": 42.5
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 5,
+            "medianReachedMs": 147,
+            "medianAllMs": 147
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 9,
+            "within150": 9,
+            "medianReachedMs": 42,
+            "medianAllMs": 61
+          }
+        }
+      },
+      "mixed": {
+        "pooled": {
+          "clips": 40,
+          "reached": 25,
+          "within150": 4,
+          "medianReachedMs": 422,
+          "medianAllMs": 792
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 629.5,
+            "medianAllMs": 629.5
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 2,
+            "within150": 0,
+            "medianReachedMs": 484.5,
+            "medianAllMs": null
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 5,
+            "within150": 1,
+            "medianReachedMs": 221,
+            "medianAllMs": null
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 2,
+            "medianReachedMs": 385.5,
+            "medianAllMs": 515
+          }
+        }
+      }
+    },
+    {
+      "impact": {
+        "minDbfs": -8,
+        "riseDb": 9
+      },
+      "attackMs": 7,
+      "negative": {
+        "episodes": 10,
+        "per10min": 4.166666666666667,
+        "duty": 0.013506944444444445,
+        "maxClipDuty": 0.25933333333333336
+      },
+      "clean": {
+        "pooled": {
+          "clips": 40,
+          "reached": 37,
+          "within150": 21,
+          "medianReachedMs": 134,
+          "medianAllMs": 140.5
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 190,
+            "medianAllMs": 190
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 6,
+            "medianReachedMs": 37.5,
+            "medianAllMs": 42.5
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 5,
+            "medianReachedMs": 147,
+            "medianAllMs": 147
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 9,
+            "within150": 9,
+            "medianReachedMs": 42,
+            "medianAllMs": 61
+          }
+        }
+      },
+      "mixed": {
+        "pooled": {
+          "clips": 40,
+          "reached": 24,
+          "within150": 3,
+          "medianReachedMs": 480,
+          "medianAllMs": 879.5
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 629.5,
+            "medianAllMs": 629.5
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 2,
+            "within150": 0,
+            "medianReachedMs": 484.5,
+            "medianAllMs": null
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 4,
+            "within150": 0,
+            "medianReachedMs": 277.5,
+            "medianAllMs": null
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 2,
+            "medianReachedMs": 385.5,
+            "medianAllMs": 515
+          }
+        }
+      }
+    },
+    {
+      "impact": {
+        "minDbfs": -8,
+        "riseDb": 12
+      },
+      "attackMs": 7,
+      "negative": {
+        "episodes": 2,
+        "per10min": 0.8333333333333334,
+        "duty": 0.002701388888888889,
+        "maxClipDuty": 0.03241666666666667
+      },
+      "clean": {
+        "pooled": {
+          "clips": 40,
+          "reached": 37,
+          "within150": 21,
+          "medianReachedMs": 134,
+          "medianAllMs": 140.5
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 190,
+            "medianAllMs": 190
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 6,
+            "medianReachedMs": 37.5,
+            "medianAllMs": 42.5
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 5,
+            "medianReachedMs": 147,
+            "medianAllMs": 147
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 9,
+            "within150": 9,
+            "medianReachedMs": 42,
+            "medianAllMs": 61
+          }
+        }
+      },
+      "mixed": {
+        "pooled": {
+          "clips": 40,
+          "reached": 24,
+          "within150": 3,
+          "medianReachedMs": 480,
+          "medianAllMs": 879.5
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 629.5,
+            "medianAllMs": 629.5
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 2,
+            "within150": 0,
+            "medianReachedMs": 484.5,
+            "medianAllMs": null
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 4,
+            "within150": 0,
+            "medianReachedMs": 277.5,
+            "medianAllMs": null
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 2,
+            "medianReachedMs": 385.5,
+            "medianAllMs": 515
+          }
+        }
+      }
+    },
+    {
+      "impact": {
+        "minDbfs": -8,
+        "riseDb": 15
+      },
+      "attackMs": 7,
+      "negative": {
+        "episodes": 2,
+        "per10min": 0.8333333333333334,
+        "duty": 0.002701388888888889,
+        "maxClipDuty": 0.03241666666666667
+      },
+      "clean": {
+        "pooled": {
+          "clips": 40,
+          "reached": 37,
+          "within150": 21,
+          "medianReachedMs": 134,
+          "medianAllMs": 140.5
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 190,
+            "medianAllMs": 190
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 6,
+            "medianReachedMs": 37.5,
+            "medianAllMs": 42.5
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 5,
+            "medianReachedMs": 147,
+            "medianAllMs": 147
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 9,
+            "within150": 9,
+            "medianReachedMs": 42,
+            "medianAllMs": 61
+          }
+        }
+      },
+      "mixed": {
+        "pooled": {
+          "clips": 40,
+          "reached": 24,
+          "within150": 3,
+          "medianReachedMs": 480,
+          "medianAllMs": 879.5
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 629.5,
+            "medianAllMs": 629.5
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 2,
+            "within150": 0,
+            "medianReachedMs": 484.5,
+            "medianAllMs": null
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 4,
+            "within150": 0,
+            "medianReachedMs": 277.5,
+            "medianAllMs": null
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 2,
+            "medianReachedMs": 385.5,
+            "medianAllMs": 515
+          }
+        }
+      }
+    },
+    {
+      "impact": {
+        "minDbfs": -8,
+        "riseDb": 18
+      },
+      "attackMs": 7,
+      "negative": {
+        "episodes": 2,
+        "per10min": 0.8333333333333334,
+        "duty": 0.002701388888888889,
+        "maxClipDuty": 0.03241666666666667
+      },
+      "clean": {
+        "pooled": {
+          "clips": 40,
+          "reached": 37,
+          "within150": 21,
+          "medianReachedMs": 134,
+          "medianAllMs": 140.5
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 190,
+            "medianAllMs": 190
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 6,
+            "medianReachedMs": 37.5,
+            "medianAllMs": 42.5
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 5,
+            "medianReachedMs": 147,
+            "medianAllMs": 147
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 9,
+            "within150": 9,
+            "medianReachedMs": 42,
+            "medianAllMs": 61
+          }
+        }
+      },
+      "mixed": {
+        "pooled": {
+          "clips": 40,
+          "reached": 24,
+          "within150": 3,
+          "medianReachedMs": 480,
+          "medianAllMs": 879.5
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 629.5,
+            "medianAllMs": 629.5
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 2,
+            "within150": 0,
+            "medianReachedMs": 484.5,
+            "medianAllMs": null
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 4,
+            "within150": 0,
+            "medianReachedMs": 277.5,
+            "medianAllMs": null
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 2,
+            "medianReachedMs": 385.5,
+            "medianAllMs": 515
+          }
+        }
+      }
+    },
+    {
+      "impact": {
+        "minDbfs": -8,
+        "riseDb": 21
+      },
+      "attackMs": 7,
+      "negative": {
+        "episodes": 2,
+        "per10min": 0.8333333333333334,
+        "duty": 0.002701388888888889,
+        "maxClipDuty": 0.03241666666666667
+      },
+      "clean": {
+        "pooled": {
+          "clips": 40,
+          "reached": 37,
+          "within150": 21,
+          "medianReachedMs": 134,
+          "medianAllMs": 140.5
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 190,
+            "medianAllMs": 190
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 6,
+            "medianReachedMs": 37.5,
+            "medianAllMs": 42.5
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 5,
+            "medianReachedMs": 147,
+            "medianAllMs": 147
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 9,
+            "within150": 9,
+            "medianReachedMs": 42,
+            "medianAllMs": 61
+          }
+        }
+      },
+      "mixed": {
+        "pooled": {
+          "clips": 40,
+          "reached": 24,
+          "within150": 3,
+          "medianReachedMs": 480,
+          "medianAllMs": 879.5
+        },
+        "byClass": {
+          "scream": {
+            "clips": 10,
+            "reached": 10,
+            "within150": 1,
+            "medianReachedMs": 629.5,
+            "medianAllMs": 629.5
+          },
+          "gunshot": {
+            "clips": 10,
+            "reached": 2,
+            "within150": 0,
+            "medianReachedMs": 484.5,
+            "medianAllMs": null
+          },
+          "explosion": {
+            "clips": 10,
+            "reached": 4,
+            "within150": 0,
+            "medianReachedMs": 277.5,
+            "medianAllMs": null
+          },
+          "glass_break": {
+            "clips": 10,
+            "reached": 8,
+            "within150": 2,
+            "medianReachedMs": 385.5,
+            "medianAllMs": 515
+          }
+        }
+      }
+    }
+  ],
+  "mixSources": [
+    {
+      "file": "audio/scream-220368.wav",
+      "bed": "audio/talk-lila-30.wav",
+      "bedOffsetMs": 1000,
+      "bedMultiplier": 1.0852158356178134,
+      "peakDivisor": 1.0283525948695844,
+      "foregroundP90StartDbfs": -11.762862723794507,
+      "bedPreOnsetRmsDbfs": -21.005703689179942,
+      "sha256": "f041a0b97e9859bff81c6578bdc7603686fce44eabdd4feec814d2b324519098"
+    },
+    {
+      "file": "audio/scream-139087.wav",
+      "bed": "audio/music-chopin-165.wav",
+      "bedOffsetMs": 26000,
+      "bedMultiplier": 9.55904081230792,
+      "peakDivisor": 2.2314778687206176,
+      "foregroundP90StartDbfs": -9.422285007986584,
+      "bedPreOnsetRmsDbfs": -25.39413668730805,
+      "sha256": "42514992bc84a1f5c3be4bb9d7b5bf5ed46719b04bbd2d2c283b4269210d5723"
+    },
+    {
+      "file": "audio/scream-180309.wav",
+      "bed": "audio/lecture-stockholm-150.wav",
+      "bedOffsetMs": 3000,
+      "bedMultiplier": 0.1441172979527877,
+      "peakDivisor": 1,
+      "foregroundP90StartDbfs": -30.518507115448084,
+      "bedPreOnsetRmsDbfs": -39.51850711544808,
+      "sha256": "426930278ded96f667452f07e753c87e99b0e26ce01ba27272232b86bc89746a"
+    },
+    {
+      "file": "audio/scream-9434.wav",
+      "bed": "audio/korean-talk-hanbid-82.wav",
+      "bedOffsetMs": 28000,
+      "bedMultiplier": 4.571838235727249,
+      "peakDivisor": 2.7411282453296413,
+      "foregroundP90StartDbfs": -9.249900085602892,
+      "bedPreOnsetRmsDbfs": -27.008487180457664,
+      "sha256": "04b3fbda5b2152cfa0dfc5dd5678285b9d374f2d1417b7e60a483d9cbb4e65ca"
+    },
+    {
+      "file": "audio/scream-110142.wav",
+      "bed": "audio/music-gamba-25.wav",
+      "bedOffsetMs": 5000,
+      "bedMultiplier": 0.24562842829586357,
+      "peakDivisor": 1.0118960659232719,
+      "foregroundP90StartDbfs": -29.822251767050364,
+      "bedPreOnsetRmsDbfs": -38.924969916058046,
+      "sha256": "6b43eec17889e4d59865329ac6f41b68964257655491d75f210541341feb3153"
+    },
+    {
+      "file": "audio/scream-169628.wav",
+      "bed": "audio/vlog-wikiindaba-150.wav",
+      "bedOffsetMs": 30000,
+      "bedMultiplier": 1.4575014651306804,
+      "peakDivisor": 1.8556231439543631,
+      "foregroundP90StartDbfs": -13.897133049447941,
+      "bedPreOnsetRmsDbfs": -28.26692866038742,
+      "sha256": "aeb15798d8fe73bb434baa768b561e55351dc2beb96c840e600706c75369fc02"
+    },
+    {
+      "file": "audio/scream-316416.wav",
+      "bed": "audio/game-minetest-60.wav",
+      "bedOffsetMs": 13000,
+      "bedMultiplier": 5.299497927826901,
+      "peakDivisor": 1,
+      "foregroundP90StartDbfs": -22.65257135518811,
+      "bedPreOnsetRmsDbfs": -31.65257135518811,
+      "sha256": "22130c13eee9340a6f63167c1e8e68e36121fa61ef1e14650af287c51ecb16fa"
+    },
+    {
+      "file": "audio/scream-104035.wav",
+      "bed": "audio/talk-lila-150.wav",
+      "bedOffsetMs": 32000,
+      "bedMultiplier": 0.4400099249444986,
+      "peakDivisor": 1,
+      "foregroundP90StartDbfs": -24.292151683804835,
+      "bedPreOnsetRmsDbfs": -33.29215168380483,
+      "sha256": "27a3e787af268fe37ded96424b8a5e8d2c9f6d8b07269b65f61d09f4796d6227"
+    },
+    {
+      "file": "audio/scream-163729.wav",
+      "bed": "audio/vlog-pakistan-40.wav",
+      "bedOffsetMs": 9000,
+      "bedMultiplier": 0.542189897526148,
+      "peakDivisor": 1,
+      "foregroundP90StartDbfs": -15.811930047015109,
+      "bedPreOnsetRmsDbfs": -24.81193004701511,
+      "sha256": "23711c272b80ced7d359f18475989c5e2ff914cfcae9d8c7857848b80517f7e5"
+    },
+    {
+      "file": "audio/scream-178105.wav",
+      "bed": "audio/lecture-stockholm-280.wav",
+      "bedOffsetMs": 34000,
+      "bedMultiplier": 0.02986947979951434,
+      "peakDivisor": 1,
+      "foregroundP90StartDbfs": -49.11100390587372,
+      "bedPreOnsetRmsDbfs": -58.11100390587373,
+      "sha256": "7b85f90304945b666f6d496905ce2fc02f213c810833c038dd2084c7c0313c9f"
+    },
+    {
+      "file": "audio/gunshot-160590.wav",
+      "bed": "audio/korean-talk-kwiki-45.wav",
+      "bedOffsetMs": 11000,
+      "bedMultiplier": 4.630856766484374,
+      "peakDivisor": 3.0618542267042947,
+      "foregroundP90StartDbfs": -1.0260188661666572,
+      "bedPreOnsetRmsDbfs": -19.745709072543093,
+      "sha256": "6a2658a5c0ae7ca7b7dffdcbf2ec0e78ac3047c9312e82dcfeaa35b4f134502c"
+    },
+    {
+      "file": "audio/gunshot-255216.wav",
+      "bed": "audio/music-gamba-150.wav",
+      "bedOffsetMs": 36000,
+      "bedMultiplier": 2.7851381237089177,
+      "peakDivisor": 1.350939662730516,
+      "foregroundP90StartDbfs": -6.602128037375169,
+      "bedPreOnsetRmsDbfs": -18.21484708697401,
+      "sha256": "d19a1c2a5e4bf63fc1d64839000f1d42028a286a96ee4b0183d75ece909cc663"
+    },
+    {
+      "file": "audio/gunshot-371548.wav",
+      "bed": "audio/lecture-hong-kong-80.wav",
+      "bedOffsetMs": 13000,
+      "bedMultiplier": 18.318370361082646,
+      "peakDivisor": 1.1040747999713598,
+      "foregroundP90StartDbfs": -9.281233883165877,
+      "bedPreOnsetRmsDbfs": -19.141203831362137,
+      "sha256": "5371c2fab12cc12406e173814c9978510b3408ccce77ec71d38d3da9a6e586e4"
+    },
+    {
+      "file": "audio/gunshot-184275.wav",
+      "bed": "audio/game-minetest-175.wav",
+      "bedOffsetMs": 38000,
+      "bedMultiplier": 16.6399954405441,
+      "peakDivisor": 5.551421496185341,
+      "foregroundP90StartDbfs": -3.08739323622493,
+      "bedPreOnsetRmsDbfs": -26.975477291123788,
+      "sha256": "f50b48c5030148300d0b28bde66f5fc7e198f2477ca0733505e01060753cd5b3"
+    },
+    {
+      "file": "audio/gunshot-396276.wav",
+      "bed": "audio/talk-strategy-60.wav",
+      "bedOffsetMs": 15000,
+      "bedMultiplier": 2.418106079487552,
+      "peakDivisor": 1.7300743100542888,
+      "foregroundP90StartDbfs": -4.18876495466543,
+      "bedPreOnsetRmsDbfs": -17.95006010109608,
+      "sha256": "d6e09eab72d9b54a80b82e11a29e4a26ae0b12afa4c264a517a0e2ed4926f0d1"
+    },
+    {
+      "file": "audio/gunshot-266105.wav",
+      "bed": "audio/vlog-pakistan-170.wav",
+      "bedOffsetMs": 40000,
+      "bedMultiplier": 4.969521831340891,
+      "peakDivisor": 2.3609112214372487,
+      "foregroundP90StartDbfs": -1.2319929133448486,
+      "bedPreOnsetRmsDbfs": -17.693586041070795,
+      "sha256": "0aa1b4f4b4ac73847976fe8ac4247e077d3c6e33e9eb0484a955b0b09fda2741"
+    },
+    {
+      "file": "audio/gunshot-378563.wav",
+      "bed": "audio/game-kart-90.wav",
+      "bedOffsetMs": 17000,
+      "bedMultiplier": 2.9302493623832886,
+      "peakDivisor": 2.5816257457348315,
+      "foregroundP90StartDbfs": -1.9575002886316282,
+      "bedPreOnsetRmsDbfs": -19.195365958603265,
+      "sha256": "215b7b61546ba0e28c9c820ee5a928680b4b83f9c04674a5c23a416320b6ed53"
+    },
+    {
+      "file": "audio/gunshot-216315.wav",
+      "bed": "audio/korean-talk-kwiki-175.wav",
+      "bedOffsetMs": 42000,
+      "bedMultiplier": 1.3063510701346732,
+      "peakDivisor": 1,
+      "foregroundP90StartDbfs": -14.85547716769714,
+      "bedPreOnsetRmsDbfs": -23.855477167697142,
+      "sha256": "b61a96fe5503bb793f67e3c86a1e4998d0d8da093d6126d5a1f24cc302d75313"
+    },
+    {
+      "file": "audio/gunshot-108045.wav",
+      "bed": "audio/music-chopin-30.wav",
+      "bedOffsetMs": 19000,
+      "bedMultiplier": 0.861610331393912,
+      "peakDivisor": 1.0365501904061807,
+      "foregroundP90StartDbfs": -14.452678682017982,
+      "bedPreOnsetRmsDbfs": -23.76448539698736,
+      "sha256": "aa11c2dc6bc701292dafc0c20d6c95115074e1b2b6e362bbc0f2ac72ee8196e8"
+    },
+    {
+      "file": "audio/gunshot-159706.wav",
+      "bed": "audio/lecture-hong-kong-230.wav",
+      "bedOffsetMs": 44000,
+      "bedMultiplier": 0.4442312923596863,
+      "peakDivisor": 1.0040407781282432,
+      "foregroundP90StartDbfs": -37.05873895140899,
+      "bedPreOnsetRmsDbfs": -46.09376598361375,
+      "sha256": "7ea31b775f1bbafd0b5d8108c40ec3f4a212138bad079e572a1ae8c40071fe70"
+    },
+    {
+      "file": "audio/explosion-120955.wav",
+      "bed": "audio/korean-talk-hanbid-10.wav",
+      "bedOffsetMs": 21000,
+      "bedMultiplier": 1.66081762179239,
+      "peakDivisor": 1.2101280331537618,
+      "foregroundP90StartDbfs": -5.508609119381852,
+      "bedPreOnsetRmsDbfs": -16.165235552993206,
+      "sha256": "77b0902b4c650f7cb11581a8840b2b757c8be28640894ff7723b10c120478343"
+    },
+    {
+      "file": "audio/explosion-165910.wav",
+      "bed": "audio/talk-strategy-190.wav",
+      "bedOffsetMs": 46000,
+      "bedMultiplier": 0.8965023512211956,
+      "peakDivisor": 1,
+      "foregroundP90StartDbfs": -13.730644280522288,
+      "bedPreOnsetRmsDbfs": -22.730644280522284,
+      "sha256": "5979ec0cf8ed0d9f8b85e75d840e9158353d66b3679d7562b170e02ed5d94aec"
+    },
+    {
+      "file": "audio/explosion-183870.wav",
+      "bed": "audio/vlog-wikiindaba-30.wav",
+      "bedOffsetMs": 23000,
+      "bedMultiplier": 1.4611287462918217,
+      "peakDivisor": 1.7680937356353927,
+      "foregroundP90StartDbfs": -1.8345627863839402,
+      "bedPreOnsetRmsDbfs": -15.784668495288122,
+      "sha256": "f782e8938b53cf4e4be04a0a5299af50001586d85984a40ad37a4afd04e26b62"
+    },
+    {
+      "file": "audio/explosion-323316.wav",
+      "bed": "audio/game-kart-210.wav",
+      "bedOffsetMs": 0,
+      "bedMultiplier": 0.01041900192726567,
+      "peakDivisor": 1,
+      "foregroundP90StartDbfs": -46.01801810390357,
+      "bedPreOnsetRmsDbfs": -55.01801810390358,
+      "sha256": "4d46a17c25cbf53c927c1d15afdc3f58558acf18af65186e259a013c85445cf9"
+    },
+    {
+      "file": "audio/explosion-80498.wav",
+      "bed": "audio/talk-lila-30.wav",
+      "bedOffsetMs": 25000,
+      "bedMultiplier": 2.7752127565628206,
+      "peakDivisor": 1.5042890608868815,
+      "foregroundP90StartDbfs": -8.899464798092504,
+      "bedPreOnsetRmsDbfs": -21.44609074509093,
+      "sha256": "497f8f481dc2d70032b099d83a649ee6026a4f601e2f53a82c3d47eb8a3dfdfe"
+    },
+    {
+      "file": "audio/explosion-80401.wav",
+      "bed": "audio/music-chopin-165.wav",
+      "bedOffsetMs": 2000,
+      "bedMultiplier": 2.4121032482736293,
+      "peakDivisor": 1.3947459286605983,
+      "foregroundP90StartDbfs": -3.6406947060841803,
+      "bedPreOnsetRmsDbfs": -15.530596753183946,
+      "sha256": "fbc5cceb94c3c0141a08b5c00b44b6babb44cc01c789812f7d838c574696a676"
+    },
+    {
+      "file": "audio/explosion-366088.wav",
+      "bed": "audio/lecture-stockholm-150.wav",
+      "bedOffsetMs": 27000,
+      "bedMultiplier": 4.481056516067472,
+      "peakDivisor": 2.660552839408237,
+      "foregroundP90StartDbfs": -8.918724039106843,
+      "bedPreOnsetRmsDbfs": -26.41816181050883,
+      "sha256": "03d39c2a1836294d145bcd159f0f34cc0e841aff92a39186e0580e9c0bf3816b"
+    },
+    {
+      "file": "audio/explosion-388329.wav",
+      "bed": "audio/korean-talk-hanbid-82.wav",
+      "bedOffsetMs": 4000,
+      "bedMultiplier": 8.05018029612529,
+      "peakDivisor": 5.421591055262667,
+      "foregroundP90StartDbfs": -0.000368457043198579,
+      "bedPreOnsetRmsDbfs": -23.68290357939901,
+      "sha256": "a633d3ec5c7394215e1b4d0a61456a6d1878ffd5a0f445e17a65942253f300f0"
+    },
+    {
+      "file": "audio/explosion-268557.wav",
+      "bed": "audio/music-gamba-25.wav",
+      "bedOffsetMs": 29000,
+      "bedMultiplier": 1.551354687705039,
+      "peakDivisor": 1,
+      "foregroundP90StartDbfs": -10.160642167662342,
+      "bedPreOnsetRmsDbfs": -19.16064216766234,
+      "sha256": "4e574baa550a85acbc7a7f768b4df50e8214bd8eca8077f0cdd51f3521003cb5"
+    },
+    {
+      "file": "audio/explosion-331369.wav",
+      "bed": "audio/vlog-wikiindaba-150.wav",
+      "bedOffsetMs": 6000,
+      "bedMultiplier": 0.047375661607102014,
+      "peakDivisor": 1,
+      "foregroundP90StartDbfs": -38.00562437515069,
+      "bedPreOnsetRmsDbfs": -47.00562437515068,
+      "sha256": "7eb0c956a8c8014c6e2890bd0f606f4384f94905f251a918b7b28494f3f319d2"
+    },
+    {
+      "file": "audio/glass_break-88944.wav",
+      "bed": "audio/game-minetest-60.wav",
+      "bedOffsetMs": 31000,
+      "bedMultiplier": 0.6130033508544769,
+      "peakDivisor": 1,
+      "foregroundP90StartDbfs": -32.31877602622039,
+      "bedPreOnsetRmsDbfs": -41.31877602622039,
+      "sha256": "9bc3d82fc847c7053686e3d49953f91b75ef710920f7d98a30398c27a5d26658"
+    },
+    {
+      "file": "audio/glass_break-173576.wav",
+      "bed": "audio/talk-lila-150.wav",
+      "bedOffsetMs": 8000,
+      "bedMultiplier": 3.1641576106871896,
+      "peakDivisor": 1.3307056393041765,
+      "foregroundP90StartDbfs": -9.217546937250237,
+      "bedPreOnsetRmsDbfs": -20.699186884245243,
+      "sha256": "a38c1dbb2b24c790c6e89f701c9a3aa87e3ec11f3c8582f5e60dc3180d3b16aa"
+    },
+    {
+      "file": "audio/glass_break-156578.wav",
+      "bed": "audio/vlog-pakistan-40.wav",
+      "bedOffsetMs": 33000,
+      "bedMultiplier": 1.8125207508662518,
+      "peakDivisor": 1.3607578508485472,
+      "foregroundP90StartDbfs": -7.474635537086584,
+      "bedPreOnsetRmsDbfs": -19.150252509973594,
+      "sha256": "dbf50132367620ce61718d4406d484ccf2151aeede832ff8136bada9c092022c"
+    },
+    {
+      "file": "audio/glass_break-164330.wav",
+      "bed": "audio/lecture-stockholm-280.wav",
+      "bedOffsetMs": 10000,
+      "bedMultiplier": 1.214118064202615,
+      "peakDivisor": 1,
+      "foregroundP90StartDbfs": -15.96993127858828,
+      "bedPreOnsetRmsDbfs": -24.969931278588284,
+      "sha256": "41d1264e915d72bd0f6b62bc26c92ab908ef011ff9c444f041f0c1e110445d20"
+    },
+    {
+      "file": "audio/glass_break-221531.wav",
+      "bed": "audio/korean-talk-kwiki-45.wav",
+      "bedOffsetMs": 35000,
+      "bedMultiplier": 0.7461899500428417,
+      "peakDivisor": 1,
+      "foregroundP90StartDbfs": -23.33136300544249,
+      "bedPreOnsetRmsDbfs": -32.33136300544249,
+      "sha256": "b8f2c4254b9f7fcd16fc9c29a852e7fac95be3610951cf635aed7bf3ac17cbc0"
+    },
+    {
+      "file": "audio/glass_break-145562.wav",
+      "bed": "audio/music-gamba-150.wav",
+      "bedOffsetMs": 12000,
+      "bedMultiplier": 13.182066115864396,
+      "peakDivisor": 1.7095786193776903,
+      "foregroundP90StartDbfs": -0.814970878861691,
+      "bedPreOnsetRmsDbfs": -14.472752433713907,
+      "sha256": "f8c95e2a43eeec7ba7d993018bf66dc5bab469f24231f0ac1d1bbc442b4475b0"
+    },
+    {
+      "file": "audio/glass_break-376197.wav",
+      "bed": "audio/lecture-hong-kong-80.wav",
+      "bedOffsetMs": 40000,
+      "bedMultiplier": 3.740768442507283,
+      "peakDivisor": 1.002943649934194,
+      "foregroundP90StartDbfs": -26.61916958330805,
+      "bedPreOnsetRmsDbfs": -35.64470024351478,
+      "sha256": "542b7e1740a97bb16ad78c9ac8c5960067f155d46b843d4f1d5c5a80d44425a2"
+    },
+    {
+      "file": "audio/glass_break-118198.wav",
+      "bed": "audio/game-minetest-175.wav",
+      "bedOffsetMs": 20000,
+      "bedMultiplier": 4.277767392031778,
+      "peakDivisor": 1.12918668285432,
+      "foregroundP90StartDbfs": -11.083111033945181,
+      "bedPreOnsetRmsDbfs": -21.13842598637254,
+      "sha256": "7ee8944e310fdfcd48d42fca44dc2faf4c9adc69ec04fc5443d6b0235182e2e4"
+    },
+    {
+      "file": "audio/glass_break-42906.wav",
+      "bed": "audio/talk-strategy-60.wav",
+      "bedOffsetMs": 39000,
+      "bedMultiplier": 0.812436825330775,
+      "peakDivisor": 1.12081592113839,
+      "foregroundP90StartDbfs": -11.616220957955708,
+      "bedPreOnsetRmsDbfs": -21.606906787047514,
+      "sha256": "713e3ee4d2bfa10d93f69e273600ad3634cc14062ab1b41a96b56d91df95ffe8"
+    },
+    {
+      "file": "audio/glass_break-368328.wav",
+      "bed": "audio/vlog-pakistan-170.wav",
+      "bedOffsetMs": 16000,
+      "bedMultiplier": 0.5870894767299603,
+      "peakDivisor": 1,
+      "foregroundP90StartDbfs": -17.970714021705067,
+      "bedPreOnsetRmsDbfs": -26.97071402170507,
+      "sha256": "5a37138d7c170b42c4e55cc9e4a03bb32141b6d4849af16f5d9531ae9d42b53c"
+    }
+  ]
+}

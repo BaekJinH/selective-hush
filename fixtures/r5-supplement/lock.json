@@ -1,0 +1,38 @@
+{
+  "selectionSeed": "hush-r5-unscored-supplement-1",
+  "pinnedDataset": "ccf1acaff12f3f4a4c10052dddafbb6d22152c9b",
+  "priorPilotFreesoundIds": [
+    "115239",
+    "118450",
+    "127845",
+    "156896",
+    "162455",
+    "170015",
+    "189575",
+    "191583",
+    "192091",
+    "203380",
+    "219658",
+    "236967",
+    "26217",
+    "269581",
+    "343756",
+    "34733",
+    "355741",
+    "396799",
+    "419991",
+    "72579",
+    "78776"
+  ],
+  "eligibleBeforeCreatorAndOriginalExclusion": 45,
+  "retained": 19,
+  "outcomes": {
+    "clean": 7,
+    "unknown": 12
+  },
+  "rawLabelsFileSha256": "47e4a64a0f9a2bf659744d18091002093fd6b6d640623efe1e766bbf9c494e63",
+  "selectionSha256LF": "1bae40d51691edfd18deb4f61e58ccc843c35af13bc2e78134b14caaf1a30b97",
+  "sourcesSha256LF": "4e2122b4793770560c65f460f289331adb4849b06f8ef6ecf3252fb313a1d97b",
+  "policySha256LF": "551ae3a5422f18b2eda30c0796f3c94b98d80445a853a2a726ee53c8972553ce",
+  "audioListSha256": "2c024eeb981924359aea0134afa5ac88e0a2b43bedff37eec4a2244c4225798e"
+}

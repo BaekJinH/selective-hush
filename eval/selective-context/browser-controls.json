@@ -1,0 +1,82 @@
+{
+  "archiveSha256": "f9149d2f5fad2926a0713dad5a413189a2898f07fe082000419bb47db6d1b262",
+  "input": "Locally generated continuous 305 Hz sine, peak 0.05. Two isolated profiles.",
+  "controls": {
+    "chromium": "157.0.8103.50",
+    "sampleRate": 48000,
+    "latencySamples": 3192,
+    "defaultGain": 0.15,
+    "offlineDuringCapture": true,
+    "productionFilesMatchArchiveBeforeInjection": true,
+    "browserContextExternalRequests": [],
+    "defaultLanguage": "ko",
+    "popupScreenshot": "popup-ko.png",
+    "presetPercent": [
+      0,
+      15,
+      100,
+      150
+    ],
+    "maxPercent": 200,
+    "comparePressedAndReleased": true,
+    "englishSwitch": true,
+    "stopReleasesCapture": true
+  },
+  "forcedWorkletException": {
+    "chromium": "157.0.8103.50",
+    "sampleRate": 48000,
+    "latencySamples": 3192,
+    "defaultGain": 0.15,
+    "offlineDuringCapture": true,
+    "productionFilesMatchArchiveBeforeInjection": true,
+    "browserContextExternalRequests": [],
+    "fault": "selectiveProcessorError",
+    "dryPlaybackRmsAfterFault": 0.0353484039181826,
+    "generatorPeak": 0.05,
+    "expectedDryRms": 0.035355339059327376,
+    "recoveredLevelChangeDb": -0.0017039513967539502,
+    "maxAllowedLevelChangeDb": 0.25,
+    "recoveryWindows": [
+      {
+        "rms": 0.035341540685745666,
+        "peak": 0.04999995231628418
+      },
+      {
+        "rms": 0.035351825506090784,
+        "peak": 0.049999963492155075
+      },
+      {
+        "rms": 0.03536361908693405,
+        "peak": 0.04999997839331627
+      },
+      {
+        "rms": 0.035349104739594024,
+        "peak": 0.04999994859099388
+      },
+      {
+        "rms": 0.03533987980500835,
+        "peak": 0.049999967217445374
+      },
+      {
+        "rms": 0.03533733508042159,
+        "peak": 0.04999997839331627
+      },
+      {
+        "rms": 0.03534257300770831,
+        "peak": 0.04999995604157448
+      },
+      {
+        "rms": 0.035369577007828765,
+        "peak": 0.04999992251396179
+      },
+      {
+        "rms": 0.03535955837366789,
+        "peak": 0.04999997839331627
+      },
+      {
+        "rms": 0.035347703096771176,
+        "peak": 0.04999995604157448
+      }
+    ]
+  }
+}

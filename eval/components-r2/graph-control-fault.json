@@ -1,0 +1,77 @@
+{
+  "zip": "graph-control.zip",
+  "sha256": "b1209e1bbf40a98b5b3334b462a48cba1273920094f8c498cb747d2572e2c6c2",
+  "mode": "fault-only",
+  "method": "Isolated local Chrome. Generated 1500 Hz and 2800 Hz tones at amplitude 0.09 each. A dual-input worklet observes aligned dry and terminal samples. Full mode also exercises reference import and popup settings. No user recording.",
+  "browser": "157.0.8103.79",
+  "id": "coknichcabebmpgdcdklnjggfphibkog",
+  "panelLifecycle": [
+    {
+      "ms": 344,
+      "kind": "seen",
+      "target": "5FBFB15A7659E956D306051CB0D41E5A"
+    },
+    {
+      "ms": 406,
+      "kind": "seen",
+      "target": "5FBFB15A7659E956D306051CB0D41E5A"
+    },
+    {
+      "ms": 1531,
+      "kind": "closed",
+      "target": "5FBFB15A7659E956D306051CB0D41E5A"
+    }
+  ],
+  "fault": {
+    "error": "componentProcessorError",
+    "dryOutput": {
+      "rate": 48000,
+      "delay": 512,
+      "peaks": [
+        {
+          "hz": 1500,
+          "input": 0.08999998220250234,
+          "output": 0.08999998194850721,
+          "dB": -2.451304608467002e-08
+        },
+        {
+          "hz": 2800,
+          "input": 0.0900000248889586,
+          "output": 0.09000002468366008,
+          "dB": -1.981333059016291e-08
+        }
+      ],
+      "maxError": 0,
+      "relativeError": 0,
+      "pairedFrames": 4096,
+      "sequentialAnalyserRelativeError": 0
+    },
+    "handlerStallMs": 180,
+    "faultWindow": {
+      "faultFrame": 17792,
+      "firstObservedFrame": 17792,
+      "frames": 15360,
+      "activeDryFrames": 15360,
+      "quietOutputFrames": 0,
+      "maxError": 0,
+      "dryEnergy": 124.41601019597273,
+      "errorEnergy": 0,
+      "longestQuietRun": 0,
+      "sampleRate": 48000,
+      "relativeError": 0
+    }
+  },
+  "network": {
+    "cdpURLs": [],
+    "cdpExternal": [],
+    "netlogAllJobs": 5,
+    "netlogOwned": 0,
+    "netlogExternal": []
+  },
+  "runtimeErrors": [],
+  "gates": {
+    "completed": true,
+    "uncaughtRuntimeErrors": true,
+    "continuousDryOnProcessorError": true
+  }
+}

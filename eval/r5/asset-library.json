@@ -1,0 +1,226 @@
+{
+  "revision": "3b1f0288623111172b86ea7bf58a77d969b7c920",
+  "files": [
+    {
+      "path": "weapons/explode.ogg",
+      "label": "explosion",
+      "source": "https://raw.githubusercontent.com/redeclipse/sounds/3b1f0288623111172b86ea7bf58a77d969b7c920/weapons/explode.ogg",
+      "gitBlob": "7f522571d05b99785b623c88a8c14d625a83b71e",
+      "bytes": 17017,
+      "sha256": "af8eba5a0f9675b7a89049bd0a0bf26385cf6c096987a8dd1a47cf0caead2c27"
+    },
+    {
+      "path": "weapons/explode2.ogg",
+      "label": "explosion",
+      "source": "https://raw.githubusercontent.com/redeclipse/sounds/3b1f0288623111172b86ea7bf58a77d969b7c920/weapons/explode2.ogg",
+      "gitBlob": "e9357d502caa8ecd65dd9fabfaf53a77963f3de9",
+      "bytes": 18564,
+      "sha256": "478b47195e905af5e3091d8059a49675df4d795e8b41bf1a66d7552177d74447"
+    },
+    {
+      "path": "weapons/explode3.ogg",
+      "label": "explosion",
+      "source": "https://raw.githubusercontent.com/redeclipse/sounds/3b1f0288623111172b86ea7bf58a77d969b7c920/weapons/explode3.ogg",
+      "gitBlob": "08cdae4105744afb1284034df65e22af66a2b1a3",
+      "bytes": 18142,
+      "sha256": "73e119164f0a26329e8145f24e6d9a632480dca49bc0c0686dbad6abf7ac8d88"
+    },
+    {
+      "path": "weapons/mine/explode.ogg",
+      "label": "explosion",
+      "source": "https://raw.githubusercontent.com/redeclipse/sounds/3b1f0288623111172b86ea7bf58a77d969b7c920/weapons/mine/explode.ogg",
+      "gitBlob": "46e7893834be9453ab0fd64ac831a5242401a2f4",
+      "bytes": 20762,
+      "sha256": "aea0f78602640d15c738a57306c6fa41df4f75120a30f82ce6fa476e61181eb4"
+    },
+    {
+      "path": "weapons/mine/explode2.ogg",
+      "label": "explosion",
+      "source": "https://raw.githubusercontent.com/redeclipse/sounds/3b1f0288623111172b86ea7bf58a77d969b7c920/weapons/mine/explode2.ogg",
+      "gitBlob": "236c138fb177d1ad53d6f6588c76d8138e6789b9",
+      "bytes": 19701,
+      "sha256": "bf1b7a2247cee4e6fabf6b3a386948c298c0960151acf19ac7643d94440d0a9b"
+    },
+    {
+      "path": "weapons/mine/explode3.ogg",
+      "label": "explosion",
+      "source": "https://raw.githubusercontent.com/redeclipse/sounds/3b1f0288623111172b86ea7bf58a77d969b7c920/weapons/mine/explode3.ogg",
+      "gitBlob": "7cd7286e17e966f9cbde2ab7164183e085887272",
+      "bytes": 20217,
+      "sha256": "e374956ebd46730e6ecb1ccf5d9c9d9b377dc755eaa2a0d181c4bb354da93fd7"
+    },
+    {
+      "path": "weapons/pistol/primary.ogg",
+      "label": "gunshot",
+      "source": "https://raw.githubusercontent.com/redeclipse/sounds/3b1f0288623111172b86ea7bf58a77d969b7c920/weapons/pistol/primary.ogg",
+      "gitBlob": "af954ba842ee098e533489b6224fa02dcbf4d042",
+      "bytes": 9065,
+      "sha256": "90d96a162ddf4d926a9577208e0ec46bfc5859b9a806941f98edd24696169837"
+    },
+    {
+      "path": "weapons/pistol/primary2.ogg",
+      "label": "gunshot",
+      "source": "https://raw.githubusercontent.com/redeclipse/sounds/3b1f0288623111172b86ea7bf58a77d969b7c920/weapons/pistol/primary2.ogg",
+      "gitBlob": "805526a2e562a9f305d06a8618b76a390bcb71e5",
+      "bytes": 9541,
+      "sha256": "985acb19f10afc5b5f45e66367a53e249e8d951eb27dcdf012aaabe11de9ecc5"
+    },
+    {
+      "path": "weapons/pistol/primary3.ogg",
+      "label": "gunshot",
+      "source": "https://raw.githubusercontent.com/redeclipse/sounds/3b1f0288623111172b86ea7bf58a77d969b7c920/weapons/pistol/primary3.ogg",
+      "gitBlob": "9aa5fe50ab5abf7e1f69057efc200ac4d67cdc90",
+      "bytes": 9340,
+      "sha256": "b478404cad6514c6cc8344d54a1c7f9ab7657a6525758f169d92f66bd0441aad"
+    },
+    {
+      "path": "weapons/pistol/secondary.ogg",
+      "label": "gunshot",
+      "source": "https://raw.githubusercontent.com/redeclipse/sounds/3b1f0288623111172b86ea7bf58a77d969b7c920/weapons/pistol/secondary.ogg",
+      "gitBlob": "90bb30e6d76e7e0a1017ad9a883fd9c39ed8271a",
+      "bytes": 9115,
+      "sha256": "89d8abe942d125986c85019969dd87e5c2c0137365218547106771dc14462dcf"
+    },
+    {
+      "path": "weapons/pistol/secondary2.ogg",
+      "label": "gunshot",
+      "source": "https://raw.githubusercontent.com/redeclipse/sounds/3b1f0288623111172b86ea7bf58a77d969b7c920/weapons/pistol/secondary2.ogg",
+      "gitBlob": "9fbc41b70da445d5f7b90b15fd0122ee00636949",
+      "bytes": 10070,
+      "sha256": "6cd500df80485cb13b478dbb0dc9eb3625fa9ffa72a8f4b2bbbbaf1da85d5826"
+    },
+    {
+      "path": "weapons/rifle/explode.ogg",
+      "label": "explosion",
+      "source": "https://raw.githubusercontent.com/redeclipse/sounds/3b1f0288623111172b86ea7bf58a77d969b7c920/weapons/rifle/explode.ogg",
+      "gitBlob": "ce839b7fcf39d94c1337e7e27ce342d713ac6f8a",
+      "bytes": 29925,
+      "sha256": "8d83d823cf1b268135be4cfd1f842873b65a559ba649642fa68217a5989f54a6"
+    },
+    {
+      "path": "weapons/rifle/explode2.ogg",
+      "label": "explosion",
+      "source": "https://raw.githubusercontent.com/redeclipse/sounds/3b1f0288623111172b86ea7bf58a77d969b7c920/weapons/rifle/explode2.ogg",
+      "gitBlob": "dcc9adb85d71aa0890effba541952ec42be7b401",
+      "bytes": 31357,
+      "sha256": "8d44581b0369581a3ffe63ca83abf25bb621eb4d437f843790f18160791899dc"
+    },
+    {
+      "path": "weapons/rifle/explode3.ogg",
+      "label": "explosion",
+      "source": "https://raw.githubusercontent.com/redeclipse/sounds/3b1f0288623111172b86ea7bf58a77d969b7c920/weapons/rifle/explode3.ogg",
+      "gitBlob": "6623a20be4efc1269a18ce3ef52c3a33f4202bf4",
+      "bytes": 31775,
+      "sha256": "8e34a322010c3e6ba6e05ef0b7af3d967a081bed0f023f05b2344ec3f7f857f1"
+    },
+    {
+      "path": "weapons/rifle/primary.ogg",
+      "label": "gunshot",
+      "source": "https://raw.githubusercontent.com/redeclipse/sounds/3b1f0288623111172b86ea7bf58a77d969b7c920/weapons/rifle/primary.ogg",
+      "gitBlob": "c65ccfedf590b2fbc7d08fef649d12236317d799",
+      "bytes": 11800,
+      "sha256": "07c910d0483461a51717241d799f4555ed82bb7c53793a9f784c577d07998add"
+    },
+    {
+      "path": "weapons/rifle/primary2.ogg",
+      "label": "gunshot",
+      "source": "https://raw.githubusercontent.com/redeclipse/sounds/3b1f0288623111172b86ea7bf58a77d969b7c920/weapons/rifle/primary2.ogg",
+      "gitBlob": "bb7853bf342aff6fd65669908ad081fd93831863",
+      "bytes": 12274,
+      "sha256": "9b042c745af1b2625441f675f30725db8c58f56e964f9932a8c122d03b072647"
+    },
+    {
+      "path": "weapons/rifle/primary3.ogg",
+      "label": "gunshot",
+      "source": "https://raw.githubusercontent.com/redeclipse/sounds/3b1f0288623111172b86ea7bf58a77d969b7c920/weapons/rifle/primary3.ogg",
+      "gitBlob": "8872ff84d14e41eb5bb05bb548fb1c9ef7b52b3e",
+      "bytes": 11676,
+      "sha256": "0471e8541d7d4666632a64114b07fda3f802dea7345e59eca325a31a507c233f"
+    },
+    {
+      "path": "weapons/rifle/secondary.ogg",
+      "label": "gunshot",
+      "source": "https://raw.githubusercontent.com/redeclipse/sounds/3b1f0288623111172b86ea7bf58a77d969b7c920/weapons/rifle/secondary.ogg",
+      "gitBlob": "a76c3e45ce4563ec2ec9c15a62329a3e52e4564e",
+      "bytes": 13055,
+      "sha256": "2f600a7ac6fee3662e1980aecad76a9a559186ca732f263ed18ba02cf89f99a9"
+    },
+    {
+      "path": "weapons/shotgun/explode.ogg",
+      "label": "explosion",
+      "source": "https://raw.githubusercontent.com/redeclipse/sounds/3b1f0288623111172b86ea7bf58a77d969b7c920/weapons/shotgun/explode.ogg",
+      "gitBlob": "6f4c959912e28b5edbf009996b4b64a8d22abbec",
+      "bytes": 8404,
+      "sha256": "c64b51ac6ba95c655e81c46a31cb0b0f76b9e23c4c3f5d504928cd3855fc07d7"
+    },
+    {
+      "path": "weapons/shotgun/explode2.ogg",
+      "label": "explosion",
+      "source": "https://raw.githubusercontent.com/redeclipse/sounds/3b1f0288623111172b86ea7bf58a77d969b7c920/weapons/shotgun/explode2.ogg",
+      "gitBlob": "f890dea47f862964a547e787d8f0f16163c0028a",
+      "bytes": 8111,
+      "sha256": "246ffefa012450cb3b9bcdb17d0b58f5c97b39cab4af87320ed567d88548e70d"
+    },
+    {
+      "path": "weapons/shotgun/primary.ogg",
+      "label": "gunshot",
+      "source": "https://raw.githubusercontent.com/redeclipse/sounds/3b1f0288623111172b86ea7bf58a77d969b7c920/weapons/shotgun/primary.ogg",
+      "gitBlob": "4f7d7ddba2e2ad41f1aab66cc2b06eb4415235b8",
+      "bytes": 11714,
+      "sha256": "3f01342b6847c590bb0adff67770906584ccecd8dc0c537c1bafc6fb05b531a3"
+    },
+    {
+      "path": "weapons/shotgun/primary2.ogg",
+      "label": "gunshot",
+      "source": "https://raw.githubusercontent.com/redeclipse/sounds/3b1f0288623111172b86ea7bf58a77d969b7c920/weapons/shotgun/primary2.ogg",
+      "gitBlob": "55587e13e101df8321aafac55b5fb50970139ddd",
+      "bytes": 11671,
+      "sha256": "2278ccad25b1eca2f3712a22d65b16e0b084381bc0dad0219b072a1ac0a725ee"
+    },
+    {
+      "path": "weapons/shotgun/secondary.ogg",
+      "label": "gunshot",
+      "source": "https://raw.githubusercontent.com/redeclipse/sounds/3b1f0288623111172b86ea7bf58a77d969b7c920/weapons/shotgun/secondary.ogg",
+      "gitBlob": "0de7ce5baceef52a89ab6c6ab47a58a3bac3b589",
+      "bytes": 9910,
+      "sha256": "fb0925bbaa6f8ab54b80e77a43b670db67a018092a00e76cee0f7e8d9450d5d2"
+    },
+    {
+      "path": "weapons/smg/primary.ogg",
+      "label": "gunshot",
+      "source": "https://raw.githubusercontent.com/redeclipse/sounds/3b1f0288623111172b86ea7bf58a77d969b7c920/weapons/smg/primary.ogg",
+      "gitBlob": "4342f0700978dca7584d203a5758fb21dbe05165",
+      "bytes": 5657,
+      "sha256": "237898a1a4e52f4c9fbc6a0cf5481e6d1de66812c10a4bde90bd49f7321ee2f4"
+    },
+    {
+      "path": "weapons/smg/secondary.ogg",
+      "label": "gunshot",
+      "source": "https://raw.githubusercontent.com/redeclipse/sounds/3b1f0288623111172b86ea7bf58a77d969b7c920/weapons/smg/secondary.ogg",
+      "gitBlob": "91a11fce861bb8b1c6283e24dcc9aa2963c26916",
+      "bytes": 10414,
+      "sha256": "d28c9d2b8e4279edcb08dc5561d6fd5d47b0cb8420e914cb68b4540609750cd7"
+    },
+    {
+      "path": "weapons/smg/secondary2.ogg",
+      "label": "gunshot",
+      "source": "https://raw.githubusercontent.com/redeclipse/sounds/3b1f0288623111172b86ea7bf58a77d969b7c920/weapons/smg/secondary2.ogg",
+      "gitBlob": "1646ca9c5d3778336d5d8183d83b962d45c992ef",
+      "bytes": 10171,
+      "sha256": "76691d34ba0d93332ce3d488008907e0e2fd9b9d9773718cdeebd59516e366c6"
+    },
+    {
+      "path": "weapons/smg/secondary3.ogg",
+      "label": "gunshot",
+      "source": "https://raw.githubusercontent.com/redeclipse/sounds/3b1f0288623111172b86ea7bf58a77d969b7c920/weapons/smg/secondary3.ogg",
+      "gitBlob": "cc497f4f5affcb8494256a80b688b83f211cbdd0",
+      "bytes": 10231,
+      "sha256": "85d73b1aebda38779f048ffdf98e73fba06477f1d9fef532533c071da9d956c4"
+    }
+  ],
+  "credit": "Red Eclipse Team, 2009–2015",
+  "license": "CC BY-SA 3.0 or later",
+  "terms": "https://raw.githubusercontent.com/redeclipse/sounds/3b1f0288623111172b86ea7bf58a77d969b7c920/readme.txt",
+  "inventory": "https://github.com/redeclipse/base/blob/4baf830914020fa2e72b8a52cded29d81b9f2de0/doc/all-licenses.txt",
+  "usage": "https://github.com/redeclipse/base/blob/4baf830914020fa2e72b8a52cded29d81b9f2de0/config/sounds/weapons.cfg"
+}

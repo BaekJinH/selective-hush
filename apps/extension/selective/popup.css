@@ -1,0 +1,9 @@
+#component-gain{width:100%;margin:12px 0 8px;accent-color:#19755a}
+.session label{font-size:15px;font-weight:600}
+#level{font-size:20px;font-weight:650;font-variant-numeric:tabular-nums}
+#shortcuts{display:grid;grid-template-columns:repeat(4,1fr);gap:5px}
+#shortcuts button{padding:4px 0;border:1px solid #bdcec2;border-radius:5px;background:#f8faf7;color:inherit;cursor:pointer;font-size:12px}
+#shortcuts button[aria-pressed=true]{background:#d8ede3;border-color:#538b72}
+#component-help,#count{font-size:12px;color:#435c50}
+#component-help{margin-top:9px}
+.advancedRow{border-top:1px solid #d4ddd5;padding-top:8px;margin-top:10px}

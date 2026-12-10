@@ -1,0 +1,23 @@
+{
+  "productionFreeze": "70be5e6c7492b172bf045535ae8f0569038c4828",
+  "candidateSha256": "de17f9d9504091d4cad2809ba443e46b3eca3a4124589840d4536ddaf1ee8fba",
+  "legacySha256": "68edf0f60560b7ef3d83784d898abe2e03501dbeacaf3b4c6f6a8d56296cf0ad",
+  "comparisonWavs": [
+    {
+      "file": "barrage-comparison.wav",
+      "seconds": 16.5,
+      "sha256": "b1676da4a62c56e85f5e1c4e2e0009929ab833a963bf7620f217617e5b209f21"
+    },
+    {
+      "file": "quiet-cannon-alone-comparison.wav",
+      "seconds": 7.5,
+      "sha256": "fe63d86212b751f95b9a23cd5d998d5687def433bc31b3d39c076ec83b02d488"
+    },
+    {
+      "file": "quiet-rifle-comparison.wav",
+      "seconds": 16.5,
+      "sha256": "554312f4fa24e9ea9ae67fe350b8cb6bed2e2c49c7c4ad8e7643fb37719c14bc"
+    }
+  ],
+  "credits": "SOURCES.md"
+}

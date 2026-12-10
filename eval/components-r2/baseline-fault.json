@@ -1,0 +1,76 @@
+{
+  "zip": "selective-hush-components-0.8.0.1.zip",
+  "sha256": "de17f9d9504091d4cad2809ba443e46b3eca3a4124589840d4536ddaf1ee8fba",
+  "mode": "fault-only",
+  "method": "Isolated local Chrome. Generated 1500 Hz and 2800 Hz tones at amplitude 0.09 each. A dual-input worklet observes aligned dry and terminal samples. Full mode also exercises reference import and popup settings. No user recording.",
+  "browser": "157.0.8103.79",
+  "id": "fdndmibcjodmodpodainkceglkcemjlo",
+  "panelLifecycle": [
+    {
+      "ms": 359,
+      "kind": "seen",
+      "target": "4B15741DE636A2B048ADC1BB5739BC37"
+    },
+    {
+      "ms": 375,
+      "kind": "seen",
+      "target": "4B15741DE636A2B048ADC1BB5739BC37"
+    },
+    {
+      "ms": 1546,
+      "kind": "closed",
+      "target": "4B15741DE636A2B048ADC1BB5739BC37"
+    }
+  ],
+  "fault": {
+    "error": "componentProcessorError",
+    "dryOutput": {
+      "rate": 48000,
+      "delay": 512,
+      "peaks": [
+        {
+          "hz": 1500,
+          "input": 0.08972536958675197,
+          "output": 0.08985119305675471,
+          "dB": 0.012171843998791903
+        },
+        {
+          "hz": 2800,
+          "input": 0.08905091601782786,
+          "output": 0.08948668564407246,
+          "dB": 0.04240064123504302
+        }
+      ],
+      "maxError": 0,
+      "relativeError": 0,
+      "pairedFrames": 4096,
+      "sequentialAnalyserRelativeError": 0
+    },
+    "handlerStallMs": 180,
+    "faultWindow": {
+      "faultFrame": 18816,
+      "firstObservedFrame": 18816,
+      "frames": 15360,
+      "activeDryFrames": 15360,
+      "quietOutputFrames": 8448,
+      "maxError": 0.17988264560699463,
+      "dryEnergy": 124.4265387954852,
+      "errorEnergy": 70.54787237603462,
+      "longestQuietRun": 8448,
+      "sampleRate": 48000,
+      "relativeError": 0.7529834833566569
+    }
+  },
+  "network": {
+    "cdpURLs": [],
+    "cdpExternal": [],
+    "netlogAllJobs": 5,
+    "netlogOwned": 0,
+    "netlogExternal": []
+  },
+  "runtimeErrors": [],
+  "gates": {
+    "completed": true,
+    "uncaughtRuntimeErrors": true
+  }
+}

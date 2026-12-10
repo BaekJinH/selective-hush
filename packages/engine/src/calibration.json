@@ -1,0 +1,24 @@
+{
+  "med": {
+    "scream": 0.05,
+    "gunshot": 0.26171875000000006,
+    "explosion": 0.19921875000000003,
+    "chewing": 0.14843750000000003,
+    "dog_bark": 0.14843750000000003,
+    "siren": 0.10937500000000001,
+    "baby_cry": 0.05,
+    "glass_break": 0.14843750000000003
+  },
+  "riseDb": 24,
+  "hfRatio": 0.55,
+  "minDbfs": -18,
+  "impact": {
+    "minDbfs": -18,
+    "riseDb": 15,
+    "corroboration": {"localRiseDb": 27, "highRiseDb": 18}
+  },
+  "confirmation": {"otherWindows": 1, "familyWindows": 5, "instantMargin": 0.20, "maxGapMs": 150},
+  "transientAttackMs": 7,
+  "holdMs": 250,
+  "detectionEndOffsetMs": 500
+}

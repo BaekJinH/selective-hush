@@ -1,0 +1,4357 @@
+{
+  "seed": 3081626,
+  "source": "Original author-held-out validation bank, 16 new mixtures with each forced foreground, fresh 0.8.2 Chrome sources excluded. Paired conditions and two gain settings evaluated after freeze; this is development-only.",
+  "productionCommits": {
+    "0.8.1": "8fec8e8fcca6eb5195ad4b22803d05121f1a0b8b",
+    "0.8.2": "c372925b60921a0203410dda1650f6ca2f771114"
+  },
+  "method": "Both quantized heads, same extended stereo-parity-tested 48k Fourier mask reconstruction on mono reference stems. Prepend 40 silent feature frames. First time crosses 1.5% source peak and whole active 5ms regions; original band logits for unselected categories share the complement of the new impact estimate. Report all other labeled stems additionally. This is not a live browser or held-out release recall trial.",
+  "summary": {
+    "glass_break/0.8.1/0.15": {
+      "first20Db": -0.006109500123806676,
+      "wholeDb": -0.7103310829114572,
+      "bedDb": -0.3419012191715076,
+      "n": 16,
+      "joint6": 1,
+      "jointMute": 0
+    },
+    "glass_break/0.8.1/0.0": {
+      "first20Db": -0.007154969068284394,
+      "wholeDb": -0.8049126965242253,
+      "bedDb": -0.3947431313310841,
+      "n": 16,
+      "joint6": 1,
+      "jointMute": 0
+    },
+    "glass_break/0.8.2/0.15": {
+      "first20Db": -0.34537251831438853,
+      "wholeDb": -2.2845672854236976,
+      "bedDb": -0.4458124657577626,
+      "n": 16,
+      "joint6": 1,
+      "jointMute": 0
+    },
+    "glass_break/0.8.2/0.0": {
+      "first20Db": -0.3992197477547109,
+      "wholeDb": -2.6774243806651796,
+      "bedDb": -0.5230085859600799,
+      "n": 16,
+      "joint6": 2,
+      "jointMute": 0
+    },
+    "dog_bark/0.8.1/0.15": {
+      "first20Db": -0.0001551245431523744,
+      "wholeDb": -0.1120971934573658,
+      "bedDb": -0.05088823992662245,
+      "n": 16,
+      "joint6": 0,
+      "jointMute": 0
+    },
+    "dog_bark/0.8.1/0.0": {
+      "first20Db": -0.00018228619645633415,
+      "wholeDb": -0.13186702821821056,
+      "bedDb": -0.05975212268217836,
+      "n": 16,
+      "joint6": 0,
+      "jointMute": 0
+    },
+    "dog_bark/0.8.2/0.15": {
+      "first20Db": -0.062379686052991795,
+      "wholeDb": -0.25160846531217085,
+      "bedDb": -0.06362566767980327,
+      "n": 16,
+      "joint6": 0,
+      "jointMute": 0
+    },
+    "dog_bark/0.8.2/0.0": {
+      "first20Db": -0.07341627272870416,
+      "wholeDb": -0.29585090158608934,
+      "bedDb": -0.07468144573946726,
+      "n": 16,
+      "joint6": 0,
+      "jointMute": 0
+    },
+    "scream/0.8.1/0.15": {
+      "first20Db": -0.0047962227218662215,
+      "wholeDb": -0.4219850013675063,
+      "bedDb": -0.08760982768858988,
+      "n": 16,
+      "joint6": 1,
+      "jointMute": 0
+    },
+    "scream/0.8.1/0.0": {
+      "first20Db": -0.0056256605949995,
+      "wholeDb": -0.49589073347995133,
+      "bedDb": -0.10267311198675924,
+      "n": 16,
+      "joint6": 1,
+      "jointMute": 0
+    },
+    "scream/0.8.2/0.15": {
+      "first20Db": -0.4404694809505338,
+      "wholeDb": -0.6415822123307856,
+      "bedDb": -0.13437680595634643,
+      "n": 16,
+      "joint6": 1,
+      "jointMute": 0
+    },
+    "scream/0.8.2/0.0": {
+      "first20Db": -0.5190197026019248,
+      "wholeDb": -0.7546826081440009,
+      "bedDb": -0.15748583812845246,
+      "n": 16,
+      "joint6": 2,
+      "jointMute": 0
+    },
+    "chewing/0.8.1/0.15": {
+      "first20Db": -0.01022400549963612,
+      "wholeDb": -0.9684234234412936,
+      "bedDb": -0.2296680164224013,
+      "n": 16,
+      "joint6": 0,
+      "jointMute": 0
+    },
+    "chewing/0.8.1/0.0": {
+      "first20Db": -0.012020403559159624,
+      "wholeDb": -1.1409577273216385,
+      "bedDb": -0.26967194939843075,
+      "n": 16,
+      "joint6": 0,
+      "jointMute": 0
+    },
+    "chewing/0.8.2/0.15": {
+      "first20Db": -0.45262778315230545,
+      "wholeDb": -0.9706429199244158,
+      "bedDb": -0.2665321545836356,
+      "n": 16,
+      "joint6": 0,
+      "jointMute": 0
+    },
+    "chewing/0.8.2/0.0": {
+      "first20Db": -0.5327823550502724,
+      "wholeDb": -1.139136992693568,
+      "bedDb": -0.3136253480648242,
+      "n": 16,
+      "joint6": 0,
+      "jointMute": 0
+    },
+    "siren/0.8.1/0.15": {
+      "first20Db": -0.00011239098216121243,
+      "wholeDb": -0.09610769031163813,
+      "bedDb": -0.10688490819200527,
+      "n": 16,
+      "joint6": 0,
+      "jointMute": 0
+    },
+    "siren/0.8.1/0.0": {
+      "first20Db": -0.00013206848820494852,
+      "wholeDb": -0.11299527852363525,
+      "bedDb": -0.12576022585984062,
+      "n": 16,
+      "joint6": 0,
+      "jointMute": 0
+    },
+    "siren/0.8.2/0.15": {
+      "first20Db": -0.0451099301209443,
+      "wholeDb": -0.06571400548392761,
+      "bedDb": -0.12818622423126674,
+      "n": 16,
+      "joint6": 0,
+      "jointMute": 0
+    },
+    "siren/0.8.2/0.0": {
+      "first20Db": -0.05308309763499186,
+      "wholeDb": -0.0773070202634715,
+      "bedDb": -0.1508374043627175,
+      "n": 16,
+      "joint6": 0,
+      "jointMute": 0
+    },
+    "baby_cry/0.8.1/0.15": {
+      "first20Db": -0.00013577332950444354,
+      "wholeDb": -0.13645677109728804,
+      "bedDb": -0.054352751185212954,
+      "n": 16,
+      "joint6": 0,
+      "jointMute": 0
+    },
+    "baby_cry/0.8.1/0.0": {
+      "first20Db": -0.00015967207217882788,
+      "wholeDb": -0.16032980302134692,
+      "bedDb": -0.06388698138629124,
+      "n": 16,
+      "joint6": 0,
+      "jointMute": 0
+    },
+    "baby_cry/0.8.2/0.15": {
+      "first20Db": -0.010662296136209596,
+      "wholeDb": -0.1972848648727807,
+      "bedDb": -0.07203645669513593,
+      "n": 16,
+      "joint6": 0,
+      "jointMute": 0
+    },
+    "baby_cry/0.8.2/0.0": {
+      "first20Db": -0.012540281258754074,
+      "wholeDb": -0.23217184927632145,
+      "bedDb": -0.08442557133210876,
+      "n": 16,
+      "joint6": 0,
+      "jointMute": 0
+    }
+  },
+  "individual": [
+    {
+      "class": "glass_break",
+      "case": 0,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -3.304819443577734,
+      "wholeDb": -3.7988942044025125,
+      "bedDb": -0.14927322692493264,
+      "otherStemsDb": {
+        "fragment": -0.8625201704609426
+      }
+    },
+    {
+      "class": "glass_break",
+      "case": 0,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -3.7272304489955763,
+      "wholeDb": -4.412093779088682,
+      "bedDb": -0.1740686037771207,
+      "otherStemsDb": {
+        "fragment": -0.9982263890296333
+      }
+    },
+    {
+      "class": "glass_break",
+      "case": 0,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -6.271626508072474,
+      "wholeDb": -4.663021425494913,
+      "bedDb": -0.15798791796210743,
+      "otherStemsDb": {
+        "fragment": -1.6784996962992063
+      }
+    },
+    {
+      "class": "glass_break",
+      "case": 0,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -7.433420300565977,
+      "wholeDb": -5.474048975637512,
+      "bedDb": -0.18275205043823436,
+      "otherStemsDb": {
+        "fragment": -1.9214709740990537
+      }
+    },
+    {
+      "class": "glass_break",
+      "case": 1,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.005609838437725518,
+      "wholeDb": -3.2481532846474948,
+      "bedDb": -0.4268225124871282,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "glass_break",
+      "case": 1,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.006538219306172516,
+      "wholeDb": -3.800809243190799,
+      "bedDb": -0.5015875178895943,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "glass_break",
+      "case": 1,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.2687210730314183,
+      "wholeDb": -4.128785536982935,
+      "bedDb": -0.5096161158899166,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "glass_break",
+      "case": 1,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.311946799919447,
+      "wholeDb": -4.913693108931207,
+      "bedDb": -0.5990683173804557,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "glass_break",
+      "case": 2,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.07626545651096026,
+      "wholeDb": -0.096131948248062,
+      "bedDb": -0.5945298527172674,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "glass_break",
+      "case": 2,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.08783596947221924,
+      "wholeDb": -0.11125154950888975,
+      "bedDb": -0.6980136625931731,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "glass_break",
+      "case": 2,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -3.090478010052121,
+      "wholeDb": -2.9182888874139445,
+      "bedDb": -1.2519335639241436,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "glass_break",
+      "case": 2,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -3.60291139002682,
+      "wholeDb": -3.3938543756041284,
+      "bedDb": -1.4430294969613753,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "glass_break",
+      "case": 3,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.0007127184599366742,
+      "wholeDb": -3.803022916295559,
+      "bedDb": -0.2075969745549971,
+      "otherStemsDb": {
+        "dog_bark": -0.1253809695686456
+      }
+    },
+    {
+      "class": "glass_break",
+      "case": 3,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.0008373633641525408,
+      "wholeDb": -4.284841443158774,
+      "bedDb": -0.2382804368285824,
+      "otherStemsDb": {
+        "dog_bark": -0.14666564981527744
+      }
+    },
+    {
+      "class": "glass_break",
+      "case": 3,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.2040090655336097,
+      "wholeDb": -4.531224389598242,
+      "bedDb": -0.5523100369895161,
+      "otherStemsDb": {
+        "dog_bark": -0.3370014369026533
+      }
+    },
+    {
+      "class": "glass_break",
+      "case": 3,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.23802335657559628,
+      "wholeDb": -5.230363782608958,
+      "bedDb": -0.6451415945114316,
+      "otherStemsDb": {
+        "dog_bark": -0.39595647617590746
+      }
+    },
+    {
+      "class": "glass_break",
+      "case": 4,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -2.6506245454451764e-05,
+      "wholeDb": -0.13046533363448828,
+      "bedDb": -0.05689752308611456,
+      "otherStemsDb": {
+        "fragment": -0.015558364586078732
+      }
+    },
+    {
+      "class": "glass_break",
+      "case": 4,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -3.118882672749842e-05,
+      "wholeDb": -0.15356657317566996,
+      "bedDb": -0.06694489194641617,
+      "otherStemsDb": {
+        "fragment": -0.018279756890053574
+      }
+    },
+    {
+      "class": "glass_break",
+      "case": 4,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.023086397184966634,
+      "wholeDb": -0.04487399649496518,
+      "bedDb": -0.056993911223053126,
+      "otherStemsDb": {
+        "fragment": -0.0032182554172311044
+      }
+    },
+    {
+      "class": "glass_break",
+      "case": 4,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.027163683091688817,
+      "wholeDb": -0.05277377395181018,
+      "bedDb": -0.0670619971219964,
+      "otherStemsDb": {
+        "fragment": -0.0037836412973320244
+      }
+    },
+    {
+      "class": "glass_break",
+      "case": 5,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.11597736493089542,
+      "wholeDb": -0.1377216871452766,
+      "bedDb": -0.05850136851332715,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "glass_break",
+      "case": 5,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.1359568292315037,
+      "wholeDb": -0.1606445106703715,
+      "bedDb": -0.06874326363049407,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "glass_break",
+      "case": 5,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.7608844260152913,
+      "wholeDb": -0.8047879516187679,
+      "bedDb": -0.25741735961502554,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "glass_break",
+      "case": 5,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.8860187572043681,
+      "wholeDb": -0.9377649872600955,
+      "bedDb": -0.3017367281249934,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "glass_break",
+      "case": 6,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.0017378884187432028,
+      "wholeDb": -0.03437162873669666,
+      "bedDb": -0.36476167456437913,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "glass_break",
+      "case": 6,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.0020423098903302904,
+      "wholeDb": -0.0401518259436629,
+      "bedDb": -0.4297363936678189,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "glass_break",
+      "case": 6,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -5.96805721641697,
+      "wholeDb": -5.067619859456334,
+      "bedDb": -0.6411667692656986,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "glass_break",
+      "case": 6,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -7.408657513433039,
+      "wholeDb": -6.060786929267601,
+      "bedDb": -0.749766783315028,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "glass_break",
+      "case": 7,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.006609161809887834,
+      "wholeDb": -1.362520779414207,
+      "bedDb": -0.32881464907869395,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "glass_break",
+      "case": 7,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.007771718830396272,
+      "wholeDb": -1.6056458142552597,
+      "bedDb": -0.3868124027816815,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "glass_break",
+      "case": 7,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.5528845201723882,
+      "wholeDb": -1.6508456834334504,
+      "bedDb": -0.3739986467613525,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "glass_break",
+      "case": 7,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.651283909817454,
+      "wholeDb": -1.960994385726231,
+      "bedDb": -0.4405749074795034,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "glass_break",
+      "case": 8,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.00018618057302287777,
+      "wholeDb": -0.9722107588914086,
+      "bedDb": -1.8786902094483966,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "glass_break",
+      "case": 8,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.00021895663766576434,
+      "wholeDb": -1.086089337492317,
+      "bedDb": -2.1685213932196543,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "glass_break",
+      "case": 8,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.03627060727198705,
+      "wholeDb": -0.5137245101041841,
+      "bedDb": -1.654100414998,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "glass_break",
+      "case": 8,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.04248043521085411,
+      "wholeDb": -0.5722848525060571,
+      "bedDb": -1.903656458934889,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "glass_break",
+      "case": 9,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.5291739289077259,
+      "wholeDb": -3.5005999912380314,
+      "bedDb": -0.507108609084362,
+      "otherStemsDb": {
+        "dog_bark": -0.11693599833972287
+      }
+    },
+    {
+      "class": "glass_break",
+      "case": 9,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.614294189684934,
+      "wholeDb": -3.8911835804848494,
+      "bedDb": -0.5910993678985079,
+      "otherStemsDb": {
+        "dog_bark": -0.1370356459493907
+      }
+    },
+    {
+      "class": "glass_break",
+      "case": 9,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.4220239635973588,
+      "wholeDb": -3.1884894378917563,
+      "bedDb": -0.5144158007069203,
+      "otherStemsDb": {
+        "dog_bark": -0.3106317990355505
+      }
+    },
+    {
+      "class": "glass_break",
+      "case": 9,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.4864926955899749,
+      "wholeDb": -3.5438695587748685,
+      "bedDb": -0.6005893510725189,
+      "otherStemsDb": {
+        "dog_bark": -0.3651174169644192
+      }
+    },
+    {
+      "class": "glass_break",
+      "case": 10,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.03831248545104656,
+      "wholeDb": -0.07944817423861132,
+      "bedDb": -0.42266805359561394,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "glass_break",
+      "case": 10,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.04484988581579395,
+      "wholeDb": -0.09274662470046091,
+      "bedDb": -0.4963059735922751,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "glass_break",
+      "case": 10,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.5270332716081136,
+      "wholeDb": -0.38916940777578296,
+      "bedDb": -0.45973442259503505,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "glass_break",
+      "case": 10,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.6140897033149937,
+      "wholeDb": -0.4529955673795836,
+      "bedDb": -0.5400983839957696,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "glass_break",
+      "case": 11,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.0004396817422625519,
+      "wholeDb": -0.4484514069315057,
+      "bedDb": -0.1644867063569343,
+      "otherStemsDb": {
+        "fragment": -0.00828446015732673
+      }
+    },
+    {
+      "class": "glass_break",
+      "case": 11,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.0005173596859895116,
+      "wholeDb": -0.5237360555561336,
+      "bedDb": -0.19319818402436884,
+      "otherStemsDb": {
+        "fragment": -0.009687734813889322
+      }
+    },
+    {
+      "class": "glass_break",
+      "case": 11,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.11215451234280263,
+      "wholeDb": -0.6106581411180755,
+      "bedDb": -0.3342139564397951,
+      "otherStemsDb": {
+        "fragment": -0.024126966992143905
+      }
+    },
+    {
+      "class": "glass_break",
+      "case": 11,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.1317602632779601,
+      "wholeDb": -0.716820152814041,
+      "bedDb": -0.3930053816959249,
+      "otherStemsDb": {
+        "fragment": -0.028008429094025063
+      }
+    },
+    {
+      "class": "glass_break",
+      "case": 12,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.0018870545557609893,
+      "wholeDb": -0.06674282738358897,
+      "bedDb": -0.10491065321471553,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "glass_break",
+      "case": 12,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.00221476343996313,
+      "wholeDb": -0.0782108117449348,
+      "bedDb": -0.12339437376760916,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "glass_break",
+      "case": 12,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.16346285086561438,
+      "wholeDb": -0.17534810776985627,
+      "bedDb": -0.16224645515880096,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "glass_break",
+      "case": 12,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.19235115144250092,
+      "wholeDb": -0.20618442592434794,
+      "bedDb": -0.19091854426510052,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "glass_break",
+      "case": 13,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.01364390583523286,
+      "wholeDb": -4.625715666697472,
+      "bedDb": -0.3549877892643213,
+      "otherStemsDb": {
+        "gunshot": -0.847049799630831
+      }
+    },
+    {
+      "class": "glass_break",
+      "case": 13,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.015929807691904826,
+      "wholeDb": -5.2937623537647625,
+      "bedDb": -0.4026738598804866,
+      "otherStemsDb": {
+        "gunshot": -0.9728553106718618
+      }
+    },
+    {
+      "class": "glass_break",
+      "case": 13,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.02153096115952184,
+      "wholeDb": -4.8296040492792836,
+      "bedDb": -0.421987451131449,
+      "otherStemsDb": {
+        "gunshot": -0.7901533150283151
+      }
+    },
+    {
+      "class": "glass_break",
+      "case": 13,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.02505467585667673,
+      "wholeDb": -5.5692029839953525,
+      "bedDb": -0.4817735659396578,
+      "otherStemsDb": {
+        "gunshot": -0.9042997557072683
+      }
+    },
+    {
+      "class": "glass_break",
+      "case": 14,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -4.490885803856501e-06,
+      "wholeDb": -0.4219997291195787,
+      "bedDb": -0.7082415779010803,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "glass_break",
+      "case": 14,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -5.223627648230267e-06,
+      "wholeDb": -0.4923161108552917,
+      "bedDb": -0.8361488368687658,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "glass_break",
+      "case": 14,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.058178758091151056,
+      "wholeDb": -0.7340194059646449,
+      "bedDb": -0.7297488505753822,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "glass_break",
+      "case": 14,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.06802931823998194,
+      "wholeDb": -0.862640402024015,
+      "bedDb": -0.8620096632837639,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "glass_break",
+      "case": 15,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -4.984605408777415,
+      "wholeDb": -9.30454930634914,
+      "bedDb": -0.29647510743195277,
+      "otherStemsDb": {
+        "explosion": -0.21347806233850072
+      }
+    },
+    {
+      "class": "glass_break",
+      "case": 15,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -5.8204632835442895,
+      "wholeDb": -11.73151896734202,
+      "bedDb": -0.3460974344055182,
+      "otherStemsDb": {
+        "explosion": -0.2460789973035259
+      }
+    },
+    {
+      "class": "glass_break",
+      "case": 15,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -6.064194721228267,
+      "wholeDb": -9.73307987609665,
+      "bedDb": -0.4318905089204902,
+      "otherStemsDb": {
+        "explosion": -0.30239734347298197
+      }
+    },
+    {
+      "class": "glass_break",
+      "case": 15,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -7.3953581474899615,
+      "wholeDb": -12.634694133312372,
+      "bedDb": -0.5059187879243903,
+      "otherStemsDb": {
+        "explosion": -0.3510564790580396
+      }
+    },
+    {
+      "class": "dog_bark",
+      "case": 0,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.004200544895402612,
+      "wholeDb": -0.2765170291253915,
+      "bedDb": -0.0512412545154168,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "dog_bark",
+      "case": 0,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.004940822695702371,
+      "wholeDb": -0.32464884796493315,
+      "bedDb": -0.06012207434318942,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "dog_bark",
+      "case": 0,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.11822868234966025,
+      "wholeDb": -0.3572601666522309,
+      "bedDb": -0.059497226900976044,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "dog_bark",
+      "case": 0,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.13906957992496902,
+      "wholeDb": -0.4204679012597101,
+      "bedDb": -0.06983619067997693,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "dog_bark",
+      "case": 1,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -2.867201954794108e-05,
+      "wholeDb": -2.7189886455676926,
+      "bedDb": -1.3256152940046926,
+      "otherStemsDb": {
+        "siren": -0.6032626393573162
+      }
+    },
+    {
+      "class": "dog_bark",
+      "case": 1,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -3.347852864145322e-05,
+      "wholeDb": -3.175292255602693,
+      "bedDb": -1.5414897527224634,
+      "otherStemsDb": {
+        "siren": -0.7042265983658897
+      }
+    },
+    {
+      "class": "dog_bark",
+      "case": 1,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.0034725151180520705,
+      "wholeDb": -2.7282238665245453,
+      "bedDb": -1.3243916166700564,
+      "otherStemsDb": {
+        "siren": -0.3513201228080295
+      }
+    },
+    {
+      "class": "dog_bark",
+      "case": 1,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.0040775763072252716,
+      "wholeDb": -3.185138637149625,
+      "bedDb": -1.5405162517237512,
+      "otherStemsDb": {
+        "siren": -0.4093136690752569
+      }
+    },
+    {
+      "class": "dog_bark",
+      "case": 2,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -6.776694908964253e-07,
+      "wholeDb": -6.776694976467186e-07,
+      "bedDb": -1.551233520860871e-06,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "dog_bark",
+      "case": 2,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -7.892710826075529e-07,
+      "wholeDb": -7.892710912865018e-07,
+      "bedDb": -1.763925411551234e-06,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "dog_bark",
+      "case": 2,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -1.3354428860560572e-05,
+      "wholeDb": -1.3354440157209415e-05,
+      "bedDb": -0.0017486873250071124,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "dog_bark",
+      "case": 2,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -1.5573495619096495e-05,
+      "wholeDb": -1.5573511274526894e-05,
+      "bedDb": -0.002057034669607098,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "dog_bark",
+      "case": 3,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.5676392267462282,
+      "wholeDb": -1.6411623858534463,
+      "bedDb": -1.446502374711405,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "dog_bark",
+      "case": 3,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.6651169831217139,
+      "wholeDb": -1.934494740870111,
+      "bedDb": -1.6983806846837666,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "dog_bark",
+      "case": 3,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -1.479735031206898,
+      "wholeDb": -1.9474891715717122,
+      "bedDb": -1.7335881146887953,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "dog_bark",
+      "case": 3,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -1.7581249213945604,
+      "wholeDb": -2.31323220829338,
+      "bedDb": -2.0516146231577297,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "dog_bark",
+      "case": 4,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.00016511449044458564,
+      "wholeDb": -0.15479604243269435,
+      "bedDb": -0.10515259757287156,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "dog_bark",
+      "case": 4,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.00019386178213734464,
+      "wholeDb": -0.18214981763854066,
+      "bedDb": -0.12365807000413398,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "dog_bark",
+      "case": 4,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.03986527669660454,
+      "wholeDb": -0.14170456253687364,
+      "bedDb": -0.12110810818747512,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "dog_bark",
+      "case": 4,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.04689451725943518,
+      "wholeDb": -0.16678810459169113,
+      "bedDb": -0.14247961244765062,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "dog_bark",
+      "case": 5,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -5.642300495180218e-06,
+      "wholeDb": -3.313783237618842,
+      "bedDb": -0.9912821743234422,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "dog_bark",
+      "case": 5,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -6.571699424704048e-06,
+      "wholeDb": -3.8664640695349006,
+      "bedDb": -1.1471188867503777,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "dog_bark",
+      "case": 5,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.1784838201421343,
+      "wholeDb": -3.3170082292657947,
+      "bedDb": -1.0094178239214016,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "dog_bark",
+      "case": 5,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.21020434730464468,
+      "wholeDb": -3.8705342992698126,
+      "bedDb": -1.169012292205623,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "dog_bark",
+      "case": 6,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.00021933689067739972,
+      "wholeDb": -0.032866266608815364,
+      "bedDb": -0.030587494805762318,
+      "otherStemsDb": {
+        "siren": -0.060657584519436286
+      }
+    },
+    {
+      "class": "dog_bark",
+      "case": 6,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.00025802712552773694,
+      "wholeDb": -0.038641417872187826,
+      "bedDb": -0.03598372261450211,
+      "otherStemsDb": {
+        "siren": -0.0713176408404463
+      }
+    },
+    {
+      "class": "dog_bark",
+      "case": 6,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.05939734768144741,
+      "wholeDb": -0.029385607957248015,
+      "bedDb": -0.03391766377285,
+      "otherStemsDb": {
+        "siren": -0.05523093817507433
+      }
+    },
+    {
+      "class": "dog_bark",
+      "case": 6,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.06990491260094417,
+      "wholeDb": -0.03456000376500735,
+      "bedDb": -0.03990116650129345,
+      "otherStemsDb": {
+        "siren": -0.06496435800871789
+      }
+    },
+    {
+      "class": "dog_bark",
+      "case": 7,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -5.581072934077918e-07,
+      "wholeDb": -0.0006473454022655208,
+      "bedDb": -0.0006110882717942895,
+      "otherStemsDb": {
+        "gunshot": -0.00048540004635000563
+      }
+    },
+    {
+      "class": "dog_bark",
+      "case": 7,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -5.913176431676736e-07,
+      "wholeDb": -0.0007614992814565251,
+      "bedDb": -0.0007188215389380701,
+      "otherStemsDb": {
+        "gunshot": -0.0005709883198376813
+      }
+    },
+    {
+      "class": "dog_bark",
+      "case": 7,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -2.5163600389275974e-05,
+      "wholeDb": -2.434214132801089e-05,
+      "bedDb": -8.90479509356482e-05,
+      "otherStemsDb": {
+        "gunshot": -0.00036258902581556005
+      }
+    },
+    {
+      "class": "dog_bark",
+      "case": 7,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -2.948662960601929e-05,
+      "wholeDb": -2.859900233057376e-05,
+      "bedDb": -0.0001046821853661166,
+      "otherStemsDb": {
+        "gunshot": -0.0004264903458592139
+      }
+    },
+    {
+      "class": "dog_bark",
+      "case": 8,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.0005781368340015804,
+      "wholeDb": -0.013403286539067577,
+      "bedDb": -0.006254744829637367,
+      "otherStemsDb": {
+        "glass_break": -0.00180410306220256
+      }
+    },
+    {
+      "class": "dog_bark",
+      "case": 8,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.0006800984379189092,
+      "wholeDb": -0.015769570534417368,
+      "bedDb": -0.007358359278003374,
+      "otherStemsDb": {
+        "glass_break": -0.002122054606610246
+      }
+    },
+    {
+      "class": "dog_bark",
+      "case": 8,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.16414195107794255,
+      "wholeDb": -0.02776923474996414,
+      "bedDb": -0.008376744891802122,
+      "otherStemsDb": {
+        "glass_break": -0.0033452793434080204
+      }
+    },
+    {
+      "class": "dog_bark",
+      "case": 8,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.19328947076289404,
+      "wholeDb": -0.032650043927080055,
+      "bedDb": -0.009852801886554418,
+      "otherStemsDb": {
+        "glass_break": -0.003934474402568
+      }
+    },
+    {
+      "class": "dog_bark",
+      "case": 9,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -1.4594022879835595e-05,
+      "wholeDb": -0.06939834448203723,
+      "bedDb": -0.05053522533782809,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "dog_bark",
+      "case": 9,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -1.723518239598655e-05,
+      "wholeDb": -0.08158423879788049,
+      "bedDb": -0.05938217102116731,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "dog_bark",
+      "case": 9,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.0016706894096659127,
+      "wholeDb": -0.0005636343636878272,
+      "bedDb": -0.01765927383234822,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "dog_bark",
+      "case": 9,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.001964460462159904,
+      "wholeDb": -0.0006629253698368073,
+      "bedDb": -0.020752256935607904,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "dog_bark",
+      "case": 10,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -2.938550631631723e-05,
+      "wholeDb": -2.0818733539467313,
+      "bedDb": -0.2556712550414969,
+      "otherStemsDb": {
+        "chewing": -0.31055650398712625
+      }
+    },
+    {
+      "class": "dog_bark",
+      "case": 10,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -3.450562246328823e-05,
+      "wholeDb": -2.4804586553326984,
+      "bedDb": -0.2981109778333756,
+      "otherStemsDb": {
+        "chewing": -0.36021012456516666
+      }
+    },
+    {
+      "class": "dog_bark",
+      "case": 10,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.03755338302618386,
+      "wholeDb": -2.0875183146164638,
+      "bedDb": -0.316676251562435,
+      "otherStemsDb": {
+        "chewing": -0.3156563282192113
+      }
+    },
+    {
+      "class": "dog_bark",
+      "case": 10,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.0438717424880668,
+      "wholeDb": -2.4877027368461326,
+      "bedDb": -0.3702671339582767,
+      "otherStemsDb": {
+        "chewing": -0.3662629966256843
+      }
+    },
+    {
+      "class": "dog_bark",
+      "case": 11,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -4.66940648077724e-05,
+      "wholeDb": -0.24932463689174061,
+      "bedDb": -0.06936851093681172,
+      "otherStemsDb": {
+        "glass_break": -0.00290236824864262
+      }
+    },
+    {
+      "class": "dog_bark",
+      "case": 11,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -5.4914046472901715e-05,
+      "wholeDb": -0.2932427361741777,
+      "bedDb": -0.08143033292950971,
+      "otherStemsDb": {
+        "glass_break": -0.0034126989849856465
+      }
+    },
+    {
+      "class": "dog_bark",
+      "case": 11,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.002111115671597283,
+      "wholeDb": -0.24929458875949156,
+      "bedDb": -0.0677541084586305,
+      "otherStemsDb": {
+        "glass_break": -0.0025580793202581434
+      }
+    },
+    {
+      "class": "dog_bark",
+      "case": 11,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.002483396541885453,
+      "wholeDb": -0.29320750812874713,
+      "bedDb": -0.0795267007989576,
+      "otherStemsDb": {
+        "glass_break": -0.003007805639620887
+      }
+    },
+    {
+      "class": "dog_bark",
+      "case": 12,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.00020304809072256455,
+      "wholeDb": -0.0002467928373554166,
+      "bedDb": -0.027397568353814385,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "dog_bark",
+      "case": 12,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.00023497551903505558,
+      "wholeDb": -0.00028632266020803124,
+      "bedDb": -0.03221472455020477,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "dog_bark",
+      "case": 12,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.9601842786826585,
+      "wholeDb": -0.439468011163929,
+      "bedDb": -0.3512157457949443,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "dog_bark",
+      "case": 12,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -1.1284050691275875,
+      "wholeDb": -0.5114095792731017,
+      "bedDb": -0.41390417532193424,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "dog_bark",
+      "case": 13,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.00020288545085243292,
+      "wholeDb": -0.002063122398856959,
+      "bedDb": -0.008585666269366991,
+      "otherStemsDb": {
+        "siren": -0.04091428798823277
+      }
+    },
+    {
+      "class": "dog_bark",
+      "case": 13,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.00023834507559582669,
+      "wholeDb": -0.002425742565452472,
+      "bedDb": -0.010097206315540383,
+      "otherStemsDb": {
+        "siren": -0.04813482948597343
+      }
+    },
+    {
+      "class": "dog_bark",
+      "case": 13,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.2101748760738373,
+      "wholeDb": -0.1454110656411931,
+      "bedDb": -0.02864933111313893,
+      "otherStemsDb": {
+        "siren": -0.13307177036749188
+      }
+    },
+    {
+      "class": "dog_bark",
+      "case": 13,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.24755966161045526,
+      "wholeDb": -0.17113513192154767,
+      "bedDb": -0.03368476883420062,
+      "otherStemsDb": {
+        "siren": -0.15667684798304898
+      }
+    },
+    {
+      "class": "dog_bark",
+      "case": 14,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.00014513459586016315,
+      "wholeDb": -0.029922782545097438,
+      "bedDb": -0.014191744297744842,
+      "otherStemsDb": {
+        "glass_break": -0.0051263346702391105
+      }
+    },
+    {
+      "class": "dog_bark",
+      "case": 14,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.00017071061077532368,
+      "wholeDb": -0.035165142408158705,
+      "bedDb": -0.01669301452913266,
+      "otherStemsDb": {
+        "glass_break": -0.006028703292013058
+      }
+    },
+    {
+      "class": "dog_bark",
+      "case": 14,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.4446761982937868,
+      "wholeDb": -0.25392234186485013,
+      "bedDb": -0.03322554828810177,
+      "otherStemsDb": {
+        "glass_break": -0.011874808258056573
+      }
+    },
+    {
+      "class": "dog_bark",
+      "case": 14,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.5251024227931894,
+      "wholeDb": -0.29849429504343156,
+      "bedDb": -0.039006578675549436,
+      "otherStemsDb": {
+        "glass_break": -0.013960443110092658
+      }
+    },
+    {
+      "class": "dog_bark",
+      "case": 15,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.0002124327400471885,
+      "wholeDb": -1.0525405459531654,
+      "bedDb": -0.2461844559155612,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "dog_bark",
+      "case": 15,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.00024962924847654963,
+      "wholeDb": -1.2439649157956119,
+      "bedDb": -0.2879716816202869,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "dog_bark",
+      "case": 15,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.06536202442453619,
+      "wholeDb": -1.0527037646627122,
+      "bedDb": -0.2502854847956297,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "dog_bark",
+      "case": 15,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.07692763285646413,
+      "wholeDb": -1.244165471602985,
+      "bedDb": -0.29284144356924524,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "scream",
+      "case": 0,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -1.3069770415159072e-05,
+      "wholeDb": -0.0799338515414223,
+      "bedDb": -0.03085877954806534,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "scream",
+      "case": 0,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -1.544195501405919e-05,
+      "wholeDb": -0.09402040263036929,
+      "bedDb": -0.03629644858793128,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "scream",
+      "case": 0,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.2210198832292482,
+      "wholeDb": -0.1808451283265471,
+      "bedDb": -0.04270559897688071,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "scream",
+      "case": 0,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.2605941286508616,
+      "wholeDb": -0.21310838053970588,
+      "bedDb": -0.05024087517717463,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "scream",
+      "case": 1,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.00016408446165014763,
+      "wholeDb": -0.7613871462116156,
+      "bedDb": -0.23215370073935754,
+      "otherStemsDb": {
+        "gunshot": -0.230727937067835
+      }
+    },
+    {
+      "class": "scream",
+      "case": 1,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.00019306470564038942,
+      "wholeDb": -0.8930036525249856,
+      "bedDb": -0.2717005420721014,
+      "otherStemsDb": {
+        "gunshot": -0.2693021650896412
+      }
+    },
+    {
+      "class": "scream",
+      "case": 1,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.05881897632269463,
+      "wholeDb": -0.7802862920648814,
+      "bedDb": -0.24618246239464137,
+      "otherStemsDb": {
+        "gunshot": -0.21732118668408829
+      }
+    },
+    {
+      "class": "scream",
+      "case": 1,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.06913040168172868,
+      "wholeDb": -0.9163321041544279,
+      "bedDb": -0.28835345921989936,
+      "otherStemsDb": {
+        "gunshot": -0.25374975596592053
+      }
+    },
+    {
+      "class": "scream",
+      "case": 2,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.0013957650971452905,
+      "wholeDb": -5.842548490713842,
+      "bedDb": -0.38626361092710954,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "scream",
+      "case": 2,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.0016333365180303057,
+      "wholeDb": -6.742247007070615,
+      "bedDb": -0.45068342311689846,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "scream",
+      "case": 2,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -1.1247023844545614,
+      "wholeDb": -7.098260135716875,
+      "bedDb": -0.441043913742163,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "scream",
+      "case": 2,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -1.3154654719012244,
+      "wholeDb": -8.614165774081927,
+      "bedDb": -0.5150183551670061,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "scream",
+      "case": 3,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.0005123031689249889,
+      "wholeDb": -0.00047757032001710317,
+      "bedDb": -0.005936827379804953,
+      "otherStemsDb": {
+        "fragment": -0.0004626169418254931
+      }
+    },
+    {
+      "class": "scream",
+      "case": 3,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.0006024310411613704,
+      "wholeDb": -0.0005616316762392183,
+      "bedDb": -0.0069845195532107765,
+      "otherStemsDb": {
+        "fragment": -0.0005438829657709638
+      }
+    },
+    {
+      "class": "scream",
+      "case": 3,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.2960012037591272,
+      "wholeDb": -0.1320499108819079,
+      "bedDb": -0.009744808053330797,
+      "otherStemsDb": {
+        "fragment": -9.261071673336231e-05
+      }
+    },
+    {
+      "class": "scream",
+      "case": 3,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.3485888717863797,
+      "wholeDb": -0.155008171088039,
+      "bedDb": -0.011463304317454313,
+      "otherStemsDb": {
+        "fragment": -0.00010891226604444643
+      }
+    },
+    {
+      "class": "scream",
+      "case": 4,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.04276566577976217,
+      "wholeDb": -0.16498172127459906,
+      "bedDb": -0.030193684187614128,
+      "otherStemsDb": {
+        "glass_break": -0.015635641408689546
+      }
+    },
+    {
+      "class": "scream",
+      "case": 4,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.0503143176567962,
+      "wholeDb": -0.19416175167657967,
+      "bedDb": -0.035476466848587504,
+      "otherStemsDb": {
+        "glass_break": -0.018376407334531945
+      }
+    },
+    {
+      "class": "scream",
+      "case": 4,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.02338532978274868,
+      "wholeDb": -0.1445736341332275,
+      "bedDb": -0.025641125664185464,
+      "otherStemsDb": {
+        "glass_break": -0.02832275591946925
+      }
+    },
+    {
+      "class": "scream",
+      "case": 4,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.02751113513055945,
+      "wholeDb": -0.17015017461008028,
+      "bedDb": -0.030128804033438813,
+      "otherStemsDb": {
+        "glass_break": -0.033288593441113457
+      }
+    },
+    {
+      "class": "scream",
+      "case": 5,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.0002960743204333784,
+      "wholeDb": -0.009932993554004949,
+      "bedDb": -0.25500915464538615,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "scream",
+      "case": 5,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.00034824980599271096,
+      "wholeDb": -0.011680532698523375,
+      "bedDb": -0.2982516413087754,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "scream",
+      "case": 5,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.011858592164289816,
+      "wholeDb": -0.009061568731355746,
+      "bedDb": -0.267738495228671,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "scream",
+      "case": 5,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.013942746504737003,
+      "wholeDb": -0.010655592933006741,
+      "bedDb": -0.31336813894145504,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "scream",
+      "case": 6,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.00619749478581658,
+      "wholeDb": -0.2946542522786241,
+      "bedDb": -0.07938450174808279,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "scream",
+      "case": 6,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.007289880921030205,
+      "wholeDb": -0.3467722385234601,
+      "bedDb": -0.09328072835086348,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "scream",
+      "case": 6,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.11621910690431028,
+      "wholeDb": -0.22124437625331267,
+      "bedDb": -0.057534650048766095,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "scream",
+      "case": 6,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.1365712937817127,
+      "wholeDb": -0.26021209137328494,
+      "bedDb": -0.06762918561937356,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "scream",
+      "case": 7,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.04122131488272328,
+      "wholeDb": -0.7094549529818178,
+      "bedDb": -0.09409042984297193,
+      "otherStemsDb": {
+        "baby_cry": -0.4612717149995143
+      }
+    },
+    {
+      "class": "scream",
+      "case": 7,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.04843641111285578,
+      "wholeDb": -0.8361688560718028,
+      "bedDb": -0.11055091938448981,
+      "otherStemsDb": {
+        "baby_cry": -0.5425191570950293
+      }
+    },
+    {
+      "class": "scream",
+      "case": 7,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.7588266672934689,
+      "wholeDb": -0.932574681854125,
+      "bedDb": -0.14151913918250125,
+      "otherStemsDb": {
+        "baby_cry": -0.6332691017173171
+      }
+    },
+    {
+      "class": "scream",
+      "case": 7,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.8983820826585607,
+      "wholeDb": -1.1050525931018216,
+      "bedDb": -0.16623613830964257,
+      "otherStemsDb": {
+        "baby_cry": -0.7475416104448387
+      }
+    },
+    {
+      "class": "scream",
+      "case": 8,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -4.597718533346434e-06,
+      "wholeDb": -0.14762637660470496,
+      "bedDb": -0.02124617503846888,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "scream",
+      "case": 8,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -5.163704741764684e-06,
+      "wholeDb": -0.17349911551237582,
+      "bedDb": -0.024974382024748748,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "scream",
+      "case": 8,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.20871595553469174,
+      "wholeDb": -0.2923491162979058,
+      "bedDb": -0.039247009994384935,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "scream",
+      "case": 8,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.24603642903622913,
+      "wholeDb": -0.3447345919909878,
+      "bedDb": -0.04615838460450132,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "scream",
+      "case": 9,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.03029501858724097,
+      "wholeDb": -4.32040545855582,
+      "bedDb": -0.32181066964645516,
+      "otherStemsDb": {
+        "gunshot": -0.9282698349565597
+      }
+    },
+    {
+      "class": "scream",
+      "case": 9,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.03518468297510589,
+      "wholeDb": -5.100461362893817,
+      "bedDb": -0.3728583407837006,
+      "otherStemsDb": {
+        "gunshot": -1.072866591767503
+      }
+    },
+    {
+      "class": "scream",
+      "case": 9,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -2.0941950001875522,
+      "wholeDb": -5.606433970307096,
+      "bedDb": -0.6844016590969964,
+      "otherStemsDb": {
+        "gunshot": -1.4494749774118063
+      }
+    },
+    {
+      "class": "scream",
+      "case": 9,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -2.5072784799186847,
+      "wholeDb": -6.950211902685714,
+      "bedDb": -0.7997589641895939,
+      "otherStemsDb": {
+        "gunshot": -1.6953863210401519
+      }
+    },
+    {
+      "class": "scream",
+      "case": 10,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.0033949506579158636,
+      "wholeDb": -1.276077102938,
+      "bedDb": -0.06969474736782483,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "scream",
+      "case": 10,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.003961440268968795,
+      "wholeDb": -1.509682751747069,
+      "bedDb": -0.08103399289365412,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "scream",
+      "case": 10,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -1.1511214236212888,
+      "wholeDb": -1.5176538697467707,
+      "bedDb": -0.11927909133476344,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "scream",
+      "case": 10,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -1.368825271840667,
+      "wholeDb": -1.8073803777950732,
+      "bedDb": -0.1390325810263905,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "scream",
+      "case": 11,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.013297223098071173,
+      "wholeDb": -0.4488457090187306,
+      "bedDb": -0.08112922553420783,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "scream",
+      "case": 11,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.015601872484076306,
+      "wholeDb": -0.5258360472953173,
+      "bedDb": -0.09479530458902867,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "scream",
+      "case": 11,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.9228720115380845,
+      "wholeDb": -0.825134442130173,
+      "bedDb": -0.15565045299100919,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "scream",
+      "case": 11,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -1.0953433870382692,
+      "wholeDb": -0.9741899769900768,
+      "bedDb": -0.18188258206553531,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "scream",
+      "case": 12,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -5.740558423978549e-06,
+      "wholeDb": -0.0021340696516204817,
+      "bedDb": -0.006765450707141279,
+      "otherStemsDb": {
+        "dog_bark": -0.004829102149004491
+      }
+    },
+    {
+      "class": "scream",
+      "case": 12,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -6.674677403107402e-06,
+      "wholeDb": -0.002510249371442759,
+      "bedDb": -0.007959115682064963,
+      "otherStemsDb": {
+        "dog_bark": -0.005680941415433986
+      }
+    },
+    {
+      "class": "scream",
+      "case": 12,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.0031693909715083696,
+      "wholeDb": -0.0015328524996360163,
+      "bedDb": -0.0034692082347789065,
+      "otherStemsDb": {
+        "dog_bark": -8.026280336333621e-05
+      }
+    },
+    {
+      "class": "scream",
+      "case": 12,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.0037268865740382323,
+      "wholeDb": -0.0018018666442825098,
+      "bedDb": -0.004080870021847487,
+      "otherStemsDb": {
+        "dog_bark": -9.431709117401052e-05
+      }
+    },
+    {
+      "class": "scream",
+      "case": 13,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.15784430082614864,
+      "wholeDb": -7.323910052897635,
+      "bedDb": -0.9916094124617267,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "scream",
+      "case": 13,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.18365432555123987,
+      "wholeDb": -8.717856101178306,
+      "bedDb": -1.109794284201448,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "scream",
+      "case": 13,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -5.577223722594029,
+      "wholeDb": -9.878218160985433,
+      "bedDb": -1.04831609066712,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "scream",
+      "case": 13,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -6.949323913388864,
+      "wholeDb": -13.33220107602468,
+      "bedDb": -1.1745630624321364,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "scream",
+      "case": 14,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.15360264680948998,
+      "wholeDb": -0.39512429371628194,
+      "bedDb": -0.2880914971653584,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "scream",
+      "case": 14,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.1799275992868427,
+      "wholeDb": -0.46594541966458536,
+      "bedDb": -0.33832787644383644,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "scream",
+      "case": 14,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.5849377581419404,
+      "wholeDb": -0.5028781325966898,
+      "bedDb": -0.31101637973022506,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "scream",
+      "case": 14,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.6894505334174699,
+      "wholeDb": -0.5930331121335739,
+      "bedDb": -0.3652817227221445,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "scream",
+      "case": 15,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.19857554726449886,
+      "wholeDb": -1.0820087130598415,
+      "bedDb": -0.12576351497978955,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "scream",
+      "case": 15,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.23302806067495835,
+      "wholeDb": -1.2831039019075199,
+      "bedDb": -0.14700933148707251,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "scream",
+      "case": 15,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -1.2404865117368644,
+      "wholeDb": -1.2542552994750107,
+      "bedDb": -0.12723447273019162,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "scream",
+      "case": 15,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -1.475305245268646,
+      "wholeDb": -1.4925229533641213,
+      "bedDb": -0.14873553794726235,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 0,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.03405886878970897,
+      "wholeDb": -0.8213252107121696,
+      "bedDb": -0.5838425925710523,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 0,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.03963679094876622,
+      "wholeDb": -0.9618012801801369,
+      "bedDb": -0.6831021946909157,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 0,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.43641136122213064,
+      "wholeDb": -1.1369833251666497,
+      "bedDb": -0.7941569198326468,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 0,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.5127337385920714,
+      "wholeDb": -1.3412899361947201,
+      "bedDb": -0.9339180530949891,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 1,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.38613547965089356,
+      "wholeDb": -1.8925730091910067,
+      "bedDb": -0.6203140363421651,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 1,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.4401976993655063,
+      "wholeDb": -2.1233647944221548,
+      "bedDb": -0.7268399088663609,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 1,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -1.8805917350802184,
+      "wholeDb": -2.7121025964735312,
+      "bedDb": -1.021652962599171,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 1,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -2.2081216888033772,
+      "wholeDb": -3.07866997296727,
+      "bedDb": -1.196799323023397,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 2,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.22833328346210913,
+      "wholeDb": -0.07538058774485908,
+      "bedDb": -0.02396894857701608,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 2,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.2690053631030152,
+      "wholeDb": -0.08857908203961015,
+      "bedDb": -0.028178614349070385,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 2,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.2815678723460102,
+      "wholeDb": -0.09110711156990281,
+      "bedDb": -0.02759560904748036,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 2,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.33213781009715476,
+      "wholeDb": -0.107099136272395,
+      "bedDb": -0.03243525634231911,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 3,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.00837902227784161,
+      "wholeDb": -0.276157604968113,
+      "bedDb": -0.05310754093765676,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 3,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.009851574249914853,
+      "wholeDb": -0.32358378626340106,
+      "bedDb": -0.06239945500726139,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 3,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.6668143002152428,
+      "wholeDb": -0.2909973932214505,
+      "bedDb": -0.0871954533457419,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 3,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.7893727117475255,
+      "wholeDb": -0.34090893018078156,
+      "bedDb": -0.10234570995172525,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 4,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.0032461712159779334,
+      "wholeDb": -1.737425548580972,
+      "bedDb": -0.2219378565311181,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 4,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.0038177273954259085,
+      "wholeDb": -2.076040515547631,
+      "bedDb": -0.26100324959302956,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 4,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.9782789895864337,
+      "wholeDb": -1.805520934230291,
+      "bedDb": -0.27061451585495433,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 4,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -1.1574028109338803,
+      "wholeDb": -2.160430958718263,
+      "bedDb": -0.31848403550080207,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 5,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.003024151284900714,
+      "wholeDb": -0.3178999008263767,
+      "bedDb": -0.07663661782113004,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 5,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.0035563174279755996,
+      "wholeDb": -0.37449081492850544,
+      "bedDb": -0.09015421968671278,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 5,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.4688442050824803,
+      "wholeDb": -0.3954746658596491,
+      "bedDb": -0.09823050053737849,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 5,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.5528309715084733,
+      "wholeDb": -0.4664902386508843,
+      "bedDb": -0.11558619002952175,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 6,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.01206898872143063,
+      "wholeDb": -0.800443079976799,
+      "bedDb": -0.23014146282445105,
+      "otherStemsDb": {
+        "siren": -0.2731315836772612
+      }
+    },
+    {
+      "class": "chewing",
+      "case": 6,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.014189232868404393,
+      "wholeDb": -0.9323689558256061,
+      "bedDb": -0.2699641032059142,
+      "otherStemsDb": {
+        "siren": -0.3195211294424621
+      }
+    },
+    {
+      "class": "chewing",
+      "case": 6,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.49968347530513607,
+      "wholeDb": -0.8043025146821818,
+      "bedDb": -0.3747590374612839,
+      "otherStemsDb": {
+        "siren": -0.4306625826087273
+      }
+    },
+    {
+      "class": "chewing",
+      "case": 6,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.587425671655509,
+      "wholeDb": -0.9369840491924155,
+      "bedDb": -0.4398588903818546,
+      "otherStemsDb": {
+        "siren": -0.5041799973511369
+      }
+    },
+    {
+      "class": "chewing",
+      "case": 7,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.007305889200827021,
+      "wholeDb": -0.324553209968022,
+      "bedDb": -0.1095023042421065,
+      "otherStemsDb": {
+        "fragment": -0.0014809835428321188
+      }
+    },
+    {
+      "class": "chewing",
+      "case": 7,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.008593729413739828,
+      "wholeDb": -0.3817970006977882,
+      "bedDb": -0.1288415538435518,
+      "otherStemsDb": {
+        "fragment": -0.0017399171405106284
+      }
+    },
+    {
+      "class": "chewing",
+      "case": 7,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.05840270241610013,
+      "wholeDb": -0.019282369432621498,
+      "bedDb": -0.09349825980623774,
+      "otherStemsDb": {
+        "fragment": -0.0008301749688118022
+      }
+    },
+    {
+      "class": "chewing",
+      "case": 7,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.06872613236671478,
+      "wholeDb": -0.022674539261771102,
+      "bedDb": -0.110062208068236,
+      "otherStemsDb": {
+        "fragment": -0.0009757366216627517
+      }
+    },
+    {
+      "class": "chewing",
+      "case": 8,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.0005797323826680454,
+      "wholeDb": -1.1155216361704177,
+      "bedDb": -0.31857984981901166,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 8,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.0006815915883678074,
+      "wholeDb": -1.3201141744631402,
+      "bedDb": -0.37423264476558243,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 8,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.014778081479794156,
+      "wholeDb": -0.23570128612181873,
+      "bedDb": -0.2536425700747942,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 8,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.01738244561633906,
+      "wholeDb": -0.2766403292393654,
+      "bedDb": -0.2982402659533019,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 9,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.029864767425723783,
+      "wholeDb": -1.5363449804910836,
+      "bedDb": -1.067970731213586,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 9,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.03503449711869508,
+      "wholeDb": -1.7720601394249642,
+      "bedDb": -1.2628965074754328,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 9,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.13618967105717683,
+      "wholeDb": -2.402013460939777,
+      "bedDb": -1.1894561937825219,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 9,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.15775489296504572,
+      "wholeDb": -2.81905412042644,
+      "bedDb": -1.4086703680502477,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 10,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.17908793550128324,
+      "wholeDb": -2.7308466455235485,
+      "bedDb": -0.9568996771353827,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 10,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.2104270343097993,
+      "wholeDb": -3.1642541218917852,
+      "bedDb": -1.1051890238788673,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 10,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -1.943021471470934,
+      "wholeDb": -4.097039976460461,
+      "bedDb": -1.380170085559131,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 10,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -2.3129690507545533,
+      "wholeDb": -4.933475147992937,
+      "bedDb": -1.6189622923141949,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 11,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -1.3842776346162635,
+      "wholeDb": -1.1212200307345441,
+      "bedDb": -0.07316558995325995,
+      "otherStemsDb": {
+        "dog_bark": -0.04572002433988065
+      }
+    },
+    {
+      "class": "chewing",
+      "case": 11,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -1.638089078869035,
+      "wholeDb": -1.3216489478900226,
+      "bedDb": -0.0858131572006415,
+      "otherStemsDb": {
+        "dog_bark": -0.05348678340904584
+      }
+    },
+    {
+      "class": "chewing",
+      "case": 11,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -2.6886935633418645,
+      "wholeDb": -1.788888028133007,
+      "bedDb": -0.21936967007225763,
+      "otherStemsDb": {
+        "dog_bark": -0.0543398196423226
+      }
+    },
+    {
+      "class": "chewing",
+      "case": 11,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -3.2463523617377508,
+      "wholeDb": -2.1274205600827694,
+      "bedDb": -0.2576162685143144,
+      "otherStemsDb": {
+        "dog_bark": -0.06357679462231414
+      }
+    },
+    {
+      "class": "chewing",
+      "case": 12,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.0022502365552112672,
+      "wholeDb": -0.1749287334585773,
+      "bedDb": -0.22919457002035154,
+      "otherStemsDb": {
+        "dog_bark": -0.12319149384230371
+      }
+    },
+    {
+      "class": "chewing",
+      "case": 12,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.0026369684620249478,
+      "wholeDb": -0.20484553717974863,
+      "bedDb": -0.26937979559094727,
+      "otherStemsDb": {
+        "dog_bark": -0.1446066568718947
+      }
+    },
+    {
+      "class": "chewing",
+      "case": 12,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.002977441194412385,
+      "wholeDb": -0.6927200924247194,
+      "bedDb": -0.2624497933123169,
+      "otherStemsDb": {
+        "dog_bark": -0.09529486709351664
+      }
+    },
+    {
+      "class": "chewing",
+      "case": 12,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.0034975428337697704,
+      "wholeDb": -0.8183414988930836,
+      "bedDb": -0.30876666062884633,
+      "otherStemsDb": {
+        "dog_bark": -0.11178431345152637
+      }
+    },
+    {
+      "class": "chewing",
+      "case": 13,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -2.984667669967391e-05,
+      "wholeDb": -0.08214640209910759,
+      "bedDb": -0.04780502074900289,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 13,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -3.50135887919171e-05,
+      "wholeDb": -0.09660399992749713,
+      "bedDb": -0.05625194399139392,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 13,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.17321460396610794,
+      "wholeDb": -0.1714627896443395,
+      "bedDb": -0.07108306409109393,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 13,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.20393453026100677,
+      "wholeDb": -0.20176396495998813,
+      "bedDb": -0.08365182533102226,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 14,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.19170092005701977,
+      "wholeDb": -1.6421186783689747,
+      "bedDb": -0.7570802021276755,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 14,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.22088445887694563,
+      "wholeDb": -1.9297614057688148,
+      "bedDb": -0.8897982342481494,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 14,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -1.6216669448074779,
+      "wholeDb": -2.6607524149156827,
+      "bedDb": -0.8028587817191282,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 14,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -1.9306142212225528,
+      "wholeDb": -3.189790750114639,
+      "bedDb": -0.9439833463642306,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "chewing",
+      "case": 15,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.00014721402558122781,
+      "wholeDb": -1.5290796041477184,
+      "bedDb": -1.3069927098013494,
+      "otherStemsDb": {
+        "baby_cry": -0.6951035697855037
+      }
+    },
+    {
+      "class": "chewing",
+      "case": 15,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.0001732541661602015,
+      "wholeDb": -1.7577793769774224,
+      "bedDb": -1.5315686456862074,
+      "otherStemsDb": {
+        "baby_cry": -0.8008954751790784
+      }
+    },
+    {
+      "class": "chewing",
+      "case": 15,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.03837495085410887,
+      "wholeDb": -1.884385589413339,
+      "bedDb": -1.3842555007055695,
+      "otherStemsDb": {
+        "baby_cry": -0.7850448935828452
+      }
+    },
+    {
+      "class": "chewing",
+      "case": 15,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.04505617280647515,
+      "wholeDb": -2.184434433826088,
+      "bedDb": -1.630780966320171,
+      "otherStemsDb": {
+        "baby_cry": -0.909376721246097
+      }
+    },
+    {
+      "class": "siren",
+      "case": 0,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.0004891454064344064,
+      "wholeDb": -0.01017038766020565,
+      "bedDb": -0.04370577294103602,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "siren",
+      "case": 0,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.0005735933273983794,
+      "wholeDb": -0.011944261007391151,
+      "bedDb": -0.05136523421272002,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "siren",
+      "case": 0,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.1230913852588682,
+      "wholeDb": -0.019357549771684385,
+      "bedDb": -0.08852959921731836,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "siren",
+      "case": 0,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.1441378119639346,
+      "wholeDb": -0.022642713526987386,
+      "bedDb": -0.10394659893605813,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "siren",
+      "case": 1,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -8.185237552930195e-05,
+      "wholeDb": -2.8234795822852843,
+      "bedDb": -0.09106422733949704,
+      "otherStemsDb": {
+        "explosion": -0.012000787495961555
+      }
+    },
+    {
+      "class": "siren",
+      "case": 1,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -9.637831823481393e-05,
+      "wholeDb": -3.405622593413238,
+      "bedDb": -0.10661739728720215,
+      "otherStemsDb": {
+        "explosion": -0.013965262243289648
+      }
+    },
+    {
+      "class": "siren",
+      "case": 1,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.012461894422470273,
+      "wholeDb": -2.7231023107428305,
+      "bedDb": -0.04354530268184734,
+      "otherStemsDb": {
+        "explosion": -0.008610077432212891
+      }
+    },
+    {
+      "class": "siren",
+      "case": 1,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.014657467713856148,
+      "wholeDb": -3.2740324589390153,
+      "bedDb": -0.050724347674811335,
+      "otherStemsDb": {
+        "explosion": -0.009992914538543743
+      }
+    },
+    {
+      "class": "siren",
+      "case": 2,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.0004046492234288336,
+      "wholeDb": -0.41677749485625465,
+      "bedDb": -0.1407305182135211,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "siren",
+      "case": 2,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.0004762990541110752,
+      "wholeDb": -0.4911340538966247,
+      "bedDb": -0.16549091894567491,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "siren",
+      "case": 2,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.044381985056893634,
+      "wholeDb": -0.4170541609977884,
+      "bedDb": -0.14285830219718126,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "siren",
+      "case": 2,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.052235004963903056,
+      "wholeDb": -0.4914655246529811,
+      "bedDb": -0.16800938045499914,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "siren",
+      "case": 3,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.00013634666313199856,
+      "wholeDb": -0.11115968700933906,
+      "bedDb": -0.09798739045371394,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "siren",
+      "case": 3,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.00016029408502051825,
+      "wholeDb": -0.13062341403760538,
+      "bedDb": -0.11518030371592541,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "siren",
+      "case": 3,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.2859958098148131,
+      "wholeDb": -0.4381556344678427,
+      "bedDb": -0.27075720567380435,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "siren",
+      "case": 3,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.33730410270490235,
+      "wholeDb": -0.5171844867126624,
+      "bedDb": -0.31930188180170505,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "siren",
+      "case": 4,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -1.0975512525242747e-05,
+      "wholeDb": -0.044135032527749044,
+      "bedDb": -0.04507905909632127,
+      "otherStemsDb": {
+        "explosion": -0.031533227837919904
+      }
+    },
+    {
+      "class": "siren",
+      "case": 4,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -1.2899496982340069e-05,
+      "wholeDb": -0.0519337717097687,
+      "bedDb": -0.053047984760688366,
+      "otherStemsDb": {
+        "explosion": -0.037099366139941956
+      }
+    },
+    {
+      "class": "siren",
+      "case": 4,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.007942444694320983,
+      "wholeDb": -0.022105969436947523,
+      "bedDb": -0.050917236800213546,
+      "otherStemsDb": {
+        "explosion": -0.03564161337492559
+      }
+    },
+    {
+      "class": "siren",
+      "case": 4,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.009342445300897178,
+      "wholeDb": -0.026005163422363087,
+      "bedDb": -0.05991441146582523,
+      "otherStemsDb": {
+        "explosion": -0.04193578774584039
+      }
+    },
+    {
+      "class": "siren",
+      "case": 5,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.009209200970621882,
+      "wholeDb": -1.9679283271611456,
+      "bedDb": -0.2657825321520679,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "siren",
+      "case": 5,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.010830481823890983,
+      "wholeDb": -2.3455421135418195,
+      "bedDb": -0.3114383997484742,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "siren",
+      "case": 5,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.1490166198427066,
+      "wholeDb": -1.9682846880471627,
+      "bedDb": -0.2822158611900287,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "siren",
+      "case": 5,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.1755303710874996,
+      "wholeDb": -2.3459977196743926,
+      "bedDb": -0.3309471163512422,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "siren",
+      "case": 6,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.0005319475045278125,
+      "wholeDb": -0.014857396382789326,
+      "bedDb": -0.05974686527393992,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "siren",
+      "case": 6,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.0006254736931285155,
+      "wholeDb": -0.01747160113942238,
+      "bedDb": -0.07027137040829341,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "siren",
+      "case": 6,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.012360207389474213,
+      "wholeDb": -0.007826085825220708,
+      "bedDb": -0.05152654177181884,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "siren",
+      "case": 6,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.014520867702504676,
+      "wholeDb": -0.009198113791646053,
+      "bedDb": -0.06059146799007668,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "siren",
+      "case": 7,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.016090806530882965,
+      "wholeDb": -0.29261935314900817,
+      "bedDb": -0.1547340599025252,
+      "otherStemsDb": {
+        "dog_bark": -0.01208336516908883
+      }
+    },
+    {
+      "class": "siren",
+      "case": 7,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.0188277532446368,
+      "wholeDb": -0.3426887665617482,
+      "bedDb": -0.18079171837823121,
+      "otherStemsDb": {
+        "dog_bark": -0.014205564137143092
+      }
+    },
+    {
+      "class": "siren",
+      "case": 7,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -1.670100571357858,
+      "wholeDb": -0.7238783464994697,
+      "bedDb": -0.15819457469117307,
+      "otherStemsDb": {
+        "dog_bark": -0.004276702171961537
+      }
+    },
+    {
+      "class": "siren",
+      "case": 7,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -1.994519824434668,
+      "wholeDb": -0.8531621082047136,
+      "bedDb": -0.18428743154623461,
+      "otherStemsDb": {
+        "dog_bark": -0.005010427176741878
+      }
+    },
+    {
+      "class": "siren",
+      "case": 8,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -3.1552592043406368e-06,
+      "wholeDb": -0.05329987499282877,
+      "bedDb": -0.04319074146389072,
+      "otherStemsDb": {
+        "glass_break": -0.023499873559695572
+      }
+    },
+    {
+      "class": "siren",
+      "case": 8,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -3.560189900821617e-06,
+      "wholeDb": -0.0626536266050011,
+      "bedDb": -0.05079057481557691,
+      "otherStemsDb": {
+        "glass_break": -0.0276247153319522
+      }
+    },
+    {
+      "class": "siren",
+      "case": 8,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.001946301389098569,
+      "wholeDb": -0.06904240230843393,
+      "bedDb": -0.040009036712686526,
+      "otherStemsDb": {
+        "glass_break": -0.030193512920133073
+      }
+    },
+    {
+      "class": "siren",
+      "case": 8,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.002289092743987416,
+      "wholeDb": -0.08120520418406572,
+      "bedDb": -0.04706442276614782,
+      "otherStemsDb": {
+        "glass_break": -0.03551271511419479
+      }
+    },
+    {
+      "class": "siren",
+      "case": 9,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.00012463335109927514,
+      "wholeDb": -0.18350031956815674,
+      "bedDb": -0.15995195404993534,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "siren",
+      "case": 9,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.00014635255132105205,
+      "wholeDb": -0.21592473145834928,
+      "bedDb": -0.18823697205504908,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "siren",
+      "case": 9,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.14466085760099193,
+      "wholeDb": -0.19953455269453524,
+      "bedDb": -0.23463149648218046,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "siren",
+      "case": 9,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.17034918070286797,
+      "wholeDb": -0.234897332195575,
+      "bedDb": -0.2765628387497738,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "siren",
+      "case": 10,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.00010014861322314971,
+      "wholeDb": -2.0413864350151396,
+      "bedDb": -0.15536531844377294,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "siren",
+      "case": 10,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.00011778442508884497,
+      "wholeDb": -2.443289827241332,
+      "bedDb": -0.18212600453144057,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "siren",
+      "case": 10,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.015910585588154304,
+      "wholeDb": -2.0416156622404027,
+      "bedDb": -0.15730123882535457,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "siren",
+      "case": 10,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.018721162480909184,
+      "wholeDb": -2.4435817287840704,
+      "bedDb": -0.18441607493346782,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "siren",
+      "case": 11,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -2.8268104224967455e-06,
+      "wholeDb": -0.08281107064197554,
+      "bedDb": -0.2378604986323901,
+      "otherStemsDb": {
+        "glass_break": -0.08936725247111635
+      }
+    },
+    {
+      "class": "siren",
+      "case": 11,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -3.3134032151108044e-06,
+      "wholeDb": -0.0972368967054474,
+      "bedDb": -0.2800106700284899,
+      "otherStemsDb": {
+        "glass_break": -0.10500855258511647
+      }
+    },
+    {
+      "class": "siren",
+      "case": 11,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.047516899351935524,
+      "wholeDb": -0.05668142256442737,
+      "bedDb": -0.2371580430372762,
+      "otherStemsDb": {
+        "glass_break": -0.07266122828958876
+      }
+    },
+    {
+      "class": "siren",
+      "case": 11,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.05577324129058071,
+      "wholeDb": -0.066585539505358,
+      "bedDb": -0.27929391287452543,
+      "otherStemsDb": {
+        "glass_break": -0.08541227394246376
+      }
+    },
+    {
+      "class": "siren",
+      "case": 12,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -3.803084801322184e-05,
+      "wholeDb": -0.03402244829808501,
+      "bedDb": -0.04486889382323771,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "siren",
+      "case": 12,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -4.481525846954093e-05,
+      "wholeDb": -0.04002533797931444,
+      "bedDb": -0.052788306903446366,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "siren",
+      "case": 12,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.12455150373101832,
+      "wholeDb": -0.017388057864341683,
+      "bedDb": -0.03882014737879945,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "siren",
+      "case": 12,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.14664629275023788,
+      "wholeDb": -0.020440857982045403,
+      "bedDb": -0.04563625760506837,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "siren",
+      "case": 13,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -4.3455718911053194e-07,
+      "wholeDb": -0.00187667084847436,
+      "bedDb": -0.0037219226177496365,
+      "otherStemsDb": {
+        "gunshot": -0.004865856906599644
+      }
+    },
+    {
+      "class": "siren",
+      "case": 13,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -4.4546883322642496e-07,
+      "wholeDb": -0.0022076455816138307,
+      "bedDb": -0.0043781066835446225,
+      "otherStemsDb": {
+        "gunshot": -0.005722830025064597
+      }
+    },
+    {
+      "class": "siren",
+      "case": 13,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.032336564891509934,
+      "wholeDb": -0.011429048210914504,
+      "bedDb": -0.002558648322829715,
+      "otherStemsDb": {
+        "gunshot": -0.0010111092272043548
+      }
+    },
+    {
+      "class": "siren",
+      "case": 13,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.03805202198623228,
+      "wholeDb": -0.013443236211571964,
+      "bedDb": -0.0030092720782432325,
+      "otherStemsDb": {
+        "gunshot": -0.001189286405649321
+      }
+    },
+    {
+      "class": "siren",
+      "case": 14,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -3.378112766728519e-06,
+      "wholeDb": -0.05898330134797461,
+      "bedDb": -0.1635310644350662,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "siren",
+      "case": 14,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -4.008559251666971e-06,
+      "wholeDb": -0.06933089827523811,
+      "bedDb": -0.1924509047673348,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "siren",
+      "case": 14,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -8.578699627956101e-05,
+      "wholeDb": -0.02672942521981133,
+      "bedDb": -0.15002569646785546,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "siren",
+      "case": 14,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.0001009121066700923,
+      "wholeDb": -0.031398206660536776,
+      "bedDb": -0.17649736378663436,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "siren",
+      "case": 15,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.0002233689654634557,
+      "wholeDb": -0.10940430998130071,
+      "bedDb": -0.11578242593029661,
+      "otherStemsDb": {
+        "chewing": -0.031909515878792385
+      }
+    },
+    {
+      "class": "siren",
+      "case": 15,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.00026281263321810096,
+      "wholeDb": -0.1287536603418231,
+      "bedDb": -0.13634014800375582,
+      "otherStemsDb": {
+        "chewing": -0.037532484133011364
+      }
+    },
+    {
+      "class": "siren",
+      "case": 15,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.04583787518499498,
+      "wholeDb": -0.062385608659421304,
+      "bedDb": -0.11351414626535225,
+      "otherStemsDb": {
+        "chewing": -0.038929225000542245
+      }
+    },
+    {
+      "class": "siren",
+      "case": 15,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.05393119030608066,
+      "wholeDb": -0.07340883634287729,
+      "bedDb": -0.13366542827043587,
+      "otherStemsDb": {
+        "chewing": -0.04580148421307966
+      }
+    },
+    {
+      "class": "baby_cry",
+      "case": 0,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.048199093834391804,
+      "wholeDb": -0.9798460719704895,
+      "bedDb": -0.299990301668406,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "baby_cry",
+      "case": 0,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.0566634983454372,
+      "wholeDb": -1.1418848991420163,
+      "bedDb": -0.35014282652229195,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "baby_cry",
+      "case": 0,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.11089241716908452,
+      "wholeDb": -0.96632223695055,
+      "bedDb": -0.2980674293451165,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "baby_cry",
+      "case": 0,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.1305173043632506,
+      "wholeDb": -1.1256111406319214,
+      "bedDb": -0.3478723423299107,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "baby_cry",
+      "case": 1,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -9.420197912487383e-05,
+      "wholeDb": -0.06440701390448186,
+      "bedDb": -0.05439507024594562,
+      "otherStemsDb": {
+        "chewing": -0.024688191486348137
+      }
+    },
+    {
+      "class": "baby_cry",
+      "case": 1,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.00011077813572587183,
+      "wholeDb": -0.075735980551052,
+      "bedDb": -0.063988856238202,
+      "otherStemsDb": {
+        "chewing": -0.02899584038979087
+      }
+    },
+    {
+      "class": "baby_cry",
+      "case": 1,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.011452113414367296,
+      "wholeDb": -0.07151930951904044,
+      "bedDb": -0.060603358310185984,
+      "otherStemsDb": {
+        "chewing": -0.04018096086366812
+      }
+    },
+    {
+      "class": "baby_cry",
+      "case": 1,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.013469589041780283,
+      "wholeDb": -0.08412602126790866,
+      "bedDb": -0.07130612474790037,
+      "otherStemsDb": {
+        "chewing": -0.04724353472564019
+      }
+    },
+    {
+      "class": "baby_cry",
+      "case": 2,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -1.6897756936667924e-05,
+      "wholeDb": -0.026298556694146158,
+      "bedDb": -0.04241564165521596,
+      "otherStemsDb": {
+        "fragment": -0.007955251398773372
+      }
+    },
+    {
+      "class": "baby_cry",
+      "case": 2,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -1.981721425446068e-05,
+      "wholeDb": -0.03091827692762883,
+      "bedDb": -0.04982813422086922,
+      "otherStemsDb": {
+        "fragment": -0.009340568553733096
+      }
+    },
+    {
+      "class": "baby_cry",
+      "case": 2,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.0030675850226067124,
+      "wholeDb": -0.022081977425930432,
+      "bedDb": -0.03666923743673277,
+      "otherStemsDb": {
+        "fragment": -0.0036395365851116545
+      }
+    },
+    {
+      "class": "baby_cry",
+      "case": 2,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.00360747661260815,
+      "wholeDb": -0.025960283182943456,
+      "bedDb": -0.043099505064555725,
+      "otherStemsDb": {
+        "fragment": -0.004276860500634801
+      }
+    },
+    {
+      "class": "baby_cry",
+      "case": 3,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -1.285967493160972e-06,
+      "wholeDb": -0.05976607019705012,
+      "bedDb": -0.008097642510462666,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "baby_cry",
+      "case": 3,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -1.4966193768672732e-06,
+      "wholeDb": -0.06991403662163129,
+      "bedDb": -0.009485659311225329,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "baby_cry",
+      "case": 3,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.001277964703274159,
+      "wholeDb": -0.007742675889485577,
+      "bedDb": -0.002469404990936696,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "baby_cry",
+      "case": 3,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.001502415601574128,
+      "wholeDb": -0.009097175231763628,
+      "bedDb": -0.002904249715257379,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "baby_cry",
+      "case": 4,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -1.456515055192407e-05,
+      "wholeDb": -0.006197027178620959,
+      "bedDb": -0.015873696640558956,
+      "otherStemsDb": {
+        "fragment": -0.0015886200271839068
+      }
+    },
+    {
+      "class": "baby_cry",
+      "case": 4,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -1.7139097224945268e-05,
+      "wholeDb": -0.007289995112983471,
+      "bedDb": -0.01866979650976173,
+      "otherStemsDb": {
+        "fragment": -0.0018671678113757859
+      }
+    },
+    {
+      "class": "baby_cry",
+      "case": 4,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.0011644161827128073,
+      "wholeDb": -0.0004670182370289616,
+      "bedDb": -0.017140038102467225,
+      "otherStemsDb": {
+        "fragment": -0.000689219705617862
+      }
+    },
+    {
+      "class": "baby_cry",
+      "case": 4,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.0013692160650008204,
+      "wholeDb": -0.0005490661477770067,
+      "bedDb": -0.020160082137747923,
+      "otherStemsDb": {
+        "fragment": -0.0008101141678683196
+      }
+    },
+    {
+      "class": "baby_cry",
+      "case": 5,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.008994333921539872,
+      "wholeDb": -0.10668721347958668,
+      "bedDb": -0.08575335443612067,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "baby_cry",
+      "case": 5,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.010567961935263675,
+      "wholeDb": -0.12542178437417864,
+      "bedDb": -0.10077073663150451,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "baby_cry",
+      "case": 5,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.25452262003695697,
+      "wholeDb": -0.2290295375474658,
+      "bedDb": -0.12342279678083146,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "baby_cry",
+      "case": 5,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.3000682810538113,
+      "wholeDb": -0.2699057798146911,
+      "bedDb": -0.14515642136329648,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "baby_cry",
+      "case": 6,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.0283802976369003,
+      "wholeDb": -3.6963429923007505,
+      "bedDb": -1.028005959137622,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "baby_cry",
+      "case": 6,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.03324996444404388,
+      "wholeDb": -4.257815370133243,
+      "bedDb": -1.1871810629348847,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "baby_cry",
+      "case": 6,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -1.355444248330799,
+      "wholeDb": -4.470311947336036,
+      "bedDb": -1.1146962653296901,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "baby_cry",
+      "case": 6,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -1.5711051699254108,
+      "wholeDb": -5.287883012087626,
+      "bedDb": -1.2922306301744537,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "baby_cry",
+      "case": 7,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.00026473988787451106,
+      "wholeDb": -0.4500460504029999,
+      "bedDb": -0.08915665154331481,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "baby_cry",
+      "case": 7,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.00031146010071577535,
+      "wholeDb": -0.5292413853176354,
+      "bedDb": -0.10431511898167822,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "baby_cry",
+      "case": 7,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.3863309746483735,
+      "wholeDb": -0.5509779415865841,
+      "bedDb": -0.096398013124325,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "baby_cry",
+      "case": 7,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.45592949947345296,
+      "wholeDb": -0.6498037412426304,
+      "bedDb": -0.1128390775654975,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "baby_cry",
+      "case": 8,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -4.902614637798648e-06,
+      "wholeDb": -0.014812687864202083,
+      "bedDb": -0.008869603261198457,
+      "otherStemsDb": {
+        "gunshot": -0.015860365816378452
+      }
+    },
+    {
+      "class": "baby_cry",
+      "case": 8,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -5.896332081466875e-06,
+      "wholeDb": -0.01742537240091972,
+      "bedDb": -0.010430432331601222,
+      "otherStemsDb": {
+        "gunshot": -0.018648503142266758
+      }
+    },
+    {
+      "class": "baby_cry",
+      "case": 8,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.0002601728091628191,
+      "wholeDb": -0.0002531413825013699,
+      "bedDb": -0.0028162961408462503,
+      "otherStemsDb": {
+        "gunshot": -0.0017120028577860065
+      }
+    },
+    {
+      "class": "baby_cry",
+      "case": 8,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.0003062479117825356,
+      "wholeDb": -0.00029787603757513054,
+      "bedDb": -0.0033129253008384652,
+      "otherStemsDb": {
+        "gunshot": -0.002013810550744455
+      }
+    },
+    {
+      "class": "baby_cry",
+      "case": 9,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.19884147644587968,
+      "wholeDb": -0.17686544611629426,
+      "bedDb": -0.05038152548881962,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "baby_cry",
+      "case": 9,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.23110174926415733,
+      "wholeDb": -0.2072343041934689,
+      "bedDb": -0.05922806141930554,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "baby_cry",
+      "case": 9,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -1.0703200409749938,
+      "wholeDb": -0.453607196295437,
+      "bedDb": -0.1538069590205329,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "baby_cry",
+      "case": 9,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -1.2611915950560806,
+      "wholeDb": -0.5312620405341753,
+      "bedDb": -0.18038942207048383,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "baby_cry",
+      "case": 10,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -4.0790209867806e-07,
+      "wholeDb": -0.018715031795923306,
+      "bedDb": -0.013781900660231317,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "baby_cry",
+      "case": 10,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -4.88579549042074e-07,
+      "wholeDb": -0.0220129239851022,
+      "bedDb": -0.01620880774952261,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "baby_cry",
+      "case": 10,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.0047128999848403425,
+      "wholeDb": -0.04602142924946587,
+      "bedDb": -0.017412793102902807,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "baby_cry",
+      "case": 10,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.005540668123006887,
+      "wholeDb": -0.05412379440163894,
+      "bedDb": -0.020479914699254795,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "baby_cry",
+      "case": 11,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.017050338225327557,
+      "wholeDb": -1.4150753000794354,
+      "bedDb": -0.5377994823199923,
+      "otherStemsDb": {
+        "chewing": -0.06609169621777271
+      }
+    },
+    {
+      "class": "baby_cry",
+      "case": 11,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.020036699734377262,
+      "wholeDb": -1.6342456345031595,
+      "bedDb": -0.6318609320619971,
+      "otherStemsDb": {
+        "chewing": -0.07670255109156088
+      }
+    },
+    {
+      "class": "baby_cry",
+      "case": 11,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.4889059766745325,
+      "wholeDb": -2.754836900779629,
+      "bedDb": -0.8171938220190379,
+      "otherStemsDb": {
+        "chewing": -0.39918162924294276
+      }
+    },
+    {
+      "class": "baby_cry",
+      "case": 11,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.5750177745638708,
+      "wholeDb": -3.282475163457806,
+      "bedDb": -0.9651440959855233,
+      "otherStemsDb": {
+        "chewing": -0.4616858216081226
+      }
+    },
+    {
+      "class": "baby_cry",
+      "case": 12,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.00017734467988401325,
+      "wholeDb": -0.16622632871498938,
+      "bedDb": -0.054310432124480286,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "baby_cry",
+      "case": 12,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.00020856600863178396,
+      "wholeDb": -0.19523782166851517,
+      "bedDb": -0.06378510653438049,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "baby_cry",
+      "case": 12,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.009872478858051896,
+      "wholeDb": -0.16554019219809563,
+      "bedDb": -0.05939090689618825,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "baby_cry",
+      "case": 12,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.011610973475727865,
+      "wholeDb": -0.1944379187379518,
+      "bedDb": -0.06977488407730768,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "baby_cry",
+      "case": 13,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -1.661013081451763e-06,
+      "wholeDb": -0.44717410171953886,
+      "bedDb": -0.08754711953417926,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "baby_cry",
+      "case": 13,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -1.8808412261331596e-06,
+      "wholeDb": -0.516289533830736,
+      "bedDb": -0.10231931219572736,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "baby_cry",
+      "case": 13,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.008098293721819378,
+      "wholeDb": -0.4231417830452569,
+      "bedDb": -0.08346955508008588,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "baby_cry",
+      "case": 13,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.00951138438221792,
+      "wholeDb": -0.4879007469063419,
+      "bedDb": -0.09754501791631714,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "baby_cry",
+      "case": 14,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -0.0405633281834753,
+      "wholeDb": -2.209814759227076,
+      "bedDb": -0.568914566928376,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "baby_cry",
+      "case": 14,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -0.04754827514045348,
+      "wholeDb": -2.5202739447151474,
+      "bedDb": -0.6651020981818005,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "baby_cry",
+      "case": 14,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -5.256078698202776,
+      "wholeDb": -5.4891483971214985,
+      "bedDb": -1.5161830421478535,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "baby_cry",
+      "case": 14,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -6.3873705693318055,
+      "wholeDb": -6.599820015405755,
+      "bedDb": -1.7918701530835166,
+      "otherStemsDb": {}
+    },
+    {
+      "class": "baby_cry",
+      "case": 15,
+      "model": "0.8.1",
+      "level": 0.15,
+      "first20Db": -2.4185267503121528e-05,
+      "wholeDb": -0.024872803967123172,
+      "bedDb": -0.009103768644747339,
+      "otherStemsDb": {
+        "siren": -0.001155960184723344
+      }
+    },
+    {
+      "class": "baby_cry",
+      "case": 15,
+      "model": "0.8.1",
+      "level": 0.0,
+      "first20Db": -2.8436252176790866e-05,
+      "wholeDb": -0.029218679988267132,
+      "bedDb": -0.010704649655656083,
+      "otherStemsDb": {
+        "siren": -0.0013592353635146419
+      }
+    },
+    {
+      "class": "baby_cry",
+      "case": 15,
+      "model": "0.8.2",
+      "level": 0.15,
+      "first20Db": -0.006353471967428299,
+      "wholeDb": -0.04146914810319233,
+      "bedDb": -0.01070652922197623,
+      "otherStemsDb": {
+        "siren": -0.00093982772640754
+      }
+    },
+    {
+      "class": "baby_cry",
+      "case": 15,
+      "model": "0.8.2",
+      "level": 0.0,
+      "first20Db": -0.007465412145813608,
+      "wholeDb": -0.04874159440454312,
+      "bedDb": -0.012586693273218976,
+      "otherStemsDb": {
+        "siren": -0.0011048396552442697
+      }
+    }
+  ]
+}

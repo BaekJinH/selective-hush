@@ -1,0 +1,10 @@
+{
+  "sourceCommit": "58671522a13d1553f8198b5af8c3ad61e73becb3",
+  "byteIdentical": true,
+  "rebuilt": "a1a91af43be94712bcc1462b9d86130fbcb1e265f128a5e9ba4b4fd518a50773",
+  "delivered": "a1a91af43be94712bcc1462b9d86130fbcb1e265f128a5e9ba4b4fd518a50773",
+  "bytes": 370392,
+  "deliveryFile": "selective-hush.zip",
+  "install": "pnpm install --offline --frozen-lockfile",
+  "method": "Git archive of production and build inputs; no fixture directory exported."
+}

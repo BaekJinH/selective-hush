@@ -1,0 +1,10 @@
+{
+  "scream": {"Screaming": 11, "Yell": 9},
+  "gunshot": {"Gunshot, gunfire": 421, "Machine gun": 422, "Cap gun": 425},
+  "explosion": {"Explosion": 420, "Burst, pop": 428, "Boom": 430},
+  "chewing": {"Chewing, mastication": 49, "Biting": 50},
+  "dog_bark": {"Bark": 70, "Dog": 69, "Bow-wow": 73},
+  "siren": {"Siren": 390, "Police car (siren)": 317, "Ambulance (siren)": 318, "Civil defense siren": 391},
+  "baby_cry": {"Baby cry, infant cry": 20, "Crying, sobbing": 19},
+  "glass_break": {"Shatter": 437, "Glass": 435}
+}

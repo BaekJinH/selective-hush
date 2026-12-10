@@ -1,0 +1,14 @@
+{
+  "protocol": "hush-release-v2-1",
+  "freeze": "d9b5bdbb90ccd45ae2cd94b9e5393d7a01c206a7",
+  "status": "complete",
+  "startedAt": "2026-11-06T03:09:05.432Z",
+  "labelsSha256": "4574570f9c7ef0fde3b2576d6615f38a0a8e829a47f220530e9a5176a94e5c67",
+  "devLabelsSha256": "42400fc9c8bd74c45621c4e2973a4a12ae679e1fd8e16c314ded78020165beb6",
+  "modelSha256": "4d8b4a53282dc83ef04e3e7dbc4fbc98082e34e44ed798e16c3a0cdd4c584faf",
+  "classificationPasses": 1,
+  "completedAt": "2026-11-06T03:10:28.160Z",
+  "completedFiles": 100,
+  "modelWindows": 14150,
+  "outputSha256": "feb2cedb35af9622acc90fdf5b0f80f602324e04f9df4c09197ca49f4f363f8b"
+}

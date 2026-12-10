@@ -1,0 +1,269 @@
+{
+  "zip": "selective-hush-components-0.8.0.1.zip",
+  "sha256": "de17f9d9504091d4cad2809ba443e46b3eca3a4124589840d4536ddaf1ee8fba",
+  "method": "Isolated local Chrome. Separate tabs mix 1500 Hz and 2800 Hz tones at amplitude 0.09 each. Original and terminal channels are simultaneously measured with 8192-sample Hann projections. A local 0.2 s mono 1500 Hz WAV is imported via the actual editor. No user recording.",
+  "browser": "157.0.8103.79",
+  "id": "gcemehcpjmfljkcgnhgmgnnejhioeppb",
+  "panelLifecycle": [
+    {
+      "ms": 344,
+      "kind": "seen",
+      "target": "7755CFC41CEE6E0EDECEAC1BFF0E10D2"
+    },
+    {
+      "ms": 375,
+      "kind": "seen",
+      "target": "7755CFC41CEE6E0EDECEAC1BFF0E10D2"
+    },
+    {
+      "ms": 422,
+      "kind": "seen",
+      "target": "7755CFC41CEE6E0EDECEAC1BFF0E10D2"
+    },
+    {
+      "ms": 703,
+      "kind": "seen",
+      "target": "7755CFC41CEE6E0EDECEAC1BFF0E10D2"
+    },
+    {
+      "ms": 703,
+      "kind": "closed",
+      "target": "7755CFC41CEE6E0EDECEAC1BFF0E10D2"
+    },
+    {
+      "ms": 735,
+      "kind": "seen",
+      "target": "E15CCA1D530543B63275730B00FA8D1E"
+    },
+    {
+      "ms": 735,
+      "kind": "seen",
+      "target": "E15CCA1D530543B63275730B00FA8D1E"
+    },
+    {
+      "ms": 735,
+      "kind": "seen",
+      "target": "E15CCA1D530543B63275730B00FA8D1E"
+    },
+    {
+      "ms": 2047,
+      "kind": "seen",
+      "target": "E15CCA1D530543B63275730B00FA8D1E"
+    },
+    {
+      "ms": 2047,
+      "kind": "closed",
+      "target": "E15CCA1D530543B63275730B00FA8D1E"
+    },
+    {
+      "ms": 2969,
+      "kind": "seen",
+      "target": "830A1A1371F36B6A13772074A286AC49"
+    },
+    {
+      "ms": 2969,
+      "kind": "seen",
+      "target": "830A1A1371F36B6A13772074A286AC49"
+    },
+    {
+      "ms": 2985,
+      "kind": "seen",
+      "target": "830A1A1371F36B6A13772074A286AC49"
+    },
+    {
+      "ms": 5828,
+      "kind": "seen",
+      "target": "830A1A1371F36B6A13772074A286AC49"
+    },
+    {
+      "ms": 5828,
+      "kind": "closed",
+      "target": "830A1A1371F36B6A13772074A286AC49"
+    }
+  ],
+  "controls": {
+    "initial": {
+      "gunshot": 0.15,
+      "explosion": 0.15,
+      "fragment": 0.15,
+      "glass_break": 1,
+      "dog_bark": 1,
+      "scream": 1,
+      "chewing": 1,
+      "siren": 1,
+      "baby_cry": 1
+    },
+    "shown": 9,
+    "simultaneousLevels": {
+      "gunshot": 0,
+      "explosion": 0.5,
+      "fragment": 0.15,
+      "glass_break": 1,
+      "dog_bark": 1,
+      "scream": 1,
+      "chewing": 1,
+      "siren": 1,
+      "baby_cry": 1
+    },
+    "reopened": [
+      "0",
+      "0.5"
+    ]
+  },
+  "observerPanelReopens": [
+    "CDPSession.send: Protocol error (Target.sendMessageToTarget): No session with given id"
+  ],
+  "unselected": {
+    "rate": 48000,
+    "delay": 512,
+    "peaks": [
+      {
+        "hz": 1500,
+        "input": 0.08999998114911205,
+        "output": 0.0899999818551865,
+        "dB": 6.814317796957257e-08
+      },
+      {
+        "hz": 2800,
+        "input": 0.09000002360691822,
+        "output": 0.0900000244378967,
+        "dB": 8.019761642778663e-08
+      }
+    ],
+    "maxError": 0,
+    "relativeError": 0
+  },
+  "editorReturnedTo": {
+    "url": "http://127.0.0.1/component-health",
+    "tab": 1246447917,
+    "captured": [
+      [
+        1246447917,
+        "active"
+      ]
+    ],
+    "popup": "chrome-extension://gcemehcpjmfljkcgnhgmgnnejhioeppb/popup.html"
+  },
+  "reference": {
+    "registered": [
+      {
+        "id": "02715f6a-5c1c-4cc4-9b70-61a7457e48b6",
+        "name": "1500 Hz",
+        "enabled": true,
+        "level": 0.15,
+        "frames": 3
+      }
+    ],
+    "mute": {
+      "rate": 48000,
+      "delay": 512,
+      "peaks": [
+        {
+          "hz": 1500,
+          "input": 0.08999968390156608,
+          "output": 7.277020483846434e-05,
+          "dB": -61.84574773401998
+        },
+        {
+          "hz": 2800,
+          "input": 0.08999898922538163,
+          "output": 0.08999848273422884,
+          "dB": -4.8882089375855035e-05
+        }
+      ],
+      "maxError": 0.0917819943279028,
+      "relativeError": 0.706600129983329
+    },
+    "held": {
+      "rate": 48000,
+      "delay": 512,
+      "peaks": [
+        {
+          "hz": 1500,
+          "input": 0.08999968392075283,
+          "output": 0.08999968587891444,
+          "dB": 1.8898261321010831e-07
+        },
+        {
+          "hz": 2800,
+          "input": 0.08999898938352126,
+          "output": 0.08999899131897578,
+          "dB": 1.8679258893649528e-07
+        }
+      ],
+      "maxError": 0.17900503799319267,
+      "relativeError": 1.4064609440894338
+    },
+    "released": {
+      "rate": 48000,
+      "delay": 512,
+      "peaks": [
+        {
+          "hz": 1500,
+          "input": 0.08999968383739196,
+          "output": 7.261884584913969e-05,
+          "dB": -61.8638328304631
+        },
+        {
+          "hz": 2800,
+          "input": 0.08999898925073553,
+          "output": 0.08999839935119651,
+          "dB": -5.693196254978606e-05
+        }
+      ],
+      "maxError": 0.09178199805319309,
+      "relativeError": 0.7066001294227009
+    },
+    "removed": {
+      "rate": 48000,
+      "delay": 512,
+      "peaks": [
+        {
+          "hz": 1500,
+          "input": 0.08999945530193079,
+          "output": 0.0899994550099107,
+          "dB": -2.818299581421159e-08
+        },
+        {
+          "hz": 2800,
+          "input": 0.08999862582778581,
+          "output": 0.0899986255230882,
+          "dB": -2.940678041133538e-08
+        }
+      ],
+      "maxError": 0,
+      "relativeError": 0
+    },
+    "selectiveGate": true
+  },
+  "error": "Traceback (most recent call last):\n  File \"<local>\\ai-sound\\tools\\qa\\component_health.py\", line 283, in run\n    try:await exercise(ctx,ext,tmp,report,requests,errors,output)\n  File \"<local>\\ai-sound\\tools\\qa\\component_health.py\", line 243, in exercise\n    assert report['reference']['held']['relativeError']<.0001 and report['reference']['removed']['relativeError']<.0001\nAssertionError\n",
+  "network": {
+    "cdpURLs": [
+      "chrome-extension://gcemehcpjmfljkcgnhgmgnnejhioeppb/reference-editor.html",
+      "chrome-extension://gcemehcpjmfljkcgnhgmgnnejhioeppb/reference-editor.js"
+    ],
+    "cdpExternal": [],
+    "netlogAllJobs": 5,
+    "netlogOwned": 0,
+    "netlogExternal": [],
+    "positiveControl": {
+      "method": "Separate temporary MV3 test extension and profile; exactly one HTTP fetch to a 127.0.0.1 listener. The frozen product was not loaded in this profile.",
+      "chromeVersion": "157.0.8103.79",
+      "controlExtensionId": "hcmiccmponnendhhjjmmkeneelennagi",
+      "responseBytes": 9,
+      "cdpObserved": 1,
+      "netLogURLRequestJobs": 1,
+      "netLogAttributedByExtensionId": 1,
+      "netLogFields": [
+        {
+          "initiator": "chrome-extension://hcmiccmponnendhhjjmmkeneelennagi",
+          "network_isolation_key": "chrome-extension://hcmiccmponnendhhjjmmkeneelennagi chrome-extension://hcmiccmponnendhhjjmmkeneelennagi",
+          "site_for_cookies": "SiteForCookies: {site=chrome-extension://hcmiccmponnendhhjjmmkeneelennagi; schemefully_same=true}",
+          "url": "http://127.0.0.1:55447/positive"
+        }
+      ],
+      "received": 1
+    }
+  },
+  "runtimeErrors": []
+}

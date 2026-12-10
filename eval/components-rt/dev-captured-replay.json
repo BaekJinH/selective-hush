@@ -1,0 +1,119 @@
+{
+  "sampleRate": 48000,
+  "delaySamples": 512,
+  "source": "Real recorded pre-extension generated development tab input, downmixed to mono by the simultaneous tap. Fed into both channels, four identical registrations, normal model selection. Port output is correction; add identically delayed dry. No physical or browser timing simulated.",
+  "archives": [
+    {
+      "version": "0.8.2.1",
+      "file": "0.8.2.1.js",
+      "zipSha256": "860767887108e0bce57ea9f92c24b2f077436f3c536f9e99fa2a74a2215e574f",
+      "bundleSha256": "ca842d366c09527ab4c15f4f35c82460d81f45aea8a023e0e5645627a67d4b23"
+    },
+    {
+      "version": "0.8.2.4",
+      "file": "0.8.2.4.js",
+      "zipSha256": "0769c1083387800b366a1485144a44a266dc850db23c1e5f86017bf2a9c893ac",
+      "bundleSha256": "19d5550f9e0d14ecddba3761b4a0132718b05550fecdb34c9f4fb5b35fadd2f0"
+    }
+  ],
+  "inputs": [
+    {
+      "id": "ordinary-sync",
+      "file": "ordinary-sync.f32",
+      "pairedCaptureSha256": "7cd12b1c343197a15772adfb2c1b2f9ac3f63d366a4862d6c8577af98da5090e"
+    },
+    {
+      "id": "ordinary-hybrid",
+      "file": "ordinary-hybrid.f32",
+      "pairedCaptureSha256": "b034ba12900ca7d881f051713f956e8a3a687c9ea1f5b08727eb038d1056adb8"
+    },
+    {
+      "id": "scheduled-sync",
+      "file": "scheduled-sync.f32",
+      "pairedCaptureSha256": "4cc42dfc5439b85ec4fb4c51da29c0266e7de391727aac83bc045f1091a9e249"
+    },
+    {
+      "id": "scheduled-hybrid",
+      "file": "scheduled-hybrid.f32",
+      "pairedCaptureSha256": "76e7aa93b5032eabbf96a08dc154371cad2d818feb8e7e8f70abc7769b5d40a1"
+    }
+  ],
+  "results": [
+    {
+      "id": "ordinary-sync",
+      "frames": 229376,
+      "drySha256": "2dd95ec53acb928b1e32a7b10417125695f48ed9fffe82d81125d8761254a77d",
+      "maxAbsDifference": 0,
+      "unequalFrames": 0,
+      "outputSha256": [
+        "b8cfe84272c605f6afe2636791aeae06186b1dbb88487f095968ddede388004c",
+        "b8cfe84272c605f6afe2636791aeae06186b1dbb88487f095968ddede388004c"
+      ],
+      "matchedEvents": 7,
+      "sourceGainDb": [
+        -14.136278889002877,
+        -14.568985693358394,
+        -15.42788907946229,
+        -14.806405488834999
+      ],
+      "bedGainDb": -0.06010443114883839
+    },
+    {
+      "id": "ordinary-hybrid",
+      "frames": 231424,
+      "drySha256": "cecfa9ba0493aa2ca2384bfc4059c0c7c3763211ec46f0c88807be7dcc91afb4",
+      "maxAbsDifference": 0,
+      "unequalFrames": 0,
+      "outputSha256": [
+        "351f3612c332522798b2ff0922fec33b084b4715b4ff8169d06492af501bcbc3",
+        "351f3612c332522798b2ff0922fec33b084b4715b4ff8169d06492af501bcbc3"
+      ],
+      "matchedEvents": 7,
+      "sourceGainDb": [
+        -1.5383782557778036,
+        -1.8745587310131164,
+        -1.8809874262486166,
+        -1.9287205731241737
+      ],
+      "bedGainDb": -0.0008183987650624686
+    },
+    {
+      "id": "scheduled-sync",
+      "frames": 231424,
+      "drySha256": "34ced388c8cc9e98b5e4ab902fd4600a4aa0f57270cb94576dd1df9657bd397d",
+      "maxAbsDifference": 0,
+      "unequalFrames": 0,
+      "outputSha256": [
+        "1f5fb8c68ec4677d6ddf64ad12c3bb860aab38030f9ab43e22359a1af819e6e4",
+        "1f5fb8c68ec4677d6ddf64ad12c3bb860aab38030f9ab43e22359a1af819e6e4"
+      ],
+      "matchedEvents": 7,
+      "sourceGainDb": [
+        -17.416665093096114,
+        -18.28736408934543,
+        -19.808949346594275,
+        -18.14780751114276
+      ],
+      "bedGainDb": -0.03751740177902815
+    },
+    {
+      "id": "scheduled-hybrid",
+      "frames": 231424,
+      "drySha256": "ce1d790c2d6f6a269a05007ddee8d60acd9688a0a77fe3ade94cc9444a6d010d",
+      "maxAbsDifference": 0,
+      "unequalFrames": 0,
+      "outputSha256": [
+        "1be32e57e1ad59ae3933ccbc9c4fb70eda749e1a312e9c4c6f8a4375a2d445e9",
+        "1be32e57e1ad59ae3933ccbc9c4fb70eda749e1a312e9c4c6f8a4375a2d445e9"
+      ],
+      "matchedEvents": 7,
+      "sourceGainDb": [
+        -13.799003822788123,
+        -14.76073355636137,
+        -15.528393279083994,
+        -14.755484028301355
+      ],
+      "bedGainDb": -0.0601870437861908
+    }
+  ]
+}

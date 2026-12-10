@@ -1,0 +1,20 @@
+{
+  "generator": "tools/eval/component-reference-cost.mjs work/source-build-5k4852m6 unused work/components-rt-reserved independent",
+  "generatorSourceCommit": "c372925b60921a0203410dda1650f6ca2f771114",
+  "unit": "48000 Hz, four-second generated stereo PCM at float32 except mono stems and exact-control JSON",
+  "sha256": {
+    "mixture-0.f32": "2ae312dd82a683a0ffe2aab5c3fe29dba5a8e028535f1f3d1d11c65c11802ea3",
+    "mixture-1.f32": "b5b7fa7e3f494f98a3e296d26ac45652f70e136ac2b801f9a826a7997070df27",
+    "mixture-4.f32": "f60bf1725bdfbd70c40bd05d265b38a79676d717f76117620a4a84b54b4d640b",
+    "mixture-8.f32": "4872851e3986653230badd42cc66d9e34253bc42ce1cbb4f4dac2199d6148d74",
+    "reference-controls.json": "d321cdef9d85c3d07ebab3e99b7061b5d19ab45baad62af8ec961ac58b9e8be0",
+    "stem-0.f32": "cfc607270a38f0a00d74098cfb0085dab0c598bd5dc65a3ca1bcbf9a89e6be91",
+    "stem-1.f32": "8fd2ba82e529d65a4bac7de0bc322ad706664b2418e47c2152add2101dd067ae",
+    "stem-2.f32": "e28761d20ab8c8473ee3b0634bdec2205138f2160c02d05485d2c04494a7d913",
+    "stem-3.f32": "dcc5978ee18a4f8da3507dde4e02f7cc412cc1c8ff4271d17ce88f48d13dfaff",
+    "stem-4.f32": "a4d5d68ef277e7f1570d03e4d228dbd091cb78ddffd335ec7ef0d2419fcd4904",
+    "stem-5.f32": "1eb7339d63413959b208e58638af9ff3a40d154902f2cb2c65e8775f7f8c72e2",
+    "stem-6.f32": "535cb38fb464990e4c02aab94ff5e62d3e2214b67a5f0581c1d24de607f1187e",
+    "stem-7.f32": "93b2fba910a4ac1e180582dcfbfab68f36cd30cfdab4f50e4d7cfc3881f53b97"
+  }
+}

@@ -1,0 +1,406 @@
+{
+  "protocol": "source-reserved new lower-level overlays and controls",
+  "sampleRate": 48000,
+  "cases": [
+    {
+      "name": "quiet-rifle",
+      "durationSec": 5.0,
+      "inputSha256": "e11c6ef8016ab6346f100b23cf02f84556663382197661593a4a4afd634f0354",
+      "sourceIds": [
+        "855654",
+        "811927",
+        "210102",
+        "67307",
+        "procedural-music"
+      ],
+      "events": [
+        {
+          "class": "gunshot",
+          "start": 0.92,
+          "end": 1.1400000000000001,
+          "sourceId": "855654"
+        },
+        {
+          "class": "fragment",
+          "start": 0.993,
+          "end": 1.183,
+          "sourceId": "210102"
+        },
+        {
+          "class": "gunshot",
+          "start": 1.39,
+          "end": 1.6099999999999999,
+          "sourceId": "855654"
+        },
+        {
+          "class": "fragment",
+          "start": 1.4629999999999999,
+          "end": 1.6529999999999998,
+          "sourceId": "210102"
+        },
+        {
+          "class": "gunshot",
+          "start": 1.54,
+          "end": 1.76,
+          "sourceId": "855654"
+        },
+        {
+          "class": "fragment",
+          "start": 1.613,
+          "end": 1.803,
+          "sourceId": "210102"
+        },
+        {
+          "class": "gunshot",
+          "start": 1.69,
+          "end": 1.91,
+          "sourceId": "855654"
+        },
+        {
+          "class": "fragment",
+          "start": 1.763,
+          "end": 1.9529999999999998,
+          "sourceId": "210102"
+        },
+        {
+          "class": "gunshot",
+          "start": 2.62,
+          "end": 2.8400000000000003,
+          "sourceId": "855654"
+        },
+        {
+          "class": "fragment",
+          "start": 2.693,
+          "end": 2.883,
+          "sourceId": "210102"
+        },
+        {
+          "class": "explosion",
+          "start": 1.76,
+          "end": 2.3200000000000003,
+          "sourceId": "811927"
+        },
+        {
+          "class": "explosion",
+          "start": 3.31,
+          "end": 3.87,
+          "sourceId": "811927"
+        }
+      ],
+      "modes": [
+        "reduce",
+        "mute",
+        "gun-only",
+        "unselected",
+        "legacy"
+      ],
+      "stemPeaks": {
+        "speech": 0.21,
+        "music": 0.13,
+        "gunshot": 0.10208013802155162,
+        "fragment": 0.06117393684953477,
+        "explosion": 0.12000000000000001
+      }
+    },
+    {
+      "name": "clean-bed",
+      "durationSec": 5.0,
+      "inputSha256": "dbfd903e455b4d69f6f642b1f18744d797313ab4d921c6be6f6a71e8c3a1f18a",
+      "sourceIds": [
+        "67307",
+        "procedural-music"
+      ],
+      "events": [],
+      "modes": [
+        "reduce",
+        "mute",
+        "legacy"
+      ],
+      "stemPeaks": {
+        "speech": 0.21,
+        "music": 0.13
+      }
+    },
+    {
+      "name": "dog-over-bed",
+      "durationSec": 5.0,
+      "inputSha256": "d249f2b738a14c2d9afb8a4e9596b42c5e64290030d1a678def9e719f6c47243",
+      "sourceIds": [
+        "364662",
+        "67307",
+        "procedural-music"
+      ],
+      "events": [
+        {
+          "class": "dog_bark",
+          "start": 0.98,
+          "end": 1.3599999999999999,
+          "sourceId": "364662"
+        },
+        {
+          "class": "dog_bark",
+          "start": 2.02,
+          "end": 2.4,
+          "sourceId": "364662"
+        },
+        {
+          "class": "dog_bark",
+          "start": 3.47,
+          "end": 3.85,
+          "sourceId": "364662"
+        }
+      ],
+      "modes": [
+        "dog-mute",
+        "reduce"
+      ],
+      "stemPeaks": {
+        "dog_bark": 0.1,
+        "speech": 0.21,
+        "music": 0.13
+      }
+    },
+    {
+      "name": "quiet-gunshot-alone",
+      "durationSec": 2.0,
+      "inputSha256": "38b2f5b44d10b4cbf30b957ae71b72f6d299dab683d45dcd9b2efcfc141bcf1f",
+      "sourceIds": [
+        "855654"
+      ],
+      "events": [
+        {
+          "class": "gunshot",
+          "start": 0.72,
+          "end": 0.94,
+          "sourceId": "855654"
+        }
+      ],
+      "modes": [
+        "reduce",
+        "mute",
+        "legacy"
+      ],
+      "stemPeaks": {
+        "gunshot": 0.085
+      }
+    },
+    {
+      "name": "barrage",
+      "durationSec": 5.0,
+      "inputSha256": "d7291debcc2c0ba5af034867b91a91e2173399d8ee3d715d37811cda05846dac",
+      "sourceIds": [
+        "519623",
+        "351963",
+        "210102",
+        "330847",
+        "procedural-music"
+      ],
+      "events": [
+        {
+          "class": "explosion",
+          "start": 0.87,
+          "end": 1.38,
+          "sourceId": "351963"
+        },
+        {
+          "class": "explosion",
+          "start": 1.91,
+          "end": 2.42,
+          "sourceId": "351963"
+        },
+        {
+          "class": "explosion",
+          "start": 3.24,
+          "end": 3.75,
+          "sourceId": "351963"
+        },
+        {
+          "class": "gunshot",
+          "start": 1.23,
+          "end": 1.52,
+          "sourceId": "519623"
+        },
+        {
+          "class": "fragment",
+          "start": 1.308,
+          "end": 1.498,
+          "sourceId": "210102"
+        },
+        {
+          "class": "gunshot",
+          "start": 1.41,
+          "end": 1.7,
+          "sourceId": "519623"
+        },
+        {
+          "class": "fragment",
+          "start": 1.488,
+          "end": 1.678,
+          "sourceId": "210102"
+        },
+        {
+          "class": "gunshot",
+          "start": 2.48,
+          "end": 2.77,
+          "sourceId": "519623"
+        },
+        {
+          "class": "fragment",
+          "start": 2.558,
+          "end": 2.7479999999999998,
+          "sourceId": "210102"
+        },
+        {
+          "class": "gunshot",
+          "start": 2.65,
+          "end": 2.94,
+          "sourceId": "519623"
+        },
+        {
+          "class": "fragment",
+          "start": 2.7279999999999998,
+          "end": 2.9179999999999997,
+          "sourceId": "210102"
+        }
+      ],
+      "modes": [
+        "reduce",
+        "mute",
+        "gun-only",
+        "unselected",
+        "legacy"
+      ],
+      "stemPeaks": {
+        "speech": 0.21,
+        "music": 0.13,
+        "gunshot": 0.11935277593265792,
+        "fragment": 0.067,
+        "explosion": 0.105
+      }
+    },
+    {
+      "name": "quiet-cannon-alone",
+      "durationSec": 2.0,
+      "inputSha256": "0ad4c3f6eda4a799af12d11a47f0a4f4bc4ebb2dcb61cfe22d90ce5caf62e82d",
+      "sourceIds": [
+        "351963"
+      ],
+      "events": [
+        {
+          "class": "explosion",
+          "start": 0.72,
+          "end": 1.23,
+          "sourceId": "351963"
+        }
+      ],
+      "modes": [
+        "reduce",
+        "mute",
+        "legacy"
+      ],
+      "stemPeaks": {
+        "explosion": 0.085
+      }
+    }
+  ],
+  "sources": {
+    "855654": {
+      "title": "An automatic rifle being shot once // punchy sounding",
+      "author": "serøutōnin//deprivəd",
+      "url": "https://freesound.org/people/ser%C3%B8ut%C5%8Dnin--depriv%C9%99d/sounds/855654/",
+      "license": "CC0-1.0",
+      "file": "work/context-chrome/sources/855654-hq.mp3",
+      "sha256": "ab528d8a2619958ed9e60637b0c4dd053ad47b6a78a84c586c72e7fad0be72f2"
+    },
+    "519623": {
+      "title": "gunshots.mp3",
+      "author": "nathanchurchyard",
+      "url": "https://freesound.org/people/nathanchurchyard/sounds/519623/",
+      "license": "CC0-1.0",
+      "file": "work/context-chrome/sources/519623-hq.mp3",
+      "sha256": "c9dd28157593f52e752e1461041319d7edd442d2fc3e4cb1360386289592de89"
+    },
+    "210102": {
+      "title": "Brass bullet shell casing drop onto concrete, multiple takes",
+      "author": "GrayJoy",
+      "url": "https://freesound.org/people/GrayJoy/sounds/210102/",
+      "license": "CC0-1.0",
+      "file": "work/context-chrome/sources/210102-hq.mp3",
+      "sha256": "c4d13474edaea1767888320f3b2e63aff14b56919b66eb6b098b91e702fef135"
+    },
+    "811927": {
+      "title": "explosion",
+      "author": "claywh",
+      "url": "https://freesound.org/people/claywh/sounds/811927/",
+      "license": "CC0-1.0",
+      "file": "work/context-chrome/sources/811927-hq.mp3",
+      "sha256": "5738ecc498781a603f5d5c5717619ee40c9ed3254f4f6362a8aa86700b8e47bc"
+    },
+    "351963": {
+      "title": "CannonFireFromAlamance.wav",
+      "author": "CLaforet",
+      "url": "https://freesound.org/s/351963/",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "file": "fixtures/r4-dev/audio/explosion-351963.wav",
+      "sha256": "2c27320dd9dd0ca23bb64a0a5191f1577da04140ea0b3e2831834d4fcf32b23b"
+    },
+    "364662": {
+      "title": "Dog Bark.wav",
+      "author": "TOC1",
+      "url": "https://freesound.org/s/364662/",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "file": "fixtures/r4-dev/audio/dog_bark-364662.wav",
+      "sha256": "08a521bc3d8c70f4b388eaeec42c797d76c937dd5697871b9ec620c8dec7907f"
+    },
+    "67307": {
+      "title": "azraLightOfWisconsin.WAV",
+      "author": "nicStage",
+      "url": "https://freesound.org/s/67307/",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "file": "fixtures/r5-supplement/audio/conversation-67307.wav",
+      "sha256": "a753b1f677d71f4c4c2a3e532400d8a585622310e0f77bd9fc6379d2d59d500c"
+    },
+    "330847": {
+      "title": "chatter.wav",
+      "author": "thatjeffcarter",
+      "url": "https://freesound.org/s/330847/",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "file": "fixtures/r5-supplement/audio/conversation-330847.wav",
+      "sha256": "fd45d0a31efa99245d09748249326425b89039fc7a0a6b74bc3ab53fea0b51b8"
+    }
+  },
+  "edits": {
+    "855654": {
+      "startSampleAt48k": 1544,
+      "frames": 10560,
+      "edgeFadeMs": 0.5
+    },
+    "519623": {
+      "startSampleAt48k": 21696,
+      "frames": 13920,
+      "edgeFadeMs": 0.5
+    },
+    "210102": {
+      "startSampleAt48k": 476717,
+      "frames": 9120,
+      "edgeFadeMs": 0.5
+    },
+    "811927": {
+      "startSampleAt48k": 18121,
+      "frames": 26880,
+      "edgeFadeMs": 0.5
+    },
+    "351963": {
+      "startSampleAt48k": 91919,
+      "frames": 24480,
+      "edgeFadeMs": 0.5
+    },
+    "364662": {
+      "startSampleAt48k": 490070,
+      "frames": 18240,
+      "edgeFadeMs": 0.5
+    }
+  },
+  "music": "Deterministic procedural harmonic / percussion accompaniment from context_stems.music, indexed 0/1. Speech extracted at 1–6 s of the identified dev source. Each target uses an input-only peak-aligned excerpt, .5 ms boundary fade, specified peak and placements.",
+  "limits": "Existing licensed development sources. All eight source IDs and authors reserved before fitting the new component model. Different arrangements from earlier dev scenes; no protected release holdout use. Casing ring is a proxy for a sharp fragment. Independent recordings, not separate stems of a live YouTube program."
+}

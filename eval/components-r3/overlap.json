@@ -1,0 +1,69 @@
+{
+  "method": "Input-only RMS ratio of the known target source to the simultaneous sum of the four other known sources at registered target starts. Cross-referenced to captured exact-mode error for descriptive diagnostics only; the frozen production model and gate remain unchanged.",
+  "scenes": {
+    "burst": [
+      {
+        "startSeconds": 0.65,
+        "targetToAllOtherSourcesDb": {
+          "4": -30.105102381358787,
+          "10": -24.76996554411345,
+          "20": -7.834330427558398,
+          "50": -12.779055211005701
+        },
+        "first20msNativeResidualDb": -1.4690115216568551
+      },
+      {
+        "startSeconds": 1.512,
+        "targetToAllOtherSourcesDb": {
+          "4": -33.16758455624212,
+          "10": -23.584586027988443,
+          "20": -6.9462141184458925,
+          "50": -10.888579801013062
+        },
+        "first20msNativeResidualDb": -2.9034396853073567
+      },
+      {
+        "startSeconds": 2.524,
+        "targetToAllOtherSourcesDb": {
+          "4": -13.314839537508245,
+          "10": -2.5880352178598773,
+          "20": 14.92216129690312,
+          "50": 8.430059455708465
+        },
+        "first20msNativeResidualDb": -31.25536190983315
+      }
+    ],
+    "artillery": [
+      {
+        "startSeconds": 0.65,
+        "targetToAllOtherSourcesDb": {
+          "4": -20.544214776263757,
+          "10": 2.974521014751928,
+          "20": 6.3897587855817495,
+          "50": 4.317354842739919
+        },
+        "first20msNativeResidualDb": -35.33954387264923
+      },
+      {
+        "startSeconds": 1.512,
+        "targetToAllOtherSourcesDb": {
+          "4": -15.803202523404764,
+          "10": 3.611969285363606,
+          "20": 3.4457075094493943,
+          "50": 0.8877244212244783
+        },
+        "first20msNativeResidualDb": -31.727761626615177
+      },
+      {
+        "startSeconds": 2.524,
+        "targetToAllOtherSourcesDb": {
+          "4": -23.09465417494478,
+          "10": 1.8077131129993773,
+          "20": 4.1514521158363245,
+          "50": 0.4768821358311575
+        },
+        "first20msNativeResidualDb": 0.0
+      }
+    ]
+  }
+}

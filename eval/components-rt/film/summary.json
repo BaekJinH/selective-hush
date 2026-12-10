@@ -1,0 +1,144 @@
+{
+  "zip": "selective-hush-components-0.8.2.4.zip",
+  "sha256": "0769c1083387800b366a1485144a44a266dc850db23c1e5f86017bf2a9c893ac",
+  "inputs": {
+    "mix": "a0784cf3e3ac1a328d5a63b07a9bb29e103cba7e2c3aa5a460955973aaaa2c6f",
+    "reference": "7771492286ff912288106fc6de30d5afac79e38fa8fe6f72b0b0c7c20ec0dc97",
+    "credits": "../listen/SOURCES.md",
+    "sources": [
+      {
+        "source": "https://freesound.org/s/51055/",
+        "author": "ingsey101",
+        "license": "https://creativecommons.org/licenses/by/3.0/"
+      },
+      {
+        "source": "https://freesound.org/s/14742/",
+        "author": "Mr Sensible",
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      {
+        "source": "https://freesound.org/s/19778/",
+        "author": "jmaimarc",
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      {
+        "source": "https://freesound.org/s/97834/",
+        "author": "epanody",
+        "license": "https://creativecommons.org/licenses/by/3.0/"
+      },
+      {
+        "source": "https://freesound.org/s/368068/",
+        "author": "furbyguy",
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    ]
+  },
+  "method": "Screenshots from the specified video tab and genuine action popup target; toolbar crop from the matching temporary-profile Chrome window only. Silent H.264, no audio recorder or YouTube waveform. Composite labels are QA annotations. Extension code is loaded unchanged. One registered effect muted, ordinary controls all unity. YouTube volume initially set to 22%; the site may restore its own volume during playback. This is visual feedback evidence, not a source attribution or quality score.",
+  "attempts": [
+    {
+      "utcStarted": "2026-11-18T12:43:59.505398+00:00",
+      "requestedSource": "requested",
+      "videoId": "PIba2S80FoQ",
+      "complete": true,
+      "browser": "157.0.8103.79",
+      "extensionId": "lhkpeicbeglhjekpjkadodomnljibjlm",
+      "intendedPinned": true,
+      "registration": {
+        "name": "녹음 예시 · 총성",
+        "enabled": true,
+        "level": 0,
+        "storedMonoFrames": 20159
+      },
+      "beforePanel": {
+        "state": "듣는 중",
+        "checked": "true",
+        "overlay": true,
+        "scroll": 0,
+        "viewHeight": 600,
+        "reference": [
+          {
+            "name": "녹음 예시 · 총성 · 동일 녹음",
+            "enabled": true,
+            "gain": "0"
+          }
+        ],
+        "classCounterPresent": false,
+        "error": ""
+      },
+      "nativeWindowIdentified": true,
+      "actionPinned": true,
+      "initialVideo": {
+        "id": "PIba2S80FoQ",
+        "title": "사나운 개 짖는소리(집 잘지키는 개) ferocious dog barking",
+        "paused": true,
+        "muted": false,
+        "volume": 0.22,
+        "time": 0,
+        "ready": 4,
+        "duration": 153.221,
+        "error": null,
+        "message": null
+      },
+      "begin": {
+        "id": "PIba2S80FoQ",
+        "title": "사나운 개 짖는소리(집 잘지키는 개) ferocious dog barking",
+        "paused": false,
+        "muted": false,
+        "volume": 0.22,
+        "time": 0.006128,
+        "ready": 4,
+        "duration": 153.221,
+        "error": null,
+        "message": null
+      },
+      "end": {
+        "id": "PIba2S80FoQ",
+        "title": "사나운 개 짖는소리(집 잘지키는 개) ferocious dog barking",
+        "paused": false,
+        "muted": false,
+        "volume": 1,
+        "time": 29.96185,
+        "ready": 4,
+        "duration": 153.221,
+        "error": null,
+        "message": null
+      },
+      "localPlaybackSeconds": 30.029333333333334,
+      "realCaptureSeconds": 30.015999999988708,
+      "lastFrameSeconds": 29.843999999997322,
+      "encoded": {
+        "sha256": "c5f430946d349f0ed10255f1094b4ddaa2328e5bc4d74d06081c7884dad74747",
+        "bytes": 2995120,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1344,
+        "height": 858,
+        "r_frame_rate": "20/1",
+        "duration": "30.000000",
+        "nb_read_frames": "600"
+      },
+      "observations": 66,
+      "overlayObservations": 16,
+      "editedObservations": 8,
+      "badgeObservations": 8,
+      "toolbarObservations": 66,
+      "amberPixelObservations": 8,
+      "popupShowsReference": 66,
+      "popupShowsClassCounter": false,
+      "mediaProgressSeconds": 29.955721999999998,
+      "feedbackText": [
+        "선택한 소리 성분 줄이는 중"
+      ],
+      "peakDifferenceRms": 0.015263713963322925,
+      "distinctEditRuns": 5,
+      "simultaneousOverlayAndNativeAmber": 8,
+      "popupEditingObservations": 9,
+      "observedPlayerVolumes": [
+        0.22,
+        1
+      ],
+      "stillSha256": "90247731dfbb9ebc66da8a969e70c4ce99ddf0f9534b9793ae2be362dbf0cf6f"
+    }
+  ],
+  "selected": "requested"
+}

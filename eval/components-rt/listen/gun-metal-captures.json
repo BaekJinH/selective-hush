@@ -1,0 +1,410 @@
+{
+  "archive": "selective-hush.zip",
+  "sha256": "0769c1083387800b366a1485144a44a266dc850db23c1e5f86017bf2a9c893ac",
+  "inputManifestSha256": "847cd8b263ad0544aa49deba55e196850aa56875de285340b6f569549b9917ef",
+  "captures": [
+    {
+      "mode": "unselected",
+      "scene": "mix",
+      "delaySamples": 512,
+      "takes": [
+        {
+          "file": "unselected-mix-1.npz",
+          "sha256": "9160c6031eea3e57f0cdb8cb162e7fc2a56cb9ab2239ad4700f5f82a692cbbef",
+          "dryInitialCorr": 1.0000000192926664,
+          "registration": {
+            "method": "constant-dry-offset",
+            "correlation": 0.9999998608515972,
+            "pooledCorrelation": 0.9999998608515972,
+            "minimumEnergetic100msCorrelation": 0.9999996612331955,
+            "centers": [
+              0,
+              191999
+            ],
+            "offsets": [
+              8.479134616656836e-10,
+              8.479134616656836e-10
+            ],
+            "maxAbsOffsetSamples": 8.479134616656836e-10
+          }
+        }
+      ]
+    },
+    {
+      "mode": "unselected",
+      "scene": "absent",
+      "delaySamples": 512,
+      "takes": [
+        {
+          "file": "unselected-absent-1.npz",
+          "sha256": "1fbff8da354392f8150010ae74016215f6f10bb6a726f6179701ede3e1d42bf7",
+          "dryInitialCorr": 1.0000000299711191,
+          "registration": {
+            "method": "constant-dry-offset",
+            "correlation": 0.9999999322066182,
+            "pooledCorrelation": 0.9999999322066182,
+            "minimumEnergetic100msCorrelation": 0.9999996837740921,
+            "centers": [
+              0,
+              191999
+            ],
+            "offsets": [
+              5.793755808447543e-09,
+              5.793755808447543e-09
+            ],
+            "maxAbsOffsetSamples": 5.793755808447543e-09
+          }
+        }
+      ]
+    },
+    {
+      "mode": "unselected",
+      "scene": "gun-alone",
+      "delaySamples": 512,
+      "takes": [
+        {
+          "file": "unselected-gun-alone-1.npz",
+          "sha256": "603ad66223a896cf059fea46a7a06c7541fcf3cbf60e48c4e45c82af50ca4c54",
+          "dryInitialCorr": 0.9999957118013334,
+          "registration": {
+            "method": "constant-dry-offset",
+            "correlation": 0.9999957476268019,
+            "pooledCorrelation": 0.9999957476268019,
+            "minimumEnergetic100msCorrelation": 0.9999866634018126,
+            "centers": [
+              0,
+              191999
+            ],
+            "offsets": [
+              5.059061225498596e-10,
+              5.059061225498596e-10
+            ],
+            "maxAbsOffsetSamples": 5.059061225498596e-10
+          }
+        }
+      ]
+    },
+    {
+      "mode": "unselected",
+      "scene": "metal-alone",
+      "delaySamples": 512,
+      "takes": [
+        {
+          "file": "unselected-metal-alone-1.npz",
+          "sha256": "bec3b2bd57147eb348799ce28e8897a196e035dfc537e2666e31dc4e8b933355",
+          "dryInitialCorr": 0.9849302618329905,
+          "registration": {
+            "method": "time-varying-dry-offset",
+            "correlation": 0.9999995309283787,
+            "pooledCorrelation": 0.9999995309283787,
+            "minimumEnergetic100msCorrelation": 0.9999973812404266,
+            "centers": [
+              27000,
+              27600,
+              28200,
+              28800,
+              29400,
+              30000,
+              30600,
+              31200,
+              31800,
+              32400,
+              33000,
+              33600,
+              34200,
+              34800,
+              35400,
+              36000,
+              36600,
+              37200,
+              37800,
+              38400,
+              39000,
+              39600,
+              40200,
+              40800,
+              41400,
+              42000,
+              42600,
+              43200,
+              79200,
+              79800,
+              80400,
+              81000,
+              81600,
+              82200,
+              82800,
+              83400,
+              84000,
+              84600,
+              85200,
+              85800,
+              86400,
+              87000,
+              87600,
+              88200,
+              88800,
+              89400,
+              90000,
+              90600,
+              91200,
+              91800,
+              92400,
+              93000,
+              93600,
+              94200,
+              94800,
+              95400,
+              132600,
+              133200,
+              133800,
+              134400,
+              135000,
+              135600,
+              136200,
+              136800,
+              137400,
+              138000,
+              138600,
+              139200,
+              139800,
+              140400,
+              141000,
+              141600,
+              142200,
+              142800,
+              143400,
+              144000,
+              144600,
+              145200,
+              145800,
+              146400,
+              147000,
+              147600,
+              148200,
+              148800
+            ],
+            "offsets": [
+              -0.11732,
+              -0.11799,
+              -0.118,
+              -0.118,
+              -0.11799,
+              -0.11799,
+              -0.11799,
+              -0.11799,
+              -0.11799,
+              -0.11799,
+              -0.118,
+              -0.118,
+              -0.118,
+              -0.11799,
+              -0.11799,
+              -0.11799,
+              -0.118,
+              -0.118,
+              -0.118,
+              -0.118,
+              -0.118,
+              -0.118,
+              -0.118,
+              -0.118,
+              -0.118,
+              -0.118,
+              -0.118,
+              -0.11799,
+              -0.117,
+              -0.118,
+              -0.118,
+              -0.118,
+              -0.11799,
+              -0.11799,
+              -0.11799,
+              -0.11799,
+              -0.11798,
+              -0.118,
+              -0.118,
+              -0.118,
+              -0.11799,
+              -0.11799,
+              -0.11798,
+              -0.118,
+              -0.118,
+              -0.118,
+              -0.118,
+              -0.118,
+              -0.118,
+              -0.118,
+              -0.118,
+              -0.118,
+              -0.118,
+              -0.118,
+              -0.11799,
+              -0.11797,
+              1.19732,
+              1.20471,
+              1.20497,
+              1.20498,
+              1.20494,
+              1.20491,
+              1.20492,
+              1.20494,
+              1.20491,
+              1.20488,
+              1.20497,
+              1.20498,
+              1.20497,
+              1.20493,
+              1.20488,
+              1.2049,
+              1.20498,
+              1.20497,
+              1.20496,
+              1.20498,
+              1.20497,
+              1.20498,
+              1.20498,
+              1.20498,
+              1.20497,
+              1.20497,
+              1.20495,
+              1.20489
+            ],
+            "maxAbsOffsetSamples": 1.20498,
+            "constantAttempt": {
+              "method": "constant-dry-offset",
+              "correlation": 0.0,
+              "pooledCorrelation": 0.984929271784057,
+              "minimumEnergetic100msCorrelation": 0.9259158982016263,
+              "maxAbsOffsetSamples": 0.29115079853052117
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "profileSetup": {
+    "supported": true,
+    "references": [
+      {
+        "name": "gunshot",
+        "enabled": true,
+        "level": 0,
+        "samples": 20159,
+        "storedPcm16Sha256": "8813eb680c13a9f739574d12e5047d53c84cb3a1adc6750570d663e088abd59d",
+        "editorTrimFrames": 1,
+        "expectedStoredPcm16Sha256": "8813eb680c13a9f739574d12e5047d53c84cb3a1adc6750570d663e088abd59d"
+      },
+      {
+        "name": "fragment",
+        "enabled": true,
+        "level": 0,
+        "samples": 15359,
+        "storedPcm16Sha256": "7cb383d1b5bbdb9afd202a0f719348f2aec6c0cc66de57ea0d04fdbce4dc403d",
+        "editorTrimFrames": 1,
+        "expectedStoredPcm16Sha256": "7cb383d1b5bbdb9afd202a0f719348f2aec6c0cc66de57ea0d04fdbce4dc403d"
+      }
+    ]
+  },
+  "browser": "157.0.8103.79",
+  "initialState": {
+    "settings": {
+      "preset": "startle",
+      "rules": {
+        "scream": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.05,
+          "sensitivity": "med"
+        },
+        "gunshot": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.26171875000000006,
+          "sensitivity": "med"
+        },
+        "explosion": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.19921875000000003,
+          "sensitivity": "med"
+        },
+        "chewing": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.14843750000000003,
+          "sensitivity": "med"
+        },
+        "dog_bark": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.14843750000000003,
+          "sensitivity": "med"
+        },
+        "siren": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.10937500000000001,
+          "sensitivity": "med"
+        },
+        "baby_cry": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.05,
+          "sensitivity": "med"
+        },
+        "glass_break": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.14843750000000003,
+          "sensitivity": "med"
+        }
+      },
+      "preDelayMs": 0,
+      "guard": true,
+      "overlay": true
+    },
+    "status": {
+      "active": true,
+      "reason": "pass",
+      "last": null,
+      "bypassed": false,
+      "counts": {},
+      "guardCount": 0,
+      "events": [],
+      "currentEvent": null,
+      "recoveryUntil": 0,
+      "ready": true,
+      "armed": true,
+      "editing": false,
+      "differenceRms": 0,
+      "levels": {
+        "gunshot": 0.15,
+        "explosion": 0.15,
+        "fragment": 0.15,
+        "glass_break": 1,
+        "dog_bark": 1,
+        "scream": 1,
+        "chewing": 1,
+        "siren": 1,
+        "baby_cry": 1
+      },
+      "latencySamples": 512,
+      "sampleRate": 48000,
+      "editedRuns": 0,
+      "exactWorker": null,
+      "exactWorkerError": "",
+      "sessionId": "9c8c71c6-cec2-4c5b-89ca-78f62b28fcbe"
+    }
+  },
+  "offlineDuringCapture": true,
+  "pageErrors": []
+}

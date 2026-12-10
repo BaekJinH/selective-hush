@@ -1,0 +1,8 @@
+.help { margin:5px 0 9px; color:#4b6055; font-size:12px; line-height:1.45; }
+#components { margin-bottom:12px; border-block:1px solid #d6dfd8; }
+.component-row { display:flex; justify-content:space-between; align-items:center; gap:8px; padding:5px 0; }
+.component-row + .component-row { border-top:1px solid #e5eae6; }
+.component-row label { display:flex; align-items:center; gap:6px; font-size:13px; }
+.component-row select { min-width:73px; }
+#component-references { margin:10px 0; }
+#component-references input[type=file] { max-width:100%; }

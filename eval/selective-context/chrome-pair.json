@@ -1,0 +1,427 @@
+{
+  "inputManifestSha256": "0c61b5bbadde737f83adc7c8454897922ca1d17ebe13c79f007e219b0518f101",
+  "baselineArchive": "917b912640f52f6ca92c6bf4d72f96d67185b46aae6fcc15586926b9baa5b669",
+  "candidateArchive": "f9149d2f5fad2926a0713dad5a413189a2898f07fe082000419bb47db6d1b262",
+  "browser": {
+    "protocolVersion": "1.3",
+    "product": "Chrome/157.0.8103.50",
+    "revision": "@049750111b1e5c11565c792b2aeed5541f332bad",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+    "jsVersion": "15.7.112.23"
+  },
+  "denominators": {
+    "uniqueScenes": 9,
+    "secondsPerScene": 8,
+    "uniqueInputSeconds": 72,
+    "gainSettingsPerArchive": 4,
+    "capturesPerArchive": 36,
+    "inputPlaybackSecondsPerArchive": 288,
+    "archivesCompared": 2,
+    "totalPairedInputPlaybackSeconds": 576,
+    "independentNaturalNegativeMinutes": null,
+    "note": "The 288/576-second figures count each registered condition once; technical re-takes are counted separately below."
+  },
+  "captureAccounting": {
+    "contextv3fixed": {
+      "recordedConditions": 36,
+      "recordedTakes": 42,
+      "registeredConditions": 34,
+      "unverifiedConditions": 2
+    },
+    "contextv4": {
+      "recordedConditions": 36,
+      "recordedTakes": 37,
+      "registeredConditions": 35,
+      "unverifiedConditions": 1
+    }
+  },
+  "actualTakeInputSecondsIncludingTechnicalRetakes": 632,
+  "audioFiles": {
+    "compare-burst-and-independent-original-old-new.wav": {
+      "sha256": "88813a3d8da8cfc06cf90b19a4bba77948e9acfcb0163717ee4818cc35ec16a7",
+      "bytes": 2400044,
+      "frames": 1200000,
+      "seconds": 25.0,
+      "sampleRate": 48000
+    },
+    "compare-only-unrelated-explosion-original-old-new.wav": {
+      "sha256": "88566895f74fd5b46d80434f0af44199720f65ac6a5e6bb296f33de33f238ffa",
+      "bytes": 2400044,
+      "frames": 1200000,
+      "seconds": 25.0,
+      "sampleRate": 48000
+    },
+    "compare-rifle-linked-original-old-new.wav": {
+      "sha256": "d280a9d262fbd5dd32e44aabe1d6a3d472e46433b56c2b9e217f7c0e089138a4",
+      "bytes": 2400044,
+      "frames": 1200000,
+      "seconds": 25.0,
+      "sampleRate": 48000
+    },
+    "contextv3fixed/compare-burst-and-independent-boost.wav": {
+      "sha256": "b1a7b7fd346fb8fb94f63a681a7dfc1c18a3550dab0dd7632760d998e4a8c009",
+      "bytes": 1584044,
+      "frames": 792000,
+      "seconds": 16.5,
+      "sampleRate": 48000
+    },
+    "contextv3fixed/compare-burst-and-independent-mute.wav": {
+      "sha256": "1f3782bde2d040e6ebcc85190c528de4d237da0496c128e3878069be0f79df73",
+      "bytes": 1584044,
+      "frames": 792000,
+      "seconds": 16.5,
+      "sampleRate": 48000
+    },
+    "contextv3fixed/compare-burst-and-independent-reduce.wav": {
+      "sha256": "c48d645320270379e53271e8e10efb93095146e6131f6ebb53b11ee005d3a673",
+      "bytes": 1584044,
+      "frames": 792000,
+      "seconds": 16.5,
+      "sampleRate": 48000
+    },
+    "contextv3fixed/compare-only-unrelated-explosion-reduce.wav": {
+      "sha256": "d767482ef822ad24c46a1c34a7a709c3aa8e2a8390b56a2af4b01b0c69e08426",
+      "bytes": 1584044,
+      "frames": 792000,
+      "seconds": 16.5,
+      "sampleRate": 48000
+    },
+    "contextv3fixed/compare-rifle-linked-boost.wav": {
+      "sha256": "7a672d13da9b5211f5982fd13396cba929445d0437c844bb1ffaa26cc50a7e41",
+      "bytes": 1584044,
+      "frames": 792000,
+      "seconds": 16.5,
+      "sampleRate": 48000
+    },
+    "contextv3fixed/compare-rifle-linked-mute.wav": {
+      "sha256": "3df6ae91e42d719abc05cb7a8c0fed0d7df4a30818b99a3a15e110f292d44935",
+      "bytes": 1584044,
+      "frames": 792000,
+      "seconds": 16.5,
+      "sampleRate": 48000
+    },
+    "contextv3fixed/compare-rifle-linked-reduce.wav": {
+      "sha256": "64d48eddefe1f9e9583a500aa7fc8567a86d2af14b8efbaa0f18e268a5f87247",
+      "bytes": 1584044,
+      "frames": 792000,
+      "seconds": 16.5,
+      "sampleRate": 48000
+    },
+    "contextv3fixed/compare-rifle-linked-without-report-reduce.wav": {
+      "sha256": "7ae54902dcedbc39a5314fbd19710eb5b79190cd107f4f6be86d4041480f43e7",
+      "bytes": 1584044,
+      "frames": 792000,
+      "seconds": 16.5,
+      "sampleRate": 48000
+    },
+    "contextv3fixed/ideal-burst-and-independent.wav": {
+      "sha256": "83d053a886e5809886a1b373956c81225cbf2a5fdb137bd6db674e5cf08b3849",
+      "bytes": 1584044,
+      "frames": 792000,
+      "seconds": 16.5,
+      "sampleRate": 48000
+    },
+    "contextv3fixed/ideal-rifle-linked.wav": {
+      "sha256": "eff8d4698b79250266886f1931a8dd619d0433cad084c10ffb95ef6218142c1a",
+      "bytes": 1584044,
+      "frames": 792000,
+      "seconds": 16.5,
+      "sampleRate": 48000
+    },
+    "contextv3fixed/listen-burst-and-independent-boost.wav": {
+      "sha256": "31770b3cd3085920940845a1d4b7726a4431bdf48d17cf5a0afb9752b7b13005",
+      "bytes": 768044,
+      "frames": 384000,
+      "seconds": 8.0,
+      "sampleRate": 48000
+    },
+    "contextv3fixed/listen-burst-and-independent-mute.wav": {
+      "sha256": "04dd4b035fc24dc8b5b68f222eeaac6c82f4806b53cb2962bc23f83c1efb4b7b",
+      "bytes": 768044,
+      "frames": 384000,
+      "seconds": 8.0,
+      "sampleRate": 48000
+    },
+    "contextv3fixed/listen-burst-and-independent-original.wav": {
+      "sha256": "6e5f32110bfb36c8e06e66d377eed60cb0d1492f1af7c7baa02032479423c47d",
+      "bytes": 768044,
+      "frames": 384000,
+      "seconds": 8.0,
+      "sampleRate": 48000
+    },
+    "contextv3fixed/listen-burst-and-independent-reduce.wav": {
+      "sha256": "0e5c2b34ee48b72d274a6ef8b5944a44d16b76f6d8baa80fdf0d9656cf208442",
+      "bytes": 768044,
+      "frames": 384000,
+      "seconds": 8.0,
+      "sampleRate": 48000
+    },
+    "contextv3fixed/listen-only-unrelated-explosion-boost.wav": {
+      "sha256": "f4798f5fd6254149c917686c587da83059303c87c7243cb81f5e4fabbefcd177",
+      "bytes": 768044,
+      "frames": 384000,
+      "seconds": 8.0,
+      "sampleRate": 48000
+    },
+    "contextv3fixed/listen-only-unrelated-explosion-mute.wav": {
+      "sha256": "51bb895dcfb817d25ea83665be345faf9b841ff94060d863e17f737fdf0f5709",
+      "bytes": 768044,
+      "frames": 384000,
+      "seconds": 8.0,
+      "sampleRate": 48000
+    },
+    "contextv3fixed/listen-only-unrelated-explosion-original.wav": {
+      "sha256": "78d3ae38f5563fe08d7fd1a6405281613fd75a37e2892ea5c7552daa16cf191f",
+      "bytes": 768044,
+      "frames": 384000,
+      "seconds": 8.0,
+      "sampleRate": 48000
+    },
+    "contextv3fixed/listen-only-unrelated-explosion-reduce.wav": {
+      "sha256": "336c62f01c0bddada28b72a9429877124be41dc8edd82e5028cbe3d3283d3fc1",
+      "bytes": 768044,
+      "frames": 384000,
+      "seconds": 8.0,
+      "sampleRate": 48000
+    },
+    "contextv3fixed/listen-rifle-linked-boost.wav": {
+      "sha256": "522588a6ed317020e559d8b81a5cb9105df25a13b1ed84718f5d03d455d4d54d",
+      "bytes": 768044,
+      "frames": 384000,
+      "seconds": 8.0,
+      "sampleRate": 48000
+    },
+    "contextv3fixed/listen-rifle-linked-mute.wav": {
+      "sha256": "7bdfd7da897fe92c54df576b22b440925ebe7aa687c2128991d54e9deec511a2",
+      "bytes": 768044,
+      "frames": 384000,
+      "seconds": 8.0,
+      "sampleRate": 48000
+    },
+    "contextv3fixed/listen-rifle-linked-original.wav": {
+      "sha256": "c1ac3f7d4944555b09ef64c86b0b4b0af7da76c3ffa8d9c125cb0d167de13807",
+      "bytes": 768044,
+      "frames": 384000,
+      "seconds": 8.0,
+      "sampleRate": 48000
+    },
+    "contextv3fixed/listen-rifle-linked-reduce.wav": {
+      "sha256": "140eecf65a84d9d50ce569508a80f12f0d94bae497fbb6c43ae723560f1ed89e",
+      "bytes": 768044,
+      "frames": 384000,
+      "seconds": 8.0,
+      "sampleRate": 48000
+    },
+    "contextv4/compare-burst-and-independent-boost.wav": {
+      "sha256": "18f04efb4de98d1e34cf036845b97475617fd20bcb56aece8ceccabd844daf43",
+      "bytes": 1584044,
+      "frames": 792000,
+      "seconds": 16.5,
+      "sampleRate": 48000
+    },
+    "contextv4/compare-burst-and-independent-mute.wav": {
+      "sha256": "13813d3045c20647d5bd87865e39c47ce79c1cc65603e3130bc748e3cce8c27c",
+      "bytes": 1584044,
+      "frames": 792000,
+      "seconds": 16.5,
+      "sampleRate": 48000
+    },
+    "contextv4/compare-burst-and-independent-reduce.wav": {
+      "sha256": "bf8e8d89b28d6ebd20b2e3f1c50ec2e600483f70e9e07e06a28662ba84819978",
+      "bytes": 1584044,
+      "frames": 792000,
+      "seconds": 16.5,
+      "sampleRate": 48000
+    },
+    "contextv4/compare-only-unrelated-explosion-reduce.wav": {
+      "sha256": "1475b05c0b073dc59797401e620e5734cb1f3c0127b1af1e925557577ba864b7",
+      "bytes": 1584044,
+      "frames": 792000,
+      "seconds": 16.5,
+      "sampleRate": 48000
+    },
+    "contextv4/compare-rifle-linked-boost.wav": {
+      "sha256": "e7dc03b896671ee3419343c120dbd2504dfddfe756f3d63af2e48c3e65aee81e",
+      "bytes": 1584044,
+      "frames": 792000,
+      "seconds": 16.5,
+      "sampleRate": 48000
+    },
+    "contextv4/compare-rifle-linked-mute.wav": {
+      "sha256": "411cc8903fbfdb0731a955e53930451b2c27a75802d1b18c6b654c986ca9ace1",
+      "bytes": 1584044,
+      "frames": 792000,
+      "seconds": 16.5,
+      "sampleRate": 48000
+    },
+    "contextv4/compare-rifle-linked-reduce.wav": {
+      "sha256": "4a271e2d4c6dabf6267170c5863a39f941ed00645eef4a7eb0276130fcbf70c4",
+      "bytes": 1584044,
+      "frames": 792000,
+      "seconds": 16.5,
+      "sampleRate": 48000
+    },
+    "contextv4/compare-rifle-linked-without-report-reduce.wav": {
+      "sha256": "fa8854a6ffa836ac721bad05d71debc350c38236440bcac5bbf22f70e38fb2de",
+      "bytes": 1584044,
+      "frames": 792000,
+      "seconds": 16.5,
+      "sampleRate": 48000
+    },
+    "contextv4/ideal-burst-and-independent.wav": {
+      "sha256": "464621f5ce0e18c9072e312a9c08c926afc2d89014ef616f428c046a85aebb07",
+      "bytes": 1584044,
+      "frames": 792000,
+      "seconds": 16.5,
+      "sampleRate": 48000
+    },
+    "contextv4/ideal-rifle-linked.wav": {
+      "sha256": "390eb00b9bc4dab6c098a11f2639cbbc7fbafa2669fdebeb672b87ca8e36ab8e",
+      "bytes": 1584044,
+      "frames": 792000,
+      "seconds": 16.5,
+      "sampleRate": 48000
+    },
+    "contextv4/listen-burst-and-independent-boost.wav": {
+      "sha256": "b952833f94f6e8307bec4cf73d7ca9b19b0e62f6e982c049d2202a30416e50f6",
+      "bytes": 768044,
+      "frames": 384000,
+      "seconds": 8.0,
+      "sampleRate": 48000
+    },
+    "contextv4/listen-burst-and-independent-mute.wav": {
+      "sha256": "bfba35f66559239711577705cca03a9326c0f95c67874d244b3842bfe0211e2b",
+      "bytes": 768044,
+      "frames": 384000,
+      "seconds": 8.0,
+      "sampleRate": 48000
+    },
+    "contextv4/listen-burst-and-independent-original.wav": {
+      "sha256": "3364061d598000b6f90e7336ba0f484a9f6c8ae02f1be1743ff411b27c531a2b",
+      "bytes": 768044,
+      "frames": 384000,
+      "seconds": 8.0,
+      "sampleRate": 48000
+    },
+    "contextv4/listen-burst-and-independent-reduce.wav": {
+      "sha256": "b06ce4d34a917fee75a979cd486289055c0750614fc795edbe2e84cfc4caf194",
+      "bytes": 768044,
+      "frames": 384000,
+      "seconds": 8.0,
+      "sampleRate": 48000
+    },
+    "contextv4/listen-only-unrelated-explosion-boost.wav": {
+      "sha256": "c71fb9101666a95069f817ceed7cc18974e336c4d3af5e466d7b7bbc12f94d55",
+      "bytes": 768044,
+      "frames": 384000,
+      "seconds": 8.0,
+      "sampleRate": 48000
+    },
+    "contextv4/listen-only-unrelated-explosion-mute.wav": {
+      "sha256": "c26d32575976d79be6082cb32646f9dad1da756ed71cb42acef9d727c4c162af",
+      "bytes": 768044,
+      "frames": 384000,
+      "seconds": 8.0,
+      "sampleRate": 48000
+    },
+    "contextv4/listen-only-unrelated-explosion-original.wav": {
+      "sha256": "6973109d14cbfdf405686640397bbbe9cd9ff8902b377f6e481071b55cc6994c",
+      "bytes": 768044,
+      "frames": 384000,
+      "seconds": 8.0,
+      "sampleRate": 48000
+    },
+    "contextv4/listen-only-unrelated-explosion-reduce.wav": {
+      "sha256": "7dc76c9ed599ce9322f7b7aa4f1336ae8a84c2b6103d6a8092f83e04b0a9ba3f",
+      "bytes": 768044,
+      "frames": 384000,
+      "seconds": 8.0,
+      "sampleRate": 48000
+    },
+    "contextv4/listen-rifle-linked-boost.wav": {
+      "sha256": "ab5ad34251d92b2f73fc5c0c7c151dbe2176ae2812d036fa2286f84c24a7ca32",
+      "bytes": 768044,
+      "frames": 384000,
+      "seconds": 8.0,
+      "sampleRate": 48000
+    },
+    "contextv4/listen-rifle-linked-mute.wav": {
+      "sha256": "0591a44a9a5df4c60b0263c6b7ef9d72dfae255e9f9702a2bf7286da5d5360bb",
+      "bytes": 768044,
+      "frames": 384000,
+      "seconds": 8.0,
+      "sampleRate": 48000
+    },
+    "contextv4/listen-rifle-linked-original.wav": {
+      "sha256": "84d3cd420f0cc000571fba904868bc8b05eeee75105406c3d479981528dfc83d",
+      "bytes": 768044,
+      "frames": 384000,
+      "seconds": 8.0,
+      "sampleRate": 48000
+    },
+    "contextv4/listen-rifle-linked-reduce.wav": {
+      "sha256": "66bc5335ef49acd5540565eaa49e0e7ed07e01918277182333aae1ed2c8f2b8b",
+      "bytes": 768044,
+      "frames": 384000,
+      "seconds": 8.0,
+      "sampleRate": 48000
+    }
+  },
+  "listeningPage": "listen.html",
+  "threeWayAudio": {
+    "compare-burst-and-independent-original-old-new.wav": {
+      "sha256": "88813a3d8da8cfc06cf90b19a4bba77948e9acfcb0163717ee4818cc35ec16a7",
+      "bytes": 2400044,
+      "frames": 1200000,
+      "seconds": 25.0,
+      "sampleRate": 48000
+    },
+    "compare-only-unrelated-explosion-original-old-new.wav": {
+      "sha256": "88566895f74fd5b46d80434f0af44199720f65ac6a5e6bb296f33de33f238ffa",
+      "bytes": 2400044,
+      "frames": 1200000,
+      "seconds": 25.0,
+      "sampleRate": 48000
+    },
+    "compare-rifle-linked-original-old-new.wav": {
+      "sha256": "d280a9d262fbd5dd32e44aabe1d6a3d472e46433b56c2b9e217f7c0e089138a4",
+      "bytes": 2400044,
+      "frames": 1200000,
+      "seconds": 25.0,
+      "sampleRate": 48000
+    }
+  },
+  "candidateReduceGates": {
+    "rifle-linked": {
+      "targetAtLeast6Db": false,
+      "debrisAtLeast6Db": false,
+      "debrisAbove8kAtLeast6Db": false,
+      "speechAndMusicWithin1Db": false
+    },
+    "burst-and-independent": {
+      "targetAtLeast6Db": false,
+      "debrisAtLeast6Db": false,
+      "debrisAbove8kAtLeast6Db": false,
+      "speechAndMusicWithin1Db": true,
+      "independentExplosionWithin1Db": false
+    }
+  },
+  "candidateBoostGates": {
+    "rifle-linked": {
+      "targetAtLeast3Db": false,
+      "speechAndMusicWithin1Db": false
+    },
+    "burst-and-independent": {
+      "targetAtLeast3Db": false,
+      "speechAndMusicWithin1Db": true
+    }
+  },
+  "candidatePreservationGates": {
+    "rifle-linked-without-report": false,
+    "burst-and-independent-without-report": false,
+    "only-debris": true,
+    "only-speech": true,
+    "only-music": true,
+    "only-unrelated-explosion": false
+  }
+}

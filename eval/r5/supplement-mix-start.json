@@ -1,0 +1,350 @@
+{
+  "purpose": "auxiliary r5 dev conversation background only",
+  "assignmentCommit": "daa87e1641d8ba90474f777f96c560f298e27312",
+  "startedAt": "2026-11-06T07:11:43.024Z",
+  "assignmentSha256LF": "eead2875254a32aadfe78ddaf119eb5cf9cb8066f5f1cfa5279a7513bf9565d1",
+  "engineSourceSha256": "da26f6f4ca407e71bc0ab39740739bd13caf3f82ea3b5d67e0a927ce40e17800",
+  "modelSha256": "4d8b4a53282dc83ef04e3e7dbc4fbc98082e34e44ed798e16c3a0cdd4c584faf",
+  "versions": {
+    "r3": "c3b288156f81e3fca91d8dbd734eced6dc8fc0d8",
+    "r4": "77bd3caddcebac4550f5e6db01bcd8ffb889d9ab"
+  },
+  "configs": {
+    "r3": {
+      "rules": {
+        "scream": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.05
+        },
+        "gunshot": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.26171875000000006
+        },
+        "explosion": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.19921875000000003
+        },
+        "chewing": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.14843750000000003
+        },
+        "dog_bark": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.14843750000000003
+        },
+        "siren": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.10937500000000001
+        },
+        "baby_cry": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.05
+        },
+        "glass_break": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.14843750000000003
+        }
+      },
+      "transientGuard": {
+        "enabled": true,
+        "riseDb": 24,
+        "hfRatio": 0.55,
+        "minDbfs": -18,
+        "holdUntilClassifiedMs": 1100,
+        "impact": {
+          "minDbfs": -14,
+          "riseDb": 12
+        },
+        "attackMs": 7
+      },
+      "attackMs": 15,
+      "holdMs": 250,
+      "detectionEndOffsetMs": 500,
+      "releaseMs": 300,
+      "safeLevel": 0.2
+    },
+    "r4": {
+      "rules": {
+        "scream": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.05
+        },
+        "gunshot": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.26171875000000006
+        },
+        "explosion": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.19921875000000003
+        },
+        "chewing": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.14843750000000003
+        },
+        "dog_bark": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.14843750000000003
+        },
+        "siren": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.10937500000000001
+        },
+        "baby_cry": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.05
+        },
+        "glass_break": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.14843750000000003
+        }
+      },
+      "transientGuard": {
+        "enabled": true,
+        "riseDb": 24,
+        "hfRatio": 0.55,
+        "minDbfs": -18,
+        "holdUntilClassifiedMs": 1100,
+        "impact": {
+          "minDbfs": -18,
+          "riseDb": 15,
+          "corroboration": {
+            "localRiseDb": 27,
+            "highRiseDb": 18
+          }
+        },
+        "attackMs": 7
+      },
+      "confirmation": {
+        "otherWindows": 1,
+        "familyWindows": 5,
+        "instantMargin": 0.2,
+        "maxGapMs": 150
+      },
+      "attackMs": 15,
+      "holdMs": 250,
+      "detectionEndOffsetMs": 500,
+      "releaseMs": 300,
+      "safeLevel": 0.2
+    },
+    "B": {
+      "rules": {
+        "scream": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.05
+        },
+        "gunshot": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.26171875000000006
+        },
+        "explosion": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.19921875000000003
+        },
+        "chewing": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.14843750000000003
+        },
+        "dog_bark": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.14843750000000003
+        },
+        "siren": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.10937500000000001
+        },
+        "baby_cry": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.05
+        },
+        "glass_break": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.14843750000000003
+        }
+      },
+      "transientGuard": {
+        "enabled": true,
+        "riseDb": 24,
+        "hfRatio": 0.55,
+        "minDbfs": -18,
+        "holdUntilClassifiedMs": 1100,
+        "impact": {
+          "minDbfs": -18,
+          "riseDb": 15,
+          "corroboration": {
+            "localRiseDb": 27,
+            "highRiseDb": 18
+          }
+        },
+        "attackMs": 7,
+        "spectralImpulse": {
+          "minDbfs": -24,
+          "immediateShare": 0.9,
+          "decayShare": 0.7,
+          "decayDb": 6
+        }
+      },
+      "confirmation": {
+        "otherWindows": 1,
+        "familyWindows": 5,
+        "instantMargin": 0.2,
+        "maxGapMs": 150,
+        "priorSupport": {
+          "fraction": 0.5,
+          "required": 5
+        }
+      },
+      "attackMs": 15,
+      "holdMs": 250,
+      "detectionEndOffsetMs": 500,
+      "releaseMs": 300,
+      "safeLevel": 0.2
+    },
+    "C": {
+      "rules": {
+        "scream": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.05
+        },
+        "gunshot": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.26171875000000006
+        },
+        "explosion": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.19921875000000003
+        },
+        "chewing": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.14843750000000003
+        },
+        "dog_bark": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.14843750000000003
+        },
+        "siren": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.10937500000000001
+        },
+        "baby_cry": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.05
+        },
+        "glass_break": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.14843750000000003
+        }
+      },
+      "transientGuard": {
+        "enabled": true,
+        "riseDb": 24,
+        "hfRatio": 0.55,
+        "minDbfs": -18,
+        "holdUntilClassifiedMs": 1100,
+        "impact": {
+          "minDbfs": -18,
+          "riseDb": 15,
+          "corroboration": {
+            "localRiseDb": 27,
+            "highRiseDb": 18
+          }
+        },
+        "attackMs": 5,
+        "spectralImpulse": {
+          "minDbfs": -24,
+          "immediateShare": 0.9,
+          "decayShare": 0.7,
+          "decayDb": 6,
+          "loud": {
+            "minDbfs": -15,
+            "share": 0.75
+          }
+        },
+        "contextEvidence": {
+          "brightHighRiseDb": 12,
+          "impactNovelShare": 0.25
+        }
+      },
+      "confirmation": {
+        "otherWindows": 1,
+        "familyWindows": 5,
+        "instantMargin": 0.2,
+        "maxGapMs": 150,
+        "contextHoldMs": 500,
+        "priorSupport": {
+          "fraction": 0.5,
+          "required": 5,
+          "contextOnly": true
+        }
+      },
+      "attackMs": 15,
+      "holdMs": 250,
+      "detectionEndOffsetMs": 500,
+      "releaseMs": 300,
+      "safeLevel": 0.2
+    }
+  }
+}

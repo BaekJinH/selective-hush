@@ -1,0 +1,18 @@
+{
+  "sourceCommit": "f5f1c3de78d6d94d6325baba6d45e4a290e8eeaa",
+  "archiveSha256": "f9149d2f5fad2926a0713dad5a413189a2898f07fe082000419bb47db6d1b262",
+  "inputManifestSha256": "0c61b5bbadde737f83adc7c8454897922ca1d17ebe13c79f007e219b0518f101",
+  "evaluatorCommit": "f8e49c6a49c6559cab0b12338cd3aca130b3d8d5",
+  "protocolSha256": "5d31699c1960f1efa304b567b4d603c2a6d228e6f08edd5d217c79ccfe390413",
+  "evaluatorScriptSha256": {
+    "context_chrome.py": "045a65442e609897aa9b8c590402e2790ead1605851806fab890cdc07e6062f9",
+    "layered_chrome.py": "2a25c2e14eddaab41e881762c3d88aa7e103a6543a54ff4af0f22288a59e10d9",
+    "layered_p90.py": "eac2dc160dfd71eb1618535aef2e7ba90c79504f257be1c88ce9ace48c4c27ce",
+    "layered_score.py": "2734b8b38ec28abe1c87b21bf8faf194ddf06219d344bbf42f900264e5470c90"
+  },
+  "candidate": "contextv4",
+  "command": "tools/qa/context_chrome.py capture --label contextv4 --browser C:/Program Files/Google/Chrome/Application/chrome.exe --archive artifacts/selective-hush-selective-gunshot-0.6.0.3.zip --source-commit f5f1c3de78d6d94d6325baba6d45e4a290e8eeaa",
+  "scoringAttemptsBefore": 0,
+  "resumedRecords": null,
+  "originalReservationSha256": null
+}

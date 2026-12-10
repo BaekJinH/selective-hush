@@ -1,0 +1,173 @@
+{
+  "method": "Use the same frozen native takes and stem-registration exclusion as the Chrome comparison. Ideal output is the actual dry capture minus (1 - selected level) times each aligned known target. Compare total output error to the error of leaving the recording untouched. Negative indicates closer to the desired output. Includes surviving target, time/phase errors and collateral changes.",
+  "rows": [
+    {
+      "build": "baseline",
+      "scene": "burst",
+      "mode": "reduce",
+      "sourceRegistrationAccepted": true,
+      "first20IdealErrorVsUntreatedErrorDb": -0.03133289587793867,
+      "activeIdealErrorVsUntreatedErrorDb": -0.7552969301620706
+    },
+    {
+      "build": "baseline",
+      "scene": "isolated-burst",
+      "mode": "reduce",
+      "sourceRegistrationAccepted": true,
+      "first20IdealErrorVsUntreatedErrorDb": -67.66760971400731,
+      "activeIdealErrorVsUntreatedErrorDb": -12.719032930854993
+    },
+    {
+      "build": "baseline",
+      "scene": "artillery",
+      "mode": "reduce",
+      "sourceRegistrationAccepted": true,
+      "first20IdealErrorVsUntreatedErrorDb": -0.004174090832557386,
+      "activeIdealErrorVsUntreatedErrorDb": -0.029416400260785933
+    },
+    {
+      "build": "baseline",
+      "scene": "isolated-cannon",
+      "mode": "reduce",
+      "sourceRegistrationAccepted": true,
+      "first20IdealErrorVsUntreatedErrorDb": -78.15536069996216,
+      "activeIdealErrorVsUntreatedErrorDb": -32.972970946384535
+    },
+    {
+      "build": "baseline",
+      "scene": "casings",
+      "mode": "reduce",
+      "sourceRegistrationAccepted": true,
+      "first20IdealErrorVsUntreatedErrorDb": -7.222083732799405e-07,
+      "activeIdealErrorVsUntreatedErrorDb": -0.04687985950913723
+    },
+    {
+      "build": "baseline",
+      "scene": "burst",
+      "mode": "mute",
+      "sourceRegistrationAccepted": true,
+      "first20IdealErrorVsUntreatedErrorDb": -0.0026541955256413445,
+      "activeIdealErrorVsUntreatedErrorDb": -0.768074333391544
+    },
+    {
+      "build": "baseline",
+      "scene": "isolated-burst",
+      "mode": "mute",
+      "sourceRegistrationAccepted": true,
+      "first20IdealErrorVsUntreatedErrorDb": -67.67348085286031,
+      "activeIdealErrorVsUntreatedErrorDb": -12.204377309366217
+    },
+    {
+      "build": "baseline",
+      "scene": "artillery",
+      "mode": "mute",
+      "sourceRegistrationAccepted": true,
+      "first20IdealErrorVsUntreatedErrorDb": -0.004174073644988171,
+      "activeIdealErrorVsUntreatedErrorDb": -0.029416401947752004
+    },
+    {
+      "build": "baseline",
+      "scene": "isolated-cannon",
+      "mode": "mute",
+      "sourceRegistrationAccepted": true,
+      "first20IdealErrorVsUntreatedErrorDb": -78.15531106125233,
+      "activeIdealErrorVsUntreatedErrorDb": -32.9729703762936
+    },
+    {
+      "build": "baseline",
+      "scene": "casings",
+      "mode": "mute",
+      "sourceRegistrationAccepted": true,
+      "first20IdealErrorVsUntreatedErrorDb": -5.53220475646271e-06,
+      "activeIdealErrorVsUntreatedErrorDb": -0.06405388835718445
+    },
+    {
+      "build": "candidate",
+      "scene": "burst",
+      "mode": "reduce",
+      "sourceRegistrationAccepted": true,
+      "first20IdealErrorVsUntreatedErrorDb": -0.01382462587234724,
+      "activeIdealErrorVsUntreatedErrorDb": 1.6640315837896957
+    },
+    {
+      "build": "candidate",
+      "scene": "isolated-burst",
+      "mode": "reduce",
+      "sourceRegistrationAccepted": true,
+      "first20IdealErrorVsUntreatedErrorDb": -10.330091874667037,
+      "activeIdealErrorVsUntreatedErrorDb": -1.7235825070957294
+    },
+    {
+      "build": "candidate",
+      "scene": "artillery",
+      "mode": "reduce",
+      "sourceRegistrationAccepted": true,
+      "first20IdealErrorVsUntreatedErrorDb": -0.452923542407645,
+      "activeIdealErrorVsUntreatedErrorDb": -0.4661746620812228
+    },
+    {
+      "build": "candidate",
+      "scene": "isolated-cannon",
+      "mode": "reduce",
+      "sourceRegistrationAccepted": true,
+      "first20IdealErrorVsUntreatedErrorDb": -14.833848752146563,
+      "activeIdealErrorVsUntreatedErrorDb": -5.867200047366234
+    },
+    {
+      "build": "candidate",
+      "scene": "casings",
+      "mode": "reduce",
+      "sourceRegistrationAccepted": true,
+      "first20IdealErrorVsUntreatedErrorDb": -2.596677380913342e-06,
+      "activeIdealErrorVsUntreatedErrorDb": -0.0006917920088244539
+    },
+    {
+      "build": "candidate",
+      "scene": "burst",
+      "mode": "mute",
+      "sourceRegistrationAccepted": true,
+      "first20IdealErrorVsUntreatedErrorDb": 0.8348000777025628,
+      "activeIdealErrorVsUntreatedErrorDb": 1.711228590429728
+    },
+    {
+      "build": "candidate",
+      "scene": "isolated-burst",
+      "mode": "mute",
+      "sourceRegistrationAccepted": true,
+      "first20IdealErrorVsUntreatedErrorDb": -26.644811472570954,
+      "activeIdealErrorVsUntreatedErrorDb": -1.6764429158205414
+    },
+    {
+      "build": "candidate",
+      "scene": "artillery",
+      "mode": "mute",
+      "sourceRegistrationAccepted": true,
+      "first20IdealErrorVsUntreatedErrorDb": -0.45162425718144217,
+      "activeIdealErrorVsUntreatedErrorDb": -0.46511179580866113
+    },
+    {
+      "build": "candidate",
+      "scene": "isolated-cannon",
+      "mode": "mute",
+      "sourceRegistrationAccepted": true,
+      "first20IdealErrorVsUntreatedErrorDb": -14.88337828856189,
+      "activeIdealErrorVsUntreatedErrorDb": -5.943124902282866
+    },
+    {
+      "build": "candidate",
+      "scene": "casings",
+      "mode": "mute",
+      "sourceRegistrationAccepted": true,
+      "first20IdealErrorVsUntreatedErrorDb": 3.09334541539222e-05,
+      "activeIdealErrorVsUntreatedErrorDb": -0.0006449268642085349
+    },
+    {
+      "build": "candidate",
+      "scene": "burst",
+      "mode": "gun-only",
+      "sourceRegistrationAccepted": true,
+      "first20IdealErrorVsUntreatedErrorDb": -0.2753448473900404,
+      "activeIdealErrorVsUntreatedErrorDb": -0.627856687820127
+    }
+  ]
+}

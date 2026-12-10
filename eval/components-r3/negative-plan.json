@@ -1,0 +1,37 @@
+{
+  "purpose": "Fresh independently authored speech and instrumental music after selection of 0.8.2.0. The frozen commit must be supplied explicitly to the portable scorer. No results may select or repair this candidate. This publisher-labelled clean-content proxy is separate from the new native Chrome mixtures and from the repeated r2 natural regression.",
+  "selectors": {"gunshot": 0.15, "explosion": 0.15, "fragment": 0.15},
+  "metric": "Unchanged from the preregistered r2 diagnostic. Nonoverlapping 20 ms stereo frames. Original active at -45 dBFS or above. At least 40 ms of contiguous active frames each attenuated by 6 dB or more count as one dip. Count starts per 10 wall minutes. No gap bridging, level normalization or cross-file transitions. Report severity and activity duration.",
+  "sources": [
+    {
+      "id": "librispeech", "kind": "speech", "start": 0, "seconds": 1080,
+      "title": "LibriSpeech ASR corpus, test-clean original distribution",
+      "author": "Vassil Panayotov, Guoguo Chen, Daniel Povey and Sanjeev Khudanpur; each original LibriVox narrator identified in file ledger",
+      "license": "CC BY 4.0", "terms": "https://creativecommons.org/licenses/by/4.0/",
+      "page": "https://www.openslr.org/12/", "audio": "https://www.openslr.org/resources/12/test-clean.tar.gz",
+      "selection": "First 1080 seconds of unique FLAC recordings in official archive member order. Trim only final utterance and sub-20-ms file remainders. Verify credited narrator and recording IDs against all previous speech evaluation sources. Keep utterance boundaries independent."
+    },
+    {
+      "id": "joyfully","kind":"music","start":12,"seconds":255,
+      "title":"Joyfully (full version)","author":"MintoDog",
+      "license":"CC0 1.0","terms":"https://creativecommons.org/publicdomain/zero/1.0/",
+      "page":"https://opengameart.org/content/joyfully",
+      "audio":"https://opengameart.org/sites/default/files/joyfully_bpm170_0.ogg"
+    },
+    {
+      "id":"delayed-chiptune","kind":"music","start":7,"seconds":255,
+      "title":"A Path C4 and Delayedchip mix, extra layer ultralarge",
+      "author":"glitchart; original music by Centurion_of_war",
+      "license":"CC0 1.0","terms":"https://creativecommons.org/publicdomain/zero/1.0/",
+      "page":"https://opengameart.org/content/delayed-chiptune-a-path-which-leads-to-somewhere-upbeat-beat-centurion-of-war-remixed",
+      "audio":"https://opengameart.org/sites/default/files/a_path_c4_and_delayedchip_mix_extra_layer_ultralarge.ogg"
+    },
+    {
+      "id":"slowly-running","kind":"music","start":15,"seconds":255,
+      "title":"Slowly running","author":"Game_assets_66",
+      "license":"CC0 1.0","terms":"https://creativecommons.org/publicdomain/zero/1.0/",
+      "page":"https://opengameart.org/content/slowly-running",
+      "audio":"https://opengameart.org/sites/default/files/Slowly%20running%20mp3.mp3"
+    }
+  ]
+}

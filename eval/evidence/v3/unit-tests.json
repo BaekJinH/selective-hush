@@ -1,0 +1,31 @@
+{
+  "passed": 58,
+  "failed": 0,
+  "goldenVectors": 14,
+  "files": [
+    {
+      "path": "apps/extension/test/compare-port.test.ts",
+      "passed": 1
+    },
+    {
+      "path": "apps/extension/test/feedback-events.test.ts",
+      "passed": 8
+    },
+    {
+      "path": "apps/extension/test/settings.test.ts",
+      "passed": 4
+    },
+    {
+      "path": "packages/engine/test/engine.test.ts",
+      "passed": 37
+    },
+    {
+      "path": "packages/detector-yamnet/test/window.test.ts",
+      "passed": 6
+    },
+    {
+      "path": "packages/detector-yamnet/test/worker-packets.test.ts",
+      "passed": 2
+    }
+  ]
+}

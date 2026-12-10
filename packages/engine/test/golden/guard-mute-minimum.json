@@ -1,0 +1,125 @@
+{
+  "formatVersion": 2,
+  "description": "One enabled transient mute rule wins even when other enabled transient rules select 15% or 60%.",
+  "sampleRate": 16000,
+  "blockMs": 10,
+  "config": {
+    "rules": {
+      "scream": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "gunshot": {
+        "enabled": true,
+        "action": "mute",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "explosion": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.6,
+        "threshold": 0.45
+      },
+      "chewing": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "dog_bark": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "siren": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "baby_cry": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "glass_break": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      }
+    },
+    "transientGuard": {
+      "enabled": true,
+      "riseDb": 12,
+      "hfRatio": 0.35,
+      "minDbfs": -30,
+      "holdUntilClassifiedMs": 1100
+    },
+    "attackMs": 15,
+    "holdMs": 250,
+    "releaseMs": 300,
+    "safeLevel": 0.2,
+    "detectionEndOffsetMs": 0
+  },
+  "framesRle": [
+    {
+      "count": 1920,
+      "value": 0.001
+    },
+    {
+      "count": 640,
+      "pattern": [
+        0.12,
+        -0.12
+      ]
+    },
+    {
+      "count": 19200,
+      "value": 0
+    }
+  ],
+  "events": [],
+  "expectedCommands": [
+    {
+      "atMs": 0,
+      "value": 1,
+      "timeConstantMs": 300,
+      "reason": "pass"
+    },
+    {
+      "atMs": 130,
+      "value": 0,
+      "timeConstantMs": 15,
+      "reason": "transient"
+    },
+    {
+      "atMs": 1230,
+      "value": 1,
+      "timeConstantMs": 300,
+      "reason": "pass"
+    }
+  ],
+  "expectedGainEvery10Ms": [
+    1, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 1.0, 1.0, 1.0, 0.513417, 0.263597, 0.135335, 0.069483, 0.035674, 0.018316,
+    0.009404, 0.004828, 0.002479, 0.001273, 0.000653, 0.000335, 0.000172, 8.8e-05, 4.5e-05, 2.3e-05,
+    1.2e-05, 6e-06, 3e-06, 2e-06, 1e-06, 0.0, 0.0, 0.0, 0.0, 0.0,
+    0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+    0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+    0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+    0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+    0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+    0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+    0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+    0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+    0.0, 0.0, 0.0, 0.0, 0.032784, 0.064493, 0.095163, 0.124827, 0.153518, 0.181269,
+    0.20811, 0.234072, 0.259182, 0.283469, 0.306959, 0.32968, 0.351656
+  ],
+  "tolerance": 0.02
+}

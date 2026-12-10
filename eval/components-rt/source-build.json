@@ -1,0 +1,10 @@
+{
+  "sourceCommit": "b8274b8bcc8cfbcce79dbd6da24a99e37aaa5552",
+  "byteIdentical": true,
+  "rebuilt": "860767887108e0bce57ea9f92c24b2f077436f3c536f9e99fa2a74a2215e574f",
+  "delivered": "860767887108e0bce57ea9f92c24b2f077436f3c536f9e99fa2a74a2215e574f",
+  "bytes": 360513,
+  "deliveryFile": "selective-hush-components-0.8.2.1.zip",
+  "install": "pnpm install --offline --frozen-lockfile",
+  "method": "Git archive of production and build inputs; no fixture directory exported."
+}

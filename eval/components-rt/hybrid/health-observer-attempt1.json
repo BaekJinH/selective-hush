@@ -1,0 +1,289 @@
+{
+  "zip": "selective-hush-components-0.8.2.4.zip",
+  "sha256": "0769c1083387800b366a1485144a44a266dc850db23c1e5f86017bf2a9c893ac",
+  "mode": "full",
+  "method": "Isolated local Chrome. Generated 1500 Hz and 2800 Hz tones at amplitude 0.09 each. A dual-input worklet observes aligned dry and terminal samples. Full mode also exercises reference import and popup settings. No user recording.",
+  "browser": "157.0.8103.79",
+  "id": "fhndajbcmmhmleedpkmjpnhjhkaajchc",
+  "panelLifecycle": [
+    {
+      "ms": 375,
+      "kind": "seen",
+      "target": "BD6210A0253ABD45247BD61B8236B466"
+    },
+    {
+      "ms": 390,
+      "kind": "seen",
+      "target": "BD6210A0253ABD45247BD61B8236B466"
+    },
+    {
+      "ms": 453,
+      "kind": "seen",
+      "target": "BD6210A0253ABD45247BD61B8236B466"
+    },
+    {
+      "ms": 781,
+      "kind": "seen",
+      "target": "BD6210A0253ABD45247BD61B8236B466"
+    },
+    {
+      "ms": 781,
+      "kind": "closed",
+      "target": "BD6210A0253ABD45247BD61B8236B466"
+    },
+    {
+      "ms": 812,
+      "kind": "seen",
+      "target": "C21CE54F8270CCDC6CD39D69E19DD273"
+    },
+    {
+      "ms": 812,
+      "kind": "seen",
+      "target": "C21CE54F8270CCDC6CD39D69E19DD273"
+    },
+    {
+      "ms": 828,
+      "kind": "seen",
+      "target": "C21CE54F8270CCDC6CD39D69E19DD273"
+    },
+    {
+      "ms": 2312,
+      "kind": "seen",
+      "target": "C21CE54F8270CCDC6CD39D69E19DD273"
+    },
+    {
+      "ms": 2312,
+      "kind": "closed",
+      "target": "C21CE54F8270CCDC6CD39D69E19DD273"
+    },
+    {
+      "ms": 3344,
+      "kind": "seen",
+      "target": "89F3D42F46967CD61C99160C55248E11"
+    },
+    {
+      "ms": 3344,
+      "kind": "seen",
+      "target": "89F3D42F46967CD61C99160C55248E11"
+    },
+    {
+      "ms": 3344,
+      "kind": "seen",
+      "target": "89F3D42F46967CD61C99160C55248E11"
+    },
+    {
+      "ms": 17125,
+      "kind": "seen",
+      "target": "89F3D42F46967CD61C99160C55248E11"
+    },
+    {
+      "ms": 17125,
+      "kind": "closed",
+      "target": "89F3D42F46967CD61C99160C55248E11"
+    }
+  ],
+  "controls": {
+    "initial": {
+      "gunshot": 0.15,
+      "explosion": 0.15,
+      "fragment": 0.15,
+      "glass_break": 1,
+      "dog_bark": 1,
+      "scream": 1,
+      "chewing": 1,
+      "siren": 1,
+      "baby_cry": 1
+    },
+    "shown": 9,
+    "simultaneousLevels": {
+      "gunshot": 0,
+      "explosion": 0.5,
+      "fragment": 0.15,
+      "glass_break": 1,
+      "dog_bark": 1,
+      "scream": 1,
+      "chewing": 1,
+      "siren": 1,
+      "baby_cry": 1
+    },
+    "reopened": [
+      "0",
+      "0.5"
+    ]
+  },
+  "observerPanelReopens": [
+    "Error('CDPSession.send: Protocol error (Target.sendMessageToTarget): No session with given id')"
+  ],
+  "unselected": {
+    "rate": 48000,
+    "delay": 512,
+    "peaks": [
+      {
+        "hz": 1500,
+        "input": 0.08999969463943222,
+        "output": 0.08999969421742145,
+        "dB": -4.072834943016193e-08
+      },
+      {
+        "hz": 2800,
+        "input": 0.08999932210812929,
+        "output": 0.08999932171890648,
+        "dB": -3.7564131594051354e-08
+      }
+    ],
+    "maxError": 0,
+    "relativeError": 0,
+    "pairedFrames": 4096,
+    "sequentialAnalyserRelativeError": 0
+  },
+  "editorReturnedTo": {
+    "url": "http://127.0.0.1/component-health",
+    "tab": 153825656,
+    "captured": [
+      [
+        153825656,
+        "active"
+      ]
+    ],
+    "popup": "chrome-extension://fhndajbcmmhmleedpkmjpnhjhkaajchc/popup.html"
+  },
+  "reference": {
+    "registered": [
+      {
+        "id": "3b172a55-ab35-49aa-aec5-11c99d8da29a",
+        "name": "1500 Hz",
+        "enabled": true,
+        "level": 0.15,
+        "frames": 3
+      }
+    ],
+    "mute": {
+      "rate": 48000,
+      "delay": 512,
+      "peaks": [
+        {
+          "hz": 1500,
+          "input": 0.08999955816924389,
+          "output": 7.107017750787568e-05,
+          "dB": -62.05105954452613
+        },
+        {
+          "hz": 2800,
+          "input": 0.08999927334177697,
+          "output": 0.08999851986184831,
+          "dB": -7.27191527008847e-05
+        }
+      ],
+      "maxError": 0.09177436865866184,
+      "relativeError": 0.706486957014793,
+      "pairedFrames": 4096,
+      "sequentialAnalyserRelativeError": 0.706608008098578
+    },
+    "held": {
+      "rate": 48000,
+      "delay": 512,
+      "peaks": [
+        {
+          "hz": 1500,
+          "input": 0.08999955828340207,
+          "output": 0.08999955835267974,
+          "dB": 6.686012123034203e-09
+        },
+        {
+          "hz": 2800,
+          "input": 0.0899992731374864,
+          "output": 0.08999927324485897,
+          "dB": 1.0362597375132412e-08
+        }
+      ],
+      "maxError": 0,
+      "relativeError": 0,
+      "pairedFrames": 4096,
+      "sequentialAnalyserRelativeError": 0
+    },
+    "released": {
+      "rate": 48000,
+      "delay": 512,
+      "peaks": [
+        {
+          "hz": 1500,
+          "input": 0.08999955869744007,
+          "output": 7.150636253939393e-05,
+          "dB": -61.99791386950683
+        },
+        {
+          "hz": 2800,
+          "input": 0.08999927394849087,
+          "output": 0.08999875416303416,
+          "dB": -5.016498413760528e-05
+        }
+      ],
+      "maxError": 0.0917743556201458,
+      "relativeError": 0.7064051447645249,
+      "pairedFrames": 4096,
+      "sequentialAnalyserRelativeError": 1.573982569696975
+    },
+    "removed": {
+      "rate": 48000,
+      "delay": 512,
+      "peaks": [
+        {
+          "hz": 1500,
+          "input": 0.08999955728683051,
+          "output": 0.08999955633967242,
+          "dB": -9.141056826362166e-08
+        },
+        {
+          "hz": 2800,
+          "input": 0.08999927239299149,
+          "output": 0.08999927137305243,
+          "dB": -9.843499768979721e-08
+        }
+      ],
+      "maxError": 0,
+      "relativeError": 0,
+      "pairedFrames": 4096,
+      "sequentialAnalyserRelativeError": 0
+    },
+    "selectiveGate": true
+  },
+  "error": "Traceback (most recent call last):\n  File \"<local>\\ai-sound\\tools\\qa\\component_health.py\", line 377, in run\n    try:await exercise(ctx,ext,tmp,report,requests,errors,output,args.worker_controls)\n  File \"<local>\\ai-sound\\tools\\qa\\component_health.py\", line 331, in exercise\n    worker_monitor=await watch('/exact-worker.js')\n  File \"<local>\\ai-sound\\tools\\qa\\component_health.py\", line 207, in watch\n    await monitor.attach(await wait_for(lambda:target(suffix),bool,suffix))\n  File \"<local>\\ai-sound\\tools\\qa\\selective_controls.py\", line 30, in wait_for\n    raise RuntimeError('Timed out: '+label)\nRuntimeError: Timed out: /exact-worker.js\n",
+  "network": {
+    "cdpURLs": [
+      "chrome-extension://fhndajbcmmhmleedpkmjpnhjhkaajchc/exact-worker.js",
+      "chrome-extension://fhndajbcmmhmleedpkmjpnhjhkaajchc/reference-editor.html",
+      "chrome-extension://fhndajbcmmhmleedpkmjpnhjhkaajchc/reference-editor.js"
+    ],
+    "cdpExternal": [],
+    "netlogAllJobs": 5,
+    "netlogOwned": 0,
+    "netlogExternal": [],
+    "positiveControl": {
+      "method": "Separate temporary MV3 test extension and profile; exactly one HTTP fetch to a 127.0.0.1 listener. The frozen product was not loaded in this profile.",
+      "chromeVersion": "157.0.8103.79",
+      "controlExtensionId": "mialpjbmbllclefgpbelbmkkiplneldh",
+      "responseBytes": 9,
+      "cdpObserved": 1,
+      "netLogURLRequestJobs": 1,
+      "netLogAttributedByExtensionId": 1,
+      "netLogFields": [
+        {
+          "initiator": "chrome-extension://mialpjbmbllclefgpbelbmkkiplneldh",
+          "network_isolation_key": "chrome-extension://mialpjbmbllclefgpbelbmkkiplneldh chrome-extension://mialpjbmbllclefgpbelbmkkiplneldh",
+          "site_for_cookies": "SiteForCookies: {site=chrome-extension://mialpjbmbllclefgpbelbmkkiplneldh; schemefully_same=true}",
+          "url": "http://127.0.0.1:59345/positive"
+        }
+      ],
+      "received": 1
+    }
+  },
+  "runtimeErrors": [],
+  "gates": {
+    "completed": false,
+    "uncaughtRuntimeErrors": true,
+    "referenceControls": true,
+    "externalRequests": true,
+    "networkPositiveControl": true,
+    "continuousDryOnProcessorError": false
+  }
+}

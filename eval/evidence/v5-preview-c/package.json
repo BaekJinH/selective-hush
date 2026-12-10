@@ -1,0 +1,46 @@
+{
+  "archive": "dist/r5-preview-c/selective-hush.zip",
+  "bytes": 7387452,
+  "sha256": "a8e5aecf68eb0d8171dc9054488247c9aa60e11c6baef94d22cb425e1681b87a",
+  "version": "0.5.0.2",
+  "manifestVersion": 3,
+  "permissions": [
+    "tabCapture",
+    "offscreen",
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "fileCount": 23,
+  "wasm": [
+    "assets/models/wasm/audio_wasm_internal.wasm",
+    "assets/models/wasm/audio_wasm_nosimd_internal.wasm"
+  ],
+  "fixtureAudioCount": 0,
+  "allEntriesMatchUnpacked": true,
+  "files": [
+    "_locales/en/messages.json",
+    "_locales/ko/messages.json",
+    "assets/models/LICENSE-Apache-2.0.txt",
+    "assets/models/NOTICE.txt",
+    "assets/models/wasm/audio_wasm_internal.js",
+    "assets/models/wasm/audio_wasm_internal.wasm",
+    "assets/models/wasm/audio_wasm_nosimd_internal.js",
+    "assets/models/wasm/audio_wasm_nosimd_internal.wasm",
+    "assets/models/yamnet.tflite",
+    "detector-worker.js",
+    "icons/128.png",
+    "icons/16.png",
+    "icons/32.png",
+    "icons/48.png",
+    "manifest.json",
+    "offscreen.html",
+    "offscreen.js",
+    "overlay.js",
+    "popup.css",
+    "popup.html",
+    "popup.js",
+    "sw.js",
+    "tap.js"
+  ]
+}

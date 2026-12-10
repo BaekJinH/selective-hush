@@ -1,0 +1,125 @@
+{
+  "zipSha256": "0769c1083387800b366a1485144a44a266dc850db23c1e5f86017bf2a9c893ac",
+  "inputSha256": "c6b4816bf28a2be6e43fd23a6147a3ce2292cc09ff3fc3f739f56c439bbeacf4",
+  "sampleRate": 48000,
+  "windowSamples": 480,
+  "minDryDbfs": -55,
+  "maxWetDryAmplitudeRatio": 0.2,
+  "consecutiveWindows": 2,
+  "rows": [
+    {
+      "profile": "gun",
+      "scene": "mix",
+      "takeSha256": "d6425fd92e5f0cfd00dd64f091fd53535c8471ce46f5df55de8631f7df4b0fee",
+      "outsideSelectedFrames": 131519,
+      "changedOutsideFrames": 0,
+      "maxAbsChangeOutside": 0.0
+    },
+    {
+      "profile": "gun",
+      "scene": "absent",
+      "takeSha256": "e3b11462a2056b517d5f17a6bfaeba24322164fba47dffbb870540019701adce",
+      "outsideSelectedFrames": 192000,
+      "changedOutsideFrames": 0,
+      "maxAbsChangeOutside": 0.0
+    },
+    {
+      "profile": "gun",
+      "scene": "gun-alone",
+      "takeSha256": "8c6f50b7f0f2b211ecd4262e81de5808836e10cc5d142969c18da24cbdfcbade",
+      "outsideSelectedFrames": 131520,
+      "changedOutsideFrames": 0,
+      "maxAbsChangeOutside": 0.0,
+      "isolatedEvents": [
+        {
+          "role": "gunshot",
+          "repeat": 1,
+          "endpointMs": 20.0
+        },
+        {
+          "role": "gunshot",
+          "repeat": 2,
+          "endpointMs": 20.0
+        },
+        {
+          "role": "gunshot",
+          "repeat": 3,
+          "endpointMs": 20.0
+        }
+      ],
+      "reachedWithin150ms": 3,
+      "medianMsIncludingMisses": 20.0
+    },
+    {
+      "profile": "gun-metal",
+      "scene": "mix",
+      "takeSha256": "9160c6031eea3e57f0cdb8cb162e7fc2a56cb9ab2239ad4700f5f82a692cbbef",
+      "outsideSelectedFrames": 131520,
+      "changedOutsideFrames": 0,
+      "maxAbsChangeOutside": 0.0
+    },
+    {
+      "profile": "gun-metal",
+      "scene": "absent",
+      "takeSha256": "1fbff8da354392f8150010ae74016215f6f10bb6a726f6179701ede3e1d42bf7",
+      "outsideSelectedFrames": 192000,
+      "changedOutsideFrames": 0,
+      "maxAbsChangeOutside": 0.0
+    },
+    {
+      "profile": "gun-metal",
+      "scene": "gun-alone",
+      "takeSha256": "603ad66223a896cf059fea46a7a06c7541fcf3cbf60e48c4e45c82af50ca4c54",
+      "outsideSelectedFrames": 131520,
+      "changedOutsideFrames": 0,
+      "maxAbsChangeOutside": 0.0,
+      "isolatedEvents": [
+        {
+          "role": "gunshot",
+          "repeat": 1,
+          "endpointMs": 20.0
+        },
+        {
+          "role": "gunshot",
+          "repeat": 2,
+          "endpointMs": 20.0
+        },
+        {
+          "role": "gunshot",
+          "repeat": 3,
+          "endpointMs": 20.0
+        }
+      ],
+      "reachedWithin150ms": 3,
+      "medianMsIncludingMisses": 20.0
+    },
+    {
+      "profile": "gun-metal",
+      "scene": "metal-alone",
+      "takeSha256": "bec3b2bd57147eb348799ce28e8897a196e035dfc537e2666e31dc4e8b933355",
+      "outsideSelectedFrames": 145920,
+      "changedOutsideFrames": 0,
+      "maxAbsChangeOutside": 0.0,
+      "isolatedEvents": [
+        {
+          "role": "fragment",
+          "repeat": 1,
+          "endpointMs": 40.0
+        },
+        {
+          "role": "fragment",
+          "repeat": 2,
+          "endpointMs": 40.0
+        },
+        {
+          "role": "fragment",
+          "repeat": 3,
+          "endpointMs": 40.0
+        }
+      ],
+      "reachedWithin150ms": 3,
+      "medianMsIncludingMisses": 40.0
+    }
+  ],
+  "scope": "Post-freeze diagnostic on stored native dry/wet pairs. Three repeats of one recorded gunshot and one metal example. Endpoint timing applies only to isolated registered targets. Outside-interval differences are counted over the annotated selected intervals' complement in the four-second capture. Each absent profile reuses the same four seconds."
+}

@@ -1,0 +1,71 @@
+[
+  {
+    "scene": "burst",
+    "file": "burst-comparison.wav",
+    "sha256": "c7bcb82f6d3695e3c83c173db45051bcf651b4061871d8845e11ec82c11a9adf",
+    "lengthSeconds": 17.95,
+    "segmentStartsSeconds": [
+      0,
+      4.65,
+      9.3,
+      13.95
+    ],
+    "modes": [
+      "Chrome original",
+      "0.8.1.0 at 15%",
+      "candidate at 15%",
+      "candidate at mute"
+    ],
+    "dryRegistrations": {
+      "baseline": 0.9999999941795779,
+      "candidateReduce": 0.9997739118436495,
+      "candidateMute": 0.9999999940120339
+    }
+  },
+  {
+    "scene": "artillery",
+    "file": "artillery-comparison.wav",
+    "sha256": "c1c915d5a81dd3197f1660aea424e202cbd193cbe1c89a53c83e676cba44920d",
+    "lengthSeconds": 17.95,
+    "segmentStartsSeconds": [
+      0,
+      4.65,
+      9.3,
+      13.95
+    ],
+    "modes": [
+      "Chrome original",
+      "0.8.1.0 at 15%",
+      "candidate at 15%",
+      "candidate at mute"
+    ],
+    "dryRegistrations": {
+      "baseline": 0.9999990457230331,
+      "candidateReduce": 0.9999990446895399,
+      "candidateMute": 0.9999993746955436
+    }
+  },
+  {
+    "scene": "casings",
+    "file": "casings-comparison.wav",
+    "sha256": "994a1dcf55ded2555054f217b3458aa1e725905fc55d942d288cd9d956b53517",
+    "lengthSeconds": 17.95,
+    "segmentStartsSeconds": [
+      0,
+      4.65,
+      9.3,
+      13.95
+    ],
+    "modes": [
+      "Chrome original",
+      "0.8.1.0 at 15%",
+      "candidate at 15%",
+      "candidate at mute"
+    ],
+    "dryRegistrations": {
+      "baseline": 0.9999991783963825,
+      "candidateReduce": 0.9999991776834019,
+      "candidateMute": 0.9999995036900501
+    }
+  }
+]

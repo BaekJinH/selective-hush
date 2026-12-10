@@ -1,0 +1,8 @@
+{
+  "sourceCommit": "e5955aac24d5c9957ad50b53090590fd5e707763",
+  "archiveSha256": "917b912640f52f6ca92c6bf4d72f96d67185b46aae6fcc15586926b9baa5b669",
+  "inputManifestSha256": "0c61b5bbadde737f83adc7c8454897922ca1d17ebe13c79f007e219b0518f101",
+  "candidate": "contextv3",
+  "command": "tools/qa/context_chrome.py capture --label contextv3 --browser C:/Program Files/Google/Chrome/Application/chrome.exe --archive artifacts/selective-hush-selective-gunshot-0.6.0.2.zip --source-commit e5955aac24d5c9957ad50b53090590fd5e707763",
+  "scoringAttemptsBefore": 0
+}

@@ -1,0 +1,129 @@
+{
+  "archiveSha256": "68edf0f60560b7ef3d83784d898abe2e03501dbeacaf3b4c6f6a8d56296cf0ad",
+  "method": "Mono controlled scenes only. Fixed production mask replay validated against native wet. Source contributions derived by applying the same mixture mask separately to sample-aligned stems. Two possible worklet quantum phases checked; no model or acoustic parameter optimized. Require total replay error below -45 dB and registered stem-sum errors below -18 dB. These are estimates conditional on measured reconstruction.",
+  "rows": [
+    {
+      "scene": "quiet-rifle",
+      "mode": "legacy",
+      "registration": 0.999857239188144,
+      "replayedWetErrorVsWetDb": -323.8656879300398,
+      "dryStemSumErrorVsDryDb": -35.43997421147207,
+      "processedStemSumErrorVsWetDb": -35.43997421147207,
+      "accepted": true,
+      "activeRmsChangeDb": {
+        "speech": 0.0,
+        "music": 0.0,
+        "gunshot": 0.0,
+        "fragment": 0.0,
+        "explosion": 0.0,
+        "selectedCombined": 0.0
+      },
+      "activeWaveformDifferenceRelativeToEachStemDb": {
+        "speech": -302.3104163145588,
+        "music": -318.03929831094047,
+        "gunshot": -315.3709736072812,
+        "fragment": -297.31802252823366,
+        "explosion": -313.9684528062872
+      },
+      "firstTarget": "gunshot",
+      "firstTargetRmsChangeDb": {
+        "10": 0.0,
+        "20": 0.0,
+        "50": 0.0
+      },
+      "fragmentAbove8kRmsDb": 0.0
+    },
+    {
+      "scene": "clean-bed",
+      "mode": "legacy",
+      "registration": 0.9998504395713089,
+      "replayedWetErrorVsWetDb": -322.6648627965431,
+      "dryStemSumErrorVsDryDb": -35.236424245916766,
+      "processedStemSumErrorVsWetDb": -35.236424245916766,
+      "accepted": true,
+      "activeRmsChangeDb": {
+        "speech": 0.0,
+        "music": 0.0
+      },
+      "activeWaveformDifferenceRelativeToEachStemDb": {
+        "speech": -314.9790635703471,
+        "music": -321.8419742785944
+      }
+    },
+    {
+      "scene": "quiet-gunshot-alone",
+      "mode": "legacy",
+      "registration": 0.9999998206826646,
+      "replayedWetErrorVsWetDb": -308.3492669635221,
+      "dryStemSumErrorVsDryDb": -61.776290325384515,
+      "processedStemSumErrorVsWetDb": -61.776290325384515,
+      "accepted": true,
+      "activeRmsChangeDb": {
+        "gunshot": 0.0,
+        "selectedCombined": 0.0
+      },
+      "activeWaveformDifferenceRelativeToEachStemDb": {
+        "gunshot": -308.3531166833515
+      },
+      "firstTarget": "gunshot",
+      "firstTargetRmsChangeDb": {
+        "10": 0.0,
+        "20": 0.0,
+        "50": 0.0
+      }
+    },
+    {
+      "scene": "barrage",
+      "mode": "legacy",
+      "registration": 0.9980385519106375,
+      "replayedWetErrorVsWetDb": -269.0058396166348,
+      "dryStemSumErrorVsDryDb": -24.06338935968135,
+      "processedStemSumErrorVsWetDb": -24.045649610334856,
+      "accepted": true,
+      "activeRmsChangeDb": {
+        "speech": -0.16806296104118607,
+        "music": -0.05844416310661808,
+        "gunshot": -0.05461442568283119,
+        "fragment": -0.0057417391402792214,
+        "explosion": -0.0008382097772225066,
+        "selectedCombined": -0.028772729108828117
+      },
+      "activeWaveformDifferenceRelativeToEachStemDb": {
+        "speech": -29.753138412976426,
+        "music": -34.301759642368694,
+        "gunshot": -34.68680557021292,
+        "fragment": -44.53919257537815,
+        "explosion": -69.81904158260852
+      },
+      "firstTarget": "explosion",
+      "firstTargetRmsChangeDb": {
+        "10": 0.0,
+        "20": 0.0,
+        "50": 0.0
+      },
+      "fragmentAbove8kRmsDb": -0.008393692561104985
+    },
+    {
+      "scene": "quiet-cannon-alone",
+      "mode": "legacy",
+      "registration": 0.9999725282296611,
+      "replayedWetErrorVsWetDb": -244.38867898706673,
+      "dryStemSumErrorVsDryDb": -42.56245542889754,
+      "processedStemSumErrorVsWetDb": -41.31156841460927,
+      "accepted": true,
+      "activeRmsChangeDb": {
+        "explosion": -1.2611117467518953,
+        "selectedCombined": -1.2611117467518953
+      },
+      "activeWaveformDifferenceRelativeToEachStemDb": {
+        "explosion": -7.39321362178076
+      },
+      "firstTarget": "explosion",
+      "firstTargetRmsChangeDb": {
+        "10": 0.0,
+        "20": 0.0,
+        "50": 0.0
+      }
+    }
+  ]
+}

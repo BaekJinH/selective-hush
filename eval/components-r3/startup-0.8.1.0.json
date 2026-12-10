@@ -1,0 +1,17 @@
+{
+  "archive": "selective-hush-components-0.8.1.0.zip",
+  "sha256": "faa90548d5aff0c18fe668082e5cab2b8c871e7666c16dccf9fa27a6d7d66b1f",
+  "browser": "157.0.8103.79",
+  "active": true,
+  "ready": true,
+  "metrics": {
+    "sampleRate": 48000,
+    "totalFrames": 146880,
+    "hopMs": 1.0,
+    "controlCoverage": 1.0,
+    "longestTestBelowMinus30dBMs": 104.0,
+    "longestTestBelowMinus6dBMs": 113.0,
+    "settledChangeDb": -4.0598402764899294e-06,
+    "method": "10 ms integral-cycle projections at 1 ms hops; require simultaneous uncaptured 2200 Hz control."
+  }
+}

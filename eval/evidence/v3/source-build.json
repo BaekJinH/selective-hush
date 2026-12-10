@@ -1,0 +1,9 @@
+{
+  "sourceCommit": "cdb6c7483f36cd7b6885fbc40b0e9abdbfe0cb7e",
+  "byteIdentical": true,
+  "rebuilt": "915703f88520e8cac1347cde30777e43dc10b2cbab968919270ac3a73e8b3bef",
+  "delivered": "915703f88520e8cac1347cde30777e43dc10b2cbab968919270ac3a73e8b3bef",
+  "bytes": 7384434,
+  "install": "pnpm install --offline --frozen-lockfile",
+  "method": "Git archive of production and build inputs; no fixture directory exported."
+}

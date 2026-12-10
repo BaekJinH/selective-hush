@@ -1,0 +1,40 @@
+{
+  "purpose": "Additional continuous-gain clean-content diagnostic after production freeze, with no parameter selection. Recording descriptions supply speech/music labels. No blinded exhaustive natural-scene target labels.",
+  "selectionAmendmentBeforeScoring": "Initial speech choices Earth spoken part 01 (Marmenta; 15-375 s) and Dna.ogg (CupOBeans; 90-690 s) were replaced after Wikimedia returned HTTP 429 fetching the first master. A publisher-hosted Free as in Freedom episode 0x02 replacement timed out at connect (WinError 10060). Use consecutive unrepeated utterances of the public CC BY OpenSLR dev-clean archive by the deterministic rule below. Cipher's earlier candidate URL returned HTTP 404; the composer-hosted Cipher2.mp3 is the same registered ISRC. No model output was computed before confirming all resolved speech IDs and original hashes.",
+  "baselineCommit": "70be5e6c7492b172bf045535ae8f0569038c4828",
+  "candidateCommit": "8fec8e8fcca6eb5195ad4b22803d05121f1a0b8b",
+  "selectors": {"gunshot": 0.15, "explosion": 0.15, "fragment": 0.15},
+  "metric": "Use sample-aligned stereo captured-input-equivalent PCM and terminal output from the frozen portable separator, at 48000 Hz and the original amplitude. A non-overlapping 20 ms frame is active when original RMS across both channels >= -45 dBFS. A dip is a maximal contiguous run of at least two active frames (40 ms) each with processed/input RMS <= -6 dB. No bridging, all starts count, no tuning. Report starts per 10 minutes of wall duration, active minutes, frame fractions, longest duration, deepest 20 ms delta, median/worst event minima and source/genre aggregates. New processor per recording. Both builds on the same PCM. Duration excludes final partial frame. Results are a supplementary proxy, not classic A3 guard/classifier event counts.",
+  "sources": [
+    {
+      "id": "librispeech", "kind": "speech", "start": 0, "seconds": 960,
+      "title": "LibriSpeech ASR corpus, dev-clean original distribution",
+      "author": "Vassil Panayotov, Guoguo Chen, Daniel Povey and Sanjeev Khudanpur; underlying LibriVox readers are identified per utterance",
+      "license": "CC BY 4.0", "terms": "https://creativecommons.org/licenses/by/4.0/",
+      "page": "https://www.openslr.org/12/",
+      "audio": "https://www.openslr.org/resources/12/dev-clean.tar.gz",
+      "selection": "First 960 seconds of unique FLAC recordings in official tar member order, skipping no matching utterance, each aligned down to an integer 20 ms frame. Stop after exactly 960 seconds and trim the last utterance to the remaining duration. Reset at each utterance; silence or jumps at concatenation boundaries cannot create an event."
+    },
+    {
+      "id": "dreams", "kind": "music", "start": 15, "seconds": 360,
+      "title": "Dreams Become Real", "author": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0", "terms": "https://creativecommons.org/licenses/by/4.0/",
+      "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500027",
+      "audio": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dreams%20Become%20Real.mp3"
+    },
+    {
+      "id": "long-dark", "kind": "music", "start": 30, "seconds": 360,
+      "title": "The Long Dark", "author": "Scott Buckley (scottbuckley.com.au)",
+      "license": "CC BY 4.0", "terms": "https://creativecommons.org/licenses/by/4.0/",
+      "page": "https://www.scottbuckley.com.au/library/the-long-dark/",
+      "audio": "https://www.scottbuckley.com.au/library/wp-content/uploads/2023/01/TheLongDark.mp3"
+    },
+    {
+      "id": "cipher", "kind": "music", "start": 10, "seconds": 210,
+      "title": "Cipher", "author": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0", "terms": "https://creativecommons.org/licenses/by/4.0/",
+      "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100844",
+      "audio": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Cipher2.mp3"
+    }
+  ]
+}

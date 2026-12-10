@@ -1,0 +1,89 @@
+{
+  "zip": "selective-hush-components-0.8.0.1.zip",
+  "sha256": "de17f9d9504091d4cad2809ba443e46b3eca3a4124589840d4536ddaf1ee8fba",
+  "method": "Isolated local Chrome. Separate tabs mix 1500 Hz and 2800 Hz tones at amplitude 0.09 each. Original and terminal channels are simultaneously measured with 8192-sample Hann projections. A local 0.2 s mono 1500 Hz WAV is imported via the actual editor. No user recording.",
+  "browser": "157.0.8103.79",
+  "id": "joleppcpecklpneikpdhlipadeemoajp",
+  "controls": {
+    "initial": {
+      "gunshot": 0.15,
+      "explosion": 0.15,
+      "fragment": 0.15,
+      "glass_break": 1,
+      "dog_bark": 1,
+      "scream": 1,
+      "chewing": 1,
+      "siren": 1,
+      "baby_cry": 1
+    },
+    "shown": 9,
+    "simultaneousLevels": {
+      "gunshot": 0,
+      "explosion": 0.5,
+      "fragment": 0.15,
+      "glass_break": 1,
+      "dog_bark": 1,
+      "scream": 1,
+      "chewing": 1,
+      "siren": 1,
+      "baby_cry": 1
+    },
+    "reopened": [
+      "0",
+      "0.5"
+    ]
+  },
+  "observerPanelReopens": [
+    "CDPSession.send: Protocol error (Target.sendMessageToTarget): No session with given id"
+  ],
+  "unselected": {
+    "rate": 48000,
+    "delay": 512,
+    "peaks": [
+      {
+        "hz": 1500,
+        "input": 0.08999998175033368,
+        "output": 0.0899999827880277,
+        "dB": 1.0014775013995403e-07
+      },
+      {
+        "hz": 2800,
+        "input": 0.09000002380234992,
+        "output": 0.09000002476225,
+        "dB": 9.263982058271998e-08
+      }
+    ],
+    "maxError": 0,
+    "relativeError": 0
+  },
+  "error": "Traceback (most recent call last):\n  File \"<local>\\ai-sound\\tools\\qa\\component_health.py\", line 254, in run\n    try:await exercise(ctx,ext,tmp,report,requests,errors,output)\n  File \"<local>\\ai-sound\\tools\\qa\\component_health.py\", line 195, in exercise\n    p=await popup(page)\n  File \"<local>\\ai-sound\\tools\\qa\\component_health.py\", line 137, in popup\n    p=await watch('/popup.html')\n  File \"<local>\\ai-sound\\tools\\qa\\component_health.py\", line 122, in watch\n    await monitor.attach(await wait_for(lambda:target(suffix),bool,suffix))\n  File \"<local>\\ai-sound\\tools\\qa\\selective_controls.py\", line 30, in wait_for\n    raise RuntimeError('Timed out: '+label)\nRuntimeError: Timed out: /popup.html\n",
+  "network": {
+    "cdpURLs": [
+      "chrome-extension://joleppcpecklpneikpdhlipadeemoajp/reference-editor.html",
+      "chrome-extension://joleppcpecklpneikpdhlipadeemoajp/reference-editor.js"
+    ],
+    "cdpExternal": [],
+    "netlogAllJobs": 5,
+    "netlogOwned": 0,
+    "netlogExternal": [],
+    "positiveControl": {
+      "method": "Separate temporary MV3 test extension and profile; exactly one HTTP fetch to a 127.0.0.1 listener. The frozen product was not loaded in this profile.",
+      "chromeVersion": "157.0.8103.79",
+      "controlExtensionId": "nlabiokhdegaaikpjknoddablphkmjmm",
+      "responseBytes": 9,
+      "cdpObserved": 1,
+      "netLogURLRequestJobs": 1,
+      "netLogAttributedByExtensionId": 1,
+      "netLogFields": [
+        {
+          "initiator": "chrome-extension://nlabiokhdegaaikpjknoddablphkmjmm",
+          "network_isolation_key": "chrome-extension://nlabiokhdegaaikpjknoddablphkmjmm chrome-extension://nlabiokhdegaaikpjknoddablphkmjmm",
+          "site_for_cookies": "SiteForCookies: {site=chrome-extension://nlabiokhdegaaikpjknoddablphkmjmm; schemefully_same=true}",
+          "url": "http://127.0.0.1:57572/positive"
+        }
+      ],
+      "received": 1
+    }
+  },
+  "runtimeErrors": []
+}

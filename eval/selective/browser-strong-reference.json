@@ -1,0 +1,65 @@
+{
+  "chromium": "156.0.8078.4",
+  "browserContextOfflineDuringCapture": true,
+  "fixture": "constructed rapid-fire with overlapping speech",
+  "sha256": "ada9405d34bd14fe2045e6cdc09c22487270e0a8bf7566745645cf06ece2505c",
+  "rows": [
+    {
+      "mode": "original",
+      "targetGain": 1,
+      "actualShotDb": 0.0,
+      "actualBedDb": 0.0,
+      "wetPeak": 0.8386656045913696,
+      "maxAbsDryDifference": 0.0,
+      "referenceCorrelation": 0.999216852105758,
+      "sampleRate": 48000,
+      "latencySamples": 1024,
+      "speechOnly10msFrames": 507,
+      "speechFramesDropped20Db": 0,
+      "speechFramesMoved3Db": 0
+    },
+    {
+      "mode": "reduce",
+      "targetGain": 0.15,
+      "actualShotDb": -5.124710761253564,
+      "actualBedDb": -1.4903707777566477,
+      "wetPeak": 0.6844287514686584,
+      "maxAbsDryDifference": 0.406411349773407,
+      "referenceCorrelation": 0.9973069538351541,
+      "sampleRate": 48000,
+      "latencySamples": 1024,
+      "speechOnly10msFrames": 507,
+      "speechFramesDropped20Db": 0,
+      "speechFramesMoved3Db": 5
+    },
+    {
+      "mode": "mute",
+      "targetGain": 0,
+      "actualShotDb": -6.5225986803355,
+      "actualBedDb": -1.753686513647002,
+      "wetPeak": 0.680915355682373,
+      "maxAbsDryDifference": 0.4917711615562439,
+      "referenceCorrelation": 0.9957008912602583,
+      "sampleRate": 48000,
+      "latencySamples": 1024,
+      "speechOnly10msFrames": 507,
+      "speechFramesDropped20Db": 0,
+      "speechFramesMoved3Db": 8
+    },
+    {
+      "mode": "boost",
+      "targetGain": 2,
+      "actualShotDb": 3.660526447773458,
+      "actualBedDb": 1.4480777959344393,
+      "wetPeak": 1.0,
+      "maxAbsDryDifference": 0.4363679885864258,
+      "referenceCorrelation": 0.9960436068650953,
+      "sampleRate": 48000,
+      "latencySamples": 1024,
+      "speechOnly10msFrames": 507,
+      "speechFramesDropped20Db": 0,
+      "speechFramesMoved3Db": 5
+    }
+  ],
+  "method": "Fresh Chromium, real toolbar action, local known-stem development page. Every production asset byte matched the ZIP; a single QA-only observation module in the temporary copy tapped input and the sum of both destination gains, with no audio output. Checked for missing PCM blocks and removed declared DSP delay. Fitted levels relative to matching live dry samples. WAVs share one digital gain. Physical speaker latency is unmeasured."
+}

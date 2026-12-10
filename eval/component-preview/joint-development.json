@@ -1,0 +1,4736 @@
+{
+  "seed": 8124911,
+  "sourceSplit": "validation authors from training-sources.json",
+  "selectedClasses": [
+    "gunshot",
+    "explosion",
+    "fragment"
+  ],
+  "casesPerStratum": 32,
+  "criteria": "Prioritize clean and unrelated-source median changes within 1 dB, then maximize sum of joint >=6 dB target reduction and +/-1 dB bed successes in first20ms and whole event at 15% across shot, explosion, fragments and compounds. Break ties by target/bed contrast. 0% is reported on identical mixtures. All decisions before Chrome validation.",
+  "variants": [
+    {
+      "strength": 0,
+      "offset": 0,
+      "temperature": 1,
+      "protectFragments": false,
+      "rank": [
+        true,
+        27,
+        20.484548019837245
+      ],
+      "scores": {
+        "gunshot/0": {
+          "backgroundDb": -2.7833703188232097,
+          "unselectedDb": -2.7833703188232097,
+          "first20Db": -6.232090909235605,
+          "wholeDb": -7.45483910943007,
+          "singleTargetDb": -1.9924235488996584,
+          "singleBedDb": -0.8005713849882262,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 0
+        },
+        "gunshot/0.15": {
+          "backgroundDb": -2.343084145501863,
+          "unselectedDb": -2.343084145501863,
+          "first20Db": -5.057090640872435,
+          "wholeDb": -5.942826848337779,
+          "singleTargetDb": -1.688403657126421,
+          "singleBedDb": -0.6842291662870779,
+          "n": 32,
+          "joint": 1,
+          "jointFirst": 0
+        },
+        "explosion/0": {
+          "backgroundDb": -1.443271879178345,
+          "unselectedDb": -1.6736813274965265,
+          "first20Db": -2.772025952013655,
+          "wholeDb": -3.5067559283401275,
+          "singleTargetDb": -2.4265555147574194,
+          "singleBedDb": -1.0750049842540415,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 1
+        },
+        "explosion/0.15": {
+          "backgroundDb": -1.217390288025388,
+          "unselectedDb": -1.4131243023811462,
+          "first20Db": -2.309424696397737,
+          "wholeDb": -2.900051088328923,
+          "singleTargetDb": -2.037742659198741,
+          "singleBedDb": -0.9092692484961038,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 1
+        },
+        "fragment/0": {
+          "backgroundDb": -1.0997934135748797,
+          "unselectedDb": -1.233446546477559,
+          "first20Db": -12.789604425473318,
+          "wholeDb": -15.75950790106649,
+          "singleTargetDb": -15.673620932853039,
+          "singleBedDb": -0.5103659720822677,
+          "n": 32,
+          "joint": 11,
+          "jointFirst": 11
+        },
+        "fragment/0.15": {
+          "backgroundDb": -0.9586871843498928,
+          "unselectedDb": -1.0764472022595033,
+          "first20Db": -9.86653335384227,
+          "wholeDb": -11.95302708317311,
+          "singleTargetDb": -11.899789269732205,
+          "singleBedDb": -0.443381065253746,
+          "n": 32,
+          "joint": 12,
+          "jointFirst": 10
+        },
+        "compound/0": {
+          "backgroundDb": -2.3063440498137266,
+          "unselectedDb": -2.3063440498137266,
+          "first20Db": -6.340149772650279,
+          "wholeDb": -7.41392894643305,
+          "n": 32,
+          "joint": 2,
+          "jointFirst": 1
+        },
+        "compound/0.15": {
+          "backgroundDb": -1.949742612230911,
+          "unselectedDb": -1.949742612230911,
+          "first20Db": -5.328927898757987,
+          "wholeDb": -6.157547230105486,
+          "n": 32,
+          "joint": 2,
+          "jointFirst": 1
+        },
+        "clean/0": {
+          "backgroundDb": -0.09046028227724323,
+          "unselectedDb": -0.09046028227724323,
+          "n": 32
+        },
+        "clean/0.15": {
+          "backgroundDb": -0.07687760356771095,
+          "unselectedDb": -0.07687760356771095,
+          "n": 32
+        },
+        "other/0": {
+          "backgroundDb": -0.4206962586984893,
+          "unselectedDb": -0.5626180808427619,
+          "n": 32
+        },
+        "other/0.15": {
+          "backgroundDb": -0.36145490023836424,
+          "unselectedDb": -0.48105470181243537,
+          "n": 32
+        }
+      }
+    },
+    {
+      "strength": 0.65,
+      "offset": 0.45,
+      "temperature": 1,
+      "protectFragments": false,
+      "rank": [
+        true,
+        12,
+        21.84106563280613
+      ],
+      "scores": {
+        "gunshot/0": {
+          "backgroundDb": -3.327336386194153,
+          "unselectedDb": -3.327336386194153,
+          "first20Db": -7.464294307117504,
+          "wholeDb": -8.950493563711461,
+          "singleTargetDb": -2.1645532725691154,
+          "singleBedDb": -1.1764750789100922,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 0
+        },
+        "gunshot/0.15": {
+          "backgroundDb": -2.8380540125500113,
+          "unselectedDb": -2.8380540125500113,
+          "first20Db": -5.943371268821414,
+          "wholeDb": -7.13740275395293,
+          "singleTargetDb": -1.8388090857001482,
+          "singleBedDb": -1.0124920496277556,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 0
+        },
+        "explosion/0": {
+          "backgroundDb": -2.663989403049567,
+          "unselectedDb": -2.8354529383102323,
+          "first20Db": -4.0349731850841035,
+          "wholeDb": -4.884708100935207,
+          "singleTargetDb": -2.962730074990365,
+          "singleBedDb": -1.8247430525930102,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 1
+        },
+        "explosion/0.15": {
+          "backgroundDb": -2.230047578116512,
+          "unselectedDb": -2.3730366963560794,
+          "first20Db": -3.3240674323475408,
+          "wholeDb": -4.013747110561397,
+          "singleTargetDb": -2.471289401377547,
+          "singleBedDb": -1.5436745067349722,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 1
+        },
+        "fragment/0": {
+          "backgroundDb": -2.1571916331761143,
+          "unselectedDb": -2.1571916331761143,
+          "first20Db": -15.651713927335122,
+          "wholeDb": -17.293494377838165,
+          "singleTargetDb": -17.2797147696119,
+          "singleBedDb": -0.8886701384585038,
+          "n": 32,
+          "joint": 4,
+          "jointFirst": 2
+        },
+        "fragment/0.15": {
+          "backgroundDb": -1.8237938617344214,
+          "unselectedDb": -1.8237938617344214,
+          "first20Db": -11.446483961568115,
+          "wholeDb": -12.783930884360728,
+          "singleTargetDb": -12.68276654963908,
+          "singleBedDb": -0.7644667361149017,
+          "n": 32,
+          "joint": 5,
+          "jointFirst": 3
+        },
+        "compound/0": {
+          "backgroundDb": -3.3220021442501184,
+          "unselectedDb": -3.504955581129863,
+          "first20Db": -8.26801569530314,
+          "wholeDb": -9.377915766437486,
+          "n": 32,
+          "joint": 1,
+          "jointFirst": 0
+        },
+        "compound/0.15": {
+          "backgroundDb": -2.7786879476422053,
+          "unselectedDb": -2.9107615880669604,
+          "first20Db": -6.640194420769104,
+          "wholeDb": -7.576568283974227,
+          "n": 32,
+          "joint": 2,
+          "jointFirst": 1
+        },
+        "clean/0": {
+          "backgroundDb": -0.23102545423769508,
+          "unselectedDb": -0.23102545423769508,
+          "n": 32
+        },
+        "clean/0.15": {
+          "backgroundDb": -0.19642353456927858,
+          "unselectedDb": -0.19642353456927858,
+          "n": 32
+        },
+        "other/0": {
+          "backgroundDb": -0.7913188881984117,
+          "unselectedDb": -0.9348894060150239,
+          "n": 32
+        },
+        "other/0.15": {
+          "backgroundDb": -0.6822659298760865,
+          "unselectedDb": -0.7933849049939595,
+          "n": 32
+        }
+      }
+    },
+    {
+      "strength": 1,
+      "offset": -0.65,
+      "temperature": 1,
+      "protectFragments": false,
+      "rank": [
+        false,
+        0,
+        22.67564773852523
+      ],
+      "scores": {
+        "gunshot/0": {
+          "backgroundDb": -7.669551362144992,
+          "unselectedDb": -7.669551362144992,
+          "first20Db": -14.569266274300176,
+          "wholeDb": -15.432731820218285,
+          "singleTargetDb": -3.0775309383876714,
+          "singleBedDb": -2.157867211685052,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 0
+        },
+        "gunshot/0.15": {
+          "backgroundDb": -6.208691176583749,
+          "unselectedDb": -6.208691176583749,
+          "first20Db": -10.43407368949834,
+          "wholeDb": -11.154172651263561,
+          "singleTargetDb": -2.5655106415568847,
+          "singleBedDb": -1.8260516134091613,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 0
+        },
+        "explosion/0": {
+          "backgroundDb": -6.514704371132881,
+          "unselectedDb": -5.862331813358755,
+          "first20Db": -9.544883517545475,
+          "wholeDb": -8.464593211335268,
+          "singleTargetDb": -5.68620751029451,
+          "singleBedDb": -4.065559249492187,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 0
+        },
+        "explosion/0.15": {
+          "backgroundDb": -5.278855468063829,
+          "unselectedDb": -4.751098366975553,
+          "first20Db": -7.423732804464352,
+          "wholeDb": -6.7973622020585776,
+          "singleTargetDb": -4.652873865270194,
+          "singleBedDb": -3.3838410495776987,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 0
+        },
+        "fragment/0": {
+          "backgroundDb": -5.064011512556283,
+          "unselectedDb": -5.208771233529585,
+          "first20Db": -22.193658744122942,
+          "wholeDb": -23.311720684046442,
+          "singleTargetDb": -22.279276881358797,
+          "singleBedDb": -1.8914452390285286,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 0
+        },
+        "fragment/0.15": {
+          "backgroundDb": -4.161925216971685,
+          "unselectedDb": -4.283045060393583,
+          "first20Db": -14.572527189706635,
+          "wholeDb": -14.84849391212255,
+          "singleTargetDb": -14.599860074149786,
+          "singleBedDb": -1.6269779541891989,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 0
+        },
+        "compound/0": {
+          "backgroundDb": -7.492527994337126,
+          "unselectedDb": -7.492527994337126,
+          "first20Db": -13.774837035739061,
+          "wholeDb": -15.427284975290114,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 0
+        },
+        "compound/0.15": {
+          "backgroundDb": -6.0169463735760935,
+          "unselectedDb": -6.0169463735760935,
+          "first20Db": -10.596558490745206,
+          "wholeDb": -11.5420372082759,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 0
+        },
+        "clean/0": {
+          "backgroundDb": -0.5617005049640441,
+          "unselectedDb": -0.5617005049640441,
+          "n": 32
+        },
+        "clean/0.15": {
+          "backgroundDb": -0.4801139554634185,
+          "unselectedDb": -0.4801139554634185,
+          "n": 32
+        },
+        "other/0": {
+          "backgroundDb": -1.6219966724033723,
+          "unselectedDb": -2.1580380595042232,
+          "n": 32
+        },
+        "other/0.15": {
+          "backgroundDb": -1.4241134796502795,
+          "unselectedDb": -1.8487078948628666,
+          "n": 32
+        }
+      }
+    },
+    {
+      "strength": 1,
+      "offset": 0,
+      "temperature": 1,
+      "protectFragments": false,
+      "rank": [
+        false,
+        1,
+        22.477911644458356
+      ],
+      "scores": {
+        "gunshot/0": {
+          "backgroundDb": -5.401892328312975,
+          "unselectedDb": -5.401892328312975,
+          "first20Db": -10.702937462824838,
+          "wholeDb": -11.880539697753502,
+          "singleTargetDb": -2.6050724526579776,
+          "singleBedDb": -1.7430486272650683,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 0
+        },
+        "gunshot/0.15": {
+          "backgroundDb": -4.435032499501764,
+          "unselectedDb": -4.435032499501764,
+          "first20Db": -8.174484666906823,
+          "wholeDb": -9.105272101808845,
+          "singleTargetDb": -2.1856359262554603,
+          "singleBedDb": -1.477243474309768,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 0
+        },
+        "explosion/0": {
+          "backgroundDb": -4.351323629162449,
+          "unselectedDb": -4.160072357524143,
+          "first20Db": -6.647092068232944,
+          "wholeDb": -6.103605682707616,
+          "singleTargetDb": -4.68333555533202,
+          "singleBedDb": -2.732657858462403,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 1
+        },
+        "explosion/0.15": {
+          "backgroundDb": -3.603613724123644,
+          "unselectedDb": -3.516950038473272,
+          "first20Db": -5.357906081758487,
+          "wholeDb": -5.009869300577915,
+          "singleTargetDb": -3.864340551629452,
+          "singleBedDb": -2.2977502102538505,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 1
+        },
+        "fragment/0": {
+          "backgroundDb": -3.300645942746744,
+          "unselectedDb": -3.408425942190518,
+          "first20Db": -18.819401693263764,
+          "wholeDb": -19.96479260466265,
+          "singleTargetDb": -19.28111801451984,
+          "singleBedDb": -1.3942967035818548,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 0
+        },
+        "fragment/0.15": {
+          "backgroundDb": -2.796794158468347,
+          "unselectedDb": -2.845904096040231,
+          "first20Db": -13.469128671692658,
+          "wholeDb": -13.77817122201814,
+          "singleTargetDb": -13.507598606301247,
+          "singleBedDb": -1.20210260675859,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 0
+        },
+        "compound/0": {
+          "backgroundDb": -5.157328714178372,
+          "unselectedDb": -5.157328714178372,
+          "first20Db": -10.959942778880412,
+          "wholeDb": -12.199012744108266,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 0
+        },
+        "compound/0.15": {
+          "backgroundDb": -4.250832049147321,
+          "unselectedDb": -4.250832049147321,
+          "first20Db": -8.693266403230162,
+          "wholeDb": -9.67087145129453,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 0
+        },
+        "clean/0": {
+          "backgroundDb": -0.32973228500807156,
+          "unselectedDb": -0.32973228500807156,
+          "n": 32
+        },
+        "clean/0.15": {
+          "backgroundDb": -0.2817027171673949,
+          "unselectedDb": -0.2817027171673949,
+          "n": 32
+        },
+        "other/0": {
+          "backgroundDb": -1.1887475730987949,
+          "unselectedDb": -1.433309133235475,
+          "n": 32
+        },
+        "other/0.15": {
+          "backgroundDb": -1.0393628833739466,
+          "unselectedDb": -1.2264078381392416,
+          "n": 32
+        }
+      }
+    },
+    {
+      "strength": 1,
+      "offset": 0.65,
+      "temperature": 1,
+      "protectFragments": false,
+      "rank": [
+        true,
+        12,
+        20.57256938539294
+      ],
+      "scores": {
+        "gunshot/0": {
+          "backgroundDb": -3.5822710689568344,
+          "unselectedDb": -3.5822710689568344,
+          "first20Db": -7.52578022341194,
+          "wholeDb": -8.829389002336029,
+          "singleTargetDb": -2.1751126245803887,
+          "singleBedDb": -1.1896236576277577,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 0
+        },
+        "gunshot/0.15": {
+          "backgroundDb": -3.023324119171643,
+          "unselectedDb": -3.023324119171643,
+          "first20Db": -6.00193053963279,
+          "wholeDb": -6.9874808940990505,
+          "singleTargetDb": -1.8424722967063754,
+          "singleBedDb": -1.0113179499487739,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 0
+        },
+        "explosion/0": {
+          "backgroundDb": -2.7575756249787915,
+          "unselectedDb": -2.645052699007797,
+          "first20Db": -4.406084402757658,
+          "wholeDb": -4.1979086967319805,
+          "singleTargetDb": -3.2762380284036148,
+          "singleBedDb": -1.8374010633100046,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 1
+        },
+        "explosion/0.15": {
+          "backgroundDb": -2.3168962839236835,
+          "unselectedDb": -2.228467567399764,
+          "first20Db": -3.6348814534590255,
+          "wholeDb": -3.4943732239073606,
+          "singleTargetDb": -2.732076186449105,
+          "singleBedDb": -1.5648721572715585,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 1
+        },
+        "fragment/0": {
+          "backgroundDb": -2.234380577078674,
+          "unselectedDb": -2.234380577078674,
+          "first20Db": -16.14411541022318,
+          "wholeDb": -17.042833520978647,
+          "singleTargetDb": -16.1812463923804,
+          "singleBedDb": -0.9648373789579753,
+          "n": 32,
+          "joint": 2,
+          "jointFirst": 2
+        },
+        "fragment/0.15": {
+          "backgroundDb": -1.9169505361839847,
+          "unselectedDb": -1.9169505361839847,
+          "first20Db": -12.09182788210043,
+          "wholeDb": -12.498374989935455,
+          "singleTargetDb": -12.355147636634625,
+          "singleBedDb": -0.8271563115388013,
+          "n": 32,
+          "joint": 5,
+          "jointFirst": 3
+        },
+        "compound/0": {
+          "backgroundDb": -3.374810923325272,
+          "unselectedDb": -3.374810923325272,
+          "first20Db": -8.270825821334078,
+          "wholeDb": -9.525847345951814,
+          "n": 32,
+          "joint": 1,
+          "jointFirst": 0
+        },
+        "compound/0.15": {
+          "backgroundDb": -2.8281054129904253,
+          "unselectedDb": -2.8281054129904253,
+          "first20Db": -6.642405652444449,
+          "wholeDb": -7.6776166297208075,
+          "n": 32,
+          "joint": 2,
+          "jointFirst": 1
+        },
+        "clean/0": {
+          "backgroundDb": -0.18811982023142337,
+          "unselectedDb": -0.18811982023142337,
+          "n": 32
+        },
+        "clean/0.15": {
+          "backgroundDb": -0.1606377541306286,
+          "unselectedDb": -0.1606377541306286,
+          "n": 32
+        },
+        "other/0": {
+          "backgroundDb": -0.8018923778507354,
+          "unselectedDb": -0.9161159211716134,
+          "n": 32
+        },
+        "other/0.15": {
+          "backgroundDb": -0.6875601190024925,
+          "unselectedDb": -0.7859637176850255,
+          "n": 32
+        }
+      }
+    },
+    {
+      "strength": 1,
+      "offset": 1.25,
+      "temperature": 1,
+      "protectFragments": false,
+      "rank": [
+        true,
+        25,
+        18.270900912893172
+      ],
+      "scores": {
+        "gunshot/0": {
+          "backgroundDb": -2.4402152137869093,
+          "unselectedDb": -2.4402152137869093,
+          "first20Db": -5.228850010034039,
+          "wholeDb": -6.476761355277386,
+          "singleTargetDb": -1.7124601642619506,
+          "singleBedDb": -0.8179797850768686,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 0
+        },
+        "gunshot/0.15": {
+          "backgroundDb": -2.047780158056691,
+          "unselectedDb": -2.047780158056691,
+          "first20Db": -4.279558591970181,
+          "wholeDb": -5.306311586093145,
+          "singleTargetDb": -1.4532806005652046,
+          "singleBedDb": -0.7047173370024309,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 0
+        },
+        "explosion/0": {
+          "backgroundDb": -1.7389551866778798,
+          "unselectedDb": -1.7696705880571777,
+          "first20Db": -2.8911278821757658,
+          "wholeDb": -2.8359062666171635,
+          "singleTargetDb": -2.2047837744885097,
+          "singleBedDb": -1.232897524055673,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 1
+        },
+        "explosion/0.15": {
+          "backgroundDb": -1.4759765223764227,
+          "unselectedDb": -1.5102455040424707,
+          "first20Db": -2.4178993514439373,
+          "wholeDb": -2.3815985422109485,
+          "singleTargetDb": -1.8528464875016672,
+          "singleBedDb": -1.0524320830112255,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 0
+        },
+        "fragment/0": {
+          "backgroundDb": -1.504907789600841,
+          "unselectedDb": -1.504907789600841,
+          "first20Db": -13.879097079798361,
+          "wholeDb": -14.294521147403737,
+          "singleTargetDb": -14.127386091993955,
+          "singleBedDb": -0.6249519883189281,
+          "n": 32,
+          "joint": 7,
+          "jointFirst": 5
+        },
+        "fragment/0.15": {
+          "backgroundDb": -1.2824450608141316,
+          "unselectedDb": -1.2824450608141316,
+          "first20Db": -10.48688216651619,
+          "wholeDb": -11.202510934163822,
+          "singleTargetDb": -11.17179056035923,
+          "singleBedDb": -0.5342814116248176,
+          "n": 32,
+          "joint": 12,
+          "jointFirst": 10
+        },
+        "compound/0": {
+          "backgroundDb": -2.189359929678387,
+          "unselectedDb": -2.189359929678387,
+          "first20Db": -5.968874565902233,
+          "wholeDb": -7.21475763376959,
+          "n": 32,
+          "joint": 2,
+          "jointFirst": 1
+        },
+        "compound/0.15": {
+          "backgroundDb": -1.8565565316774184,
+          "unselectedDb": -1.8565565316774184,
+          "first20Db": -5.034195608713265,
+          "wholeDb": -6.04323812334992,
+          "n": 32,
+          "joint": 2,
+          "jointFirst": 1
+        },
+        "clean/0": {
+          "backgroundDb": -0.11006579187883114,
+          "unselectedDb": -0.11006579187883114,
+          "n": 32
+        },
+        "clean/0.15": {
+          "backgroundDb": -0.09395313952775897,
+          "unselectedDb": -0.09395313952775897,
+          "n": 32
+        },
+        "other/0": {
+          "backgroundDb": -0.4817133691441863,
+          "unselectedDb": -0.5804147274685398,
+          "n": 32
+        },
+        "other/0.15": {
+          "backgroundDb": -0.40895461302370006,
+          "unselectedDb": -0.4989250440936369,
+          "n": 32
+        }
+      }
+    },
+    {
+      "strength": 1,
+      "offset": 0.45,
+      "temperature": 2.0,
+      "protectFragments": true,
+      "rank": [
+        true,
+        22,
+        24.108799740434883
+      ],
+      "scores": {
+        "gunshot/0": {
+          "backgroundDb": -3.1578544928402312,
+          "unselectedDb": -3.1578544928402312,
+          "first20Db": -9.311510264628,
+          "wholeDb": -10.761491147008993,
+          "singleTargetDb": -2.361085887635552,
+          "singleBedDb": -1.1204343339654366,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 0
+        },
+        "gunshot/0.15": {
+          "backgroundDb": -2.714012594343595,
+          "unselectedDb": -2.714012594343595,
+          "first20Db": -7.474737585148548,
+          "wholeDb": -8.7527534947116,
+          "singleTargetDb": -2.0098205345745885,
+          "singleBedDb": -0.9631318353251287,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 0
+        },
+        "explosion/0": {
+          "backgroundDb": -2.0091498290564243,
+          "unselectedDb": -2.1571142932487533,
+          "first20Db": -4.260939216502457,
+          "wholeDb": -4.055800827082779,
+          "singleTargetDb": -3.2063148892213804,
+          "singleBedDb": -1.4568040996166833,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 1
+        },
+        "explosion/0.15": {
+          "backgroundDb": -1.7191353859897265,
+          "unselectedDb": -1.8713075339533969,
+          "first20Db": -3.5816850852745628,
+          "wholeDb": -3.4735548385460358,
+          "singleTargetDb": -2.729386353201525,
+          "singleBedDb": -1.2489910328968872,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 1
+        },
+        "fragment/0": {
+          "backgroundDb": -1.4854382484453263,
+          "unselectedDb": -1.4469247997035857,
+          "first20Db": -13.146503554572757,
+          "wholeDb": -15.835516013172997,
+          "singleTargetDb": -15.724037073680762,
+          "singleBedDb": -0.5480090902415771,
+          "n": 32,
+          "joint": 9,
+          "jointFirst": 9
+        },
+        "fragment/0.15": {
+          "backgroundDb": -1.2775679564440683,
+          "unselectedDb": -1.2423987123752904,
+          "first20Db": -10.146592285098922,
+          "wholeDb": -11.99274448556759,
+          "singleTargetDb": -11.925905132948548,
+          "singleBedDb": -0.476181956824134,
+          "n": 32,
+          "joint": 10,
+          "jointFirst": 8
+        },
+        "compound/0": {
+          "backgroundDb": -2.851309065841591,
+          "unselectedDb": -2.851309065841591,
+          "first20Db": -8.48218840334031,
+          "wholeDb": -9.778615338336444,
+          "n": 32,
+          "joint": 2,
+          "jointFirst": 1
+        },
+        "compound/0.15": {
+          "backgroundDb": -2.4325056354487007,
+          "unselectedDb": -2.4325056354487007,
+          "first20Db": -6.994390157254929,
+          "wholeDb": -8.032968493835746,
+          "n": 32,
+          "joint": 2,
+          "jointFirst": 1
+        },
+        "clean/0": {
+          "backgroundDb": -0.03730563351971468,
+          "unselectedDb": -0.03730563351971468,
+          "n": 32
+        },
+        "clean/0.15": {
+          "backgroundDb": -0.031728464753045825,
+          "unselectedDb": -0.031728464753045825,
+          "n": 32
+        },
+        "other/0": {
+          "backgroundDb": -0.29613374902691403,
+          "unselectedDb": -0.4238429779528824,
+          "n": 32
+        },
+        "other/0.15": {
+          "backgroundDb": -0.25579211869239993,
+          "unselectedDb": -0.3695430893317345,
+          "n": 32
+        }
+      }
+    },
+    {
+      "strength": 1,
+      "offset": 0.45,
+      "temperature": 4.0,
+      "protectFragments": true,
+      "rank": [
+        true,
+        36,
+        26.25641996229399
+      ],
+      "scores": {
+        "gunshot/0": {
+          "backgroundDb": -2.7959977663451276,
+          "unselectedDb": -2.7959977663451276,
+          "first20Db": -9.176506363686318,
+          "wholeDb": -11.089026391599688,
+          "singleTargetDb": -2.321094829107274,
+          "singleBedDb": -0.980095088618077,
+          "n": 32,
+          "joint": 1,
+          "jointFirst": 0
+        },
+        "gunshot/0.15": {
+          "backgroundDb": -2.4342102422522722,
+          "unselectedDb": -2.4342102422522722,
+          "first20Db": -7.924847025622853,
+          "wholeDb": -9.35748654233998,
+          "singleTargetDb": -2.0171716152966477,
+          "singleBedDb": -0.8493036299398048,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 0
+        },
+        "explosion/0": {
+          "backgroundDb": -1.2127102655730773,
+          "unselectedDb": -1.4199382223517771,
+          "first20Db": -3.634164858377689,
+          "wholeDb": -3.579843194594572,
+          "singleTargetDb": -2.9606841206567194,
+          "singleBedDb": -1.0226019321059003,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 2
+        },
+        "explosion/0.15": {
+          "backgroundDb": -1.0620769673962716,
+          "unselectedDb": -1.2380082542145758,
+          "first20Db": -3.1108557593045383,
+          "wholeDb": -3.1811604418384265,
+          "singleTargetDb": -2.5656111187430444,
+          "singleBedDb": -0.8896945649666592,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 1
+        },
+        "fragment/0": {
+          "backgroundDb": -1.1545818233695933,
+          "unselectedDb": -1.1257174547834365,
+          "first20Db": -13.124511155448838,
+          "wholeDb": -15.782898291471117,
+          "singleTargetDb": -15.70203668891837,
+          "singleBedDb": -0.46298089153390565,
+          "n": 32,
+          "joint": 11,
+          "jointFirst": 11
+        },
+        "fragment/0.15": {
+          "backgroundDb": -1.004131078365407,
+          "unselectedDb": -0.9782099415833825,
+          "first20Db": -10.157529962270589,
+          "wholeDb": -11.96719770786899,
+          "singleTargetDb": -11.913334393965183,
+          "singleBedDb": -0.4035314479909538,
+          "n": 32,
+          "joint": 13,
+          "jointFirst": 11
+        },
+        "compound/0": {
+          "backgroundDb": -2.152838267905857,
+          "unselectedDb": -2.152838267905857,
+          "first20Db": -8.313018631558935,
+          "wholeDb": -9.575072436506824,
+          "n": 32,
+          "joint": 4,
+          "jointFirst": 3
+        },
+        "compound/0.15": {
+          "backgroundDb": -1.8757393892291945,
+          "unselectedDb": -1.8757393892291945,
+          "first20Db": -7.0276910513158,
+          "wholeDb": -8.126732947489739,
+          "n": 32,
+          "joint": 6,
+          "jointFirst": 5
+        },
+        "clean/0": {
+          "backgroundDb": -0.005131558614084521,
+          "unselectedDb": -0.005131558614084521,
+          "n": 32
+        },
+        "clean/0.15": {
+          "backgroundDb": -0.004413284239941836,
+          "unselectedDb": -0.004413284239941836,
+          "n": 32
+        },
+        "other/0": {
+          "backgroundDb": -0.06841040210355143,
+          "unselectedDb": -0.2120354136867427,
+          "n": 32
+        },
+        "other/0.15": {
+          "backgroundDb": -0.05847141075743556,
+          "unselectedDb": -0.18277772307717377,
+          "n": 32
+        }
+      }
+    },
+    {
+      "strength": 1,
+      "offset": 0.95,
+      "temperature": 2.0,
+      "protectFragments": true,
+      "rank": [
+        true,
+        39,
+        22.062742110383493
+      ],
+      "scores": {
+        "gunshot/0": {
+          "backgroundDb": -2.109557124255039,
+          "unselectedDb": -2.109557124255039,
+          "first20Db": -5.923562638045752,
+          "wholeDb": -7.627444703241716,
+          "singleTargetDb": -1.8313805844258737,
+          "singleBedDb": -0.7451850840190591,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 0
+        },
+        "gunshot/0.15": {
+          "backgroundDb": -1.7997397035893232,
+          "unselectedDb": -1.7997397035893232,
+          "first20Db": -4.937186345499132,
+          "wholeDb": -6.417846977859963,
+          "singleTargetDb": -1.5778036797088069,
+          "singleBedDb": -0.6398782828613936,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 0
+        },
+        "explosion/0": {
+          "backgroundDb": -1.0132313923558653,
+          "unselectedDb": -1.1260533440011917,
+          "first20Db": -2.4905341999561887,
+          "wholeDb": -2.5263520826917274,
+          "singleTargetDb": -2.04008011190895,
+          "singleBedDb": -0.7731987012465513,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 1
+        },
+        "explosion/0.15": {
+          "backgroundDb": -0.8747207270803952,
+          "unselectedDb": -0.9644646416602748,
+          "first20Db": -2.1119335953810574,
+          "wholeDb": -2.163176395096347,
+          "singleTargetDb": -1.7392919798290156,
+          "singleBedDb": -0.6684317815951177,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 0
+        },
+        "fragment/0": {
+          "backgroundDb": -1.0871468218557836,
+          "unselectedDb": -1.0774773711089782,
+          "first20Db": -13.033339083419127,
+          "wholeDb": -15.77938774149543,
+          "singleTargetDb": -15.679342820232195,
+          "singleBedDb": -0.4708559334666796,
+          "n": 32,
+          "joint": 11,
+          "jointFirst": 11
+        },
+        "fragment/0.15": {
+          "backgroundDb": -0.9321894115136642,
+          "unselectedDb": -0.9257755261594609,
+          "first20Db": -10.065305830168505,
+          "wholeDb": -11.958160820149285,
+          "singleTargetDb": -11.9024432194839,
+          "singleBedDb": -0.41007213211649574,
+          "n": 32,
+          "joint": 14,
+          "jointFirst": 12
+        },
+        "compound/0": {
+          "backgroundDb": -1.6314016508543352,
+          "unselectedDb": -1.6314016508543352,
+          "first20Db": -6.844668845124799,
+          "wholeDb": -7.816113776023116,
+          "n": 32,
+          "joint": 4,
+          "jointFirst": 2
+        },
+        "compound/0.15": {
+          "backgroundDb": -1.3956191024372848,
+          "unselectedDb": -1.3956191024372848,
+          "first20Db": -5.693440472267976,
+          "wholeDb": -6.525826861898567,
+          "n": 32,
+          "joint": 7,
+          "jointFirst": 6
+        },
+        "clean/0": {
+          "backgroundDb": -0.017004974616518134,
+          "unselectedDb": -0.017004974616518134,
+          "n": 32
+        },
+        "clean/0.15": {
+          "backgroundDb": -0.014457841735380566,
+          "unselectedDb": -0.014457841735380566,
+          "n": 32
+        },
+        "other/0": {
+          "backgroundDb": -0.1406254027010702,
+          "unselectedDb": -0.24758089484436532,
+          "n": 32
+        },
+        "other/0.15": {
+          "backgroundDb": -0.11968137684874533,
+          "unselectedDb": -0.2126521247244339,
+          "n": 32
+        }
+      }
+    },
+    {
+      "strength": 1,
+      "offset": 0.95,
+      "temperature": 4.0,
+      "protectFragments": true,
+      "rank": [
+        true,
+        53,
+        23.39487497813115
+      ],
+      "scores": {
+        "gunshot/0": {
+          "backgroundDb": -1.6827112127169574,
+          "unselectedDb": -1.6827112127169574,
+          "first20Db": -5.189661010798767,
+          "wholeDb": -7.281822168558744,
+          "singleTargetDb": -1.5317528483444414,
+          "singleBedDb": -0.48735459532811554,
+          "n": 32,
+          "joint": 1,
+          "jointFirst": 0
+        },
+        "gunshot/0.15": {
+          "backgroundDb": -1.4674887632394333,
+          "unselectedDb": -1.4674887632394333,
+          "first20Db": -4.50753063040958,
+          "wholeDb": -6.404450503382325,
+          "singleTargetDb": -1.3415557433899918,
+          "singleBedDb": -0.42141421388569955,
+          "n": 32,
+          "joint": 1,
+          "jointFirst": 1
+        },
+        "explosion/0": {
+          "backgroundDb": -0.4174289581100597,
+          "unselectedDb": -0.5128619936883957,
+          "first20Db": -1.8855949269842842,
+          "wholeDb": -2.089323435902685,
+          "singleTargetDb": -1.6074287018276965,
+          "singleBedDb": -0.36419308700780806,
+          "n": 32,
+          "joint": 1,
+          "jointFirst": 3
+        },
+        "explosion/0.15": {
+          "backgroundDb": -0.3709582292967243,
+          "unselectedDb": -0.4523517698691914,
+          "first20Db": -1.630089888243161,
+          "wholeDb": -1.8400783464321089,
+          "singleTargetDb": -1.388339882528864,
+          "singleBedDb": -0.3247519442431396,
+          "n": 32,
+          "joint": 1,
+          "jointFirst": 1
+        },
+        "fragment/0": {
+          "backgroundDb": -0.7417151434354016,
+          "unselectedDb": -0.7912524693527353,
+          "first20Db": -13.02162210206181,
+          "wholeDb": -15.749454185597978,
+          "singleTargetDb": -15.649250907135293,
+          "singleBedDb": -0.45203056666777974,
+          "n": 32,
+          "joint": 15,
+          "jointFirst": 15
+        },
+        "fragment/0.15": {
+          "backgroundDb": -0.6466020582513543,
+          "unselectedDb": -0.685661199739716,
+          "first20Db": -10.056112683391802,
+          "wholeDb": -11.940273084203682,
+          "singleTargetDb": -11.891707490866313,
+          "singleBedDb": -0.3941283853509939,
+          "n": 32,
+          "joint": 17,
+          "jointFirst": 14
+        },
+        "compound/0": {
+          "backgroundDb": -0.9608647100520381,
+          "unselectedDb": -0.9828597835562471,
+          "first20Db": -6.664141903866858,
+          "wholeDb": -7.549794983854451,
+          "n": 32,
+          "joint": 12,
+          "jointFirst": 9
+        },
+        "compound/0.15": {
+          "backgroundDb": -0.8491212385302284,
+          "unselectedDb": -0.8774938407018336,
+          "first20Db": -5.673348776521627,
+          "wholeDb": -6.544243333430778,
+          "n": 32,
+          "joint": 11,
+          "jointFirst": 7
+        },
+        "clean/0": {
+          "backgroundDb": -0.0015874748297781056,
+          "unselectedDb": -0.0015874748297781056,
+          "n": 32
+        },
+        "clean/0.15": {
+          "backgroundDb": -0.0013590311127311652,
+          "unselectedDb": -0.0013590311127311652,
+          "n": 32
+        },
+        "other/0": {
+          "backgroundDb": -0.02210741537921688,
+          "unselectedDb": -0.07193814338250308,
+          "n": 32
+        },
+        "other/0.15": {
+          "backgroundDb": -0.018845054557612685,
+          "unselectedDb": -0.061683683627038015,
+          "n": 32
+        }
+      }
+    },
+    {
+      "strength": 1,
+      "offset": 1.45,
+      "temperature": 2.0,
+      "protectFragments": true,
+      "rank": [
+        true,
+        46,
+        19.733449675857106
+      ],
+      "scores": {
+        "gunshot/0": {
+          "backgroundDb": -1.5007842060945942,
+          "unselectedDb": -1.5007842060945942,
+          "first20Db": -3.601432360270985,
+          "wholeDb": -5.461245756106139,
+          "singleTargetDb": -1.2399842318771417,
+          "singleBedDb": -0.40029646427159016,
+          "n": 32,
+          "joint": 1,
+          "jointFirst": 1
+        },
+        "gunshot/0.15": {
+          "backgroundDb": -1.289161364143851,
+          "unselectedDb": -1.289161364143851,
+          "first20Db": -3.0590600351525943,
+          "wholeDb": -4.659532881462372,
+          "singleTargetDb": -1.0789015529582286,
+          "singleBedDb": -0.34391177415242224,
+          "n": 32,
+          "joint": 1,
+          "jointFirst": 1
+        },
+        "explosion/0": {
+          "backgroundDb": -0.48939880708294203,
+          "unselectedDb": -0.5303325144374229,
+          "first20Db": -1.3867945861219089,
+          "wholeDb": -1.4417618944716528,
+          "singleTargetDb": -1.142057147166681,
+          "singleBedDb": -0.3860394765714159,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 0
+        },
+        "explosion/0.15": {
+          "backgroundDb": -0.42871315476584126,
+          "unselectedDb": -0.45588942422862055,
+          "first20Db": -1.181190007606235,
+          "wholeDb": -1.2460367190477633,
+          "singleTargetDb": -0.9777608727791861,
+          "singleBedDb": -0.3388546536090083,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 0
+        },
+        "fragment/0": {
+          "backgroundDb": -0.7669040756557393,
+          "unselectedDb": -0.8238359277023459,
+          "first20Db": -12.929855572082342,
+          "wholeDb": -15.745502529865554,
+          "singleTargetDb": -15.63998601273923,
+          "singleBedDb": -0.4576130945457394,
+          "n": 32,
+          "joint": 14,
+          "jointFirst": 15
+        },
+        "fragment/0.15": {
+          "backgroundDb": -0.6567767686261634,
+          "unselectedDb": -0.7075690733550114,
+          "first20Db": -9.987300297445266,
+          "wholeDb": -11.937522610449445,
+          "singleTargetDb": -11.887080312293698,
+          "singleBedDb": -0.3988156729347577,
+          "n": 32,
+          "joint": 16,
+          "jointFirst": 14
+        },
+        "compound/0": {
+          "backgroundDb": -0.8949080581840533,
+          "unselectedDb": -0.8924898939248429,
+          "first20Db": -4.689201383986841,
+          "wholeDb": -5.823714834726182,
+          "n": 32,
+          "joint": 7,
+          "jointFirst": 5
+        },
+        "compound/0.15": {
+          "backgroundDb": -0.7806430427794446,
+          "unselectedDb": -0.7804021089647319,
+          "first20Db": -4.12285102339487,
+          "wholeDb": -5.045651795212827,
+          "n": 32,
+          "joint": 10,
+          "jointFirst": 4
+        },
+        "clean/0": {
+          "backgroundDb": -0.007592867214951295,
+          "unselectedDb": -0.007592867214951295,
+          "n": 32
+        },
+        "clean/0.15": {
+          "backgroundDb": -0.0064605030045648175,
+          "unselectedDb": -0.0064605030045648175,
+          "n": 32
+        },
+        "other/0": {
+          "backgroundDb": -0.06193794614655057,
+          "unselectedDb": -0.11605597530088327,
+          "n": 32
+        },
+        "other/0.15": {
+          "backgroundDb": -0.0526845772268411,
+          "unselectedDb": -0.09907987166152323,
+          "n": 32
+        }
+      }
+    },
+    {
+      "strength": 1,
+      "offset": 1.45,
+      "temperature": 4.0,
+      "protectFragments": true,
+      "rank": [
+        true,
+        54,
+        20.06371489744399
+      ],
+      "scores": {
+        "gunshot/0": {
+          "backgroundDb": -0.8377952105584059,
+          "unselectedDb": -0.8377952105584059,
+          "first20Db": -2.7180501777131223,
+          "wholeDb": -4.976068211729961,
+          "singleTargetDb": -0.9580167162844111,
+          "singleBedDb": -0.21914487164887,
+          "n": 32,
+          "joint": 1,
+          "jointFirst": 3
+        },
+        "gunshot/0.15": {
+          "backgroundDb": -0.7335333854920708,
+          "unselectedDb": -0.7335333854920708,
+          "first20Db": -2.4403655019841777,
+          "wholeDb": -4.395988348808942,
+          "singleTargetDb": -0.8506214960693934,
+          "singleBedDb": -0.19219791799983027,
+          "n": 32,
+          "joint": 1,
+          "jointFirst": 3
+        },
+        "explosion/0": {
+          "backgroundDb": -0.18056134591690087,
+          "unselectedDb": -0.1877158117009721,
+          "first20Db": -0.983811442291274,
+          "wholeDb": -0.9252931741939512,
+          "singleTargetDb": -0.6479455747785018,
+          "singleBedDb": -0.12478115857909257,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 2
+        },
+        "explosion/0.15": {
+          "backgroundDb": -0.16503638501511217,
+          "unselectedDb": -0.16700118901993216,
+          "first20Db": -0.8431747581018942,
+          "wholeDb": -0.8132534975892325,
+          "singleTargetDb": -0.5633016843170986,
+          "singleBedDb": -0.1104866539100436,
+          "n": 32,
+          "joint": 0,
+          "jointFirst": 2
+        },
+        "fragment/0": {
+          "backgroundDb": -0.5661699853517206,
+          "unselectedDb": -0.644499973373045,
+          "first20Db": -12.918001781034677,
+          "wholeDb": -15.7168507055625,
+          "singleTargetDb": -15.620555490349684,
+          "singleBedDb": -0.449559992664201,
+          "n": 32,
+          "joint": 16,
+          "jointFirst": 17
+        },
+        "fragment/0.15": {
+          "backgroundDb": -0.48927354802438366,
+          "unselectedDb": -0.5611659852643857,
+          "first20Db": -9.972429949698668,
+          "wholeDb": -11.92737084745373,
+          "singleTargetDb": -11.880166588541456,
+          "singleBedDb": -0.3919755190376786,
+          "n": 32,
+          "joint": 18,
+          "jointFirst": 16
+        },
+        "compound/0": {
+          "backgroundDb": -0.493757400144615,
+          "unselectedDb": -0.5456203583047536,
+          "first20Db": -4.209234693023432,
+          "wholeDb": -5.390335337721265,
+          "n": 32,
+          "joint": 10,
+          "jointFirst": 8
+        },
+        "compound/0.15": {
+          "backgroundDb": -0.440813475697187,
+          "unselectedDb": -0.4731515439785709,
+          "first20Db": -3.781509805356052,
+          "wholeDb": -4.755758997820839,
+          "n": 32,
+          "joint": 9,
+          "jointFirst": 5
+        },
+        "clean/0": {
+          "backgroundDb": -0.000600700253718125,
+          "unselectedDb": -0.000600700253718125,
+          "n": 32
+        },
+        "clean/0.15": {
+          "backgroundDb": -0.0005106715075683957,
+          "unselectedDb": -0.0005106715075683957,
+          "n": 32
+        },
+        "other/0": {
+          "backgroundDb": -0.007883983673258606,
+          "unselectedDb": -0.026543008204710648,
+          "n": 32
+        },
+        "other/0.15": {
+          "backgroundDb": -0.0067123648856845484,
+          "unselectedDb": -0.02270408942449824,
+          "n": 32
+        }
+      }
+    }
+  ],
+  "chosen": {
+    "strength": 1,
+    "offset": 1.45,
+    "temperature": 4.0,
+    "protectFragments": true,
+    "rank": [
+      true,
+      54,
+      20.06371489744399
+    ],
+    "scores": {
+      "gunshot/0": {
+        "backgroundDb": -0.8377952105584059,
+        "unselectedDb": -0.8377952105584059,
+        "first20Db": -2.7180501777131223,
+        "wholeDb": -4.976068211729961,
+        "singleTargetDb": -0.9580167162844111,
+        "singleBedDb": -0.21914487164887,
+        "n": 32,
+        "joint": 1,
+        "jointFirst": 3
+      },
+      "gunshot/0.15": {
+        "backgroundDb": -0.7335333854920708,
+        "unselectedDb": -0.7335333854920708,
+        "first20Db": -2.4403655019841777,
+        "wholeDb": -4.395988348808942,
+        "singleTargetDb": -0.8506214960693934,
+        "singleBedDb": -0.19219791799983027,
+        "n": 32,
+        "joint": 1,
+        "jointFirst": 3
+      },
+      "explosion/0": {
+        "backgroundDb": -0.18056134591690087,
+        "unselectedDb": -0.1877158117009721,
+        "first20Db": -0.983811442291274,
+        "wholeDb": -0.9252931741939512,
+        "singleTargetDb": -0.6479455747785018,
+        "singleBedDb": -0.12478115857909257,
+        "n": 32,
+        "joint": 0,
+        "jointFirst": 2
+      },
+      "explosion/0.15": {
+        "backgroundDb": -0.16503638501511217,
+        "unselectedDb": -0.16700118901993216,
+        "first20Db": -0.8431747581018942,
+        "wholeDb": -0.8132534975892325,
+        "singleTargetDb": -0.5633016843170986,
+        "singleBedDb": -0.1104866539100436,
+        "n": 32,
+        "joint": 0,
+        "jointFirst": 2
+      },
+      "fragment/0": {
+        "backgroundDb": -0.5661699853517206,
+        "unselectedDb": -0.644499973373045,
+        "first20Db": -12.918001781034677,
+        "wholeDb": -15.7168507055625,
+        "singleTargetDb": -15.620555490349684,
+        "singleBedDb": -0.449559992664201,
+        "n": 32,
+        "joint": 16,
+        "jointFirst": 17
+      },
+      "fragment/0.15": {
+        "backgroundDb": -0.48927354802438366,
+        "unselectedDb": -0.5611659852643857,
+        "first20Db": -9.972429949698668,
+        "wholeDb": -11.92737084745373,
+        "singleTargetDb": -11.880166588541456,
+        "singleBedDb": -0.3919755190376786,
+        "n": 32,
+        "joint": 18,
+        "jointFirst": 16
+      },
+      "compound/0": {
+        "backgroundDb": -0.493757400144615,
+        "unselectedDb": -0.5456203583047536,
+        "first20Db": -4.209234693023432,
+        "wholeDb": -5.390335337721265,
+        "n": 32,
+        "joint": 10,
+        "jointFirst": 8
+      },
+      "compound/0.15": {
+        "backgroundDb": -0.440813475697187,
+        "unselectedDb": -0.4731515439785709,
+        "first20Db": -3.781509805356052,
+        "wholeDb": -4.755758997820839,
+        "n": 32,
+        "joint": 9,
+        "jointFirst": 5
+      },
+      "clean/0": {
+        "backgroundDb": -0.000600700253718125,
+        "unselectedDb": -0.000600700253718125,
+        "n": 32
+      },
+      "clean/0.15": {
+        "backgroundDb": -0.0005106715075683957,
+        "unselectedDb": -0.0005106715075683957,
+        "n": 32
+      },
+      "other/0": {
+        "backgroundDb": -0.007883983673258606,
+        "unselectedDb": -0.026543008204710648,
+        "n": 32
+      },
+      "other/0.15": {
+        "backgroundDb": -0.0067123648856845484,
+        "unselectedDb": -0.02270408942449824,
+        "n": 32
+      }
+    }
+  },
+  "individual": [
+    {
+      "cls": "gunshot",
+      "level": 0.0,
+      "backgroundDb": -3.159084739378133,
+      "unselectedDb": -3.159084739378133,
+      "first20Db": -17.05765534355225,
+      "wholeDb": -7.161583246791739,
+      "singleTargetDb": -1.7122428599745543,
+      "singleBedDb": -0.8910735318097206
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.15,
+      "backgroundDb": -2.730380955931552,
+      "unselectedDb": -2.730380955931552,
+      "first20Db": -12.99359416149926,
+      "wholeDb": -6.12707900183628,
+      "singleTargetDb": -1.4571550290481126,
+      "singleBedDb": -0.7656341642685496
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.0,
+      "backgroundDb": -2.075253745742374,
+      "unselectedDb": -2.075253745742374,
+      "first20Db": -2.727764286482947,
+      "wholeDb": -11.048789304075584,
+      "singleTargetDb": -1.1230805603112886,
+      "singleBedDb": -0.4424385079484494
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.15,
+      "backgroundDb": -1.8304232908507787,
+      "unselectedDb": -1.8304232908507787,
+      "first20Db": -2.535083296842076,
+      "wholeDb": -9.366444710914713,
+      "singleTargetDb": -0.9881134857181045,
+      "singleBedDb": -0.38667167062956004
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.0,
+      "backgroundDb": -0.039257382636915604,
+      "unselectedDb": -0.039257382636915604,
+      "first20Db": -0.16632909886314992,
+      "wholeDb": -0.17168204091066336,
+      "singleTargetDb": -0.07780008549959651,
+      "singleBedDb": -0.015885217914596145
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.15,
+      "backgroundDb": -0.033558701564629145,
+      "unselectedDb": -0.033558701564629145,
+      "first20Db": -0.15003492654799006,
+      "wholeDb": -0.14866676217576671,
+      "singleTargetDb": -0.06710704180817507,
+      "singleBedDb": -0.013542844387753416
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.0,
+      "backgroundDb": -0.009816749525059771,
+      "unselectedDb": -0.009816749525059771,
+      "first20Db": -0.06141104752344713,
+      "wholeDb": -0.21731167746492974,
+      "singleTargetDb": -0.015344890116926801,
+      "singleBedDb": -0.0013206326406214983
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.15,
+      "backgroundDb": -0.008349311070075511,
+      "unselectedDb": -0.008349311070075511,
+      "first20Db": -0.0521905650201883,
+      "wholeDb": -0.1852302615184517,
+      "singleTargetDb": -0.013043479709814723,
+      "singleBedDb": -0.0011227035494497605
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.0,
+      "backgroundDb": -0.8895986610318534,
+      "unselectedDb": -0.8895986610318534,
+      "first20Db": -10.058085927806552,
+      "wholeDb": -5.419586705723239,
+      "singleTargetDb": -0.45385960315275925,
+      "singleBedDb": -0.0669937440289583
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.15,
+      "backgroundDb": -0.7853098588132379,
+      "unselectedDb": -0.7853098588132379,
+      "first20Db": -8.723692585169742,
+      "wholeDb": -4.858584592113864,
+      "singleTargetDb": -0.3859288324433347,
+      "singleBedDb": -0.057064430110553184
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.0,
+      "backgroundDb": -0.010601164884654771,
+      "unselectedDb": -0.010601164884654771,
+      "first20Db": -0.13496295088238994,
+      "wholeDb": -0.07323605119639132,
+      "singleTargetDb": -0.0714220424332365,
+      "singleBedDb": -0.00739811486981592
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.15,
+      "backgroundDb": -0.009876750118565343,
+      "unselectedDb": -0.009876750118565343,
+      "first20Db": -0.12044222342120928,
+      "wholeDb": -0.0637965188891272,
+      "singleTargetDb": -0.06190309148070929,
+      "singleBedDb": -0.007148061624248953
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.0,
+      "backgroundDb": -0.1843995207993403,
+      "unselectedDb": -0.1843995207993403,
+      "first20Db": -1.1963454681032086,
+      "wholeDb": -1.1821209573477607,
+      "singleTargetDb": -0.6099643131324597,
+      "singleBedDb": -0.10632978465206586
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.15,
+      "backgroundDb": -0.17231275923960532,
+      "unselectedDb": -0.17231275923960532,
+      "first20Db": -1.0420225531443428,
+      "wholeDb": -1.0499072989294713,
+      "singleTargetDb": -0.5267542827936215,
+      "singleBedDb": -0.10466881530552663
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.0,
+      "backgroundDb": -0.7859917600849584,
+      "unselectedDb": -0.7859917600849584,
+      "first20Db": -9.317468749374232,
+      "wholeDb": -3.5523542810700204,
+      "singleTargetDb": -2.6206104386580424,
+      "singleBedDb": -0.2441399505667785
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.15,
+      "backgroundDb": -0.6817569121709037,
+      "unselectedDb": -0.6817569121709037,
+      "first20Db": -7.666146756455205,
+      "wholeDb": -3.133111739633843,
+      "singleTargetDb": -2.2137779358914393,
+      "singleBedDb": -0.21497781519441933
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.0,
+      "backgroundDb": -0.26319482947555756,
+      "unselectedDb": -0.26319482947555756,
+      "first20Db": -9.573752816665484,
+      "wholeDb": -1.6256682008539185,
+      "singleTargetDb": -0.9672128267780845,
+      "singleBedDb": -0.11244062304592892
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.15,
+      "backgroundDb": -0.2255506826731753,
+      "unselectedDb": -0.2255506826731753,
+      "first20Db": -8.254688806996631,
+      "wholeDb": -1.4494843123720815,
+      "singleTargetDb": -0.8702994752585201,
+      "singleBedDb": -0.0961001338265139
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.0,
+      "backgroundDb": -1.6365595663654477,
+      "unselectedDb": -1.6365595663654477,
+      "first20Db": -11.278378952213588,
+      "wholeDb": -6.085887189443736,
+      "singleTargetDb": -2.442378369926676,
+      "singleBedDb": -0.5758006489902525
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.15,
+      "backgroundDb": -1.4171841885139325,
+      "unselectedDb": -1.4171841885139325,
+      "first20Db": -9.429868517903042,
+      "wholeDb": -5.243552811867426,
+      "singleTargetDb": -2.08106672456599,
+      "singleBedDb": -0.4942309419510113
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.0,
+      "backgroundDb": -2.177631383944732,
+      "unselectedDb": -2.177631383944732,
+      "first20Db": -15.305908527792829,
+      "wholeDb": -12.29774650665284,
+      "singleTargetDb": -0.15259421332970777,
+      "singleBedDb": -0.182290698260132
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.15,
+      "backgroundDb": -1.9261893779250492,
+      "unselectedDb": -1.9261893779250492,
+      "first20Db": -11.538955567743132,
+      "wholeDb": -10.002698382532326,
+      "singleTargetDb": -0.13001645459809436,
+      "singleBedDb": -0.16732519625507594
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.0,
+      "backgroundDb": -1.6154769779719882,
+      "unselectedDb": -1.6154769779719882,
+      "first20Db": -9.377420533547566,
+      "wholeDb": -6.22255025656032,
+      "singleTargetDb": -5.165937371019731,
+      "singleBedDb": -1.3376315546080562
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.15,
+      "backgroundDb": -1.425445453338186,
+      "unselectedDb": -1.425445453338186,
+      "first20Db": -7.890004128301772,
+      "wholeDb": -5.388327825462605,
+      "singleTargetDb": -4.380272491042164,
+      "singleBedDb": -1.1648800677565172
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.0,
+      "backgroundDb": -1.4560559607880819,
+      "unselectedDb": -1.4560559607880819,
+      "first20Db": -2.703777650147159,
+      "wholeDb": -10.63833481377068,
+      "singleTargetDb": -1.5853407034500975,
+      "singleBedDb": -0.3269591228183314
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.15,
+      "backgroundDb": -1.2530467615538277,
+      "unselectedDb": -1.2530467615538277,
+      "first20Db": -2.3391396518178653,
+      "wholeDb": -8.673883019105178,
+      "singleTargetDb": -1.3720530496050327,
+      "singleBedDb": -0.28574010889149115
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.0,
+      "backgroundDb": -1.7098188241177634,
+      "unselectedDb": -1.7098188241177634,
+      "first20Db": -0.5933016742049751,
+      "wholeDb": -4.9403720675507925,
+      "singleTargetDb": -3.7441596060878215,
+      "singleBedDb": -1.3140859384452854
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.15,
+      "backgroundDb": -1.4987149908822561,
+      "unselectedDb": -1.4987149908822561,
+      "first20Db": -0.5178115476837635,
+      "wholeDb": -4.438714070968851,
+      "singleTargetDb": -3.246577164783932,
+      "singleBedDb": -1.1468252006395068
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.0,
+      "backgroundDb": -6.677606069082,
+      "unselectedDb": -9.923149561678354,
+      "first20Db": -25.173962739942777,
+      "wholeDb": -13.19663033159644,
+      "singleTargetDb": -5.721750194590477,
+      "singleBedDb": -3.059217210826715
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.15,
+      "backgroundDb": -5.834116792603056,
+      "unselectedDb": -8.373081211922988,
+      "first20Db": -15.603056226523218,
+      "wholeDb": -10.766462040626747,
+      "singleTargetDb": -4.738686263009088,
+      "singleBedDb": -2.578836825440249
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.0,
+      "backgroundDb": -1.1823512795444775,
+      "unselectedDb": -1.1823512795444775,
+      "first20Db": -0.5696886446917292,
+      "wholeDb": -3.745067190037566,
+      "singleTargetDb": -2.219122936169486,
+      "singleBedDb": -0.6917926589356842
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.15,
+      "backgroundDb": -1.028244142671154,
+      "unselectedDb": -1.028244142671154,
+      "first20Db": -0.49149633114490004,
+      "wholeDb": -3.2716913634019926,
+      "singleTargetDb": -1.891373583129075,
+      "singleBedDb": -0.5953307738527779
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.0,
+      "backgroundDb": -0.4696435893622155,
+      "unselectedDb": -0.4696435893622155,
+      "first20Db": -2.708336068943298,
+      "wholeDb": -0.8084832097865086,
+      "singleTargetDb": -0.4376553270954533,
+      "singleBedDb": -0.2160740607871203
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.15,
+      "backgroundDb": -0.4334696814340689,
+      "unselectedDb": -0.4334696814340689,
+      "first20Db": -2.345647707126279,
+      "wholeDb": -0.7232088334960043,
+      "singleTargetDb": -0.38318791573522054,
+      "singleBedDb": -0.1918483152501656
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.0,
+      "backgroundDb": -6.406118194476722,
+      "unselectedDb": -6.406118194476722,
+      "first20Db": -9.006114280418078,
+      "wholeDb": -13.499811303272155,
+      "singleTargetDb": -2.8471995436850053,
+      "singleBedDb": -2.096501122117064
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.15,
+      "backgroundDb": -5.528188692947591,
+      "unselectedDb": -5.528188692947591,
+      "first20Db": -7.633050829209209,
+      "wholeDb": -10.853789762424595,
+      "singleTargetDb": -2.39184472034294,
+      "singleBedDb": -1.7945670595507583
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.0,
+      "backgroundDb": -5.690663728887474,
+      "unselectedDb": -5.690663728887474,
+      "first20Db": -14.390529457029338,
+      "wholeDb": -11.624263605476614,
+      "singleTargetDb": -3.079436268197231,
+      "singleBedDb": -1.8588183348373375
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.15,
+      "backgroundDb": -4.789184565349322,
+      "unselectedDb": -4.789184565349322,
+      "first20Db": -11.232388144548075,
+      "wholeDb": -9.460658471534959,
+      "singleTargetDb": -2.588922145812992,
+      "singleBedDb": -1.5783581583286783
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.0,
+      "backgroundDb": -0.4167720382281987,
+      "unselectedDb": -0.4167720382281987,
+      "first20Db": -0.25560142628356713,
+      "wholeDb": -2.0580387565599443,
+      "singleTargetDb": -0.6876831417423896,
+      "singleBedDb": -0.1724783277272041
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.15,
+      "backgroundDb": -0.36359516721846485,
+      "unselectedDb": -0.36359516721846485,
+      "first20Db": -0.21718032212283417,
+      "wholeDb": -1.7904323344516662,
+      "singleTargetDb": -0.5875755735273656,
+      "singleBedDb": -0.1515141148216742
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.0,
+      "backgroundDb": -1.3098007066281656,
+      "unselectedDb": -1.3098007066281656,
+      "first20Db": -8.157068633664984,
+      "wholeDb": -15.818615376096854,
+      "singleTargetDb": -0.9488206057907376,
+      "singleBedDb": -0.5087911025481342
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.15,
+      "backgroundDb": -1.1373888078277583,
+      "unselectedDb": -1.1373888078277583,
+      "first20Db": -7.358731078610045,
+      "wholeDb": -12.456894553937353,
+      "singleTargetDb": -0.8309435168802666,
+      "singleBedDb": -0.4426676521086015
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.0,
+      "backgroundDb": -1.6968663133066464,
+      "unselectedDb": -1.6968663133066464,
+      "first20Db": -25.49514148505276,
+      "wholeDb": -24.349195797626958,
+      "singleTargetDb": -0.16834754315738662,
+      "singleBedDb": -0.20074021201861303
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.15,
+      "backgroundDb": -1.4829076090986406,
+      "unselectedDb": -1.4829076090986406,
+      "first20Db": -14.887498388297074,
+      "wholeDb": -15.05150065950993,
+      "singleTargetDb": -0.14839093049481045,
+      "singleBedDb": -0.19166018943985602
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.0,
+      "backgroundDb": -3.620227858084786,
+      "unselectedDb": -3.620227858084786,
+      "first20Db": -8.13867081080794,
+      "wholeDb": -8.906325971966362,
+      "singleTargetDb": -3.444787530218921,
+      "singleBedDb": -1.5662172313889842
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.15,
+      "backgroundDb": -3.1337181247020602,
+      "unselectedDb": -3.1337181247020602,
+      "first20Db": -6.9650764233742635,
+      "wholeDb": -7.683134922260331,
+      "singleTargetDb": -2.931743815671313,
+      "singleBedDb": -1.3431344963565852
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.0,
+      "backgroundDb": -0.498560813913167,
+      "unselectedDb": -0.498560813913167,
+      "first20Db": -2.887907145841813,
+      "wholeDb": -8.842237531879574,
+      "singleTargetDb": -1.3350207752498575,
+      "singleBedDb": -0.2222156825106197
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.15,
+      "backgroundDb": -0.4360478154632722,
+      "unselectedDb": -0.4360478154632722,
+      "first20Db": -2.567206973223634,
+      "wholeDb": -7.7495085647693145,
+      "singleTargetDb": -1.1690163325673177,
+      "singleBedDb": -0.1925475207494949
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.0,
+      "backgroundDb": -2.127888463805021,
+      "unselectedDb": -2.127888463805021,
+      "first20Db": -11.360652051391781,
+      "wholeDb": -10.465218057463108,
+      "singleTargetDb": -2.886385706450356,
+      "singleBedDb": -0.6719920973477654
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.15,
+      "backgroundDb": -1.8378725091146988,
+      "unselectedDb": -1.8378725091146988,
+      "first20Db": -9.747313146003425,
+      "wholeDb": -8.86728811082593,
+      "singleTargetDb": -2.420500578088941,
+      "singleBedDb": -0.5729962836375149
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.0,
+      "backgroundDb": -0.13494224405625227,
+      "unselectedDb": -0.13494224405625227,
+      "first20Db": -0.9560402638405825,
+      "wholeDb": -2.595938732462751,
+      "singleTargetDb": -0.1211499025527958,
+      "singleBedDb": -0.03818663769809271
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.15,
+      "backgroundDb": -0.1176878795111909,
+      "unselectedDb": -0.1176878795111909,
+      "first20Db": -0.8446871951006584,
+      "wholeDb": -2.303917020788227,
+      "singleTargetDb": -0.10341384684413471,
+      "singleBedDb": -0.032534219630291836
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.0,
+      "backgroundDb": -0.681285172193642,
+      "unselectedDb": -0.681285172193642,
+      "first20Db": -1.6533531979183573,
+      "wholeDb": -5.011764355909131,
+      "singleTargetDb": -0.80470807696793,
+      "singleBedDb": -0.14096741073219984
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.15,
+      "backgroundDb": -0.595131883203503,
+      "unselectedDb": -0.595131883203503,
+      "first20Db": -1.4636052594114624,
+      "wholeDb": -4.353262626649032,
+      "singleTargetDb": -0.6865055548986989,
+      "singleBedDb": -0.12035539720936377
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.0,
+      "backgroundDb": -0.056818261853076514,
+      "unselectedDb": -0.08221227120330632,
+      "first20Db": -0.9623353179502814,
+      "wholeDb": -1.151919500379004,
+      "singleTargetDb": -0.2860676612599924,
+      "singleBedDb": -0.04207817595545272
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.15,
+      "backgroundDb": -0.053133959204702846,
+      "unselectedDb": -0.07532404273977998,
+      "first20Db": -0.8744739704602038,
+      "wholeDb": -0.9907214425673704,
+      "singleTargetDb": -0.24652020257290141,
+      "singleBedDb": -0.04055250542794911
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.0,
+      "backgroundDb": -0.0002102516986628656,
+      "unselectedDb": -0.0002102516986628656,
+      "first20Db": -0.016395932997005713,
+      "wholeDb": -0.00653526622196326,
+      "singleTargetDb": -0.004136890264232471,
+      "singleBedDb": -0.00011558887344760244
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.15,
+      "backgroundDb": -0.00017888414462713582,
+      "unselectedDb": -0.00017888414462713582,
+      "first20Db": -0.014236885795268089,
+      "wholeDb": -0.005623897761381211,
+      "singleTargetDb": -0.0035525430836147822,
+      "singleBedDb": -9.841581709476393e-05
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.0,
+      "backgroundDb": -0.007466390947806369,
+      "unselectedDb": -0.007466390947806369,
+      "first20Db": -0.062480478753099256,
+      "wholeDb": -0.05262198052277642,
+      "singleTargetDb": -0.025016692480158052,
+      "singleBedDb": -0.0029948250905326183
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.15,
+      "backgroundDb": -0.006353962440434146,
+      "unselectedDb": -0.006353962440434146,
+      "first20Db": -0.054223408153401265,
+      "wholeDb": -0.04498615384255644,
+      "singleTargetDb": -0.021368572412736618,
+      "singleBedDb": -0.002547998308712351
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.0,
+      "backgroundDb": -0.6991338028853367,
+      "unselectedDb": -0.6991338028853367,
+      "first20Db": -1.0992107334605425,
+      "wholeDb": -2.1189594803173493,
+      "singleTargetDb": -1.3429822791299553,
+      "singleBedDb": -0.434583819556928
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.15,
+      "backgroundDb": -0.6166360735739217,
+      "unselectedDb": -0.6166360735739217,
+      "first20Db": -0.9780594633429834,
+      "wholeDb": -1.8686859990878655,
+      "singleTargetDb": -1.1551452310383066,
+      "singleBedDb": -0.3804610516632206
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.0,
+      "backgroundDb": -0.20823377754144629,
+      "unselectedDb": -0.20823377754144629,
+      "first20Db": -0.9989696019268056,
+      "wholeDb": -0.3438043077333497,
+      "singleTargetDb": -0.08079007834520252,
+      "singleBedDb": -0.027685621839463465
+    },
+    {
+      "cls": "gunshot",
+      "level": 0.15,
+      "backgroundDb": -0.19096929910717758,
+      "unselectedDb": -0.19096929910717758,
+      "first20Db": -0.8886118278179866,
+      "wholeDb": -0.2975329442619614,
+      "singleTargetDb": -0.06965322470583182,
+      "singleBedDb": -0.023636173014747273
+    },
+    {
+      "cls": "explosion",
+      "level": 0.0,
+      "backgroundDb": -0.20675326485535214,
+      "unselectedDb": -2.790304146876679,
+      "first20Db": -4.391051100286435,
+      "wholeDb": -0.9130971943698684,
+      "singleTargetDb": -0.4676676857979925,
+      "singleBedDb": -0.10290540514477266
+    },
+    {
+      "cls": "explosion",
+      "level": 0.15,
+      "backgroundDb": -0.18378155657864553,
+      "unselectedDb": -2.5785764312259625,
+      "first20Db": -3.825075833786049,
+      "wholeDb": -0.8146501010815616,
+      "singleTargetDb": -0.40312071717288983,
+      "singleBedDb": -0.08899034304816861
+    },
+    {
+      "cls": "explosion",
+      "level": 0.0,
+      "backgroundDb": -0.0005105109511516467,
+      "unselectedDb": -0.0005105109511516467,
+      "first20Db": -0.0029123359704519222,
+      "wholeDb": -0.0009357338578543714,
+      "singleTargetDb": -0.0007360019594197022,
+      "singleBedDb": -0.00040340605756741463
+    },
+    {
+      "cls": "explosion",
+      "level": 0.15,
+      "backgroundDb": -0.0004340897173458942,
+      "unselectedDb": -0.0004340897173458942,
+      "first20Db": -0.002475408508842687,
+      "wholeDb": -0.0007954885017162374,
+      "singleTargetDb": -0.0006257135147852474,
+      "singleBedDb": -0.0003430521998878693
+    },
+    {
+      "cls": "explosion",
+      "level": 0.0,
+      "backgroundDb": -3.393440040752205,
+      "unselectedDb": -3.393440040752205,
+      "first20Db": -11.381378677261328,
+      "wholeDb": -6.357718781507326,
+      "singleTargetDb": -4.613825248745496,
+      "singleBedDb": -2.645407115258125
+    },
+    {
+      "cls": "explosion",
+      "level": 0.15,
+      "backgroundDb": -2.9638531410612607,
+      "unselectedDb": -2.9638531410612607,
+      "first20Db": -9.009691701647013,
+      "wholeDb": -5.463607193190821,
+      "singleTargetDb": -3.8884578844047537,
+      "singleBedDb": -2.271937700900979
+    },
+    {
+      "cls": "explosion",
+      "level": 0.0,
+      "backgroundDb": -0.002402025888154342,
+      "unselectedDb": -0.002402025888154342,
+      "first20Db": -0.0033706101305782045,
+      "wholeDb": -0.0076517638040845635,
+      "singleTargetDb": -0.005791376578474549,
+      "singleBedDb": -0.001938646408946706
+    },
+    {
+      "cls": "explosion",
+      "level": 0.15,
+      "backgroundDb": -0.002043653442846619,
+      "unselectedDb": -0.002043653442846619,
+      "first20Db": -0.002864770959457716,
+      "wholeDb": -0.0065052240342267946,
+      "singleTargetDb": -0.00492352940041063,
+      "singleBedDb": -0.001649312306551547
+    },
+    {
+      "cls": "explosion",
+      "level": 0.0,
+      "backgroundDb": -0.00046623712630041326,
+      "unselectedDb": -0.00046623712630041326,
+      "first20Db": -0.009409928481141147,
+      "wholeDb": -0.005672015307086986,
+      "singleTargetDb": -0.004989725948062007,
+      "singleBedDb": -0.00033350489106172575
+    },
+    {
+      "cls": "explosion",
+      "level": 0.15,
+      "backgroundDb": -0.00039637489589740846,
+      "unselectedDb": -0.00039637489589740846,
+      "first20Db": -0.007998668198119261,
+      "wholeDb": -0.004821883524313475,
+      "singleTargetDb": -0.004241738318005412,
+      "singleBedDb": -0.00028352774353570533
+    },
+    {
+      "cls": "explosion",
+      "level": 0.0,
+      "backgroundDb": -2.0530299008801105,
+      "unselectedDb": -8.754818529037964,
+      "first20Db": -10.774669596053636,
+      "wholeDb": -6.441794936808275,
+      "singleTargetDb": -3.8070866702443484,
+      "singleBedDb": -1.3907729164449003
+    },
+    {
+      "cls": "explosion",
+      "level": 0.15,
+      "backgroundDb": -1.8733262341034294,
+      "unselectedDb": -7.505492934299652,
+      "first20Db": -8.82522493220234,
+      "wholeDb": -5.577350699220338,
+      "singleTargetDb": -3.1912570791409105,
+      "singleBedDb": -1.2109247017013145
+    },
+    {
+      "cls": "explosion",
+      "level": 0.0,
+      "backgroundDb": -0.0015948392630789512,
+      "unselectedDb": -0.0015948392630789512,
+      "first20Db": -0.3809679539119005,
+      "wholeDb": -0.05551862039414331,
+      "singleTargetDb": -0.04643109205829443,
+      "singleBedDb": -0.0014970240524855168
+    },
+    {
+      "cls": "explosion",
+      "level": 0.15,
+      "backgroundDb": -0.0015243559169795633,
+      "unselectedDb": -0.0015243559169795633,
+      "first20Db": -0.3260516713540937,
+      "wholeDb": -0.048576464212236915,
+      "singleTargetDb": -0.040665129913467504,
+      "singleBedDb": -0.0014398472088090913
+    },
+    {
+      "cls": "explosion",
+      "level": 0.0,
+      "backgroundDb": -0.06916222381400691,
+      "unselectedDb": -0.06916222381400691,
+      "first20Db": -0.7569589633025603,
+      "wholeDb": -0.3822247358256214,
+      "singleTargetDb": -0.31242579176814844,
+      "singleBedDb": -0.06736554230854105
+    },
+    {
+      "cls": "explosion",
+      "level": 0.15,
+      "backgroundDb": -0.06769582168620393,
+      "unselectedDb": -0.06769582168620393,
+      "first20Db": -0.6595669140827967,
+      "wholeDb": -0.33078491191478515,
+      "singleTargetDb": -0.2690884354074098,
+      "singleBedDb": -0.06615667250216657
+    },
+    {
+      "cls": "explosion",
+      "level": 0.0,
+      "backgroundDb": -0.5174257294888279,
+      "unselectedDb": -0.5174257294888279,
+      "first20Db": -1.0663512064307545,
+      "wholeDb": -1.6256875547000746,
+      "singleTargetDb": -1.2902205082567095,
+      "singleBedDb": -0.3646858661743296
+    },
+    {
+      "cls": "explosion",
+      "level": 0.15,
+      "backgroundDb": -0.4553642060105282,
+      "unselectedDb": -0.4553642060105282,
+      "first20Db": -0.9107097554354803,
+      "wholeDb": -1.3975638026704025,
+      "singleTargetDb": -1.1031292077956614,
+      "singleBedDb": -0.3193399137801389
+    },
+    {
+      "cls": "explosion",
+      "level": 0.0,
+      "backgroundDb": -0.20713841948532694,
+      "unselectedDb": -0.20713841948532694,
+      "first20Db": -4.707675668475993,
+      "wholeDb": -5.619912444560761,
+      "singleTargetDb": -4.310437112386655,
+      "singleBedDb": -0.16729328392663323
+    },
+    {
+      "cls": "explosion",
+      "level": 0.15,
+      "backgroundDb": -0.18103388833580672,
+      "unselectedDb": -0.18103388833580672,
+      "first20Db": -4.023872585779186,
+      "wholeDb": -4.956421998608703,
+      "singleTargetDb": -3.6768007149170048,
+      "singleBedDb": -0.14535056268163216
+    },
+    {
+      "cls": "explosion",
+      "level": 0.0,
+      "backgroundDb": -0.17878552709509138,
+      "unselectedDb": -0.17878552709509138,
+      "first20Db": -2.264643477954026,
+      "wholeDb": -2.7850553840721135,
+      "singleTargetDb": -2.277907976418636,
+      "singleBedDb": -0.11693515023879897
+    },
+    {
+      "cls": "explosion",
+      "level": 0.15,
+      "backgroundDb": -0.1560367486256309,
+      "unselectedDb": -0.1560367486256309,
+      "first20Db": -1.9126336610309145,
+      "wholeDb": -2.411521767228906,
+      "singleTargetDb": -1.9585655845598635,
+      "singleBedDb": -0.1018899103915273
+    },
+    {
+      "cls": "explosion",
+      "level": 0.0,
+      "backgroundDb": -1.6766279456820465,
+      "unselectedDb": -2.2270001750368613,
+      "first20Db": -3.7964390142563387,
+      "wholeDb": -6.588014470158461,
+      "singleTargetDb": -5.334334253277067,
+      "singleBedDb": -1.3008194709639591
+    },
+    {
+      "cls": "explosion",
+      "level": 0.15,
+      "backgroundDb": -1.459103186429592,
+      "unselectedDb": -1.9579730617210092,
+      "first20Db": -3.305001728790538,
+      "wholeDb": -5.649849667815111,
+      "singleTargetDb": -4.530590193691516,
+      "singleBedDb": -1.1227141683862187
+    },
+    {
+      "cls": "explosion",
+      "level": 0.0,
+      "backgroundDb": -3.5611850120567814,
+      "unselectedDb": -3.5611850120567814,
+      "first20Db": -5.474327207434694,
+      "wholeDb": -6.768652597763135,
+      "singleTargetDb": -4.783764500682591,
+      "singleBedDb": -2.963540153640714
+    },
+    {
+      "cls": "explosion",
+      "level": 0.15,
+      "backgroundDb": -3.0866667119721862,
+      "unselectedDb": -3.0866667119721862,
+      "first20Db": -4.695518633223875,
+      "wholeDb": -5.765049717590866,
+      "singleTargetDb": -4.064239638236969,
+      "singleBedDb": -2.5478665336909705
+    },
+    {
+      "cls": "explosion",
+      "level": 0.0,
+      "backgroundDb": -0.7520687070013334,
+      "unselectedDb": -0.7520687070013334,
+      "first20Db": -7.655221899434231,
+      "wholeDb": -5.923852126672404,
+      "singleTargetDb": -4.06882818726758,
+      "singleBedDb": -0.501251409192126
+    },
+    {
+      "cls": "explosion",
+      "level": 0.15,
+      "backgroundDb": -0.6455432540074434,
+      "unselectedDb": -0.6455432540074434,
+      "first20Db": -6.323750255886714,
+      "wholeDb": -5.011434747491377,
+      "singleTargetDb": -3.3912488090274566,
+      "singleBedDb": -0.42837658102126097
+    },
+    {
+      "cls": "explosion",
+      "level": 0.0,
+      "backgroundDb": -0.0037231387436571168,
+      "unselectedDb": -0.0037231387436571168,
+      "first20Db": -0.00043361401162053345,
+      "wholeDb": -0.007496079337300234,
+      "singleTargetDb": -0.007071438874211327,
+      "singleBedDb": -0.0033011110548512514
+    },
+    {
+      "cls": "explosion",
+      "level": 0.15,
+      "backgroundDb": -0.0031657007783999352,
+      "unselectedDb": -0.0031657007783999352,
+      "first20Db": -0.00036888839862395497,
+      "wholeDb": -0.006372642712203665,
+      "singleTargetDb": -0.006011729953195589,
+      "singleBedDb": -0.0028065731628362654
+    },
+    {
+      "cls": "explosion",
+      "level": 0.0,
+      "backgroundDb": -0.0018495454363091023,
+      "unselectedDb": -0.00029960167354149914,
+      "first20Db": -0.004782843091046203,
+      "wholeDb": -0.005075991245954843,
+      "singleTargetDb": -0.0037916297763030938,
+      "singleBedDb": -0.0009576719198749606
+    },
+    {
+      "cls": "explosion",
+      "level": 0.15,
+      "backgroundDb": -0.0015722698166675017,
+      "unselectedDb": -0.00025483246814091837,
+      "first20Db": -0.004065674081521367,
+      "wholeDb": -0.004315144069631638,
+      "singleTargetDb": -0.0032232460707018024,
+      "singleBedDb": -0.0008141038769125994
+    },
+    {
+      "cls": "explosion",
+      "level": 0.0,
+      "backgroundDb": -0.06938352501833724,
+      "unselectedDb": -0.06938352501833724,
+      "first20Db": -2.399100569744154,
+      "wholeDb": -0.6370535139329252,
+      "singleTargetDb": -0.5803619740248468,
+      "singleBedDb": -0.06315914047451805
+    },
+    {
+      "cls": "explosion",
+      "level": 0.15,
+      "backgroundDb": -0.06252223962930142,
+      "unselectedDb": -0.06252223962930142,
+      "first20Db": -2.0802637787651195,
+      "wholeDb": -0.56515513910868,
+      "singleTargetDb": -0.5120888232476702,
+      "singleBedDb": -0.05712701840462283
+    },
+    {
+      "cls": "explosion",
+      "level": 0.0,
+      "backgroundDb": -0.054515917120242535,
+      "unselectedDb": -0.054515917120242535,
+      "first20Db": -0.10958640703744187,
+      "wholeDb": -0.37321231115945686,
+      "singleTargetDb": -0.27483213537580486,
+      "singleBedDb": -0.05113477613769228
+    },
+    {
+      "cls": "explosion",
+      "level": 0.15,
+      "backgroundDb": -0.052949645360453386,
+      "unselectedDb": -0.052949645360453386,
+      "first20Db": -0.09377902389057649,
+      "wholeDb": -0.3273640058264391,
+      "singleTargetDb": -0.24143792615223125,
+      "singleBedDb": -0.050032193850925194
+    },
+    {
+      "cls": "explosion",
+      "level": 0.0,
+      "backgroundDb": -0.03006625450403748,
+      "unselectedDb": -0.03006625450403748,
+      "first20Db": -0.0015611483063236273,
+      "wholeDb": -0.4405638050393041,
+      "singleTargetDb": -0.3525185174437056,
+      "singleBedDb": -0.021693173636884083
+    },
+    {
+      "cls": "explosion",
+      "level": 0.15,
+      "backgroundDb": -0.02561660180305267,
+      "unselectedDb": -0.02561660180305267,
+      "first20Db": -0.001326994700755192,
+      "wholeDb": -0.38054612119723447,
+      "singleTargetDb": -0.303624925318724,
+      "singleBedDb": -0.01846472576914982
+    },
+    {
+      "cls": "explosion",
+      "level": 0.0,
+      "backgroundDb": -2.1109143259472325,
+      "unselectedDb": -2.1109143259472325,
+      "first20Db": -18.208934848943958,
+      "wholeDb": -11.207738433372453,
+      "singleTargetDb": -6.9539142639777545,
+      "singleBedDb": -2.0221216276242915
+    },
+    {
+      "cls": "explosion",
+      "level": 0.15,
+      "backgroundDb": -1.8328242335940184,
+      "unselectedDb": -1.8328242335940184,
+      "first20Db": -12.880509117102081,
+      "wholeDb": -9.503374081538803,
+      "singleTargetDb": -5.707503835292513,
+      "singleBedDb": -1.741382868090853
+    },
+    {
+      "cls": "explosion",
+      "level": 0.0,
+      "backgroundDb": -0.8170559172171479,
+      "unselectedDb": -0.8170559172171479,
+      "first20Db": -8.940646017017121,
+      "wholeDb": -3.193936870037552,
+      "singleTargetDb": -2.1728919325297573,
+      "singleBedDb": -0.5685789512926535
+    },
+    {
+      "cls": "explosion",
+      "level": 0.15,
+      "backgroundDb": -0.7076361602388914,
+      "unselectedDb": -0.7076361602388914,
+      "first20Db": -7.532404762990622,
+      "wholeDb": -2.84385182384902,
+      "singleTargetDb": -1.8607778201940581,
+      "singleBedDb": -0.4915298518777986
+    },
+    {
+      "cls": "explosion",
+      "level": 0.0,
+      "backgroundDb": -0.41665188817629795,
+      "unselectedDb": -0.41665188817629795,
+      "first20Db": -1.055127684598795,
+      "wholeDb": -3.3289472530745563,
+      "singleTargetDb": -2.8756789750515415,
+      "singleBedDb": -0.3518533347926925
+    },
+    {
+      "cls": "explosion",
+      "level": 0.15,
+      "backgroundDb": -0.3573758192557017,
+      "unselectedDb": -0.3573758192557017,
+      "first20Db": -0.8942758112257427,
+      "wholeDb": -2.8728680304535796,
+      "singleTargetDb": -2.4707485524111847,
+      "singleBedDb": -0.30133851120613653
+    },
+    {
+      "cls": "explosion",
+      "level": 0.0,
+      "backgroundDb": -0.18233716473871034,
+      "unselectedDb": -0.1966460963068528,
+      "first20Db": -3.2979531112035225,
+      "wholeDb": -0.937489154018034,
+      "singleTargetDb": -0.7155291755321568,
+      "singleBedDb": -0.16510975590699123
+    },
+    {
+      "cls": "explosion",
+      "level": 0.15,
+      "backgroundDb": -0.17403602140459343,
+      "unselectedDb": -0.17796562941423338,
+      "first20Db": -2.8131299765100852,
+      "wholeDb": -0.8118568940969034,
+      "singleTargetDb": -0.6145145453865268,
+      "singleBedDb": -0.15929173308291453
+    },
+    {
+      "cls": "explosion",
+      "level": 0.0,
+      "backgroundDb": -0.00017078291783992786,
+      "unselectedDb": -0.0005617522922770817,
+      "first20Db": -0.0029389438625273584,
+      "wholeDb": -0.0007969523478796642,
+      "singleTargetDb": -0.0004569409348503611,
+      "singleBedDb": -5.422626770871101e-05
+    },
+    {
+      "cls": "explosion",
+      "level": 0.15,
+      "backgroundDb": -0.00014533492211681707,
+      "unselectedDb": -0.00047835152846113923,
+      "first20Db": -0.0025022956089238786,
+      "wholeDb": -0.0006785222136870417,
+      "singleTargetDb": -0.00038881690251436836,
+      "singleBedDb": -4.6155923429330975e-05
+    },
+    {
+      "cls": "explosion",
+      "level": 0.0,
+      "backgroundDb": -0.005495780794025972,
+      "unselectedDb": -0.005495780794025972,
+      "first20Db": -0.015121190137070493,
+      "wholeDb": -0.007159848222974805,
+      "singleTargetDb": -0.005779682827281393,
+      "singleBedDb": -0.004615729636257678
+    },
+    {
+      "cls": "explosion",
+      "level": 0.15,
+      "backgroundDb": -0.004694574287900861,
+      "unselectedDb": -0.004694574287900861,
+      "first20Db": -0.013203479700155667,
+      "wholeDb": -0.006145324838004495,
+      "singleTargetDb": -0.004931639981401961,
+      "singleBedDb": -0.003940969100446758
+    },
+    {
+      "cls": "explosion",
+      "level": 0.0,
+      "backgroundDb": -3.3955142009933854,
+      "unselectedDb": -3.3955142009933854,
+      "first20Db": -8.837115469248147,
+      "wholeDb": -8.571466397307361,
+      "singleTargetDb": -4.3680046981956,
+      "singleBedDb": -2.176941687072803
+    },
+    {
+      "cls": "explosion",
+      "level": 0.15,
+      "backgroundDb": -2.931163442518599,
+      "unselectedDb": -2.931163442518599,
+      "first20Db": -7.5400923676917575,
+      "wholeDb": -7.2741508903317795,
+      "singleTargetDb": -3.686657813839248,
+      "singleBedDb": -1.8708236102024889
+    },
+    {
+      "cls": "explosion",
+      "level": 0.0,
+      "backgroundDb": -0.0002130536867919346,
+      "unselectedDb": -0.0002130536867919346,
+      "first20Db": -0.0009116691737083658,
+      "wholeDb": -0.0006217583448941086,
+      "singleTargetDb": -0.00031843283206566914,
+      "singleBedDb": -0.00011907260428835806
+    },
+    {
+      "cls": "explosion",
+      "level": 0.15,
+      "backgroundDb": -0.00018113788948024895,
+      "unselectedDb": -0.00018113788948024895,
+      "first20Db": -0.0007750907725607896,
+      "wholeDb": -0.0005287267020305336,
+      "singleTargetDb": -0.0002708313008453958,
+      "singleBedDb": -0.00010124640901496126
+    },
+    {
+      "cls": "explosion",
+      "level": 0.0,
+      "backgroundDb": -4.783594417990258,
+      "unselectedDb": -5.240378311388531,
+      "first20Db": -16.35769521641905,
+      "wholeDb": -10.701284870675972,
+      "singleTargetDb": -4.929874870710322,
+      "singleBedDb": -3.44003601281268
+    },
+    {
+      "cls": "explosion",
+      "level": 0.15,
+      "backgroundDb": -4.058880475852687,
+      "unselectedDb": -4.478507426823872,
+      "first20Db": -12.428749852417859,
+      "wholeDb": -8.8640410869875,
+      "singleTargetDb": -4.121162444188467,
+      "singleBedDb": -2.901414415510053
+    },
+    {
+      "cls": "explosion",
+      "level": 0.0,
+      "backgroundDb": -2.4761561619844787,
+      "unselectedDb": -2.4761561619844787,
+      "first20Db": -0.6233019532628151,
+      "wholeDb": -1.7842922360145228,
+      "singleTargetDb": -1.4160533176700212,
+      "singleBedDb": -2.196313598262095
+    },
+    {
+      "cls": "explosion",
+      "level": 0.15,
+      "backgroundDb": -2.1156043979112287,
+      "unselectedDb": -2.1156043979112287,
+      "first20Db": -0.5701515699533355,
+      "wholeDb": -1.5367868017545678,
+      "singleTargetDb": -1.2153399623271728,
+      "singleBedDb": -1.876661329523464
+    },
+    {
+      "cls": "explosion",
+      "level": 0.0,
+      "backgroundDb": -0.06536070043884129,
+      "unselectedDb": -0.06536070043884129,
+      "first20Db": -0.0832674820702147,
+      "wholeDb": -0.06678273665718078,
+      "singleTargetDb": -0.049897438648654896,
+      "singleBedDb": -0.03736959108031975
+    },
+    {
+      "cls": "explosion",
+      "level": 0.15,
+      "backgroundDb": -0.059219834465946614,
+      "unselectedDb": -0.059219834465946614,
+      "first20Db": -0.07198154810479454,
+      "wholeDb": -0.060913531998874865,
+      "singleTargetDb": -0.046444896282849424,
+      "singleBedDb": -0.03539161356938038
+    },
+    {
+      "cls": "explosion",
+      "level": 0.0,
+      "backgroundDb": -0.5133837747614829,
+      "unselectedDb": -0.7559124890100772,
+      "first20Db": -0.9124951999837533,
+      "wholeDb": -1.8253891933617086,
+      "singleTargetDb": -1.1696585127508012,
+      "singleBedDb": -0.3242867040570846
+    },
+    {
+      "cls": "explosion",
+      "level": 0.15,
+      "backgroundDb": -0.45121016792128643,
+      "unselectedDb": -0.6863658125923554,
+      "first20Db": -0.7920737049780456,
+      "wholeDb": -1.5904325136296658,
+      "singleTargetDb": -1.011573156455685,
+      "singleBedDb": -0.2859272501843172
+    },
+    {
+      "cls": "explosion",
+      "level": 0.0,
+      "backgroundDb": -0.13810372105370608,
+      "unselectedDb": -0.13810372105370608,
+      "first20Db": -0.002978896534180448,
+      "wholeDb": -0.33562927304276846,
+      "singleTargetDb": -0.32276949229415575,
+      "singleBedDb": -0.13262716691938617
+    },
+    {
+      "cls": "explosion",
+      "level": 0.15,
+      "backgroundDb": -0.12386935868674252,
+      "unselectedDb": -0.12386935868674252,
+      "first20Db": -0.0025319630470794626,
+      "wholeDb": -0.29295315441848224,
+      "singleTargetDb": -0.2816768440707473,
+      "singleBedDb": -0.1190833974285599
+    },
+    {
+      "cls": "fragment",
+      "level": 0.0,
+      "backgroundDb": -0.0853662157416317,
+      "unselectedDb": -0.0853662157416317,
+      "first20Db": -12.344214278826776,
+      "wholeDb": -15.387240039706718,
+      "singleTargetDb": -15.309358780487862,
+      "singleBedDb": -0.06704103822947063
+    },
+    {
+      "cls": "fragment",
+      "level": 0.15,
+      "backgroundDb": -0.0736672092340199,
+      "unselectedDb": -0.0736672092340199,
+      "first20Db": -9.418998761777464,
+      "wholeDb": -11.609097342688827,
+      "singleTargetDb": -11.566235314260929,
+      "singleBedDb": -0.058062370021427154
+    },
+    {
+      "cls": "fragment",
+      "level": 0.0,
+      "backgroundDb": -0.8711207552547999,
+      "unselectedDb": -0.8711207552547999,
+      "first20Db": -10.687775099994209,
+      "wholeDb": -12.804262800167397,
+      "singleTargetDb": -12.232933213544277,
+      "singleBedDb": -0.6614173377170698
+    },
+    {
+      "cls": "fragment",
+      "level": 0.15,
+      "backgroundDb": -0.7544005423446553,
+      "unselectedDb": -0.7544005423446553,
+      "first20Db": -8.37701311932937,
+      "wholeDb": -9.840221850137608,
+      "singleTargetDb": -9.5027096797919,
+      "singleBedDb": -0.5745669557280804
+    },
+    {
+      "cls": "fragment",
+      "level": 0.0,
+      "backgroundDb": -2.6708955694495646,
+      "unselectedDb": -1.151067925785902,
+      "first20Db": -7.605814661069571,
+      "wholeDb": -11.886715123776991,
+      "singleTargetDb": -11.14662305078959,
+      "singleBedDb": -2.3417064282800952
+    },
+    {
+      "cls": "fragment",
+      "level": 0.15,
+      "backgroundDb": -2.405849535000884,
+      "unselectedDb": -1.0356090511338172,
+      "first20Db": -6.013541073208715,
+      "wholeDb": -9.213078979182526,
+      "singleTargetDb": -8.758843305222053,
+      "singleBedDb": -2.130078752941239
+    },
+    {
+      "cls": "fragment",
+      "level": 0.0,
+      "backgroundDb": -15.14459138652736,
+      "unselectedDb": -15.14459138652736,
+      "first20Db": -14.62006404617604,
+      "wholeDb": -21.533336001227102,
+      "singleTargetDb": -21.666639173125397,
+      "singleBedDb": -14.86321193917265
+    },
+    {
+      "cls": "fragment",
+      "level": 0.15,
+      "backgroundDb": -12.215500686844727,
+      "unselectedDb": -12.215500686844727,
+      "first20Db": -11.341214656077433,
+      "wholeDb": -14.399252012420112,
+      "singleTargetDb": -14.39353734991937,
+      "singleBedDb": -12.080204131837512
+    },
+    {
+      "cls": "fragment",
+      "level": 0.0,
+      "backgroundDb": -1.5990043187454739,
+      "unselectedDb": -1.5990043187454739,
+      "first20Db": -21.592886932407044,
+      "wholeDb": -21.00480638713288,
+      "singleTargetDb": -20.861179767597843,
+      "singleBedDb": -1.5434799006560445
+    },
+    {
+      "cls": "fragment",
+      "level": 0.15,
+      "backgroundDb": -1.4036497975835922,
+      "unselectedDb": -1.4036497975835922,
+      "first20Db": -14.693770573485772,
+      "wholeDb": -14.452179307104968,
+      "singleTargetDb": -14.400531228565152,
+      "singleBedDb": -1.3565940707776167
+    },
+    {
+      "cls": "fragment",
+      "level": 0.0,
+      "backgroundDb": -0.6111383314828498,
+      "unselectedDb": -0.6111383314828498,
+      "first20Db": -1.6988866839434205,
+      "wholeDb": -3.012621374496824,
+      "singleTargetDb": -2.963146107621898,
+      "singleBedDb": -0.5363391909518015
+    },
+    {
+      "cls": "fragment",
+      "level": 0.15,
+      "backgroundDb": -0.5277189521816129,
+      "unselectedDb": -0.5277189521816129,
+      "first20Db": -1.4228962685165638,
+      "wholeDb": -2.5507206882157796,
+      "singleTargetDb": -2.511325621769439,
+      "singleBedDb": -0.4643908117994743
+    },
+    {
+      "cls": "fragment",
+      "level": 0.0,
+      "backgroundDb": -0.9405240003060577,
+      "unselectedDb": -0.9405240003060577,
+      "first20Db": -17.32826608813825,
+      "wholeDb": -14.637625367278497,
+      "singleTargetDb": -14.961808772410478,
+      "singleBedDb": -0.7823360619971585
+    },
+    {
+      "cls": "fragment",
+      "level": 0.15,
+      "backgroundDb": -0.8191566841288997,
+      "unselectedDb": -0.8191566841288997,
+      "first20Db": -13.369072439748502,
+      "wholeDb": -11.07649412258602,
+      "singleTargetDb": -11.161054903991733,
+      "singleBedDb": -0.6843967055020199
+    },
+    {
+      "cls": "fragment",
+      "level": 0.0,
+      "backgroundDb": -0.5212016392205914,
+      "unselectedDb": -0.5212016392205914,
+      "first20Db": -13.491789283242579,
+      "wholeDb": -16.04646137141828,
+      "singleTargetDb": -15.931752200211506,
+      "singleBedDb": -0.4646804471986805
+    },
+    {
+      "cls": "fragment",
+      "level": 0.15,
+      "backgroundDb": -0.4508281438671544,
+      "unselectedDb": -0.4508281438671544,
+      "first20Db": -10.061659020992774,
+      "wholeDb": -12.245644352218633,
+      "singleTargetDb": -12.194097862821982,
+      "singleBedDb": -0.40271898137863493
+    },
+    {
+      "cls": "fragment",
+      "level": 0.0,
+      "backgroundDb": -0.17622634546005195,
+      "unselectedDb": -0.15701174860710973,
+      "first20Db": -6.542424535191787,
+      "wholeDb": -9.179941765577276,
+      "singleTargetDb": -8.569170496805246,
+      "singleBedDb": -0.08355453698603431
+    },
+    {
+      "cls": "fragment",
+      "level": 0.15,
+      "backgroundDb": -0.1514436437543163,
+      "unselectedDb": -0.13495394291818597,
+      "first20Db": -5.2369233236528,
+      "wholeDb": -7.272474709752494,
+      "singleTargetDb": -6.8500076596265735,
+      "singleBedDb": -0.07209582988587553
+    },
+    {
+      "cls": "fragment",
+      "level": 0.0,
+      "backgroundDb": -1.1128979242936645,
+      "unselectedDb": -1.1128979242936645,
+      "first20Db": -21.307925554010616,
+      "wholeDb": -20.331253913696923,
+      "singleTargetDb": -20.146626711467693,
+      "singleBedDb": -0.9203621780716814
+    },
+    {
+      "cls": "fragment",
+      "level": 0.15,
+      "backgroundDb": -0.9607908221130561,
+      "unselectedDb": -0.9607908221130561,
+      "first20Db": -14.82083053128977,
+      "wholeDb": -14.410111762035472,
+      "singleTargetDb": -14.355717795914833,
+      "singleBedDb": -0.7965473099000426
+    },
+    {
+      "cls": "fragment",
+      "level": 0.0,
+      "backgroundDb": -0.2549320713367414,
+      "unselectedDb": -0.2549320713367414,
+      "first20Db": -2.0916278228351555,
+      "wholeDb": -1.0497138864824413,
+      "singleTargetDb": -8.140272870733241,
+      "singleBedDb": -0.019483405912069644
+    },
+    {
+      "cls": "fragment",
+      "level": 0.15,
+      "backgroundDb": -0.2200467149942278,
+      "unselectedDb": -0.2200467149942278,
+      "first20Db": -1.7676648082080022,
+      "wholeDb": -0.9190849564439147,
+      "singleTargetDb": -6.601817679746502,
+      "singleBedDb": -0.018218945258013385
+    },
+    {
+      "cls": "fragment",
+      "level": 0.0,
+      "backgroundDb": -0.3824285008741016,
+      "unselectedDb": -0.3824285008741016,
+      "first20Db": -14.297233320309635,
+      "wholeDb": -18.69704733199887,
+      "singleTargetDb": -18.52915591151951,
+      "singleBedDb": -0.3091010846075851
+    },
+    {
+      "cls": "fragment",
+      "level": 0.15,
+      "backgroundDb": -0.3388499078548173,
+      "unselectedDb": -0.3388499078548173,
+      "first20Db": -10.80266246870358,
+      "wholeDb": -13.467231968552634,
+      "singleTargetDb": -13.411685163677445,
+      "singleBedDb": -0.2764349812623606
+    },
+    {
+      "cls": "fragment",
+      "level": 0.0,
+      "backgroundDb": -0.24879048458122477,
+      "unselectedDb": -2.0092588986668427,
+      "first20Db": -7.757183854478863,
+      "wholeDb": -7.989312884734399,
+      "singleTargetDb": -7.397698581621681,
+      "singleBedDb": -0.09702293699374256
+    },
+    {
+      "cls": "fragment",
+      "level": 0.15,
+      "backgroundDb": -0.2152894697804328,
+      "unselectedDb": -1.78339091343334,
+      "first20Db": -6.1180217554218554,
+      "wholeDb": -6.367201901597356,
+      "singleTargetDb": -5.957827339326737,
+      "singleBedDb": -0.08444159178763093
+    },
+    {
+      "cls": "fragment",
+      "level": 0.0,
+      "backgroundDb": -0.35711535022747265,
+      "unselectedDb": -0.35711535022747265,
+      "first20Db": -2.6840712565096014,
+      "wholeDb": -4.787131393697039,
+      "singleTargetDb": -12.849322967386323,
+      "singleBedDb": -0.10038562221639968
+    },
+    {
+      "cls": "fragment",
+      "level": 0.15,
+      "backgroundDb": -0.30900180618639617,
+      "unselectedDb": -0.30900180618639617,
+      "first20Db": -2.2643046879965967,
+      "wholeDb": -4.267192005170014,
+      "singleTargetDb": -10.083802958407036,
+      "singleBedDb": -0.08752269605040357
+    },
+    {
+      "cls": "fragment",
+      "level": 0.0,
+      "backgroundDb": -0.03637820416190202,
+      "unselectedDb": -0.014841849033838601,
+      "first20Db": -1.82376791900094,
+      "wholeDb": -5.222897594768496,
+      "singleTargetDb": -4.998278491841343,
+      "singleBedDb": -0.017179834418306818
+    },
+    {
+      "cls": "fragment",
+      "level": 0.15,
+      "backgroundDb": -0.031177305036830975,
+      "unselectedDb": -0.012687114768341619,
+      "first20Db": -1.5430165622955254,
+      "wholeDb": -4.387096393046884,
+      "singleTargetDb": -4.212422533331856,
+      "singleBedDb": -0.014813543355399533
+    },
+    {
+      "cls": "fragment",
+      "level": 0.0,
+      "backgroundDb": -0.4081677956923913,
+      "unselectedDb": -0.4081677956923913,
+      "first20Db": -8.860339974923013,
+      "wholeDb": -7.262195695661151,
+      "singleTargetDb": -14.66887882824064,
+      "singleBedDb": -0.24292942259494313
+    },
+    {
+      "cls": "fragment",
+      "level": 0.15,
+      "backgroundDb": -0.3536306685748281,
+      "unselectedDb": -0.3536306685748281,
+      "first20Db": -7.39822744815484,
+      "wholeDb": -6.345366742069658,
+      "singleTargetDb": -11.085065704116682,
+      "singleBedDb": -0.2110598900176215
+    },
+    {
+      "cls": "fragment",
+      "level": 0.0,
+      "backgroundDb": -0.3524944398856843,
+      "unselectedDb": -0.3672706916020734,
+      "first20Db": -19.41586215745137,
+      "wholeDb": -19.83807343057832,
+      "singleTargetDb": -19.302349106148444,
+      "singleBedDb": -0.29910799292244655
+    },
+    {
+      "cls": "fragment",
+      "level": 0.15,
+      "backgroundDb": -0.310577822823905,
+      "unselectedDb": -0.32187062865175414,
+      "first20Db": -12.531805837367884,
+      "wholeDb": -13.584247639603042,
+      "singleTargetDb": -13.358633213985126,
+      "singleBedDb": -0.26513087722950396
+    },
+    {
+      "cls": "fragment",
+      "level": 0.0,
+      "backgroundDb": -0.9427438922036647,
+      "unselectedDb": -0.9427438922036647,
+      "first20Db": -15.199027239003161,
+      "wholeDb": -18.365787018559374,
+      "singleTargetDb": -18.18576035209461,
+      "singleBedDb": -0.8524461092330451
+    },
+    {
+      "cls": "fragment",
+      "level": 0.15,
+      "backgroundDb": -0.8505301529216659,
+      "unselectedDb": -0.8505301529216659,
+      "first20Db": -11.28189743095579,
+      "wholeDb": -13.27464420131398,
+      "singleTargetDb": -13.211346506174069,
+      "singleBedDb": -0.7736089820480997
+    },
+    {
+      "cls": "fragment",
+      "level": 0.0,
+      "backgroundDb": -0.126915351695527,
+      "unselectedDb": -0.126915351695527,
+      "first20Db": -14.44235718818112,
+      "wholeDb": -14.204236226955071,
+      "singleTargetDb": -13.897973093645227,
+      "singleBedDb": -0.07741152348957227
+    },
+    {
+      "cls": "fragment",
+      "level": 0.15,
+      "backgroundDb": -0.10934739154596693,
+      "unselectedDb": -0.10934739154596693,
+      "first20Db": -11.181382930071491,
+      "wholeDb": -11.149139160878006,
+      "singleTargetDb": -10.99344277940143,
+      "singleBedDb": -0.06698207101531779
+    },
+    {
+      "cls": "fragment",
+      "level": 0.0,
+      "backgroundDb": -0.627805952571619,
+      "unselectedDb": -0.7462135717887932,
+      "first20Db": -6.388510956730803,
+      "wholeDb": -3.4863824115486293,
+      "singleTargetDb": -3.04833758414466,
+      "singleBedDb": -0.12120623525464184
+    },
+    {
+      "cls": "fragment",
+      "level": 0.15,
+      "backgroundDb": -0.5477099287381013,
+      "unselectedDb": -0.6562807663077957,
+      "first20Db": -5.139305324711803,
+      "wholeDb": -2.9457222409194133,
+      "singleTargetDb": -2.5868358118079455,
+      "singleBedDb": -0.10351819160655659
+    },
+    {
+      "cls": "fragment",
+      "level": 0.0,
+      "backgroundDb": -0.09909591874973375,
+      "unselectedDb": -0.09909591874973375,
+      "first20Db": -11.984840522267277,
+      "wholeDb": -16.50108775351514,
+      "singleTargetDb": -16.316032707606524,
+      "singleBedDb": -0.08180080372865386
+    },
+    {
+      "cls": "fragment",
+      "level": 0.15,
+      "backgroundDb": -0.08923500886774849,
+      "unselectedDb": -0.08923500886774849,
+      "first20Db": -9.883200878404564,
+      "wholeDb": -12.570283675949787,
+      "singleTargetDb": -12.49187166152752,
+      "singleBedDb": -0.0744687585256145
+    },
+    {
+      "cls": "fragment",
+      "level": 0.0,
+      "backgroundDb": -0.12716214574071544,
+      "unselectedDb": -0.12716214574071544,
+      "first20Db": -0.35111739205262554,
+      "wholeDb": -4.15160939156415,
+      "singleTargetDb": -4.143670734807296,
+      "singleBedDb": -0.121295890734965
+    },
+    {
+      "cls": "fragment",
+      "level": 0.15,
+      "backgroundDb": -0.10947982330610796,
+      "unselectedDb": -0.10947982330610796,
+      "first20Db": -0.2976665265344936,
+      "wholeDb": -3.510828311901521,
+      "singleTargetDb": -3.504297553945173,
+      "singleBedDb": -0.10448302178404303
+    },
+    {
+      "cls": "fragment",
+      "level": 0.0,
+      "backgroundDb": -1.2252610604163547,
+      "unselectedDb": -0.764291890942572,
+      "first20Db": -9.947976294061716,
+      "wholeDb": -4.111540459928612,
+      "singleTargetDb": -3.9171320149505244,
+      "singleBedDb": -1.1666840967153531
+    },
+    {
+      "cls": "fragment",
+      "level": 0.15,
+      "backgroundDb": -1.0531468926975136,
+      "unselectedDb": -0.6627667307385138,
+      "first20Db": -7.833606423248726,
+      "wholeDb": -3.4831812465573386,
+      "singleTargetDb": -3.322537886368897,
+      "singleBedDb": -1.0042417093540204
+    },
+    {
+      "cls": "fragment",
+      "level": 0.0,
+      "backgroundDb": -0.5088814810414332,
+      "unselectedDb": -0.5088814810414332,
+      "first20Db": -22.558474699655946,
+      "wholeDb": -18.61205283873677,
+      "singleTargetDb": -17.970755117537685,
+      "singleBedDb": -0.3794885249556856
+    },
+    {
+      "cls": "fragment",
+      "level": 0.15,
+      "backgroundDb": -0.4444369827474847,
+      "unselectedDb": -0.4444369827474847,
+      "first20Db": -14.57767913099233,
+      "wholeDb": -13.198399453593124,
+      "singleTargetDb": -12.939438856105257,
+      "singleBedDb": -0.33368439795842286
+    },
+    {
+      "cls": "fragment",
+      "level": 0.0,
+      "backgroundDb": -0.4447973416629464,
+      "unselectedDb": -0.4447973416629464,
+      "first20Db": -12.242649859093628,
+      "wholeDb": -17.885928568965266,
+      "singleTargetDb": -17.77647560449973,
+      "singleBedDb": -0.3980192140766403
+    },
+    {
+      "cls": "fragment",
+      "level": 0.15,
+      "backgroundDb": -0.38450335286006476,
+      "unselectedDb": -0.38450335286006476,
+      "first20Db": -9.263817294875265,
+      "wholeDb": -12.99076735532267,
+      "singleTargetDb": -12.948136343900881,
+      "singleBedDb": -0.34479172742560904
+    },
+    {
+      "cls": "fragment",
+      "level": 0.0,
+      "backgroundDb": -1.7031077896948852,
+      "unselectedDb": -1.7031077896948852,
+      "first20Db": -24.660662220657773,
+      "wholeDb": -22.73340690836358,
+      "singleTargetDb": -22.638962328675227,
+      "singleBedDb": -1.6324253370338115
+    },
+    {
+      "cls": "fragment",
+      "level": 0.15,
+      "backgroundDb": -1.473993243675207,
+      "unselectedDb": -1.473993243675207,
+      "first20Db": -14.925506492143315,
+      "wholeDb": -14.646920829632906,
+      "singleTargetDb": -14.627052898522416,
+      "singleBedDb": -1.4149021647559687
+    },
+    {
+      "cls": "fragment",
+      "level": 0.0,
+      "backgroundDb": -1.8486402583385422,
+      "unselectedDb": -1.8486402583385422,
+      "first20Db": -28.60814708820877,
+      "wholeDb": -27.51227906994677,
+      "singleTargetDb": -27.2829890798782,
+      "singleBedDb": -1.7390092890783115
+    },
+    {
+      "cls": "fragment",
+      "level": 0.15,
+      "backgroundDb": -1.581360204103158,
+      "unselectedDb": -1.581360204103158,
+      "first20Db": -15.846089744067864,
+      "wholeDb": -15.614715274684006,
+      "singleTargetDb": -15.580815596089652,
+      "singleBedDb": -1.4900611280426048
+    },
+    {
+      "cls": "fragment",
+      "level": 0.0,
+      "backgroundDb": -1.059752335274472,
+      "unselectedDb": -1.059752335274472,
+      "first20Db": -21.11107962155075,
+      "wholeDb": -17.95705820353435,
+      "singleTargetDb": -17.740137264162307,
+      "singleBedDb": -0.8649976251233906
+    },
+    {
+      "cls": "fragment",
+      "level": 0.15,
+      "backgroundDb": -0.9253545162324102,
+      "unselectedDb": -0.9253545162324102,
+      "first20Db": -14.286739691850634,
+      "wholeDb": -12.810586007402634,
+      "singleTargetDb": -12.703374828617038,
+      "singleBedDb": -0.7583593865798148
+    },
+    {
+      "cls": "fragment",
+      "level": 0.0,
+      "backgroundDb": -0.4500023833493641,
+      "unselectedDb": -0.4500023833493641,
+      "first20Db": -25.384905559478412,
+      "wholeDb": -20.778944107609476,
+      "singleTargetDb": -20.733318053708647,
+      "singleBedDb": -0.4344395381297214
+    },
+    {
+      "cls": "fragment",
+      "level": 0.15,
+      "backgroundDb": -0.39458127278458255,
+      "unselectedDb": -0.39458127278458255,
+      "first20Db": -15.286799315634457,
+      "wholeDb": -14.584926869956847,
+      "singleTargetDb": -14.566987288039499,
+      "singleBedDb": -0.3812320566967222
+    },
+    {
+      "cls": "fragment",
+      "level": 0.0,
+      "backgroundDb": -0.6778616152632402,
+      "unselectedDb": -0.6778616152632402,
+      "first20Db": -6.119780903912911,
+      "wholeDb": -12.80526834845393,
+      "singleTargetDb": -12.747060153498836,
+      "singleBedDb": -0.5874046725353583
+    },
+    {
+      "cls": "fragment",
+      "level": 0.15,
+      "backgroundDb": -0.5946130183471584,
+      "unselectedDb": -0.5946130183471584,
+      "first20Db": -5.0623822050222795,
+      "wholeDb": -10.535033613302286,
+      "singleTargetDb": -10.49630816030306,
+      "singleBedDb": -0.5172594481415947
+    },
+    {
+      "cls": "fragment",
+      "level": 0.0,
+      "backgroundDb": -2.0350416775207933,
+      "unselectedDb": -2.2161493407635655,
+      "first20Db": -22.682332089193814,
+      "wholeDb": -20.962212797359797,
+      "singleTargetDb": -20.46770723103971,
+      "singleBedDb": -1.6036654633614058
+    },
+    {
+      "cls": "fragment",
+      "level": 0.15,
+      "backgroundDb": -1.7247983079630382,
+      "unselectedDb": -1.88762823675061,
+      "first20Db": -14.304300553457907,
+      "wholeDb": -14.202918298167859,
+      "singleTargetDb": -14.08730001919366,
+      "singleBedDb": -1.367563312545059
+    },
+    {
+      "cls": "fragment",
+      "level": 0.0,
+      "backgroundDb": -2.200889162954787,
+      "unselectedDb": -2.200889162954787,
+      "first20Db": -25.402180558862362,
+      "wholeDb": -16.0797929136147,
+      "singleTargetDb": -16.021591922472226,
+      "singleBedDb": -2.007399456736077
+    },
+    {
+      "cls": "fragment",
+      "level": 0.15,
+      "backgroundDb": -1.877105839923351,
+      "unselectedDb": -1.877105839923351,
+      "first20Db": -15.133607509655942,
+      "wholeDb": -12.449204245853032,
+      "singleTargetDb": -12.414883993319721,
+      "singleBedDb": -1.7164538692286606
+    },
+    {
+      "cls": "compound",
+      "level": 0.0,
+      "backgroundDb": -1.1454130055196245,
+      "unselectedDb": -1.1454130055196245,
+      "first20Db": -18.284187881248418,
+      "wholeDb": -7.0293043236885735
+    },
+    {
+      "cls": "compound",
+      "level": 0.15,
+      "backgroundDb": -1.0039108589362673,
+      "unselectedDb": -1.0039108589362673,
+      "first20Db": -13.206093484757876,
+      "wholeDb": -6.017920676277254
+    },
+    {
+      "cls": "compound",
+      "level": 0.0,
+      "backgroundDb": -0.44500928692900044,
+      "unselectedDb": -0.44500928692900044,
+      "first20Db": -3.1909361123915265,
+      "wholeDb": -8.030967039917416
+    },
+    {
+      "cls": "compound",
+      "level": 0.15,
+      "backgroundDb": -0.39283524233532274,
+      "unselectedDb": -0.39283524233532274,
+      "first20Db": -2.810839052297533,
+      "wholeDb": -6.964829602587064
+    },
+    {
+      "cls": "compound",
+      "level": 0.0,
+      "backgroundDb": -0.8145849574581407,
+      "unselectedDb": -0.5528496349987321,
+      "first20Db": -14.950276763966455,
+      "wholeDb": -14.890462160524262
+    },
+    {
+      "cls": "compound",
+      "level": 0.15,
+      "backgroundDb": -0.7091773175283467,
+      "unselectedDb": -0.47769104200617835,
+      "first20Db": -12.009182712432722,
+      "wholeDb": -12.017641905792056
+    },
+    {
+      "cls": "compound",
+      "level": 0.0,
+      "backgroundDb": -1.3335120985252593,
+      "unselectedDb": -1.3335120985252593,
+      "first20Db": -16.616220516523924,
+      "wholeDb": -11.496853966477174
+    },
+    {
+      "cls": "compound",
+      "level": 0.15,
+      "backgroundDb": -1.1727864203797067,
+      "unselectedDb": -1.1727864203797067,
+      "first20Db": -12.619398354998257,
+      "wholeDb": -10.068930458784546
+    },
+    {
+      "cls": "compound",
+      "level": 0.0,
+      "backgroundDb": -0.1250109041822056,
+      "unselectedDb": -0.03624584886306999,
+      "first20Db": -2.676006817690803,
+      "wholeDb": -0.7890879241726094
+    },
+    {
+      "cls": "compound",
+      "level": 0.15,
+      "backgroundDb": -0.10923038591726678,
+      "unselectedDb": -0.031530948534619754,
+      "first20Db": -2.2739290278269415,
+      "wholeDb": -0.690439226880022
+    },
+    {
+      "cls": "compound",
+      "level": 0.0,
+      "backgroundDb": -0.579061986161587,
+      "unselectedDb": -0.579061986161587,
+      "first20Db": -2.6014612926431786,
+      "wholeDb": -3.9808162049965636
+    },
+    {
+      "cls": "compound",
+      "level": 0.15,
+      "backgroundDb": -0.5191601118384721,
+      "unselectedDb": -0.5191601118384721,
+      "first20Db": -2.2824086929617273,
+      "wholeDb": -3.57924250301702
+    },
+    {
+      "cls": "compound",
+      "level": 0.0,
+      "backgroundDb": -0.6078769783211975,
+      "unselectedDb": -0.6078769783211975,
+      "first20Db": -5.401646960998291,
+      "wholeDb": -4.932421476282962
+    },
+    {
+      "cls": "compound",
+      "level": 0.15,
+      "backgroundDb": -0.5518011592850148,
+      "unselectedDb": -0.5518011592850148,
+      "first20Db": -4.743489553833278,
+      "wholeDb": -4.4284770194688114
+    },
+    {
+      "cls": "compound",
+      "level": 0.0,
+      "backgroundDb": -1.4295790776403101,
+      "unselectedDb": -1.4295790776403101,
+      "first20Db": -4.16100176441325,
+      "wholeDb": -3.6332084309520205
+    },
+    {
+      "cls": "compound",
+      "level": 0.15,
+      "backgroundDb": -1.2624230263463048,
+      "unselectedDb": -1.2624230263463048,
+      "first20Db": -3.8359925268658084,
+      "wholeDb": -3.306147942287131
+    },
+    {
+      "cls": "compound",
+      "level": 0.0,
+      "backgroundDb": -1.3074501371393676,
+      "unselectedDb": -1.3074501371393676,
+      "first20Db": -5.440692685884808,
+      "wholeDb": -9.146293085307157
+    },
+    {
+      "cls": "compound",
+      "level": 0.15,
+      "backgroundDb": -1.1328264682445144,
+      "unselectedDb": -1.1328264682445144,
+      "first20Db": -4.930371122324534,
+      "wholeDb": -8.111294071859641
+    },
+    {
+      "cls": "compound",
+      "level": 0.0,
+      "backgroundDb": -0.7531904856061225,
+      "unselectedDb": -1.6584219382713383,
+      "first20Db": -8.781572140946219,
+      "wholeDb": -4.791816984358628
+    },
+    {
+      "cls": "compound",
+      "level": 0.15,
+      "backgroundDb": -0.6564978178317042,
+      "unselectedDb": -1.4475595277173623,
+      "first20Db": -7.164835228384467,
+      "wholeDb": -4.135470735716767
+    },
+    {
+      "cls": "compound",
+      "level": 0.0,
+      "backgroundDb": -0.30698115034168855,
+      "unselectedDb": -0.30698115034168855,
+      "first20Db": -0.6961099001055016,
+      "wholeDb": -2.752244015293738
+    },
+    {
+      "cls": "compound",
+      "level": 0.15,
+      "backgroundDb": -0.27183448557788087,
+      "unselectedDb": -0.27183448557788087,
+      "first20Db": -0.6311419915048018,
+      "wholeDb": -2.491425497586442
+    },
+    {
+      "cls": "compound",
+      "level": 0.0,
+      "backgroundDb": -0.3593532508614047,
+      "unselectedDb": -0.5955173889249632,
+      "first20Db": -0.13235099939679354,
+      "wholeDb": -9.112634675826618
+    },
+    {
+      "cls": "compound",
+      "level": 0.15,
+      "backgroundDb": -0.31791573763107844,
+      "unselectedDb": -0.5265186119605709,
+      "first20Db": -0.11295515208952475,
+      "wholeDb": -7.524931604877931
+    },
+    {
+      "cls": "compound",
+      "level": 0.0,
+      "backgroundDb": -0.3749444564450233,
+      "unselectedDb": -0.3749444564450233,
+      "first20Db": -7.085531481312239,
+      "wholeDb": -1.820512948422994
+    },
+    {
+      "cls": "compound",
+      "level": 0.15,
+      "backgroundDb": -0.333577295410007,
+      "unselectedDb": -0.333577295410007,
+      "first20Db": -5.824896222439802,
+      "wholeDb": -1.6547154643203807
+    },
+    {
+      "cls": "compound",
+      "level": 0.0,
+      "backgroundDb": -0.11301614936132873,
+      "unselectedDb": -0.11301614936132873,
+      "first20Db": -6.676455199075577,
+      "wholeDb": -6.949503467793884
+    },
+    {
+      "cls": "compound",
+      "level": 0.15,
+      "backgroundDb": -0.10421068564358633,
+      "unselectedDb": -0.10421068564358633,
+      "first20Db": -5.92633276042508,
+      "wholeDb": -6.107114402920072
+    },
+    {
+      "cls": "compound",
+      "level": 0.0,
+      "backgroundDb": -0.49633404314197116,
+      "unselectedDb": -0.49633404314197116,
+      "first20Db": -4.257467621633614,
+      "wholeDb": -6.835525564396293
+    },
+    {
+      "cls": "compound",
+      "level": 0.15,
+      "backgroundDb": -0.43636992277559516,
+      "unselectedDb": -0.43636992277559516,
+      "first20Db": -3.7270270838462953,
+      "wholeDb": -6.065767845889551
+    },
+    {
+      "cls": "compound",
+      "level": 0.0,
+      "backgroundDb": -0.3601401889204078,
+      "unselectedDb": -0.3601401889204078,
+      "first20Db": -6.3384828165306715,
+      "wholeDb": -5.475585860223047
+    },
+    {
+      "cls": "compound",
+      "level": 0.15,
+      "backgroundDb": -0.3243505263402036,
+      "unselectedDb": -0.3243505263402036,
+      "first20Db": -5.794698502176327,
+      "wholeDb": -4.760509710705842
+    },
+    {
+      "cls": "compound",
+      "level": 0.0,
+      "backgroundDb": -0.776602919572179,
+      "unselectedDb": -0.776602919572179,
+      "first20Db": -5.664113161458823,
+      "wholeDb": -4.819703854940271
+    },
+    {
+      "cls": "compound",
+      "level": 0.15,
+      "backgroundDb": -0.6746722064611822,
+      "unselectedDb": -0.6746722064611822,
+      "first20Db": -4.870724088111832,
+      "wholeDb": -4.160532506377759
+    },
+    {
+      "cls": "compound",
+      "level": 0.0,
+      "backgroundDb": -0.38077929094953716,
+      "unselectedDb": -0.38077929094953716,
+      "first20Db": -3.8604023049484653,
+      "wholeDb": -5.110468204821368
+    },
+    {
+      "cls": "compound",
+      "level": 0.15,
+      "backgroundDb": -0.33988638976885743,
+      "unselectedDb": -0.33988638976885743,
+      "first20Db": -3.3306148500562696,
+      "wholeDb": -4.554399752227009
+    },
+    {
+      "cls": "compound",
+      "level": 0.0,
+      "backgroundDb": -0.5383910816107752,
+      "unselectedDb": -0.5383910816107752,
+      "first20Db": -0.014835110543795087,
+      "wholeDb": -10.067250403218722
+    },
+    {
+      "cls": "compound",
+      "level": 0.15,
+      "backgroundDb": -0.46861204595096345,
+      "unselectedDb": -0.46861204595096345,
+      "first20Db": -0.012653961269914532,
+      "wholeDb": -8.71096266116926
+    },
+    {
+      "cls": "compound",
+      "level": 0.0,
+      "backgroundDb": -0.4842191607811341,
+      "unselectedDb": -0.4842191607811341,
+      "first20Db": -0.8729154765123974,
+      "wholeDb": -4.896631540701346
+    },
+    {
+      "cls": "compound",
+      "level": 0.15,
+      "backgroundDb": -0.4376022423233793,
+      "unselectedDb": -0.4376022423233793,
+      "first20Db": -0.7673081399735742,
+      "wholeDb": -4.38057875868989
+    },
+    {
+      "cls": "compound",
+      "level": 0.0,
+      "backgroundDb": -0.49118075714725884,
+      "unselectedDb": -0.49118075714725884,
+      "first20Db": -18.800239275106353,
+      "wholeDb": -11.397803738684274
+    },
+    {
+      "cls": "compound",
+      "level": 0.15,
+      "backgroundDb": -0.43144446148008364,
+      "unselectedDb": -0.43144446148008364,
+      "first20Db": -14.129745178421043,
+      "wholeDb": -9.698485337785263
+    },
+    {
+      "cls": "compound",
+      "level": 0.0,
+      "backgroundDb": -0.2299593461463638,
+      "unselectedDb": -0.5096740576688301,
+      "first20Db": -5.92082383373784,
+      "wholeDb": -2.7913902654355165
+    },
+    {
+      "cls": "compound",
+      "level": 0.15,
+      "backgroundDb": -0.2024799075810415,
+      "unselectedDb": -0.4580230557653101,
+      "first20Db": -4.972066371513805,
+      "wholeDb": -2.548766451569589
+    },
+    {
+      "cls": "compound",
+      "level": 0.0,
+      "backgroundDb": -0.19387409006973624,
+      "unselectedDb": -0.30782318300439293,
+      "first20Db": -3.4600691365429004,
+      "wholeDb": -5.19313944471322
+    },
+    {
+      "cls": "compound",
+      "level": 0.15,
+      "backgroundDb": -0.17054329677385097,
+      "unselectedDb": -0.27103735377729166,
+      "first20Db": -2.9176930667691754,
+      "wholeDb": -4.558751702968175
+    },
+    {
+      "cls": "compound",
+      "level": 0.0,
+      "backgroundDb": -0.4850221440589567,
+      "unselectedDb": -0.4850221440589567,
+      "first20Db": -6.064700160851068,
+      "wholeDb": -2.6977054879616307
+    },
+    {
+      "cls": "compound",
+      "level": 0.15,
+      "backgroundDb": -0.43432305991130393,
+      "unselectedDb": -0.43432305991130393,
+      "first20Db": -5.387717751089774,
+      "wholeDb": -2.386028929100021
+    },
+    {
+      "cls": "compound",
+      "level": 0.0,
+      "backgroundDb": -0.622444878055629,
+      "unselectedDb": -0.8917750293561212,
+      "first20Db": -0.782619378101464,
+      "wholeDb": -5.634906243153654
+    },
+    {
+      "cls": "compound",
+      "level": 0.15,
+      "backgroundDb": -0.5463443660048012,
+      "unselectedDb": -0.7813895592892357,
+      "first20Db": -0.6672275772603107,
+      "wholeDb": -4.841898517578947
+    },
+    {
+      "cls": "compound",
+      "level": 0.0,
+      "backgroundDb": -0.24720849537385248,
+      "unselectedDb": -0.24720849537385248,
+      "first20Db": -0.8938114631755971,
+      "wholeDb": -0.9831519294205908
+    },
+    {
+      "cls": "compound",
+      "level": 0.15,
+      "backgroundDb": -0.21884646974588262,
+      "unselectedDb": -0.21884646974588262,
+      "first20Db": -0.8038693471041705,
+      "wholeDb": -0.8540217763474185
+    },
+    {
+      "cls": "compound",
+      "level": 0.0,
+      "backgroundDb": -2.6450215960452135,
+      "unselectedDb": -2.668166260931582,
+      "first20Db": -0.818504299066576,
+      "wholeDb": -5.305084815219482
+    },
+    {
+      "cls": "compound",
+      "level": 0.15,
+      "backgroundDb": -2.368350065819049,
+      "unselectedDb": -2.3864969944933847,
+      "first20Db": -0.7177801975929355,
+      "wholeDb": -4.751008284935836
+    },
+    {
+      "cls": "compound",
+      "level": 0.0,
+      "backgroundDb": -0.7366234304433559,
+      "unselectedDb": -0.7366234304433559,
+      "first20Db": -0.28315479461544174,
+      "wholeDb": -6.847424470632816
+    },
+    {
+      "cls": "compound",
+      "level": 0.15,
+      "backgroundDb": -0.6406837323000434,
+      "unselectedDb": -0.6406837323000434,
+      "first20Db": -0.243361404716555,
+      "wholeDb": -5.987519670528573
+    },
+    {
+      "cls": "compound",
+      "level": 0.0,
+      "backgroundDb": -0.42398552022884667,
+      "unselectedDb": -0.6574021388815341,
+      "first20Db": -10.720249202898648,
+      "wholeDb": -7.508812315747575
+    },
+    {
+      "cls": "compound",
+      "level": 0.15,
+      "backgroundDb": -0.36666021155174583,
+      "unselectedDb": -0.5712575913266351,
+      "first20Db": -8.865394016626977,
+      "wholeDb": -6.586930648781646
+    },
+    {
+      "cls": "compound",
+      "level": 0.0,
+      "backgroundDb": -0.49075116441192157,
+      "unselectedDb": -0.49075116441192157,
+      "first20Db": -2.6265471582753652,
+      "wholeDb": -2.5623864870938746
+    },
+    {
+      "cls": "compound",
+      "level": 0.15,
+      "backgroundDb": -0.44402470907099467,
+      "unselectedDb": -0.44402470907099467,
+      "first20Db": -2.311967942689546,
+      "wholeDb": -2.254590537650042
+    },
+    {
+      "cls": "compound",
+      "level": 0.0,
+      "backgroundDb": -1.0961633733397107,
+      "unselectedDb": -1.0961633733397107,
+      "first20Db": -12.023332305652914,
+      "wholeDb": -5.95474027527139
+    },
+    {
+      "cls": "compound",
+      "level": 0.15,
+      "backgroundDb": -0.9622695731037181,
+      "unselectedDb": -0.9622695731037181,
+      "first20Db": -10.03767726061235,
+      "wholeDb": -5.115210264533837
+    },
+    {
+      "cls": "compound",
+      "level": 0.0,
+      "backgroundDb": -0.5549661062937776,
+      "unselectedDb": -0.5549661062937776,
+      "first20Db": -0.2267597596499007,
+      "wholeDb": -8.713059429005828
+    },
+    {
+      "cls": "compound",
+      "level": 0.15,
+      "backgroundDb": -0.4830693066931132,
+      "unselectedDb": -0.4830693066931132,
+      "first20Db": -0.19626516316487344,
+      "wholeDb": -7.578432424828087
+    },
+    {
+      "cls": "clean",
+      "level": 0.0,
+      "backgroundDb": -0.041518020896847425,
+      "unselectedDb": -0.041518020896847425
+    },
+    {
+      "cls": "clean",
+      "level": 0.15,
+      "backgroundDb": -0.0368595741673599,
+      "unselectedDb": -0.0368595741673599
+    },
+    {
+      "cls": "clean",
+      "level": 0.0,
+      "backgroundDb": -0.000674551748797609,
+      "unselectedDb": -0.000674551748797609
+    },
+    {
+      "cls": "clean",
+      "level": 0.15,
+      "backgroundDb": -0.0005733531718075535,
+      "unselectedDb": -0.0005733531718075535
+    },
+    {
+      "cls": "clean",
+      "level": 0.0,
+      "backgroundDb": -1.0786074439142333e-05,
+      "unselectedDb": -1.0786074439142333e-05
+    },
+    {
+      "cls": "clean",
+      "level": 0.15,
+      "backgroundDb": -9.233042310597112e-06,
+      "unselectedDb": -9.233042310597112e-06
+    },
+    {
+      "cls": "clean",
+      "level": 0.0,
+      "backgroundDb": -0.00947143178595945,
+      "unselectedDb": -0.00947143178595945
+    },
+    {
+      "cls": "clean",
+      "level": 0.15,
+      "backgroundDb": -0.008053651648389388,
+      "unselectedDb": -0.008053651648389388
+    },
+    {
+      "cls": "clean",
+      "level": 0.0,
+      "backgroundDb": -6.622057227383876e-05,
+      "unselectedDb": -6.622057227383876e-05
+    },
+    {
+      "cls": "clean",
+      "level": 0.15,
+      "backgroundDb": -5.6322630740506523e-05,
+      "unselectedDb": -5.6322630740506523e-05
+    },
+    {
+      "cls": "clean",
+      "level": 0.0,
+      "backgroundDb": -0.00012043339863562522,
+      "unselectedDb": -0.00012043339863562522
+    },
+    {
+      "cls": "clean",
+      "level": 0.15,
+      "backgroundDb": -0.00010243180185266621,
+      "unselectedDb": -0.00010243180185266621
+    },
+    {
+      "cls": "clean",
+      "level": 0.0,
+      "backgroundDb": -0.4601570919572145,
+      "unselectedDb": -0.4601570919572145
+    },
+    {
+      "cls": "clean",
+      "level": 0.15,
+      "backgroundDb": -0.42003323475610244,
+      "unselectedDb": -0.42003323475610244
+    },
+    {
+      "cls": "clean",
+      "level": 0.0,
+      "backgroundDb": -5.663709670440934e-06,
+      "unselectedDb": -5.663709670440934e-06
+    },
+    {
+      "cls": "clean",
+      "level": 0.15,
+      "backgroundDb": -4.892717336062861e-06,
+      "unselectedDb": -4.892717336062861e-06
+    },
+    {
+      "cls": "clean",
+      "level": 0.0,
+      "backgroundDb": -0.00033603071786555695,
+      "unselectedDb": -0.00033603071786555695
+    },
+    {
+      "cls": "clean",
+      "level": 0.15,
+      "backgroundDb": -0.0002871277015958444,
+      "unselectedDb": -0.0002871277015958444
+    },
+    {
+      "cls": "clean",
+      "level": 0.0,
+      "backgroundDb": -5.308378413888581e-06,
+      "unselectedDb": -5.308378413888581e-06
+    },
+    {
+      "cls": "clean",
+      "level": 0.15,
+      "backgroundDb": -4.557815870488684e-06,
+      "unselectedDb": -4.557815870488684e-06
+    },
+    {
+      "cls": "clean",
+      "level": 0.0,
+      "backgroundDb": -5.3603913019514154e-05,
+      "unselectedDb": -5.3603913019514154e-05
+    },
+    {
+      "cls": "clean",
+      "level": 0.15,
+      "backgroundDb": -4.562556921936499e-05,
+      "unselectedDb": -4.562556921936499e-05
+    },
+    {
+      "cls": "clean",
+      "level": 0.0,
+      "backgroundDb": -0.49020602980751343,
+      "unselectedDb": -0.49020602980751343
+    },
+    {
+      "cls": "clean",
+      "level": 0.15,
+      "backgroundDb": -0.42699841175016023,
+      "unselectedDb": -0.42699841175016023
+    },
+    {
+      "cls": "clean",
+      "level": 0.0,
+      "backgroundDb": -0.00010445874942895083,
+      "unselectedDb": -0.00010445874942895083
+    },
+    {
+      "cls": "clean",
+      "level": 0.15,
+      "backgroundDb": -8.876922671940301e-05,
+      "unselectedDb": -8.876922671940301e-05
+    },
+    {
+      "cls": "clean",
+      "level": 0.0,
+      "backgroundDb": -1.4616487798029678,
+      "unselectedDb": -1.4616487798029678
+    },
+    {
+      "cls": "clean",
+      "level": 0.15,
+      "backgroundDb": -1.2491631389156101,
+      "unselectedDb": -1.2491631389156101
+    },
+    {
+      "cls": "clean",
+      "level": 0.0,
+      "backgroundDb": -0.1009787683526535,
+      "unselectedDb": -0.1009787683526535
+    },
+    {
+      "cls": "clean",
+      "level": 0.15,
+      "backgroundDb": -0.08870370644634257,
+      "unselectedDb": -0.08870370644634257
+    },
+    {
+      "cls": "clean",
+      "level": 0.0,
+      "backgroundDb": -0.0015019643678045665,
+      "unselectedDb": -0.0015019643678045665
+    },
+    {
+      "cls": "clean",
+      "level": 0.15,
+      "backgroundDb": -0.0012769867136734842,
+      "unselectedDb": -0.0012769867136734842
+    },
+    {
+      "cls": "clean",
+      "level": 0.0,
+      "backgroundDb": -0.011524138068646297,
+      "unselectedDb": -0.011524138068646297
+    },
+    {
+      "cls": "clean",
+      "level": 0.15,
+      "backgroundDb": -0.009894844731738534,
+      "unselectedDb": -0.009894844731738534
+    },
+    {
+      "cls": "clean",
+      "level": 0.0,
+      "backgroundDb": -3.874724269470869e-07,
+      "unselectedDb": -3.874724269470869e-07
+    },
+    {
+      "cls": "clean",
+      "level": 0.15,
+      "backgroundDb": -3.240393038194502e-07,
+      "unselectedDb": -3.240393038194502e-07
+    },
+    {
+      "cls": "clean",
+      "level": 0.0,
+      "backgroundDb": -0.0016540137747983472,
+      "unselectedDb": -0.0016540137747983472
+    },
+    {
+      "cls": "clean",
+      "level": 0.15,
+      "backgroundDb": -0.0014116618715255408,
+      "unselectedDb": -0.0014116618715255408
+    },
+    {
+      "cls": "clean",
+      "level": 0.0,
+      "backgroundDb": -2.0175339179208322e-05,
+      "unselectedDb": -2.0175339179208322e-05
+    },
+    {
+      "cls": "clean",
+      "level": 0.15,
+      "backgroundDb": -1.706229735802755e-05,
+      "unselectedDb": -1.706229735802755e-05
+    },
+    {
+      "cls": "clean",
+      "level": 0.0,
+      "backgroundDb": -0.000526848758638641,
+      "unselectedDb": -0.000526848758638641
+    },
+    {
+      "cls": "clean",
+      "level": 0.15,
+      "backgroundDb": -0.00044798984332923786,
+      "unselectedDb": -0.00044798984332923786
+    },
+    {
+      "cls": "clean",
+      "level": 0.0,
+      "backgroundDb": -0.10381011747695311,
+      "unselectedDb": -0.10381011747695311
+    },
+    {
+      "cls": "clean",
+      "level": 0.15,
+      "backgroundDb": -0.08937797832299142,
+      "unselectedDb": -0.08937797832299142
+    },
+    {
+      "cls": "clean",
+      "level": 0.0,
+      "backgroundDb": -0.008426443804314067,
+      "unselectedDb": -0.008426443804314067
+    },
+    {
+      "cls": "clean",
+      "level": 0.15,
+      "backgroundDb": -0.00716286583611607,
+      "unselectedDb": -0.00716286583611607
+    },
+    {
+      "cls": "clean",
+      "level": 0.0,
+      "backgroundDb": -3.571323249273682e-05,
+      "unselectedDb": -3.571323249273682e-05
+    },
+    {
+      "cls": "clean",
+      "level": 0.15,
+      "backgroundDb": -3.0443954717776298e-05,
+      "unselectedDb": -3.0443954717776298e-05
+    },
+    {
+      "cls": "clean",
+      "level": 0.0,
+      "backgroundDb": -6.7623084403783516e-06,
+      "unselectedDb": -6.7623084403783516e-06
+    },
+    {
+      "cls": "clean",
+      "level": 0.15,
+      "backgroundDb": -5.775069275296172e-06,
+      "unselectedDb": -5.775069275296172e-06
+    },
+    {
+      "cls": "clean",
+      "level": 0.0,
+      "backgroundDb": -1.3185093706979967e-06,
+      "unselectedDb": -1.3185093706979967e-06
+    },
+    {
+      "cls": "clean",
+      "level": 0.15,
+      "backgroundDb": -1.1447074311880743e-06,
+      "unselectedDb": -1.1447074311880743e-06
+    },
+    {
+      "cls": "clean",
+      "level": 0.0,
+      "backgroundDb": -0.8683459048652143,
+      "unselectedDb": -0.8683459048652143
+    },
+    {
+      "cls": "clean",
+      "level": 0.15,
+      "backgroundDb": -0.7571042527347839,
+      "unselectedDb": -0.7571042527347839
+    },
+    {
+      "cls": "clean",
+      "level": 0.0,
+      "backgroundDb": -0.09964770850202746,
+      "unselectedDb": -0.09964770850202746
+    },
+    {
+      "cls": "clean",
+      "level": 0.15,
+      "backgroundDb": -0.08553783458775047,
+      "unselectedDb": -0.08553783458775047
+    },
+    {
+      "cls": "clean",
+      "level": 0.0,
+      "backgroundDb": -5.9912877654477385e-05,
+      "unselectedDb": -5.9912877654477385e-05
+    },
+    {
+      "cls": "clean",
+      "level": 0.15,
+      "backgroundDb": -5.098207386830759e-05,
+      "unselectedDb": -5.098207386830759e-05
+    },
+    {
+      "cls": "clean",
+      "level": 0.0,
+      "backgroundDb": -0.004793420344842054,
+      "unselectedDb": -0.004793420344842054
+    },
+    {
+      "cls": "clean",
+      "level": 0.15,
+      "backgroundDb": -0.0041115896958765445,
+      "unselectedDb": -0.0041115896958765445
+    },
+    {
+      "cls": "clean",
+      "level": 0.0,
+      "backgroundDb": -0.012443244291770062,
+      "unselectedDb": -0.012443244291770062
+    },
+    {
+      "cls": "clean",
+      "level": 0.15,
+      "backgroundDb": -0.010692629877624305,
+      "unselectedDb": -0.010692629877624305
+    },
+    {
+      "cls": "clean",
+      "level": 0.0,
+      "backgroundDb": -1.5817141004938663e-06,
+      "unselectedDb": -1.5817141004938663e-06
+    },
+    {
+      "cls": "clean",
+      "level": 0.15,
+      "backgroundDb": -1.3177129835110176e-06,
+      "unselectedDb": -1.3177129835110176e-06
+    },
+    {
+      "cls": "other",
+      "level": 0.0,
+      "backgroundDb": -0.0007673412438451346,
+      "unselectedDb": -0.0007478764764287534
+    },
+    {
+      "cls": "other",
+      "level": 0.15,
+      "backgroundDb": -0.0006527277267363766,
+      "unselectedDb": -0.0006360091145891302
+    },
+    {
+      "cls": "other",
+      "level": 0.0,
+      "backgroundDb": -0.21418122860230082,
+      "unselectedDb": -7.112709618801808
+    },
+    {
+      "cls": "other",
+      "level": 0.15,
+      "backgroundDb": -0.19290415911674266,
+      "unselectedDb": -6.314108358866953
+    },
+    {
+      "cls": "other",
+      "level": 0.0,
+      "backgroundDb": -0.040840246446215894,
+      "unselectedDb": -0.026302685531179527
+    },
+    {
+      "cls": "other",
+      "level": 0.15,
+      "backgroundDb": -0.03505418322294637,
+      "unselectedDb": -0.02262195170602168
+    },
+    {
+      "cls": "other",
+      "level": 0.0,
+      "backgroundDb": -0.05279372664022816,
+      "unselectedDb": -0.05973258446160247
+    },
+    {
+      "cls": "other",
+      "level": 0.15,
+      "backgroundDb": -0.04538311625717639,
+      "unselectedDb": -0.051379505962527175
+    },
+    {
+      "cls": "other",
+      "level": 0.0,
+      "backgroundDb": -0.048723758117764346,
+      "unselectedDb": -0.867401365833655
+    },
+    {
+      "cls": "other",
+      "level": 0.15,
+      "backgroundDb": -0.04195430057080223,
+      "unselectedDb": -0.7710711209101502
+    },
+    {
+      "cls": "other",
+      "level": 0.0,
+      "backgroundDb": -0.13849153729369126,
+      "unselectedDb": -3.3777186716297414
+    },
+    {
+      "cls": "other",
+      "level": 0.15,
+      "backgroundDb": -0.12245642605389988,
+      "unselectedDb": -2.9628101850224065
+    },
+    {
+      "cls": "other",
+      "level": 0.0,
+      "backgroundDb": -0.00017635040778415896,
+      "unselectedDb": -0.00019443180296182784
+    },
+    {
+      "cls": "other",
+      "level": 0.15,
+      "backgroundDb": -0.00014999323541863113,
+      "unselectedDb": -0.00016567580004711021
+    },
+    {
+      "cls": "other",
+      "level": 0.0,
+      "backgroundDb": -3.30673107556649e-05,
+      "unselectedDb": -3.5498663430101435e-05
+    },
+    {
+      "cls": "other",
+      "level": 0.15,
+      "backgroundDb": -2.8170086235879694e-05,
+      "unselectedDb": -3.021867224039165e-05
+    },
+    {
+      "cls": "other",
+      "level": 0.0,
+      "backgroundDb": -0.12479298905262297,
+      "unselectedDb": -0.14096167936056306
+    },
+    {
+      "cls": "other",
+      "level": 0.15,
+      "backgroundDb": -0.10964502054403363,
+      "unselectedDb": -0.12346576803619828
+    },
+    {
+      "cls": "other",
+      "level": 0.0,
+      "backgroundDb": -0.00010290010532553616,
+      "unselectedDb": -0.00018772480965340664
+    },
+    {
+      "cls": "other",
+      "level": 0.15,
+      "backgroundDb": -8.749405679688917e-05,
+      "unselectedDb": -0.00015963645988720587
+    },
+    {
+      "cls": "other",
+      "level": 0.0,
+      "backgroundDb": -0.2936757048823418,
+      "unselectedDb": -1.0665304091385694
+    },
+    {
+      "cls": "other",
+      "level": 0.15,
+      "backgroundDb": -0.254535642579473,
+      "unselectedDb": -0.937034060862061
+    },
+    {
+      "cls": "other",
+      "level": 0.0,
+      "backgroundDb": -0.07994445925817827,
+      "unselectedDb": -0.07070446587547165
+    },
+    {
+      "cls": "other",
+      "level": 0.15,
+      "backgroundDb": -0.07093861714693313,
+      "unselectedDb": -0.06274593912674989
+    },
+    {
+      "cls": "other",
+      "level": 0.0,
+      "backgroundDb": -0.00012660394260355584,
+      "unselectedDb": -0.0016126084221286799
+    },
+    {
+      "cls": "other",
+      "level": 0.15,
+      "backgroundDb": -0.00010764644187764424,
+      "unselectedDb": -0.0013770884143667612
+    },
+    {
+      "cls": "other",
+      "level": 0.0,
+      "backgroundDb": -0.0008412209238099404,
+      "unselectedDb": -0.004854564504274296
+    },
+    {
+      "cls": "other",
+      "level": 0.15,
+      "backgroundDb": -0.0007152389467656158,
+      "unselectedDb": -0.00413211872608028
+    },
+    {
+      "cls": "other",
+      "level": 0.0,
+      "backgroundDb": -1.1333631819685642e-05,
+      "unselectedDb": -0.0016676576445768293
+    },
+    {
+      "cls": "other",
+      "level": 0.15,
+      "backgroundDb": -9.787713919214842e-06,
+      "unselectedDb": -0.0014452465015516577
+    },
+    {
+      "cls": "other",
+      "level": 0.0,
+      "backgroundDb": -0.014682103915466652,
+      "unselectedDb": -0.14753756946210914
+    },
+    {
+      "cls": "other",
+      "level": 0.15,
+      "backgroundDb": -0.012689858343149904,
+      "unselectedDb": -0.13351037224073153
+    },
+    {
+      "cls": "other",
+      "level": 0.0,
+      "backgroundDb": -0.0005758559174649312,
+      "unselectedDb": -0.00410613464372248
+    },
+    {
+      "cls": "other",
+      "level": 0.15,
+      "backgroundDb": -0.000489531346498909,
+      "unselectedDb": -0.0034915501545025374
+    },
+    {
+      "cls": "other",
+      "level": 0.0,
+      "backgroundDb": -0.026270571509477682,
+      "unselectedDb": -0.02678333087824177
+    },
+    {
+      "cls": "other",
+      "level": 0.15,
+      "backgroundDb": -0.022367446044165015,
+      "unselectedDb": -0.0227862271429748
+    },
+    {
+      "cls": "other",
+      "level": 0.0,
+      "backgroundDb": -0.020406047980821115,
+      "unselectedDb": -0.09705418322021045
+    },
+    {
+      "cls": "other",
+      "level": 0.15,
+      "backgroundDb": -0.01753932258861082,
+      "unselectedDb": -0.08426556130654467
+    },
+    {
+      "cls": "other",
+      "level": 0.0,
+      "backgroundDb": -0.0002179759046054558,
+      "unselectedDb": -6.928208143201194e-05
+    },
+    {
+      "cls": "other",
+      "level": 0.15,
+      "backgroundDb": -0.00018531061750757697,
+      "unselectedDb": -5.8973121010287625e-05
+    },
+    {
+      "cls": "other",
+      "level": 0.0,
+      "backgroundDb": -6.14046609529545e-05,
+      "unselectedDb": -0.00010658542241359179
+    },
+    {
+      "cls": "other",
+      "level": 0.15,
+      "backgroundDb": -5.2275277230413176e-05,
+      "unselectedDb": -9.06477495949627e-05
+    },
+    {
+      "cls": "other",
+      "level": 0.0,
+      "backgroundDb": -0.07715455248169552,
+      "unselectedDb": -0.9812837211848845
+    },
+    {
+      "cls": "other",
+      "level": 0.15,
+      "backgroundDb": -0.06754554474412049,
+      "unselectedDb": -0.8862613042723712
+    },
+    {
+      "cls": "other",
+      "level": 0.0,
+      "backgroundDb": -0.34207856902881195,
+      "unselectedDb": -4.506499440024909
+    },
+    {
+      "cls": "other",
+      "level": 0.15,
+      "backgroundDb": -0.30157906733510786,
+      "unselectedDb": -3.9865991222204205
+    },
+    {
+      "cls": "other",
+      "level": 0.0,
+      "backgroundDb": -0.4757647957533717,
+      "unselectedDb": -1.5155659062303084
+    },
+    {
+      "cls": "other",
+      "level": 0.15,
+      "backgroundDb": -0.4171220682160554,
+      "unselectedDb": -1.3611965342708618
+    },
+    {
+      "cls": "other",
+      "level": 0.0,
+      "backgroundDb": -0.002996387873123196,
+      "unselectedDb": -0.2284445116422594
+    },
+    {
+      "cls": "other",
+      "level": 0.15,
+      "backgroundDb": -0.0026279056222703674,
+      "unselectedDb": -0.2113343365771171
+    },
+    {
+      "cls": "other",
+      "level": 0.0,
+      "backgroundDb": -0.2838256577575271,
+      "unselectedDb": -2.566797774758993
+    },
+    {
+      "cls": "other",
+      "level": 0.15,
+      "backgroundDb": -0.25013957906929374,
+      "unselectedDb": -2.3306421262891392
+    },
+    {
+      "cls": "other",
+      "level": 0.0,
+      "backgroundDb": -0.0062893186938346455,
+      "unselectedDb": -0.006449745851918134
+    },
+    {
+      "cls": "other",
+      "level": 0.15,
+      "backgroundDb": -0.005358236158588583,
+      "unselectedDb": -0.005494876173926614
+    },
+    {
+      "cls": "other",
+      "level": 0.0,
+      "backgroundDb": -0.0029953336899909188,
+      "unselectedDb": -1.1807404561194488
+    },
+    {
+      "cls": "other",
+      "level": 0.15,
+      "backgroundDb": -0.0025733535067218797,
+      "unselectedDb": -1.053599384964914
+    },
+    {
+      "cls": "other",
+      "level": 0.0,
+      "backgroundDb": -8.739652234035116e-05,
+      "unselectedDb": -0.0002593378008581479
+    },
+    {
+      "cls": "other",
+      "level": 0.15,
+      "backgroundDb": -7.434545069952358e-05,
+      "unselectedDb": -0.00022048534146066752
+    },
+    {
+      "cls": "other",
+      "level": 0.0,
+      "backgroundDb": -0.0021505837427449855,
+      "unselectedDb": -0.0021343583096857842
+    },
+    {
+      "cls": "other",
+      "level": 0.15,
+      "backgroundDb": -0.0018363332923870728,
+      "unselectedDb": -0.0018219647626901451
+    },
+    {
+      "cls": "other",
+      "level": 0.0,
+      "backgroundDb": -0.009478648652682567,
+      "unselectedDb": -0.014887788605503743
+    },
+    {
+      "cls": "other",
+      "level": 0.15,
+      "backgroundDb": -0.008066493612780513,
+      "unselectedDb": -0.012670678196818079
+    },
+    {
+      "cls": "other",
+      "level": 0.0,
+      "backgroundDb": -4.878656483651509e-05,
+      "unselectedDb": -4.795855398350836e-05
+    },
+    {
+      "cls": "other",
+      "level": 0.15,
+      "backgroundDb": -4.14923916693694e-05,
+      "unselectedDb": -4.078592158657138e-05
+    }
+  ]
+}

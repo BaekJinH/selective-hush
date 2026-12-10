@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>목표음 블라인드 청취</title>
+<style>
+body{max-width:720px;margin:36px auto;padding:0 16px;font:17px/1.55 system-ui;color:#172535;background:#f7f8fa}
+audio,progress{width:100%}label,section,p{display:block;margin:.8em 0}
+button,input,select{font:inherit;padding:5px 9px;margin:3px}input[type=number]{width:7em}
+li{margin:5px 0}output{display:block;font-weight:bold;min-height:1.5em}h1{font-size:1.6em}
+</style>
+<h1>목표음 블라인드 청취</h1>
+<p>녹음에서 <strong>비명, 총성, 폭발, 씹기, 개 짖음, 사이렌, 아기 울음, 유리 깨짐</strong>이 들리는지 확인합니다. 대화나 배경음악만 들리면 끝까지 듣고 <strong>‘목표음 없이 완료’</strong>를 누르세요.</p>
+<p>예를 들어 사람이 “총소리가 났어”라고 말하는 장면은 대화입니다. 그 뒤에 실제로 ‘탕’ 하는 총성이 들렸을 때만 ‘총성’을 표시하세요. 녹음 속 게임 효과음도 포함합니다. 구분하기 어려운 소리가 들리면 해당 시간만 ‘불확실’로 표시하세요.</p>
+<details><summary>연습용 소리 두 개 들어보기</summary>
+<p>① 말로만 ‘gunshot(총성)’을 언급합니다. 정답은 ‘목표음 없음’입니다.</p><audio controls preload="none" src="examples/speech-only.wav"></audio>
+<p>② 같은 말 뒤에 총성 효과음이 한 번 겹칩니다. 2.19초에 ‘총성’ 구간이 시작됩니다.</p><audio controls preload="none" src="examples/speech-and-gunshot.wav"></audio>
+</details>
+<label>녹음 <select id="clip"></select> <span id="progress"></span></label>
+<audio controls id="player" preload="metadata"></audio>
+<p id="coverage"></p>
+<section>
+<label>소리 <select id="sound"></select></label>
+<label>시작 <input type="number" id="start" min="0" step="0.01">초 <button id="markStart">현재 시각</button></label>
+<label>끝 <input type="number" id="end" min="0" step="0.01">초 <button id="markEnd">현재 시각</button></label>
+<button id="add">구간 추가</button>
+<ul id="events"></ul>
+</section>
+<button id="clear">목표음 없이 완료</button><button id="done">표시한 구간으로 완료</button><button id="next">다음 미완료 녹음</button>
+<button id="download">결과 JSON 저장</button><output id="status" role="status"></output>
+<script type="application/json" id="manifest">__BLIND_MANIFEST__</script>
+<script>
+'use strict';
+const manifest=JSON.parse(document.querySelector('#manifest').textContent);
+const el=id=>document.getElementById(id);
+const ids={scream:'비명',gunshot:'총성',explosion:'폭발음',chewing:'씹는 소리',dog_bark:'개 짖음',siren:'사이렌',baby_cry:'아기 울음',glass_break:'유리 깨짐',uncertain:'불확실'};
+const player=el('player'), clip=el('clip');
+document.querySelectorAll('audio').forEach(a=>a.addEventListener('play',()=>{
+ document.querySelectorAll('audio').forEach(b=>{if(a!==b)b.pause()});
+}));
+const key='hush-blind-v1-'+manifest.stamp;
+let data=JSON.parse(localStorage.getItem(key)||'{}'), current=null;
+function save(){localStorage.setItem(key,JSON.stringify(data))}
+for(const [id,title] of Object.entries(ids)) el('sound').add(new Option(title,id));
+manifest.items.forEach((item,i)=>clip.add(new Option(String(i+1)+' / '+manifest.items.length,item.token)));
+function merge(items){
+ const out=[];
+ for(const [a,b] of items.sort((x,y)=>x[0]-y[0])){
+  const last=out[out.length-1];
+  if(last&&a<=last[1])last[1]=Math.max(last[1],b);else out.push([a,b]);
+ } return out;
+}
+function listen(){
+ if(!current||!player.currentSrc.endsWith('/'+current.token+'.wav'))return;
+ const state=data[current.token], spans=[...state.played];
+ for(let i=0;i<player.played.length;i++)spans.push([player.played.start(i),player.played.end(i)]);
+ state.played=merge(spans);save();
+}
+function coverage(){const s=data[current.token];return Math.min(1,s.played.reduce((n,[a,b])=>n+b-a,0)/(current.durationMs/1000))}
+function render(){
+ const s=data[current.token], list=el('events');list.replaceChildren();
+ for(const [i,e] of s.intervals.entries()){
+  const item=document.createElement('li');item.append(ids[e.id]+' '+(e.onsetMs/1000).toFixed(2)+'–'+(e.offsetMs/1000).toFixed(2)+'초 ');
+  const b=document.createElement('button');b.textContent='구간 삭제';b.onclick=()=>{s.intervals.splice(i,1);s.reviewed=false;save();render()};item.append(b);list.append(item);
+ }
+ el('coverage').textContent='들은 구간 '+(coverage()*100).toFixed(1)+'%'+(s.reviewed?' · 완료':'');
+ el('progress').textContent='완료 '+Object.values(data).filter(v=>v.reviewed).length+' / '+manifest.items.length;
+}
+function change(){
+ listen();player.pause();current=manifest.items.find(s=>s.token===clip.value);
+ data[current.token]??={played:[],intervals:[],reviewed:false};player.src='audio/'+current.token+'.wav';
+ el('start').value=el('end').value='';el('status').textContent='';render();
+}
+clip.onchange=change;player.ontimeupdate=()=>{listen();render()};player.onended=()=>{listen();render()};
+el('markStart').onclick=()=>el('start').value=player.currentTime.toFixed(2);
+el('markEnd').onclick=()=>el('end').value=player.currentTime.toFixed(2);
+el('add').onclick=()=>{
+ const a=Math.round(el('start').valueAsNumber*1000),b=Math.round(el('end').valueAsNumber*1000);
+ if(!(a>=0&&b>a&&b<=current.durationMs)){el('status').textContent='녹음 안에서 시작·끝 시각을 확인하세요.';return}
+ const s=data[current.token];s.intervals.push({id:el('sound').value,onsetMs:a,offsetMs:b});s.reviewed=false;save();render();el('status').textContent='구간을 기록했습니다.';
+};
+function finish(empty){
+ listen();if(coverage()<0.999){el('status').textContent='녹음 전체를 들은 뒤 완료할 수 있습니다.';return}
+ const s=data[current.token];
+ if(empty&&s.intervals.length){el('status').textContent='입력한 구간이 있습니다. 표시한 구간으로 완료하세요.';return}
+ if(!empty&&!s.intervals.length){el('status').textContent='소리 구간을 추가하거나 목표음 없이 완료를 선택하세요.';return}
+ s.reviewed=true;save();render();el('status').textContent='이 녹음의 표시를 완료했습니다.';
+}
+el('done').onclick=()=>finish(false);el('clear').onclick=()=>finish(true);
+el('next').onclick=()=>{const n=manifest.items.find(s=>!data[s.token]?.reviewed);if(n){clip.value=n.token;change()}};
+el('download').onclick=()=>{
+ listen();const url=URL.createObjectURL(new Blob([JSON.stringify({stamp:manifest.stamp,reviewedAt:new Date().toISOString(),data},null,2)],{type:'application/json'}));
+ const a=document.createElement('a');a.href=url;a.download='blind-review-'+manifest.stamp.slice(0,12)+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),5000);
+};
+change();
+</script></html>

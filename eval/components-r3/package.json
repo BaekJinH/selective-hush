@@ -1,0 +1,43 @@
+{
+  "archive": "dist/component-preview/selective-hush.zip",
+  "bytes": 358507,
+  "sha256": "cd9aebe7b509b68608795771f0022b6cf69d96c31839711e00c34fb483fdd677",
+  "version": "0.8.2.0",
+  "manifestVersion": 3,
+  "permissions": [
+    "tabCapture",
+    "offscreen",
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "fileCount": 18,
+  "wasm": [],
+  "fixtureAudioCount": 0,
+  "allEntriesMatchUnpacked": true,
+  "files": [
+    "_locales/en/messages.json",
+    "_locales/ko/messages.json",
+    "assets/COMPONENT-MASK-NOTICE.txt",
+    "components.js",
+    "icons/128.png",
+    "icons/16.png",
+    "icons/32.png",
+    "icons/48.png",
+    "manifest.json",
+    "offscreen.html",
+    "offscreen.js",
+    "overlay.js",
+    "popup.css",
+    "popup.html",
+    "popup.js",
+    "reference-editor.html",
+    "reference-editor.js",
+    "sw.js"
+  ],
+  "deliveryFile": "selective-hush-components-0.8.2.0.zip",
+  "deliveryByteIdentical": true,
+  "modelSHA256": "3cbe6890ffbded3e37ad13a54e75d671d1783fa23c743c9cbd77dc86d437d164",
+  "uniqueCreditedRecordings": 318,
+  "sourceEntries": 325
+}

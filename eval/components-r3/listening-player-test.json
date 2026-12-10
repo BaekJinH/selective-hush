@@ -1,0 +1,89 @@
+{
+  "sha256": "69af2ae79064b1dafb794631d79266c54734079dbeee351cab15f4159a7a920d",
+  "browser": "157.0.8103.79",
+  "localFile": "listen.html",
+  "mobileWidth": 390,
+  "rows": [
+    {
+      "scene": 0,
+      "track": "세 효과음 음소거",
+      "position": 0.6500000000000004,
+      "sampleRate": 48000,
+      "clock": "running",
+      "durations": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "tracks": [
+        "원본",
+        "이전 15%",
+        "새 버전 15%",
+        "세 효과음 음소거",
+        "등록한 총성만 음소거",
+        "효과음만",
+        "대사·음악만"
+      ],
+      "width": 390,
+      "bodyWidth": 390
+    },
+    {
+      "scene": 1,
+      "track": "세 효과음 음소거",
+      "position": 0.6180000000000003,
+      "sampleRate": 48000,
+      "clock": "running",
+      "durations": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "tracks": [
+        "원본",
+        "이전 15%",
+        "새 버전 15%",
+        "세 효과음 음소거",
+        "등록한 포격만 음소거",
+        "효과음만",
+        "대사·음악만"
+      ],
+      "width": 390,
+      "bodyWidth": 390
+    },
+    {
+      "scene": 2,
+      "track": "세 효과음 음소거",
+      "position": 0.6286666666666667,
+      "sampleRate": 48000,
+      "clock": "running",
+      "durations": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "tracks": [
+        "원본",
+        "이전 15%",
+        "새 버전 15%",
+        "세 효과음 음소거",
+        "효과음만",
+        "대사·음악만"
+      ],
+      "width": 390,
+      "bodyWidth": 390
+    }
+  ],
+  "pageErrors": [],
+  "remoteRequests": []
+}

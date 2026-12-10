@@ -1,0 +1,2677 @@
+{
+  "criteria": "Fixed author-partitioned dev only. Prefer clean median within 1 dB, then rank by focal joint successes, selected-to-background separation and other-class joint successes. All single-selector tests use 15 percent target gain. First 20 ms starts at 1.5 percent of each reference target peak.",
+  "variants": [
+    {
+      "setting": {
+        "offset": 0,
+        "strength": 0,
+        "bed": 1,
+        "sharp": 1,
+        "floor": 0.1
+      },
+      "classes": {
+        "gunshot": {
+          "n": 24,
+          "backgroundDb": -1.308591120521434,
+          "targetDb": -1.9719157316638858,
+          "first20msDb": -3.173881750425102,
+          "joint": 0
+        },
+        "explosion": {
+          "n": 24,
+          "backgroundDb": -2.7039402747849888,
+          "targetDb": -3.7082406691707486,
+          "first20msDb": -1.9739383832803834,
+          "joint": 0
+        },
+        "fragment": {
+          "n": 24,
+          "backgroundDb": -0.6529669422718656,
+          "targetDb": -13.291849725061258,
+          "first20msDb": -12.720498927979481,
+          "joint": 11
+        },
+        "glass_break": {
+          "n": 24,
+          "backgroundDb": -0.47385948303186864,
+          "targetDb": -1.6623069337911294,
+          "first20msDb": -0.5755468741402285,
+          "joint": 3
+        },
+        "dog_bark": {
+          "n": 24,
+          "backgroundDb": -0.10405682014307784,
+          "targetDb": -0.3178215727866025,
+          "first20msDb": -0.208083725072088,
+          "joint": 0
+        },
+        "scream": {
+          "n": 24,
+          "backgroundDb": -0.1349887002519782,
+          "targetDb": -1.3052725602546138,
+          "first20msDb": -0.875025112958951,
+          "joint": 0
+        },
+        "chewing": {
+          "n": 24,
+          "backgroundDb": -0.5440020927680882,
+          "targetDb": -1.2462997062253243,
+          "first20msDb": -0.7440234024810256,
+          "joint": 0
+        },
+        "siren": {
+          "n": 24,
+          "backgroundDb": -0.26049891958975335,
+          "targetDb": -0.21761428222920232,
+          "first20msDb": -0.22592937551792946,
+          "joint": 0
+        },
+        "baby_cry": {
+          "n": 24,
+          "backgroundDb": -0.12913226403530012,
+          "targetDb": -0.4404891966175033,
+          "first20msDb": -0.18727084546989345,
+          "joint": 0
+        },
+        "clean": {
+          "n": 24,
+          "backgroundDb": -0.026238590917451655
+        }
+      },
+      "rank": [
+        true,
+        17.895083337018807
+      ]
+    },
+    {
+      "setting": {
+        "offset": 0,
+        "strength": 0.75,
+        "bed": 1.3,
+        "sharp": 1.35,
+        "floor": 0.13
+      },
+      "classes": {
+        "gunshot": {
+          "n": 24,
+          "backgroundDb": -0.9738745778818774,
+          "targetDb": -1.5571861359761832,
+          "first20msDb": -3.4448200279058625,
+          "joint": 0
+        },
+        "explosion": {
+          "n": 24,
+          "backgroundDb": -2.4100311855411882,
+          "targetDb": -3.1798268399162763,
+          "first20msDb": -2.2858488954483525,
+          "joint": 0
+        },
+        "fragment": {
+          "n": 24,
+          "backgroundDb": -3.0939145133064407,
+          "targetDb": -12.19083733878892,
+          "first20msDb": -12.583184666762305,
+          "joint": 0
+        },
+        "glass_break": {
+          "n": 24,
+          "backgroundDb": -0.47385948303186864,
+          "targetDb": -1.6623069337911294,
+          "first20msDb": -0.5755468741402285,
+          "joint": 3
+        },
+        "dog_bark": {
+          "n": 24,
+          "backgroundDb": -0.10405682014307784,
+          "targetDb": -0.3178215727866025,
+          "first20msDb": -0.208083725072088,
+          "joint": 0
+        },
+        "scream": {
+          "n": 24,
+          "backgroundDb": -0.1349887002519782,
+          "targetDb": -1.3052725602546138,
+          "first20msDb": -0.875025112958951,
+          "joint": 0
+        },
+        "chewing": {
+          "n": 24,
+          "backgroundDb": -0.5440020927680882,
+          "targetDb": -1.2462997062253243,
+          "first20msDb": -0.7440234024810256,
+          "joint": 0
+        },
+        "siren": {
+          "n": 24,
+          "backgroundDb": -0.26049891958975335,
+          "targetDb": -0.21761428222920232,
+          "first20msDb": -0.22592937551792946,
+          "joint": 0
+        },
+        "baby_cry": {
+          "n": 24,
+          "backgroundDb": -0.12913226403530012,
+          "targetDb": -0.4404891966175033,
+          "first20msDb": -0.18727084546989345,
+          "joint": 0
+        },
+        "clean": {
+          "n": 24,
+          "backgroundDb": -0.014311941367184854
+        }
+      },
+      "rank": [
+        true,
+        6.68540480831293
+      ]
+    },
+    {
+      "setting": {
+        "offset": 0,
+        "strength": 1.0,
+        "bed": 1.9,
+        "sharp": 1.7,
+        "floor": 0.18
+      },
+      "classes": {
+        "gunshot": {
+          "n": 24,
+          "backgroundDb": -0.6014812261739273,
+          "targetDb": -1.1455721811533996,
+          "first20msDb": -3.431272484849004,
+          "joint": 0
+        },
+        "explosion": {
+          "n": 24,
+          "backgroundDb": -1.8775455810320358,
+          "targetDb": -2.4932830311002094,
+          "first20msDb": -2.107055054065945,
+          "joint": 0
+        },
+        "fragment": {
+          "n": 24,
+          "backgroundDb": -2.9754535389832037,
+          "targetDb": -10.804471689533695,
+          "first20msDb": -11.956411981870648,
+          "joint": 1
+        },
+        "glass_break": {
+          "n": 24,
+          "backgroundDb": -0.47385948303186864,
+          "targetDb": -1.6623069337911294,
+          "first20msDb": -0.5755468741402285,
+          "joint": 3
+        },
+        "dog_bark": {
+          "n": 24,
+          "backgroundDb": -0.10405682014307784,
+          "targetDb": -0.3178215727866025,
+          "first20msDb": -0.208083725072088,
+          "joint": 0
+        },
+        "scream": {
+          "n": 24,
+          "backgroundDb": -0.1349887002519782,
+          "targetDb": -1.3052725602546138,
+          "first20msDb": -0.875025112958951,
+          "joint": 0
+        },
+        "chewing": {
+          "n": 24,
+          "backgroundDb": -0.5440020927680882,
+          "targetDb": -1.2462997062253243,
+          "first20msDb": -0.7440234024810256,
+          "joint": 0
+        },
+        "siren": {
+          "n": 24,
+          "backgroundDb": -0.26049891958975335,
+          "targetDb": -0.21761428222920232,
+          "first20msDb": -0.22592937551792946,
+          "joint": 0
+        },
+        "baby_cry": {
+          "n": 24,
+          "backgroundDb": -0.12913226403530012,
+          "targetDb": -0.4404891966175033,
+          "first20msDb": -0.18727084546989345,
+          "joint": 0
+        },
+        "clean": {
+          "n": 24,
+          "backgroundDb": -0.0047332516466382715
+        }
+      },
+      "rank": [
+        true,
+        7.442564370398758
+      ]
+    },
+    {
+      "setting": {
+        "offset": 0,
+        "strength": 1.0,
+        "bed": 0.95,
+        "sharp": 1.7,
+        "floor": 0.09
+      },
+      "classes": {
+        "gunshot": {
+          "n": 24,
+          "backgroundDb": -1.0295270203148434,
+          "targetDb": -1.4968612944313084,
+          "first20msDb": -3.6781389420222164,
+          "joint": 0
+        },
+        "explosion": {
+          "n": 24,
+          "backgroundDb": -2.949086069134576,
+          "targetDb": -3.525359035875809,
+          "first20msDb": -3.1143570799519007,
+          "joint": 0
+        },
+        "fragment": {
+          "n": 24,
+          "backgroundDb": -5.075143702300595,
+          "targetDb": -12.343368975231662,
+          "first20msDb": -13.035478659583386,
+          "joint": 0
+        },
+        "glass_break": {
+          "n": 24,
+          "backgroundDb": -0.47385948303186864,
+          "targetDb": -1.6623069337911294,
+          "first20msDb": -0.5755468741402285,
+          "joint": 3
+        },
+        "dog_bark": {
+          "n": 24,
+          "backgroundDb": -0.10405682014307784,
+          "targetDb": -0.3178215727866025,
+          "first20msDb": -0.208083725072088,
+          "joint": 0
+        },
+        "scream": {
+          "n": 24,
+          "backgroundDb": -0.1349887002519782,
+          "targetDb": -1.3052725602546138,
+          "first20msDb": -0.875025112958951,
+          "joint": 0
+        },
+        "chewing": {
+          "n": 24,
+          "backgroundDb": -0.5440020927680882,
+          "targetDb": -1.2462997062253243,
+          "first20msDb": -0.7440234024810256,
+          "joint": 0
+        },
+        "siren": {
+          "n": 24,
+          "backgroundDb": -0.26049891958975335,
+          "targetDb": -0.21761428222920232,
+          "first20msDb": -0.22592937551792946,
+          "joint": 0
+        },
+        "baby_cry": {
+          "n": 24,
+          "backgroundDb": -0.12913226403530012,
+          "targetDb": -0.4404891966175033,
+          "first20msDb": -0.18727084546989345,
+          "joint": 0
+        },
+        "clean": {
+          "n": 24,
+          "backgroundDb": -0.007768119190086821
+        }
+      },
+      "rank": [
+        true,
+        5.991221675859177
+      ]
+    },
+    {
+      "setting": {
+        "offset": 0.9,
+        "strength": 0,
+        "bed": 1,
+        "sharp": 1,
+        "floor": 0.1
+      },
+      "classes": {
+        "gunshot": {
+          "n": 24,
+          "backgroundDb": -1.0152799844028626,
+          "targetDb": -1.6031926257809352,
+          "first20msDb": -2.6877879692698747,
+          "joint": 0
+        },
+        "explosion": {
+          "n": 24,
+          "backgroundDb": -1.629376622045484,
+          "targetDb": -2.8204249283754868,
+          "first20msDb": -1.6322808843954104,
+          "joint": 0
+        },
+        "fragment": {
+          "n": 24,
+          "backgroundDb": -0.37873670989035424,
+          "targetDb": -12.540067848560046,
+          "first20msDb": -11.494280953053794,
+          "joint": 14
+        },
+        "glass_break": {
+          "n": 24,
+          "backgroundDb": -0.2891874838908059,
+          "targetDb": -1.3791372796937984,
+          "first20msDb": -0.5460257971193512,
+          "joint": 4
+        },
+        "dog_bark": {
+          "n": 24,
+          "backgroundDb": -0.060007788020550054,
+          "targetDb": -0.1847296875878043,
+          "first20msDb": -0.13054780351249717,
+          "joint": 0
+        },
+        "scream": {
+          "n": 24,
+          "backgroundDb": -0.07910623902252506,
+          "targetDb": -0.8175995910827334,
+          "first20msDb": -0.49765865400293396,
+          "joint": 0
+        },
+        "chewing": {
+          "n": 24,
+          "backgroundDb": -0.35432680043245,
+          "targetDb": -1.0308605759332297,
+          "first20msDb": -0.4780966877061559,
+          "joint": 0
+        },
+        "siren": {
+          "n": 24,
+          "backgroundDb": -0.14480347626140228,
+          "targetDb": -0.16276940994796202,
+          "first20msDb": -0.14509443523673426,
+          "joint": 0
+        },
+        "baby_cry": {
+          "n": 24,
+          "backgroundDb": -0.07581047500575067,
+          "targetDb": -0.3076722871332378,
+          "first20msDb": -0.1411120539789475,
+          "joint": 0
+        },
+        "clean": {
+          "n": 24,
+          "backgroundDb": -0.012038248873118199
+        }
+      },
+      "rank": [
+        true,
+        21.11930729847205
+      ]
+    },
+    {
+      "setting": {
+        "offset": 0.9,
+        "strength": 0.75,
+        "bed": 1.3,
+        "sharp": 1.35,
+        "floor": 0.13
+      },
+      "classes": {
+        "gunshot": {
+          "n": 24,
+          "backgroundDb": -0.7915178129901568,
+          "targetDb": -1.4981946061915319,
+          "first20msDb": -3.2732802148087092,
+          "joint": 0
+        },
+        "explosion": {
+          "n": 24,
+          "backgroundDb": -1.748871319296597,
+          "targetDb": -2.2993180102161785,
+          "first20msDb": -1.6204418410085402,
+          "joint": 0
+        },
+        "fragment": {
+          "n": 24,
+          "backgroundDb": -3.144487607108469,
+          "targetDb": -11.744709524556654,
+          "first20msDb": -12.219448816571294,
+          "joint": 0
+        },
+        "glass_break": {
+          "n": 24,
+          "backgroundDb": -0.2891874838908059,
+          "targetDb": -1.3791372796937984,
+          "first20msDb": -0.5460257971193512,
+          "joint": 4
+        },
+        "dog_bark": {
+          "n": 24,
+          "backgroundDb": -0.060007788020550054,
+          "targetDb": -0.1847296875878043,
+          "first20msDb": -0.13054780351249717,
+          "joint": 0
+        },
+        "scream": {
+          "n": 24,
+          "backgroundDb": -0.07910623902252506,
+          "targetDb": -0.8175995910827334,
+          "first20msDb": -0.49765865400293396,
+          "joint": 0
+        },
+        "chewing": {
+          "n": 24,
+          "backgroundDb": -0.35432680043245,
+          "targetDb": -1.0308605759332297,
+          "first20msDb": -0.4780966877061559,
+          "joint": 0
+        },
+        "siren": {
+          "n": 24,
+          "backgroundDb": -0.14480347626140228,
+          "targetDb": -0.16276940994796202,
+          "first20msDb": -0.14509443523673426,
+          "joint": 0
+        },
+        "baby_cry": {
+          "n": 24,
+          "backgroundDb": -0.07581047500575067,
+          "targetDb": -0.3076722871332378,
+          "first20msDb": -0.1411120539789475,
+          "joint": 0
+        },
+        "clean": {
+          "n": 24,
+          "backgroundDb": -0.006537055185876273
+        }
+      },
+      "rank": [
+        true,
+        6.771415656080637
+      ]
+    },
+    {
+      "setting": {
+        "offset": 0.9,
+        "strength": 1.0,
+        "bed": 1.9,
+        "sharp": 1.7,
+        "floor": 0.18
+      },
+      "classes": {
+        "gunshot": {
+          "n": 24,
+          "backgroundDb": -0.49029808385928175,
+          "targetDb": -1.1013953397221532,
+          "first20msDb": -3.1399632802783595,
+          "joint": 0
+        },
+        "explosion": {
+          "n": 24,
+          "backgroundDb": -1.239937311326304,
+          "targetDb": -1.7037650236500346,
+          "first20msDb": -1.5170522676221767,
+          "joint": 0
+        },
+        "fragment": {
+          "n": 24,
+          "backgroundDb": -3.0022985814832897,
+          "targetDb": -10.553184082634505,
+          "first20msDb": -11.59733872812806,
+          "joint": 1
+        },
+        "glass_break": {
+          "n": 24,
+          "backgroundDb": -0.2891874838908059,
+          "targetDb": -1.3791372796937984,
+          "first20msDb": -0.5460257971193512,
+          "joint": 4
+        },
+        "dog_bark": {
+          "n": 24,
+          "backgroundDb": -0.060007788020550054,
+          "targetDb": -0.1847296875878043,
+          "first20msDb": -0.13054780351249717,
+          "joint": 0
+        },
+        "scream": {
+          "n": 24,
+          "backgroundDb": -0.07910623902252506,
+          "targetDb": -0.8175995910827334,
+          "first20msDb": -0.49765865400293396,
+          "joint": 0
+        },
+        "chewing": {
+          "n": 24,
+          "backgroundDb": -0.35432680043245,
+          "targetDb": -1.0308605759332297,
+          "first20msDb": -0.4780966877061559,
+          "joint": 0
+        },
+        "siren": {
+          "n": 24,
+          "backgroundDb": -0.14480347626140228,
+          "targetDb": -0.16276940994796202,
+          "first20msDb": -0.14509443523673426,
+          "joint": 0
+        },
+        "baby_cry": {
+          "n": 24,
+          "backgroundDb": -0.07581047500575067,
+          "targetDb": -0.3076722871332378,
+          "first20msDb": -0.1411120539789475,
+          "joint": 0
+        },
+        "clean": {
+          "n": 24,
+          "backgroundDb": -0.002223868498976191
+        }
+      },
+      "rank": [
+        true,
+        7.350540312891878
+      ]
+    },
+    {
+      "setting": {
+        "offset": 0.9,
+        "strength": 1.0,
+        "bed": 0.95,
+        "sharp": 1.7,
+        "floor": 0.09
+      },
+      "classes": {
+        "gunshot": {
+          "n": 24,
+          "backgroundDb": -0.9122616671013764,
+          "targetDb": -1.3994844324312985,
+          "first20msDb": -3.753565256328524,
+          "joint": 0
+        },
+        "explosion": {
+          "n": 24,
+          "backgroundDb": -2.1927380603415703,
+          "targetDb": -2.715398854218426,
+          "first20msDb": -2.3477018351795813,
+          "joint": 0
+        },
+        "fragment": {
+          "n": 24,
+          "backgroundDb": -5.2716688954150515,
+          "targetDb": -12.221224927177367,
+          "first20msDb": -12.863871302583414,
+          "joint": 0
+        },
+        "glass_break": {
+          "n": 24,
+          "backgroundDb": -0.2891874838908059,
+          "targetDb": -1.3791372796937984,
+          "first20msDb": -0.5460257971193512,
+          "joint": 4
+        },
+        "dog_bark": {
+          "n": 24,
+          "backgroundDb": -0.060007788020550054,
+          "targetDb": -0.1847296875878043,
+          "first20msDb": -0.13054780351249717,
+          "joint": 0
+        },
+        "scream": {
+          "n": 24,
+          "backgroundDb": -0.07910623902252506,
+          "targetDb": -0.8175995910827334,
+          "first20msDb": -0.49765865400293396,
+          "joint": 0
+        },
+        "chewing": {
+          "n": 24,
+          "backgroundDb": -0.35432680043245,
+          "targetDb": -1.0308605759332297,
+          "first20msDb": -0.4780966877061559,
+          "joint": 0
+        },
+        "siren": {
+          "n": 24,
+          "backgroundDb": -0.14480347626140228,
+          "targetDb": -0.16276940994796202,
+          "first20msDb": -0.14509443523673426,
+          "joint": 0
+        },
+        "baby_cry": {
+          "n": 24,
+          "backgroundDb": -0.07581047500575067,
+          "targetDb": -0.3076722871332378,
+          "first20msDb": -0.1411120539789475,
+          "joint": 0
+        },
+        "clean": {
+          "n": 24,
+          "backgroundDb": -0.003416527110012759
+        }
+      },
+      "rank": [
+        true,
+        5.906293060646062
+      ]
+    }
+  ],
+  "chosen": {
+    "setting": {
+      "offset": 0.9,
+      "strength": 0,
+      "bed": 1,
+      "sharp": 1,
+      "floor": 0.1
+    },
+    "classes": {
+      "gunshot": {
+        "n": 24,
+        "backgroundDb": -1.0152799844028626,
+        "targetDb": -1.6031926257809352,
+        "first20msDb": -2.6877879692698747,
+        "joint": 0
+      },
+      "explosion": {
+        "n": 24,
+        "backgroundDb": -1.629376622045484,
+        "targetDb": -2.8204249283754868,
+        "first20msDb": -1.6322808843954104,
+        "joint": 0
+      },
+      "fragment": {
+        "n": 24,
+        "backgroundDb": -0.37873670989035424,
+        "targetDb": -12.540067848560046,
+        "first20msDb": -11.494280953053794,
+        "joint": 14
+      },
+      "glass_break": {
+        "n": 24,
+        "backgroundDb": -0.2891874838908059,
+        "targetDb": -1.3791372796937984,
+        "first20msDb": -0.5460257971193512,
+        "joint": 4
+      },
+      "dog_bark": {
+        "n": 24,
+        "backgroundDb": -0.060007788020550054,
+        "targetDb": -0.1847296875878043,
+        "first20msDb": -0.13054780351249717,
+        "joint": 0
+      },
+      "scream": {
+        "n": 24,
+        "backgroundDb": -0.07910623902252506,
+        "targetDb": -0.8175995910827334,
+        "first20msDb": -0.49765865400293396,
+        "joint": 0
+      },
+      "chewing": {
+        "n": 24,
+        "backgroundDb": -0.35432680043245,
+        "targetDb": -1.0308605759332297,
+        "first20msDb": -0.4780966877061559,
+        "joint": 0
+      },
+      "siren": {
+        "n": 24,
+        "backgroundDb": -0.14480347626140228,
+        "targetDb": -0.16276940994796202,
+        "first20msDb": -0.14509443523673426,
+        "joint": 0
+      },
+      "baby_cry": {
+        "n": 24,
+        "backgroundDb": -0.07581047500575067,
+        "targetDb": -0.3076722871332378,
+        "first20msDb": -0.1411120539789475,
+        "joint": 0
+      },
+      "clean": {
+        "n": 24,
+        "backgroundDb": -0.012038248873118199
+      }
+    },
+    "rank": [
+      true,
+      21.11930729847205
+    ]
+  },
+  "individual": [
+    {
+      "class": "gunshot",
+      "backgroundDb": -0.3550734110514122,
+      "targetDb": -0.645495370611558,
+      "first20msDb": -1.1115570813430393
+    },
+    {
+      "class": "gunshot",
+      "backgroundDb": -0.22043302638535991,
+      "targetDb": -0.36114489790704407,
+      "first20msDb": -0.11809835783548431,
+      "otherDb": [
+        {
+          "class": "fragment",
+          "gainDb": -0.026497132729721103
+        }
+      ]
+    },
+    {
+      "class": "gunshot",
+      "backgroundDb": -1.1508475373178695,
+      "targetDb": -2.23047701278075,
+      "first20msDb": -2.911966669738632,
+      "otherDb": [
+        {
+          "class": "fragment",
+          "gainDb": -0.47461496566525263
+        }
+      ]
+    },
+    {
+      "class": "gunshot",
+      "backgroundDb": -0.49512517922588367,
+      "targetDb": -0.6725156265472533,
+      "first20msDb": -1.3337693187110062
+    },
+    {
+      "class": "gunshot",
+      "backgroundDb": -1.2677832223401109,
+      "targetDb": -2.5106307285195815,
+      "first20msDb": -3.4375625879580896,
+      "otherDb": [
+        {
+          "class": "fragment",
+          "gainDb": -1.704639359781937
+        }
+      ]
+    },
+    {
+      "class": "gunshot",
+      "backgroundDb": -0.44842004315121364,
+      "targetDb": -1.2238143723008679,
+      "first20msDb": -2.476685343869986,
+      "otherDb": [
+        {
+          "class": "explosion",
+          "gainDb": -0.5564856722382651
+        }
+      ]
+    },
+    {
+      "class": "gunshot",
+      "backgroundDb": -1.7290583698012763,
+      "targetDb": -2.132612106522874,
+      "first20msDb": -2.7488243437029487,
+      "otherDb": [
+        {
+          "class": "explosion",
+          "gainDb": -1.1662872620555889
+        }
+      ]
+    },
+    {
+      "class": "gunshot",
+      "backgroundDb": -1.941529840825159,
+      "targetDb": -2.355755054467393,
+      "first20msDb": -4.042448483805366,
+      "otherDb": [
+        {
+          "class": "siren",
+          "gainDb": -3.0499651265200955
+        }
+      ]
+    },
+    {
+      "class": "gunshot",
+      "backgroundDb": -3.5541066982647425,
+      "targetDb": -5.758230340551905,
+      "first20msDb": -8.475514975702131,
+      "otherDb": [
+        {
+          "class": "glass_break",
+          "gainDb": -6.223313166536917
+        }
+      ]
+    },
+    {
+      "class": "gunshot",
+      "backgroundDb": -0.31998728185812275,
+      "targetDb": -0.44040391659200306,
+      "first20msDb": -0.9856029571462943,
+      "otherDb": [
+        {
+          "class": "explosion",
+          "gainDb": -0.5740448398807787
+        }
+      ]
+    },
+    {
+      "class": "gunshot",
+      "backgroundDb": -0.9119606752839872,
+      "targetDb": -1.11034618292499,
+      "first20msDb": -1.2972914205357264,
+      "otherDb": [
+        {
+          "class": "siren",
+          "gainDb": -0.7364488003464005
+        }
+      ]
+    },
+    {
+      "class": "gunshot",
+      "backgroundDb": -0.26613314122915266,
+      "targetDb": -0.5292161050159844,
+      "first20msDb": -0.794638064384031,
+      "otherDb": [
+        {
+          "class": "explosion",
+          "gainDb": -0.3494348838038183
+        }
+      ]
+    },
+    {
+      "class": "gunshot",
+      "backgroundDb": -0.1724727919512083,
+      "targetDb": -0.30111151814857107,
+      "first20msDb": -1.0887810295357212,
+      "otherDb": [
+        {
+          "class": "explosion",
+          "gainDb": -0.14154346104613888
+        }
+      ]
+    },
+    {
+      "class": "gunshot",
+      "backgroundDb": -2.1578987524690616,
+      "targetDb": -3.516524199366113,
+      "first20msDb": -2.6267515948368008
+    },
+    {
+      "class": "gunshot",
+      "backgroundDb": -0.3842762081296292,
+      "targetDb": -0.5465661555788769,
+      "first20msDb": -0.4269777106231342,
+      "otherDb": [
+        {
+          "class": "baby_cry",
+          "gainDb": -0.9160770713632543
+        }
+      ]
+    },
+    {
+      "class": "gunshot",
+      "backgroundDb": -1.1954400122658564,
+      "targetDb": -1.678159227448647,
+      "first20msDb": -3.2002240039863357
+    },
+    {
+      "class": "gunshot",
+      "backgroundDb": -3.3391139494326785,
+      "targetDb": -5.229856054494306,
+      "first20msDb": -7.691037610120981
+    },
+    {
+      "class": "gunshot",
+      "backgroundDb": -2.392619107041618,
+      "targetDb": -3.190428518637161,
+      "first20msDb": -5.2907369554273656
+    },
+    {
+      "class": "gunshot",
+      "backgroundDb": -0.6878523312591169,
+      "targetDb": -1.5282260241132235,
+      "first20msDb": -1.0808908306030331
+    },
+    {
+      "class": "gunshot",
+      "backgroundDb": -4.610172326981666,
+      "targetDb": -5.252929062779536,
+      "first20msDb": -8.162740172269263,
+      "otherDb": [
+        {
+          "class": "explosion",
+          "gainDb": -4.628245127188642
+        }
+      ]
+    },
+    {
+      "class": "gunshot",
+      "backgroundDb": -1.1185992935217381,
+      "targetDb": -1.986621729490155,
+      "first20msDb": -5.273952162813976,
+      "otherDb": [
+        {
+          "class": "explosion",
+          "gainDb": -1.2910942219245554
+        }
+      ]
+    },
+    {
+      "class": "gunshot",
+      "backgroundDb": -1.5502273045566775,
+      "targetDb": -1.860893930421905,
+      "first20msDb": -3.994746642120065,
+      "otherDb": [
+        {
+          "class": "explosion",
+          "gainDb": -1.2895504618853246
+        }
+      ]
+    },
+    {
+      "class": "gunshot",
+      "backgroundDb": -0.8685868295883304,
+      "targetDb": -0.9966541599192126,
+      "first20msDb": -3.0747862379633184
+    },
+    {
+      "class": "gunshot",
+      "backgroundDb": -0.5579372050440172,
+      "targetDb": -1.1791549998318775,
+      "first20msDb": -1.3270223771506864,
+      "otherDb": [
+        {
+          "class": "explosion",
+          "gainDb": -0.562558218589873
+        }
+      ]
+    },
+    {
+      "class": "explosion",
+      "backgroundDb": -1.6936191494009907,
+      "targetDb": -4.80148893369258,
+      "first20msDb": -2.3013536023243533,
+      "otherDb": [
+        {
+          "class": "chewing",
+          "gainDb": -5.681786987600126
+        }
+      ]
+    },
+    {
+      "class": "explosion",
+      "backgroundDb": -0.10834089183606498,
+      "targetDb": -0.7648879964625714,
+      "first20msDb": -1.263588697823903,
+      "otherDb": [
+        {
+          "class": "dog_bark",
+          "gainDb": -1.505217064629726
+        }
+      ]
+    },
+    {
+      "class": "explosion",
+      "backgroundDb": -2.3438930459351037,
+      "targetDb": -3.1341702894620886,
+      "first20msDb": -1.1840298450768472
+    },
+    {
+      "class": "explosion",
+      "backgroundDb": -1.493475019225875,
+      "targetDb": -4.792221137143658,
+      "first20msDb": -4.021207138414731
+    },
+    {
+      "class": "explosion",
+      "backgroundDb": -0.16576884583436363,
+      "targetDb": -0.4376304994203881,
+      "first20msDb": -0.3540506465419562,
+      "otherDb": [
+        {
+          "class": "dog_bark",
+          "gainDb": -0.05771961030948791
+        }
+      ]
+    },
+    {
+      "class": "explosion",
+      "backgroundDb": -3.0335439652511216,
+      "targetDb": -3.377578848376928,
+      "first20msDb": -1.0747785490880575
+    },
+    {
+      "class": "explosion",
+      "backgroundDb": -1.5651340946899772,
+      "targetDb": -1.9365982417644205,
+      "first20msDb": -1.3676521235482637,
+      "otherDb": [
+        {
+          "class": "fragment",
+          "gainDb": -0.14945813883300477
+        }
+      ]
+    },
+    {
+      "class": "explosion",
+      "backgroundDb": -2.5832498495944245,
+      "targetDb": -4.467647455632543,
+      "first20msDb": -1.6978704753642577,
+      "otherDb": [
+        {
+          "class": "gunshot",
+          "gainDb": -3.87781190982107
+        }
+      ]
+    },
+    {
+      "class": "explosion",
+      "backgroundDb": -1.2124797019100204,
+      "targetDb": -2.2118599386861297,
+      "first20msDb": -1.5666912934265633
+    },
+    {
+      "class": "explosion",
+      "backgroundDb": -4.121442576607356,
+      "targetDb": -5.935150116608532,
+      "first20msDb": -4.710411599196101
+    },
+    {
+      "class": "explosion",
+      "backgroundDb": -3.349344727175618,
+      "targetDb": -6.206771024897748,
+      "first20msDb": -4.200796935304066
+    },
+    {
+      "class": "explosion",
+      "backgroundDb": -0.6932714787153677,
+      "targetDb": -0.6902257390992355,
+      "first20msDb": -0.7360308766211754,
+      "otherDb": [
+        {
+          "class": "fragment",
+          "gainDb": -0.00929313920037433
+        }
+      ]
+    },
+    {
+      "class": "explosion",
+      "backgroundDb": -3.84405766039255,
+      "targetDb": -6.1558004583563,
+      "first20msDb": -5.0047484165401475
+    },
+    {
+      "class": "explosion",
+      "backgroundDb": -0.12718124162992053,
+      "targetDb": -0.2995285583486273,
+      "first20msDb": -0.7269958054193828,
+      "otherDb": [
+        {
+          "class": "chewing",
+          "gainDb": -0.006638130876745548
+        }
+      ]
+    },
+    {
+      "class": "explosion",
+      "backgroundDb": -0.19162795527613663,
+      "targetDb": -1.079969095655008,
+      "first20msDb": -2.863935260050269
+    },
+    {
+      "class": "explosion",
+      "backgroundDb": -0.9940335393379062,
+      "targetDb": -1.0493842038146404,
+      "first20msDb": -0.895059036574008,
+      "otherDb": [
+        {
+          "class": "chewing",
+          "gainDb": -1.2340113231285077
+        }
+      ]
+    },
+    {
+      "class": "explosion",
+      "backgroundDb": -3.612974562641931,
+      "targetDb": -5.961240434197331,
+      "first20msDb": -3.972054318257245,
+      "otherDb": [
+        {
+          "class": "siren",
+          "gainDb": -4.104688976963107
+        }
+      ]
+    },
+    {
+      "class": "explosion",
+      "backgroundDb": -1.770001918626305,
+      "targetDb": -2.407315950216983,
+      "first20msDb": -2.9202613659324212
+    },
+    {
+      "class": "explosion",
+      "backgroundDb": -4.257668646103663,
+      "targetDb": -4.67866765877816,
+      "first20msDb": -0.7100037227740916,
+      "otherDb": [
+        {
+          "class": "siren",
+          "gainDb": -3.3164859328845013
+        }
+      ]
+    },
+    {
+      "class": "explosion",
+      "backgroundDb": -3.4484199412589107,
+      "targetDb": -3.9083683749385556,
+      "first20msDb": -3.4958841044276037,
+      "otherDb": [
+        {
+          "class": "chewing",
+          "gainDb": -3.1073284400148204
+        }
+      ]
+    },
+    {
+      "class": "explosion",
+      "backgroundDb": -0.21985905048326354,
+      "targetDb": -0.6363596651811397,
+      "first20msDb": -1.075839654830795,
+      "otherDb": [
+        {
+          "class": "fragment",
+          "gainDb": -0.00502415509084265
+        }
+      ]
+    },
+    {
+      "class": "explosion",
+      "backgroundDb": -3.200681493880564,
+      "targetDb": -6.0904588460515825,
+      "first20msDb": -4.998838553878884
+    },
+    {
+      "class": "explosion",
+      "backgroundDb": -0.5381158702037594,
+      "targetDb": -1.606088766527547,
+      "first20msDb": -6.43096265690675
+    },
+    {
+      "class": "explosion",
+      "backgroundDb": -0.9892968246032299,
+      "targetDb": -2.5066795672888844,
+      "first20msDb": -1.213398557943842
+    },
+    {
+      "class": "fragment",
+      "backgroundDb": -0.7443601625672758,
+      "targetDb": -13.66502303009254,
+      "first20msDb": -13.897922948269791
+    },
+    {
+      "class": "fragment",
+      "backgroundDb": -4.9910246579712,
+      "targetDb": -13.437741729782127,
+      "first20msDb": -13.423441096227426
+    },
+    {
+      "class": "fragment",
+      "backgroundDb": -1.1080838210133235,
+      "targetDb": -12.614070811455221,
+      "first20msDb": -12.520754429684827,
+      "otherDb": [
+        {
+          "class": "glass_break",
+          "gainDb": -2.337874144614543
+        }
+      ]
+    },
+    {
+      "class": "fragment",
+      "backgroundDb": -0.12206843559162517,
+      "targetDb": -8.655464717594606,
+      "first20msDb": -7.969204149728951
+    },
+    {
+      "class": "fragment",
+      "backgroundDb": -1.9962222078657896,
+      "targetDb": -15.136299553031048,
+      "first20msDb": -14.681571524652117
+    },
+    {
+      "class": "fragment",
+      "backgroundDb": -0.1797410004979435,
+      "targetDb": -12.852392621170319,
+      "first20msDb": -10.190321411239305,
+      "otherDb": [
+        {
+          "class": "explosion",
+          "gainDb": -0.4194527085985609
+        }
+      ]
+    },
+    {
+      "class": "fragment",
+      "backgroundDb": -0.8408583365965493,
+      "targetDb": -12.55389090960952,
+      "first20msDb": -12.509447752917453
+    },
+    {
+      "class": "fragment",
+      "backgroundDb": -0.5285885438248074,
+      "targetDb": -0.8517553103577363,
+      "first20msDb": -0.19885572544916275,
+      "otherDb": [
+        {
+          "class": "scream",
+          "gainDb": -0.17584505611414436
+        }
+      ]
+    },
+    {
+      "class": "fragment",
+      "backgroundDb": -0.23904690048998892,
+      "targetDb": -10.58486918459822,
+      "first20msDb": -12.175352157614906
+    },
+    {
+      "class": "fragment",
+      "backgroundDb": -0.043444963289204434,
+      "targetDb": -6.1412415335028845,
+      "first20msDb": -7.6655261368250045,
+      "otherDb": [
+        {
+          "class": "scream",
+          "gainDb": -0.5700976923860255
+        }
+      ]
+    },
+    {
+      "class": "fragment",
+      "backgroundDb": -0.19856966817794314,
+      "targetDb": -10.716403186083474,
+      "first20msDb": -6.445290560494144
+    },
+    {
+      "class": "fragment",
+      "backgroundDb": -1.8913477379346124,
+      "targetDb": -8.191746614888407,
+      "first20msDb": -5.96498882142308,
+      "otherDb": [
+        {
+          "class": "chewing",
+          "gainDb": -0.7608562256738604
+        }
+      ]
+    },
+    {
+      "class": "fragment",
+      "backgroundDb": -0.4012892904534273,
+      "targetDb": -14.372821355539326,
+      "first20msDb": -15.20306482756083
+    },
+    {
+      "class": "fragment",
+      "backgroundDb": -0.09784783758212606,
+      "targetDb": -14.168930551283378,
+      "first20msDb": -10.813209748492682
+    },
+    {
+      "class": "fragment",
+      "backgroundDb": -0.1431404338718123,
+      "targetDb": -8.197224429100013,
+      "first20msDb": -9.301263099346407,
+      "otherDb": [
+        {
+          "class": "siren",
+          "gainDb": -0.029538929887130607
+        }
+      ]
+    },
+    {
+      "class": "fragment",
+      "backgroundDb": -3.0974897346078,
+      "targetDb": -12.643783765409145,
+      "first20msDb": -15.042408773740384,
+      "otherDb": [
+        {
+          "class": "siren",
+          "gainDb": -0.8098226759441967
+        }
+      ]
+    },
+    {
+      "class": "fragment",
+      "backgroundDb": -0.3561841293272811,
+      "targetDb": -10.699890864646713,
+      "first20msDb": -12.207381881911239
+    },
+    {
+      "class": "fragment",
+      "backgroundDb": -0.029459335673026395,
+      "targetDb": -2.5395727202125613,
+      "first20msDb": -2.7848894645409223,
+      "otherDb": [
+        {
+          "class": "gunshot",
+          "gainDb": -0.10063653144505014
+        }
+      ]
+    },
+    {
+      "class": "fragment",
+      "backgroundDb": -0.1103059132034375,
+      "targetDb": -12.789395748580967,
+      "first20msDb": -12.26164536020081
+    },
+    {
+      "class": "fragment",
+      "backgroundDb": -1.289760394253245,
+      "targetDb": -11.97152032938633,
+      "first20msDb": -6.337662720916473,
+      "otherDb": [
+        {
+          "class": "glass_break",
+          "gainDb": -2.7032933576720275
+        }
+      ]
+    },
+    {
+      "class": "fragment",
+      "backgroundDb": -0.2513692299333318,
+      "targetDb": -5.370570791079627,
+      "first20msDb": -0.32805989933169294,
+      "otherDb": [
+        {
+          "class": "glass_break",
+          "gainDb": -0.3036444440882701
+        }
+      ]
+    },
+    {
+      "class": "fragment",
+      "backgroundDb": -0.2708124863596114,
+      "targetDb": -13.782556854992983,
+      "first20msDb": -13.370854349463933
+    },
+    {
+      "class": "fragment",
+      "backgroundDb": -1.6572375691564663,
+      "targetDb": -12.526244787510574,
+      "first20msDb": -6.856617696651171
+    },
+    {
+      "class": "fragment",
+      "backgroundDb": -0.7609483808103816,
+      "targetDb": -15.914021915026444,
+      "first20msDb": -15.97486210964669
+    },
+    {
+      "class": "glass_break",
+      "backgroundDb": -0.17139072387862425,
+      "targetDb": -0.7309753429514154,
+      "first20msDb": -0.23251983222137604,
+      "otherDb": [
+        {
+          "class": "scream",
+          "gainDb": -0.06685028702634997
+        }
+      ]
+    },
+    {
+      "class": "glass_break",
+      "backgroundDb": -0.06219753116314168,
+      "targetDb": -0.29342412858216566,
+      "first20msDb": -0.09923524126775696
+    },
+    {
+      "class": "glass_break",
+      "backgroundDb": -0.34805466577275546,
+      "targetDb": -0.8882104129651209,
+      "first20msDb": -0.27869560725657005
+    },
+    {
+      "class": "glass_break",
+      "backgroundDb": -0.2896540758576412,
+      "targetDb": -1.730670132262304,
+      "first20msDb": -0.18093948381804248
+    },
+    {
+      "class": "glass_break",
+      "backgroundDb": -0.7609530115094687,
+      "targetDb": -2.082445965537131,
+      "first20msDb": -0.5794650465531681,
+      "otherDb": [
+        {
+          "class": "chewing",
+          "gainDb": -0.5006080545991243
+        }
+      ]
+    },
+    {
+      "class": "glass_break",
+      "backgroundDb": -0.8133276119948365,
+      "targetDb": -8.629093337539684,
+      "first20msDb": -10.709679697051637
+    },
+    {
+      "class": "glass_break",
+      "backgroundDb": -0.173258898869437,
+      "targetDb": -1.0276044271252929,
+      "first20msDb": -0.8220054625031658
+    },
+    {
+      "class": "glass_break",
+      "backgroundDb": -1.5572269407228987,
+      "targetDb": -4.472301598616521,
+      "first20msDb": -3.9227640614907906
+    },
+    {
+      "class": "glass_break",
+      "backgroundDb": -0.4102587918361272,
+      "targetDb": -8.976676687702902,
+      "first20msDb": -7.954018035513841
+    },
+    {
+      "class": "glass_break",
+      "backgroundDb": -0.04416247274893315,
+      "targetDb": -0.7117252470974349,
+      "first20msDb": -0.331453665345196
+    },
+    {
+      "class": "glass_break",
+      "backgroundDb": -0.22128829342726916,
+      "targetDb": -2.1020460335624467,
+      "first20msDb": -1.5865570313700161
+    },
+    {
+      "class": "glass_break",
+      "backgroundDb": -0.07145635241618528,
+      "targetDb": -0.18263485816415254,
+      "first20msDb": -0.11426135624026738
+    },
+    {
+      "class": "glass_break",
+      "backgroundDb": -0.5118792958228919,
+      "targetDb": -6.872372834428475,
+      "first20msDb": -3.5581357525454753
+    },
+    {
+      "class": "glass_break",
+      "backgroundDb": -0.018964427482073845,
+      "targetDb": -0.03923245439184375,
+      "first20msDb": -0.16426925850257343,
+      "otherDb": [
+        {
+          "class": "explosion",
+          "gainDb": -0.03415274045379551
+        }
+      ]
+    },
+    {
+      "class": "glass_break",
+      "backgroundDb": -0.27190466679965003,
+      "targetDb": -0.3527474286066389,
+      "first20msDb": -0.17119058679073898,
+      "otherDb": [
+        {
+          "class": "dog_bark",
+          "gainDb": -0.2526051400149595
+        }
+      ]
+    },
+    {
+      "class": "glass_break",
+      "backgroundDb": -0.10025303799077386,
+      "targetDb": -3.4039356519063397,
+      "first20msDb": -3.3084092534316643
+    },
+    {
+      "class": "glass_break",
+      "backgroundDb": -0.3632811830065435,
+      "targetDb": -2.42733778976807,
+      "first20msDb": -2.9838403382028784,
+      "otherDb": [
+        {
+          "class": "explosion",
+          "gainDb": -0.23036161448538026
+        }
+      ]
+    },
+    {
+      "class": "glass_break",
+      "backgroundDb": -0.7518750752955727,
+      "targetDb": -11.498465156986695,
+      "first20msDb": -13.282307438287235
+    },
+    {
+      "class": "glass_break",
+      "backgroundDb": -0.12978056369204166,
+      "targetDb": -0.22017764656940622,
+      "first20msDb": -0.38287732924091095,
+      "otherDb": [
+        {
+          "class": "explosion",
+          "gainDb": -0.11004889665247303
+        }
+      ]
+    },
+    {
+      "class": "glass_break",
+      "backgroundDb": -0.030655959342802148,
+      "targetDb": -0.055529388068734836,
+      "first20msDb": -0.0905590955790258
+    },
+    {
+      "class": "glass_break",
+      "backgroundDb": -0.2887208919239706,
+      "targetDb": -0.36776994268852675,
+      "first20msDb": -0.5125865476855342,
+      "otherDb": [
+        {
+          "class": "chewing",
+          "gainDb": -1.1231445300102052
+        }
+      ]
+    },
+    {
+      "class": "glass_break",
+      "backgroundDb": -1.106210937988515,
+      "targetDb": -4.558736772736101,
+      "first20msDb": -0.38381848162512056,
+      "otherDb": [
+        {
+          "class": "baby_cry",
+          "gainDb": -2.46676591409924
+        }
+      ]
+    },
+    {
+      "class": "glass_break",
+      "backgroundDb": -0.49167339621673434,
+      "targetDb": -5.50710615943245,
+      "first20msDb": -3.606297124593416
+    },
+    {
+      "class": "glass_break",
+      "backgroundDb": -0.5294689877556901,
+      "targetDb": -1.0021911274919948,
+      "first20msDb": -1.9989640646128288
+    },
+    {
+      "class": "dog_bark",
+      "backgroundDb": -0.0880781993984313,
+      "targetDb": -0.1780100301174668,
+      "first20msDb": -0.34734318240370476,
+      "otherDb": [
+        {
+          "class": "siren",
+          "gainDb": -0.1195615761126119
+        }
+      ]
+    },
+    {
+      "class": "dog_bark",
+      "backgroundDb": -0.02005227731122154,
+      "targetDb": -0.07581846706481503,
+      "first20msDb": -0.14825549239801067,
+      "otherDb": [
+        {
+          "class": "siren",
+          "gainDb": -0.09956546982189107
+        }
+      ]
+    },
+    {
+      "class": "dog_bark",
+      "backgroundDb": -2.483362054870883,
+      "targetDb": -3.8602484581630914,
+      "first20msDb": -12.987009516604967,
+      "otherDb": [
+        {
+          "class": "chewing",
+          "gainDb": -1.9695163858224678
+        }
+      ]
+    },
+    {
+      "class": "dog_bark",
+      "backgroundDb": -0.020000728021019987,
+      "targetDb": -0.10059237103109658,
+      "first20msDb": -0.1297510184428422,
+      "otherDb": [
+        {
+          "class": "glass_break",
+          "gainDb": -0.020257889420926063
+        }
+      ]
+    },
+    {
+      "class": "dog_bark",
+      "backgroundDb": -0.04552896633817541,
+      "targetDb": -0.046486309407369794,
+      "first20msDb": -0.038078366137453676
+    },
+    {
+      "class": "dog_bark",
+      "backgroundDb": -0.04282329202446794,
+      "targetDb": -0.15856484447752217,
+      "first20msDb": -0.03452768193356089,
+      "otherDb": [
+        {
+          "class": "baby_cry",
+          "gainDb": -0.08948140447635346
+        }
+      ]
+    },
+    {
+      "class": "dog_bark",
+      "backgroundDb": -0.0718721355288087,
+      "targetDb": -0.3434202379789144,
+      "first20msDb": -0.14285346730722914,
+      "otherDb": [
+        {
+          "class": "scream",
+          "gainDb": -0.1275497084786033
+        }
+      ]
+    },
+    {
+      "class": "dog_bark",
+      "backgroundDb": -0.11351775339007672,
+      "targetDb": -0.17434696062111785,
+      "first20msDb": -0.395105608826389,
+      "otherDb": [
+        {
+          "class": "scream",
+          "gainDb": -0.2168596593630814
+        }
+      ]
+    },
+    {
+      "class": "dog_bark",
+      "backgroundDb": -0.010688507708598197,
+      "targetDb": -0.01867631540463779,
+      "first20msDb": -0.06526259533240814,
+      "otherDb": [
+        {
+          "class": "explosion",
+          "gainDb": -0.022977002998408224
+        }
+      ]
+    },
+    {
+      "class": "dog_bark",
+      "backgroundDb": -0.3422368997115318,
+      "targetDb": -0.5856326647480543,
+      "first20msDb": -0.6395641568623482,
+      "otherDb": [
+        {
+          "class": "gunshot",
+          "gainDb": -0.6830977941077827
+        }
+      ]
+    },
+    {
+      "class": "dog_bark",
+      "backgroundDb": -0.04586610313228095,
+      "targetDb": -0.13648541759202143,
+      "first20msDb": -0.13110827258984567,
+      "otherDb": [
+        {
+          "class": "scream",
+          "gainDb": -0.14476445544168476
+        }
+      ]
+    },
+    {
+      "class": "dog_bark",
+      "backgroundDb": -0.09258969635882214,
+      "targetDb": -0.36957726226089105,
+      "first20msDb": -0.21454114477732464
+    },
+    {
+      "class": "dog_bark",
+      "backgroundDb": -0.00997774894891225,
+      "targetDb": -0.06205816505020277,
+      "first20msDb": -0.001192690114375935
+    },
+    {
+      "class": "dog_bark",
+      "backgroundDb": -0.04350364572497385,
+      "targetDb": -0.5235566449356817,
+      "first20msDb": -0.8759689002956113
+    },
+    {
+      "class": "dog_bark",
+      "backgroundDb": -0.013895463141931663,
+      "targetDb": -0.025054946367815835,
+      "first20msDb": -0.027604512539489312,
+      "otherDb": [
+        {
+          "class": "glass_break",
+          "gainDb": -0.00468052713242157
+        }
+      ]
+    },
+    {
+      "class": "dog_bark",
+      "backgroundDb": -0.06071952693985136,
+      "targetDb": -0.28709204247687364,
+      "first20msDb": -0.04859802694771872,
+      "otherDb": [
+        {
+          "class": "baby_cry",
+          "gainDb": -0.29796160849106756
+        }
+      ]
+    },
+    {
+      "class": "dog_bark",
+      "backgroundDb": -0.013912919747956463,
+      "targetDb": -0.02028568385155246,
+      "first20msDb": -0.014150989200167139
+    },
+    {
+      "class": "dog_bark",
+      "backgroundDb": -0.059296049101248756,
+      "targetDb": -0.0571806539824366,
+      "first20msDb": -0.21255005490996223,
+      "otherDb": [
+        {
+          "class": "gunshot",
+          "gainDb": -0.05692396220899371
+        }
+      ]
+    },
+    {
+      "class": "dog_bark",
+      "backgroundDb": -0.05040757338933785,
+      "targetDb": -0.6645018658754189,
+      "first20msDb": -0.10139756213536455,
+      "otherDb": [
+        {
+          "class": "scream",
+          "gainDb": -0.21399136507538813
+        }
+      ]
+    },
+    {
+      "class": "dog_bark",
+      "backgroundDb": -0.07514822533514517,
+      "targetDb": -1.4696370083340182,
+      "first20msDb": -0.05681188327474233
+    },
+    {
+      "class": "dog_bark",
+      "backgroundDb": -0.6666205507841492,
+      "targetDb": -1.171668453284111,
+      "first20msDb": -0.9203152480111838
+    },
+    {
+      "class": "dog_bark",
+      "backgroundDb": -0.1036013661821295,
+      "targetDb": -1.3280527468667156,
+      "first20msDb": -1.5147036113536148
+    },
+    {
+      "class": "dog_bark",
+      "backgroundDb": -0.08546772502655456,
+      "targetDb": -0.19144934505814182,
+      "first20msDb": -0.12998733443514865
+    },
+    {
+      "class": "dog_bark",
+      "backgroundDb": -0.17343965481066456,
+      "targetDb": -2.2761470569407676,
+      "first20msDb": -0.09644528820411212
+    },
+    {
+      "class": "scream",
+      "backgroundDb": -0.07257279319380404,
+      "targetDb": -0.780820138148456,
+      "first20msDb": -0.3890382717953932
+    },
+    {
+      "class": "scream",
+      "backgroundDb": -0.0899593965035882,
+      "targetDb": -1.9643634337015345,
+      "first20msDb": -1.5189146203165604
+    },
+    {
+      "class": "scream",
+      "backgroundDb": -0.05753691158913232,
+      "targetDb": -0.19792582183660362,
+      "first20msDb": -0.3128090956244962,
+      "otherDb": [
+        {
+          "class": "siren",
+          "gainDb": -0.04101011757925309
+        }
+      ]
+    },
+    {
+      "class": "scream",
+      "backgroundDb": -0.03110784338643905,
+      "targetDb": -0.23908494896738058,
+      "first20msDb": -0.2242827311918862
+    },
+    {
+      "class": "scream",
+      "backgroundDb": -0.02330877050145862,
+      "targetDb": -0.33905186401843196,
+      "first20msDb": -0.27972847295936537
+    },
+    {
+      "class": "scream",
+      "backgroundDb": -0.013622125343167951,
+      "targetDb": -0.009632275498752011,
+      "first20msDb": -0.006279248686043306,
+      "otherDb": [
+        {
+          "class": "glass_break",
+          "gainDb": -0.006790914372889336
+        }
+      ]
+    },
+    {
+      "class": "scream",
+      "backgroundDb": -0.0439650333637954,
+      "targetDb": -1.3526226253808815,
+      "first20msDb": -0.19072389929872757
+    },
+    {
+      "class": "scream",
+      "backgroundDb": -0.07835326956579575,
+      "targetDb": -0.96157494478307,
+      "first20msDb": -1.3560396242004695
+    },
+    {
+      "class": "scream",
+      "backgroundDb": -0.11290362704469988,
+      "targetDb": -0.19357598282072586,
+      "first20msDb": -0.1604511241452525
+    },
+    {
+      "class": "scream",
+      "backgroundDb": -0.059422099432648784,
+      "targetDb": -0.07778559088696253,
+      "first20msDb": -0.12066640274281946,
+      "otherDb": [
+        {
+          "class": "glass_break",
+          "gainDb": -0.007789507583090732
+        }
+      ]
+    },
+    {
+      "class": "scream",
+      "backgroundDb": -0.2724023497828054,
+      "targetDb": -2.781759415376574,
+      "first20msDb": -2.9576396392117394,
+      "otherDb": [
+        {
+          "class": "chewing",
+          "gainDb": -0.6888474886138009
+        }
+      ]
+    },
+    {
+      "class": "scream",
+      "backgroundDb": -1.0089272912634029,
+      "targetDb": -7.300760436239409,
+      "first20msDb": -4.313127499725914
+    },
+    {
+      "class": "scream",
+      "backgroundDb": -0.3282922546930692,
+      "targetDb": -0.8543790440170108,
+      "first20msDb": -0.5961702426338467
+    },
+    {
+      "class": "scream",
+      "backgroundDb": -0.2543176242148198,
+      "targetDb": -1.4570323078902805,
+      "first20msDb": -0.830578454742525
+    },
+    {
+      "class": "scream",
+      "backgroundDb": -0.06481420544026245,
+      "targetDb": -0.2480617282509129,
+      "first20msDb": -0.31566579533581113
+    },
+    {
+      "class": "scream",
+      "backgroundDb": -1.1774213322409024,
+      "targetDb": -3.916912909954765,
+      "first20msDb": -2.1532791535528015
+    },
+    {
+      "class": "scream",
+      "backgroundDb": -0.057678615792227175,
+      "targetDb": -0.08171648841786563,
+      "first20msDb": -0.0962586954137011,
+      "otherDb": [
+        {
+          "class": "explosion",
+          "gainDb": -0.06036803415055893
+        }
+      ]
+    },
+    {
+      "class": "scream",
+      "backgroundDb": -0.410595825414919,
+      "targetDb": -3.959809309028048,
+      "first20msDb": -5.956934888755814
+    },
+    {
+      "class": "scream",
+      "backgroundDb": -0.030037313355519346,
+      "targetDb": -0.2212770088611982,
+      "first20msDb": -0.2681666198152488
+    },
+    {
+      "class": "scream",
+      "backgroundDb": -0.3116575605843481,
+      "targetDb": -1.8508100234540317,
+      "first20msDb": -1.2727784729880673
+    },
+    {
+      "class": "scream",
+      "backgroundDb": -0.4018739442833335,
+      "targetDb": -2.228012625494364,
+      "first20msDb": -1.6266731924209865
+    },
+    {
+      "class": "scream",
+      "backgroundDb": -0.29829668584824687,
+      "targetDb": -2.3572378422644737,
+      "first20msDb": -2.760699819505579
+    },
+    {
+      "class": "scream",
+      "backgroundDb": -0.058945962762960644,
+      "targetDb": -0.20791156500443178,
+      "first20msDb": -0.39914706537202127
+    },
+    {
+      "class": "scream",
+      "backgroundDb": -0.07985920847925439,
+      "targetDb": -0.7439289786024126,
+      "first20msDb": -2.862985431892471
+    },
+    {
+      "class": "chewing",
+      "backgroundDb": -0.6246878831449963,
+      "targetDb": -3.796257448590173,
+      "first20msDb": -0.8382148614155625,
+      "otherDb": [
+        {
+          "class": "glass_break",
+          "gainDb": -3.1783082096192725
+        }
+      ]
+    },
+    {
+      "class": "chewing",
+      "backgroundDb": -0.36719344031482554,
+      "targetDb": -0.80999562153304,
+      "first20msDb": -1.560927620186442,
+      "otherDb": [
+        {
+          "class": "explosion",
+          "gainDb": -0.4131551337736087
+        }
+      ]
+    },
+    {
+      "class": "chewing",
+      "backgroundDb": -0.30473683051072786,
+      "targetDb": -0.40770396167370127,
+      "first20msDb": -0.35409677981179144,
+      "otherDb": [
+        {
+          "class": "gunshot",
+          "gainDb": -0.41888693073471905
+        }
+      ]
+    },
+    {
+      "class": "chewing",
+      "backgroundDb": -0.4469490001116608,
+      "targetDb": -2.016168192194114,
+      "first20msDb": -0.8944182198586614
+    },
+    {
+      "class": "chewing",
+      "backgroundDb": -0.08864145071881369,
+      "targetDb": -0.41750481724010496,
+      "first20msDb": -0.45909812471967437
+    },
+    {
+      "class": "chewing",
+      "backgroundDb": -0.1736055672392462,
+      "targetDb": -0.34048646143365346,
+      "first20msDb": -0.8164913203096874,
+      "otherDb": [
+        {
+          "class": "fragment",
+          "gainDb": -0.1415751257059021
+        }
+      ]
+    },
+    {
+      "class": "chewing",
+      "backgroundDb": -0.6072814445456507,
+      "targetDb": -1.2484521333438325,
+      "first20msDb": -0.4970952506926374
+    },
+    {
+      "class": "chewing",
+      "backgroundDb": -0.9251287113517276,
+      "targetDb": -2.2567623249551687,
+      "first20msDb": -1.5046945332206665
+    },
+    {
+      "class": "chewing",
+      "backgroundDb": -1.5901930563217843,
+      "targetDb": -4.385165697182561,
+      "first20msDb": -1.7931587688111366
+    },
+    {
+      "class": "chewing",
+      "backgroundDb": -0.5999430474937996,
+      "targetDb": -1.006641304599212,
+      "first20msDb": -0.9907204043550286,
+      "otherDb": [
+        {
+          "class": "siren",
+          "gainDb": -1.174511795665558
+        }
+      ]
+    },
+    {
+      "class": "chewing",
+      "backgroundDb": -0.10891730623947839,
+      "targetDb": -0.2431816781930192,
+      "first20msDb": -0.15985091568185622
+    },
+    {
+      "class": "chewing",
+      "backgroundDb": -0.3809133143191985,
+      "targetDb": -1.8005051245502577,
+      "first20msDb": -0.34721142434984725
+    },
+    {
+      "class": "chewing",
+      "backgroundDb": -0.30148555561583734,
+      "targetDb": -1.7311437131123042,
+      "first20msDb": -0.7172353342996489
+    },
+    {
+      "class": "chewing",
+      "backgroundDb": -0.058724722855970087,
+      "targetDb": -0.5829924598374497,
+      "first20msDb": -0.1288094127334036,
+      "otherDb": [
+        {
+          "class": "scream",
+          "gainDb": -0.21752461340413182
+        }
+      ]
+    },
+    {
+      "class": "chewing",
+      "backgroundDb": -0.33379548382385005,
+      "targetDb": -1.2974016876573833,
+      "first20msDb": -2.0916429254021502
+    },
+    {
+      "class": "chewing",
+      "backgroundDb": -0.23615184260998567,
+      "targetDb": -0.6993136820486481,
+      "first20msDb": -0.20019242176499777
+    },
+    {
+      "class": "chewing",
+      "backgroundDb": -0.02729016179080928,
+      "targetDb": -0.12101511275126821,
+      "first20msDb": -0.0826048817938562,
+      "otherDb": [
+        {
+          "class": "fragment",
+          "gainDb": -0.0015621661733941734
+        }
+      ]
+    },
+    {
+      "class": "chewing",
+      "backgroundDb": -0.3414601605500745,
+      "targetDb": -0.6314272218727579,
+      "first20msDb": -0.17897526343539727
+    },
+    {
+      "class": "chewing",
+      "backgroundDb": -0.9108794363813406,
+      "targetDb": -1.0550798472672471,
+      "first20msDb": -0.6487111062004293
+    },
+    {
+      "class": "chewing",
+      "backgroundDb": -0.8149397146222706,
+      "targetDb": -2.8009121055662884,
+      "first20msDb": -3.5121478261819017
+    },
+    {
+      "class": "chewing",
+      "backgroundDb": -0.9656534341051782,
+      "targetDb": -1.5776304873195919,
+      "first20msDb": -0.22057745894745154
+    },
+    {
+      "class": "chewing",
+      "backgroundDb": -0.04522375499807625,
+      "targetDb": -0.1762643956918231,
+      "first20msDb": -0.0075780157897786535
+    },
+    {
+      "class": "chewing",
+      "backgroundDb": -0.9509643334409262,
+      "targetDb": -1.3465963429337728,
+      "first20msDb": -0.21205110564621305
+    },
+    {
+      "class": "chewing",
+      "backgroundDb": -0.07590641404200237,
+      "targetDb": -0.2854714762261663,
+      "first20msDb": -0.1185796782721314
+    },
+    {
+      "class": "siren",
+      "backgroundDb": -0.16142189562115905,
+      "targetDb": -0.20764757077627893,
+      "first20msDb": -0.11973589954467316,
+      "otherDb": [
+        {
+          "class": "fragment",
+          "gainDb": -0.0430350303856802
+        }
+      ]
+    },
+    {
+      "class": "siren",
+      "backgroundDb": -0.11921498063511739,
+      "targetDb": -0.0828117824945413,
+      "first20msDb": -0.039409988234324
+    },
+    {
+      "class": "siren",
+      "backgroundDb": -0.08107661055106984,
+      "targetDb": -0.10459181602624526,
+      "first20msDb": -0.22368167746408316
+    },
+    {
+      "class": "siren",
+      "backgroundDb": -0.0485396131849605,
+      "targetDb": -0.08582892734882214,
+      "first20msDb": -0.1621190887167626
+    },
+    {
+      "class": "siren",
+      "backgroundDb": -0.25906060294318345,
+      "targetDb": -0.2654515019610647,
+      "first20msDb": -0.1785823963002546
+    },
+    {
+      "class": "siren",
+      "backgroundDb": -0.2840307543890594,
+      "targetDb": -1.8690889467414755,
+      "first20msDb": -0.47269552000310683,
+      "otherDb": [
+        {
+          "class": "glass_break",
+          "gainDb": -0.3032384579891092
+        }
+      ]
+    },
+    {
+      "class": "siren",
+      "backgroundDb": -0.04163612924537736,
+      "targetDb": -0.03413571731581641,
+      "first20msDb": -0.14690497631794125,
+      "otherDb": [
+        {
+          "class": "explosion",
+          "gainDb": -0.10744404561976736
+        }
+      ]
+    },
+    {
+      "class": "siren",
+      "backgroundDb": -0.19174248345460662,
+      "targetDb": -0.1551243462813451,
+      "first20msDb": -0.14328389415552728,
+      "otherDb": [
+        {
+          "class": "chewing",
+          "gainDb": -0.21625654150381135
+        }
+      ]
+    },
+    {
+      "class": "siren",
+      "backgroundDb": -0.03951659354210774,
+      "targetDb": -0.046418628116353805,
+      "first20msDb": -0.027390184217299402,
+      "otherDb": [
+        {
+          "class": "explosion",
+          "gainDb": -0.05864022458913192
+        }
+      ]
+    },
+    {
+      "class": "siren",
+      "backgroundDb": -0.17480367068826047,
+      "targetDb": -0.14394284613500133,
+      "first20msDb": -0.07999556423241347
+    },
+    {
+      "class": "siren",
+      "backgroundDb": -0.254383135884915,
+      "targetDb": -0.20822023623787173,
+      "first20msDb": -0.31852974998966116
+    },
+    {
+      "class": "siren",
+      "backgroundDb": -0.1281850569016455,
+      "targetDb": -0.1961400701449549,
+      "first20msDb": -0.45772062448390116
+    },
+    {
+      "class": "siren",
+      "backgroundDb": -0.1261841395244745,
+      "targetDb": -0.17222895548267958,
+      "first20msDb": -0.14189171145173984,
+      "otherDb": [
+        {
+          "class": "chewing",
+          "gainDb": -0.1916382352407232
+        }
+      ]
+    },
+    {
+      "class": "siren",
+      "backgroundDb": -0.42086025936003724,
+      "targetDb": -0.13482987002867153,
+      "first20msDb": -0.13815573335204345
+    },
+    {
+      "class": "siren",
+      "backgroundDb": -0.023846193828965148,
+      "targetDb": -0.04853163586152155,
+      "first20msDb": -0.06458104791339411
+    },
+    {
+      "class": "siren",
+      "backgroundDb": -0.2513694761298454,
+      "targetDb": -3.138057379725848,
+      "first20msDb": -0.16353149245885154,
+      "otherDb": [
+        {
+          "class": "explosion",
+          "gainDb": -0.17666703885492957
+        }
+      ]
+    },
+    {
+      "class": "siren",
+      "backgroundDb": -0.0814064567727883,
+      "targetDb": -0.06960140214359517,
+      "first20msDb": -0.15530672211679972
+    },
+    {
+      "class": "siren",
+      "backgroundDb": -0.08920223350368295,
+      "targetDb": -0.5233406573557515,
+      "first20msDb": -0.25497345236485747
+    },
+    {
+      "class": "siren",
+      "backgroundDb": -0.08098054812892239,
+      "targetDb": -0.05964359831244693,
+      "first20msDb": -0.09763060816973096
+    },
+    {
+      "class": "siren",
+      "backgroundDb": -0.16512201538520202,
+      "targetDb": -0.17041447361457895,
+      "first20msDb": -0.6857725867707261
+    },
+    {
+      "class": "siren",
+      "backgroundDb": -0.09259648899454345,
+      "targetDb": -0.07721396243280755,
+      "first20msDb": -0.07350321062894541
+    },
+    {
+      "class": "siren",
+      "backgroundDb": -0.18343506106529278,
+      "targetDb": -0.20427519832450064,
+      "first20msDb": -0.15727290909933164,
+      "otherDb": [
+        {
+          "class": "scream",
+          "gainDb": -0.9182922099946338
+        }
+      ]
+    },
+    {
+      "class": "siren",
+      "backgroundDb": -0.3218564561156817,
+      "targetDb": -0.19080589225136707,
+      "first20msDb": -0.06148783602067562,
+      "otherDb": [
+        {
+          "class": "explosion",
+          "gainDb": -0.15392699028840487
+        }
+      ]
+    },
+    {
+      "class": "siren",
+      "backgroundDb": -0.27959883490316406,
+      "targetDb": -2.888583710082405,
+      "first20msDb": -0.10576736140344954
+    },
+    {
+      "class": "baby_cry",
+      "backgroundDb": -0.2596330675860344,
+      "targetDb": -0.5929630802014665,
+      "first20msDb": -0.38265826694537397
+    },
+    {
+      "class": "baby_cry",
+      "backgroundDb": -0.05134766839274911,
+      "targetDb": -0.07152514206494559,
+      "first20msDb": -0.08899611722917447
+    },
+    {
+      "class": "baby_cry",
+      "backgroundDb": -0.14644257241595146,
+      "targetDb": -0.8807023051654223,
+      "first20msDb": -0.288422231729074
+    },
+    {
+      "class": "baby_cry",
+      "backgroundDb": -0.07253120852200415,
+      "targetDb": -0.07241208687667416,
+      "first20msDb": -0.024828196857462875,
+      "otherDb": [
+        {
+          "class": "glass_break",
+          "gainDb": -0.16882366058812795
+        }
+      ]
+    },
+    {
+      "class": "baby_cry",
+      "backgroundDb": -0.008968805100714369,
+      "targetDb": -0.01316466862810368,
+      "first20msDb": -0.006008068486577019
+    },
+    {
+      "class": "baby_cry",
+      "backgroundDb": -0.04663701755981922,
+      "targetDb": -0.212236968904781,
+      "first20msDb": -0.030876796777681712
+    },
+    {
+      "class": "baby_cry",
+      "backgroundDb": -0.29249486793078555,
+      "targetDb": -0.44187725970306235,
+      "first20msDb": -0.6182290816337342
+    },
+    {
+      "class": "baby_cry",
+      "backgroundDb": -0.017737324517047078,
+      "targetDb": -0.07478958080865981,
+      "first20msDb": -0.060513648292709776,
+      "otherDb": [
+        {
+          "class": "dog_bark",
+          "gainDb": -0.019975325399152703
+        }
+      ]
+    },
+    {
+      "class": "baby_cry",
+      "backgroundDb": -0.08419394142542183,
+      "targetDb": -0.34954568447988066,
+      "first20msDb": -0.6824048815943093
+    },
+    {
+      "class": "baby_cry",
+      "backgroundDb": -0.011285345540964439,
+      "targetDb": -0.019631820232905835,
+      "first20msDb": -0.0164472020431809,
+      "otherDb": [
+        {
+          "class": "glass_break",
+          "gainDb": -0.04070014355998182
+        }
+      ]
+    },
+    {
+      "class": "baby_cry",
+      "backgroundDb": -0.0326831058307441,
+      "targetDb": -0.043770794129608555,
+      "first20msDb": -0.12502009690904956
+    },
+    {
+      "class": "baby_cry",
+      "backgroundDb": -0.15023595423256456,
+      "targetDb": -0.6285868468814698,
+      "first20msDb": -0.8071809118170412
+    },
+    {
+      "class": "baby_cry",
+      "backgroundDb": -0.09102506962029372,
+      "targetDb": -0.3561195126405567,
+      "first20msDb": -1.0212163436164716
+    },
+    {
+      "class": "baby_cry",
+      "backgroundDb": -0.0790897414894972,
+      "targetDb": -0.6821621881790245,
+      "first20msDb": -0.08732337130758377
+    },
+    {
+      "class": "baby_cry",
+      "backgroundDb": -0.1430326075075782,
+      "targetDb": -0.26579888978659494,
+      "first20msDb": -0.24422543990142406,
+      "otherDb": [
+        {
+          "class": "dog_bark",
+          "gainDb": -0.08538305319644779
+        }
+      ]
+    },
+    {
+      "class": "baby_cry",
+      "backgroundDb": -0.031787688737057895,
+      "targetDb": -0.029177287088931407,
+      "first20msDb": -0.14436206297525278
+    },
+    {
+      "class": "baby_cry",
+      "backgroundDb": -0.24963895599254063,
+      "targetDb": -1.2005295667445695,
+      "first20msDb": -1.9110952573084932
+    },
+    {
+      "class": "baby_cry",
+      "backgroundDb": -0.12349641479704264,
+      "targetDb": -2.822667821973912,
+      "first20msDb": -5.290411090047334,
+      "otherDb": [
+        {
+          "class": "gunshot",
+          "gainDb": -0.36740530378383274
+        }
+      ]
+    },
+    {
+      "class": "baby_cry",
+      "backgroundDb": -0.08365582550003728,
+      "targetDb": -1.557572028320993,
+      "first20msDb": -0.07930269072173911,
+      "otherDb": [
+        {
+          "class": "glass_break",
+          "gainDb": -0.75247223569665
+        }
+      ]
+    },
+    {
+      "class": "baby_cry",
+      "backgroundDb": -0.00543428099874246,
+      "targetDb": -0.0046718388883902244,
+      "first20msDb": -0.010334027420469273,
+      "otherDb": [
+        {
+          "class": "siren",
+          "gainDb": -0.005124293315356596
+        }
+      ]
+    },
+    {
+      "class": "baby_cry",
+      "backgroundDb": -0.026933916900681455,
+      "targetDb": -0.22603301862334707,
+      "first20msDb": -0.09136864706361753
+    },
+    {
+      "class": "baby_cry",
+      "backgroundDb": -0.05332746372059305,
+      "targetDb": -0.9471159979900551,
+      "first20msDb": -2.0367438019980124,
+      "otherDb": [
+        {
+          "class": "fragment",
+          "gainDb": -0.04070611849922266
+        }
+      ]
+    },
+    {
+      "class": "baby_cry",
+      "backgroundDb": -0.040075022347349665,
+      "targetDb": -0.1972222304944692,
+      "first20msDb": -0.4150585382487264,
+      "otherDb": [
+        {
+          "class": "gunshot",
+          "gainDb": -0.09134787897129919
+        }
+      ]
+    },
+    {
+      "class": "baby_cry",
+      "backgroundDb": -0.12924462351692872,
+      "targetDb": -0.39053164794147555,
+      "first20msDb": -0.1378620449826422
+    },
+    {
+      "class": "clean",
+      "backgroundDb": -0.0009340204920470452
+    },
+    {
+      "class": "clean",
+      "backgroundDb": -0.0076777456021495435
+    },
+    {
+      "class": "clean",
+      "backgroundDb": -0.06769678368927218
+    },
+    {
+      "class": "clean",
+      "backgroundDb": -0.0760620557826633
+    },
+    {
+      "class": "clean",
+      "backgroundDb": -0.0004961667025376038
+    },
+    {
+      "class": "clean",
+      "backgroundDb": -0.0002786499205971372
+    },
+    {
+      "class": "clean",
+      "backgroundDb": -0.12503714160740215
+    },
+    {
+      "class": "clean",
+      "backgroundDb": -0.043337952098895176
+    },
+    {
+      "class": "clean",
+      "backgroundDb": -0.0003050227341259325
+    },
+    {
+      "class": "clean",
+      "backgroundDb": -0.010613877949525213
+    },
+    {
+      "class": "clean",
+      "backgroundDb": -0.0010036661808279542
+    },
+    {
+      "class": "clean",
+      "backgroundDb": -0.049934715948787914
+    },
+    {
+      "class": "clean",
+      "backgroundDb": -0.0002683298192924381
+    },
+    {
+      "class": "clean",
+      "backgroundDb": -0.14034565186840378
+    },
+    {
+      "class": "clean",
+      "backgroundDb": -0.10212313938588782
+    },
+    {
+      "class": "clean",
+      "backgroundDb": -0.20807292059963403
+    },
+    {
+      "class": "clean",
+      "backgroundDb": -9.185060612840023e-05
+    },
+    {
+      "class": "clean",
+      "backgroundDb": -0.00036694845731549886
+    },
+    {
+      "class": "clean",
+      "backgroundDb": -0.08977122627781003
+    },
+    {
+      "class": "clean",
+      "backgroundDb": -0.013462619796711185
+    },
+    {
+      "class": "clean",
+      "backgroundDb": -0.18251009007771613
+    },
+    {
+      "class": "clean",
+      "backgroundDb": -0.003174840079845299
+    },
+    {
+      "class": "clean",
+      "backgroundDb": -0.0005094679145596934
+    },
+    {
+      "class": "clean",
+      "backgroundDb": -0.23176187034137902
+    }
+  ]
+}

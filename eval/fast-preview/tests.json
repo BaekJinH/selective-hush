@@ -1,0 +1,73 @@
+{
+  "sourceCommit": "0d1df257c791ad99b99abd49cb926cb29dcff9a5",
+  "command": "pnpm exec vitest run --reporter=json",
+  "startedAt": "2026-11-18T16:55:55.682000+09:00",
+  "typecheck": {
+    "command": "pnpm typecheck",
+    "exitCode": 0,
+    "scope": "clean archive of this source commit"
+  },
+  "testFiles": 14,
+  "tests": 123,
+  "passed": 123,
+  "failed": 0,
+  "pending": 0,
+  "byFile": [
+    {
+      "path": "apps/extension/test/compare-port.test.ts",
+      "passed": 1
+    },
+    {
+      "path": "apps/extension/test/extra-sound-catalog.test.ts",
+      "passed": 11
+    },
+    {
+      "path": "apps/extension/test/extra-sounds.test.ts",
+      "passed": 3
+    },
+    {
+      "path": "apps/extension/test/fast-peak-path.test.ts",
+      "passed": 2
+    },
+    {
+      "path": "apps/extension/test/feedback-events.test.ts",
+      "passed": 8
+    },
+    {
+      "path": "apps/extension/test/settings.test.ts",
+      "passed": 4
+    },
+    {
+      "path": "packages/detector-yamnet/test/window.test.ts",
+      "passed": 6
+    },
+    {
+      "path": "packages/detector-yamnet/test/worker-packets.test.ts",
+      "passed": 2
+    },
+    {
+      "path": "packages/engine/test/component-mixer.test.ts",
+      "passed": 3
+    },
+    {
+      "path": "packages/engine/test/engine.test.ts",
+      "passed": 54
+    },
+    {
+      "path": "packages/engine/test/fast-peak.test.ts",
+      "passed": 9
+    },
+    {
+      "path": "packages/engine/test/selective-gunshot.test.ts",
+      "passed": 9
+    },
+    {
+      "path": "tools/eval/r5-freeze-checks.test.mjs",
+      "passed": 8
+    },
+    {
+      "path": "tools/eval/r5-truth.test.mjs",
+      "passed": 3
+    }
+  ]
+}

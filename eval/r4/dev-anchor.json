@@ -1,0 +1,280 @@
+{
+  "labelsHash": "6c747a4918be6f85b5e5b9abfaaab60d3452df80417af63a5f02db7ca2a1bb57",
+  "method": "One causal development-only corroboration probe on original and +9 dB development mixes.",
+  "clean": {
+    "selected": {
+      "episodes": 5,
+      "pooled": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 49,
+        "medianReachedMs": 95,
+        "medianAllMs": 96.5
+      },
+      "byClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 17,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 13,
+          "medianReachedMs": 68,
+          "medianAllMs": 76
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 613.5,
+          "medianAllMs": 613.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    "anchor": {
+      "episodes": 5,
+      "pooled": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 49,
+        "medianReachedMs": 95,
+        "medianAllMs": 96.5
+      },
+      "byClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 183.5,
+          "medianAllMs": 183.5
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 17,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 13,
+          "medianReachedMs": 68,
+          "medianAllMs": 76
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 608.5,
+          "medianAllMs": 608.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    }
+  },
+  "mixed": {
+    "selected": {
+      "episodes": 0,
+      "pooled": {
+        "clips": 80,
+        "reached": 34,
+        "within150": 2,
+        "medianReachedMs": 838,
+        "medianAllMs": null
+      },
+      "byClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 15,
+          "within150": 0,
+          "medianReachedMs": 856,
+          "medianAllMs": 957.5
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 4,
+          "within150": 2,
+          "medianReachedMs": 302,
+          "medianAllMs": null
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 7,
+          "within150": 0,
+          "medianReachedMs": 2894,
+          "medianAllMs": null
+        },
+        "chewing": {
+          "clips": 0,
+          "reached": 0,
+          "within150": 0,
+          "medianReachedMs": null,
+          "medianAllMs": null
+        },
+        "dog_bark": {
+          "clips": 0,
+          "reached": 0,
+          "within150": 0,
+          "medianReachedMs": null,
+          "medianAllMs": null
+        },
+        "siren": {
+          "clips": 0,
+          "reached": 0,
+          "within150": 0,
+          "medianReachedMs": null,
+          "medianAllMs": null
+        },
+        "baby_cry": {
+          "clips": 0,
+          "reached": 0,
+          "within150": 0,
+          "medianReachedMs": null,
+          "medianAllMs": null
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 8,
+          "within150": 0,
+          "medianReachedMs": 756.5,
+          "medianAllMs": null
+        }
+      }
+    },
+    "anchor": {
+      "episodes": 0,
+      "pooled": {
+        "clips": 80,
+        "reached": 34,
+        "within150": 2,
+        "medianReachedMs": 838,
+        "medianAllMs": null
+      },
+      "byClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 15,
+          "within150": 0,
+          "medianReachedMs": 856,
+          "medianAllMs": 957.5
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 4,
+          "within150": 2,
+          "medianReachedMs": 302,
+          "medianAllMs": null
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 7,
+          "within150": 0,
+          "medianReachedMs": 2894,
+          "medianAllMs": null
+        },
+        "chewing": {
+          "clips": 0,
+          "reached": 0,
+          "within150": 0,
+          "medianReachedMs": null,
+          "medianAllMs": null
+        },
+        "dog_bark": {
+          "clips": 0,
+          "reached": 0,
+          "within150": 0,
+          "medianReachedMs": null,
+          "medianAllMs": null
+        },
+        "siren": {
+          "clips": 0,
+          "reached": 0,
+          "within150": 0,
+          "medianReachedMs": null,
+          "medianAllMs": null
+        },
+        "baby_cry": {
+          "clips": 0,
+          "reached": 0,
+          "within150": 0,
+          "medianReachedMs": null,
+          "medianAllMs": null
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 8,
+          "within150": 0,
+          "medianReachedMs": 756.5,
+          "medianAllMs": null
+        }
+      }
+    }
+  }
+}

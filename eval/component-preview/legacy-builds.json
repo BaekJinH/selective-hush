@@ -1,0 +1,36 @@
+{
+  "baseline": "4cf312f3e33af41c5719ed50e38b0fd39f2ade09",
+  "method": "Built all five prior entry points with the revised tools/build.mjs and compared each ZIP SHA-256 with its prior measured digest. Runtime variants share the same dependency lock.",
+  "profiles": [
+    {
+      "profile": "default",
+      "bytes": 7387189,
+      "sha256": "92d4b097c91af4f555c33066cc5ac0f6144b40142617a673511e3b6722547c3a",
+      "unchanged": true
+    },
+    {
+      "profile": "r5-preview",
+      "bytes": 7387334,
+      "sha256": "68d96c2ec378d169f6fd9ff8ad62384b481d9b5d9f3d34a05397b59f527dca26",
+      "unchanged": true
+    },
+    {
+      "profile": "r5-preview-c",
+      "bytes": 7387452,
+      "sha256": "a8e5aecf68eb0d8171dc9054488247c9aa60e11c6baef94d22cb425e1681b87a",
+      "unchanged": true
+    },
+    {
+      "profile": "selective-gunshot",
+      "bytes": 337025,
+      "sha256": "f9149d2f5fad2926a0713dad5a413189a2898f07fe082000419bb47db6d1b262",
+      "unchanged": true
+    },
+    {
+      "profile": "fast-preview",
+      "bytes": 7404793,
+      "sha256": "68edf0f60560b7ef3d83784d898abe2e03501dbeacaf3b4c6f6a8d56296cf0ad",
+      "unchanged": true
+    }
+  ]
+}

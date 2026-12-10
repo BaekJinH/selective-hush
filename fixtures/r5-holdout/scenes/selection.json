@@ -1,0 +1,134 @@
+[
+  {
+    "genre": "conversation",
+    "title": "Wissenschaft für Alle Nicht-Podcast Interview art.make.science.ogg",
+    "status": "selected",
+    "originalSha1": "986ca9ee1c7ca15c1b2113f92fb9c88858ae8603"
+  },
+  {
+    "genre": "conversation",
+    "title": "Episode 39-Sung-Yoon Lee on North Korea and its Despotess -- podcast Revolution at Sea bonus episode (2023) by John Curtis Perry and with Sung-Yoon Lee.wav",
+    "status": "selected",
+    "originalSha1": "62e4624f0ee6351a34167705609ad235e2b95eef"
+  },
+  {
+    "genre": "conversation",
+    "title": "Visit El Paso Podcast Episode 12 - History Vault - First Thanksgiving on the El Paso Mission Trail.opus",
+    "status": "selected",
+    "originalSha1": "e69b29926aa8d9a0f978305c5b303cd6a6fb8e6c"
+  },
+  {
+    "genre": "conversation",
+    "title": "Podcast O Quebra de Xangô.wav",
+    "status": "skipped",
+    "reason": "license outside CC BY, BY-SA, CC0, PDM: http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  {
+    "genre": "conversation",
+    "title": "Preservapedia Podcast, LSU professor Bruce Sharky.flac",
+    "status": "selected",
+    "originalSha1": "2055ee4e96da0cf26faab225616d5004cc16599b"
+  },
+  {
+    "genre": "game",
+    "title": "America's Army 3 Alley Gameplay.webm",
+    "status": "selected",
+    "originalSha1": "d53c6df6947dc17b08045d75e4146feddc5b1d8b"
+  },
+  {
+    "genre": "game",
+    "title": "LYSFANGA THE TIME SHIFT WARRIOR - GAMEPLAY OVERVIEW.webm",
+    "status": "selected",
+    "originalSha1": "4ce94ea733194de7dd277d53696d5fe001fd408f"
+  },
+  {
+    "genre": "game",
+    "title": "Labyrinth Minetest 5.6.1 Labyrinth cave hard 2023.01.06 - 12.34.16.05.webm",
+    "status": "selected",
+    "originalSha1": "45a7bbacce767fa943553dca5a2e3b4d955b4918"
+  },
+  {
+    "genre": "game",
+    "title": "Manguezais Minecraft – Construindo um mundo melhor.webm",
+    "status": "selected",
+    "originalSha1": "eb98ac9a5648eb367ea42e0ffb20808aee889036"
+  },
+  {
+    "genre": "vlog",
+    "title": "Slow Morning in SLOVENIA farm campsite & country breakfast. ASMR couple car camping quiet vlog.webm",
+    "status": "selected",
+    "originalSha1": "96134cd6857a5e04e62afdff4b358e627c474067",
+    "origin": "<third-party-video-url-removed>",
+    "encodingSha256": "60de293a26139d08f433bc02bc668d6509c5aa8e4538d94fa0338554dbf4b64b",
+    "reason": "Original publisher audio. Commons derivative returned HTTP 429, Retry-After 600 s on three spaced requests."
+  },
+  {
+    "genre": "vlog",
+    "title": "엪설 우주 대스타 고광민 VLOG(feat.신재원).webm",
+    "status": "selected",
+    "originalSha1": "d1961de741689cdc159261c8ba47278b82cf77bc",
+    "origin": "<third-party-video-url-removed>",
+    "encodingSha256": "c6aa60724a72f6d08e6192cdd4fae657404171fbc5e5a62e439327adf4096d56",
+    "reason": "Original publisher audio. Commons derivative returned HTTP 429, Retry-After 600 s on three spaced requests."
+  },
+  {
+    "genre": "vlog",
+    "title": "Madeira- Garganta Funda & Funchal - Vlog 7 - World Wanderista.webm",
+    "status": "skipped",
+    "reason": "original publisher license or duration mismatch"
+  },
+  {
+    "genre": "vlog",
+    "title": "RAW Labor - Delivery Vlog - The Birth Of Isaac.webm",
+    "status": "skipped",
+    "reason": "original publisher license or duration mismatch"
+  },
+  {
+    "genre": "vlog",
+    "title": "Vlog -8 Zwarte Piet en Zeurende Volwassenen.webm",
+    "status": "skipped",
+    "reason": "publisher metadata unavailable: ERROR: [youtube] wOG5UldfnOA: This video is not available"
+  },
+  {
+    "genre": "vlog",
+    "title": "VLOG CDA - GRVK2018.webm",
+    "status": "selected",
+    "originalSha1": "9933209d1c92d13c5ba7331c06d635fe97382fca",
+    "origin": "<third-party-video-url-removed>",
+    "encodingSha256": "a292f3d1448f0468000a2e39151605228eb44c0a25ff9b49261731b200cc2eeb",
+    "reason": "Original publisher audio. Commons derivative returned HTTP 429, Retry-After 600 s on three spaced requests."
+  },
+  {
+    "genre": "vlog",
+    "title": "https://tube-action-educative.apps.education.fr/videos/watch/2013683f-379b-4857-b129-3bd16628ae31",
+    "status": "skipped",
+    "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1007)>"
+  },
+  {
+    "genre": "vlog",
+    "title": "https://spectra.video/videos/watch/b406c6cf-3966-4cd2-bc8d-3a507b251467",
+    "status": "skipped",
+    "reason": "HTTP Error 404: Not Found"
+  },
+  {
+    "genre": "vlog",
+    "title": "https://peertube.zalasur.media/videos/watch/5458889e-64c3-4bd7-bdc6-af337f64cdde",
+    "status": "skipped",
+    "reason": "no finite downloadable publisher encoding under 100 MB"
+  },
+  {
+    "genre": "vlog",
+    "title": "https://share.tube/videos/watch/083388b4-e020-4e9b-8d74-88752c3ee868",
+    "status": "skipped",
+    "reason": "HTTP Error 502: Bad Gateway"
+  },
+  {
+    "genre": "vlog",
+    "title": "https://dudelike.wtf/videos/watch/03a85857-ed57-4ebd-a95d-0559cde27020",
+    "status": "selected",
+    "originalSha1": "0e05e2fe1bf0010e3caa3ac45ceb8225e0c26c73",
+    "origin": "https://dudelike.wtf/videos/watch/03a85857-ed57-4ebd-a95d-0559cde27020",
+    "encodingSha256": "b7f9006b09171a95b8561b4bc10b6df2748d94750fb3255f88619d760b19dd41",
+    "reason": "Predeclared metadata-only PeerTube fallback after the six original publisher records yielded three viable works."
+  }
+]

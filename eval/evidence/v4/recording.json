@@ -1,0 +1,33 @@
+{
+  "zipSha256": "7a6feebc9edf4fe3d0da3447f80b69fa7834dacd0ef6f29ec4a4439fd36ba88d",
+  "file": "youtube-duck-30s.mp4",
+  "sha256": "b1c354985e5a542d971143165d24562e9b950da8f54c0d44be371be614aa5881",
+  "seconds": 30.0,
+  "streams": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1412,
+      "height": 760,
+      "duration": "30.000000"
+    },
+    {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "duration": "29.992000"
+    }
+  ],
+  "guardOn": true,
+  "gunshotCount": [
+    1,
+    3
+  ],
+  "simultaneousSeconds": [
+    6.485,
+    7.391,
+    15.844,
+    16.25
+  ],
+  "selectedStillAtSeconds": 6.485,
+  "method": "Actual tab, native pinned browser toolbar and live popup placed side by side with post-gain audio."
+}

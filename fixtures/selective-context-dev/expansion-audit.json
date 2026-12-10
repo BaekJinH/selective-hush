@@ -1,0 +1,26 @@
+{
+  "dateKst": "2026-11-11",
+  "manifestSha256": "04a875cfd7bb9f9119d52b8330ca87612f6efd1c5850b9fa6fe629669e353aed",
+  "baseManifestSha256": "3d4d1b47eacddc034659598cb10a0a442cbff3bd455a3d2e53e81572b80cd0e9",
+  "addedWorks": 80,
+  "addedRecordedAuthorsByClass": {
+    "shot": 18,
+    "explosion": 18
+  },
+  "nativeRate": 44100,
+  "all80FileHashesVerified": true,
+  "duplicateOriginalSha256In327": 0,
+  "addedHashOverlapWithAvailableProtectedMetadata": 0,
+  "validationRowsByteEquivalentAsData": true,
+  "protectedWaveformsOpened": 0,
+  "minimumMeaningfulHighBandShare": 0.001,
+  "addedAbove8kShareGreaterThanMinimum": {
+    "shot": 36,
+    "explosion": 21
+  },
+  "limitations": [
+    "Recorded contributor identities do not certify unknown aliases.",
+    "Protected waveform identity comparison uses only already available hashes in source metadata.",
+    "Forty new recordings per class are not forty new authors; eighteen credited authors per class are represented."
+  ]
+}

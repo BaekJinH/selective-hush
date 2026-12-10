@@ -1,0 +1,996 @@
+Selective Hush full-band context gunshot mask v4
+Model JSON SHA-256: 31ce782d6f7b33ac28575e7315569779ad02312e6054bfee4d239f0336b113ae
+Development source roster SHA-256: 04a875cfd7bb9f9119d52b8330ca87612f6efd1c5850b9fa6fe629669e353aed
+
+Locally trained from credited development recordings and procedural
+gunfire overlaps, blast tails, metallic fragments, music and percussion.
+Independent explosions, speech and music are background preservation examples.
+Source sample rates: 14 recordings at 16000 Hz, 313 recordings at 44100 Hz.
+Original recordings are not included in this archive.
+Per-recording source licenses and attribution follow. Training and author-reserved
+development validation are listed separately; no release holdout was used.
+
+train
+
+ambulance passing on riverside.wav — 13GPanska_Kubinova_Karolina
+https://freesound.org/s/378257/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Futuristic_Alarm4.mp3 — 13NHarri
+https://freesound.org/s/353956/  |  http://creativecommons.org/licenses/by/3.0/
+
+Barking s dog.wav — 14FPanskaZummer_Jakub
+https://freesound.org/s/418154/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Pepper mill — 14G_Panska_Kaminkova_A
+https://freesound.org/s/419991/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Eating Apple.mp3 — 150112
+https://freesound.org/s/400926/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Gunshot 2.wav — Adam_N
+https://freesound.org/s/164646/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Gunshot 1.wav — Adam_N
+https://freesound.org/s/164667/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Baby Cry.wav — Adam_N
+https://freesound.org/s/346663/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Glass break 2 — Aiwha
+https://freesound.org/s/250709/  |  http://creativecommons.org/licenses/by/3.0/
+
+Explosion — Aiwha
+https://freesound.org/s/250712/  |  http://creativecommons.org/licenses/by/3.0/
+
+Scream 06.wav — AlSarcoli007
+https://freesound.org/s/220368/  |  http://creativecommons.org/licenses/by/3.0/
+
+BottleDump1b.wav — AlanCat
+https://freesound.org/s/376197/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Bryco Arms Model 38 - 1 shot — AnthonyChan0
+https://freesound.org/s/159703/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Mossberg 500A - 1  shot and echo — AnthonyChan0
+https://freesound.org/s/159706/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Mossberg 500A - 1 shot and pump — AnthonyChan0
+https://freesound.org/s/159710/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Ladrido de perro (Karel y David). — Baldirideltasona
+https://freesound.org/s/342250/  |  http://creativecommons.org/licenses/by/3.0/
+
+Bang.wav — Benboncan
+https://freesound.org/s/63831/  |  http://creativecommons.org/licenses/by/3.0/
+
+Siren.wav — Benboncan
+https://freesound.org/s/67359/  |  http://creativecommons.org/licenses/by/3.0/
+
+Blast.wav — Benboncan
+https://freesound.org/s/73005/  |  http://creativecommons.org/licenses/by/3.0/
+
+Blast Revisited.wav — Benboncan
+https://freesound.org/s/81103/  |  http://creativecommons.org/licenses/by/3.0/
+
+Thrown Object — Bexhillcollege
+https://freesound.org/s/272065/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Glass Smash.wav — Black Snow
+https://freesound.org/s/145562/  |  http://creativecommons.org/licenses/by/3.0/
+
+RingsFromBicycle.wav — BlackNeon1234
+https://freesound.org/s/348325/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Keynote - Blender Conference 2022.webm — Blender Foundation , Ton Roosendaal
+https://commons.wikimedia.org/wiki/File:Keynote_-_Blender_Conference_2022.webm  |  https://creativecommons.org/licenses/by/3.0
+
+Keynote - Blender Conference 2022.webm — Blender Foundation , Ton Roosendaal
+https://commons.wikimedia.org/wiki/File:Keynote_-_Blender_Conference_2022.webm  |  https://creativecommons.org/licenses/by/3.0
+
+MABEL 1.aif — Bobby Beck
+https://freesound.org/s/32318/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Glass_Smash.wav — Brokenphono
+https://freesound.org/s/343756/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Gunshot_002.wav — Brokenphono
+https://freesound.org/s/344142/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+CannonFireFromAlamance.wav — CLaforet
+https://freesound.org/s/351963/  |  http://creativecommons.org/licenses/by/3.0/
+
+glass_shard_bounce_3.ogg — C_Rogers
+https://freesound.org/s/203380/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Real Colt 45 M1911 (shot) — Carmelomike
+https://freesound.org/s/255216/  |  http://creativecommons.org/licenses/by/3.0/
+
+Chemistry table crash.wav — CastIronCarousel
+https://freesound.org/s/216748/  |  http://creativecommons.org/licenses/by/3.0/
+
+Bottle breaking.aif — Chela Sivesta
+https://freesound.org/s/161309/  |  http://creativecommons.org/licenses/by/3.0/
+
+seaweed (g).wav — Chrisztyo
+https://freesound.org/s/393774/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Tank fire Mixed.wav — Cyberkineticfilms
+https://freesound.org/s/127845/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Slow-mo gunshot.wav — Cyberkineticfilms
+https://freesound.org/s/127846/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Eating chips.wav — DeadAge
+https://freesound.org/s/269581/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Explosion 3.wav — Deganoth
+https://freesound.org/s/165909/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Explosion 2.wav — Deganoth
+https://freesound.org/s/165910/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Explosion 1.wav — Deganoth
+https://freesound.org/s/165911/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+CG_Full_Single.wav — Deganoth
+https://freesound.org/s/348663/  |  http://creativecommons.org/licenses/by/3.0/
+
+CG_Full_Short.wav — Deganoth
+https://freesound.org/s/348664/  |  http://creativecommons.org/licenses/by/3.0/
+
+Impact_2_full.wav — Deganoth
+https://freesound.org/s/349131/  |  http://creativecommons.org/licenses/by/3.0/
+
+gun_in_small_room_01.wav — Department64
+https://freesound.org/s/90966/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Super Mechanic Shot — DokZau
+https://freesound.org/s/408122/  |  http://creativecommons.org/licenses/by/3.0/
+
+Multiple Interior Explosions Grenade Toss Debris.mp3 — DudeAwesome
+https://freesound.org/s/385946/  |  http://creativecommons.org/licenses/by/3.0/
+
+deputies backed off.wav — ERH
+https://freesound.org/s/30622/  |  http://creativecommons.org/licenses/by/3.0/
+
+Frederic Chopin Piano Sonata No.2 in B flat minor Op35 - I Grave Doppio Movimento.ogg — Frédéric Chopin; Musopen recording (full recording credits on source page)
+https://commons.wikimedia.org/wiki/File:Frederic_Chopin_Piano_Sonata_No.2_in_B_flat_minor_Op35_-_I_Grave_Doppio_Movimento.ogg  |  http://creativecommons.org/publicdomain/zero/1.0/deed.en
+
+Frederic Chopin Piano Sonata No.2 in B flat minor Op35 - I Grave Doppio Movimento.ogg — Frédéric Chopin; Musopen recording (full recording credits on source page)
+https://commons.wikimedia.org/wiki/File:Frederic_Chopin_Piano_Sonata_No.2_in_B_flat_minor_Op35_-_I_Grave_Doppio_Movimento.ogg  |  http://creativecommons.org/publicdomain/zero/1.0/deed.en
+
+Explosion with Debris.wav — FxKid2
+https://freesound.org/s/367622/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Crash.wav — FxKid2
+https://freesound.org/s/367624/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Dog Shih Tzu Bark Series 01.wav — Glitchedtones
+https://freesound.org/s/372571/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+apple.wav — Gorky173
+https://freesound.org/s/169188/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+SMG Firing 01.wav — GreenFireSound
+https://freesound.org/s/396274/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+SMG Firing 04.wav — GreenFireSound
+https://freesound.org/s/396276/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+GunshotsSynthesized.wav — HerbertBoland
+https://freesound.org/s/30185/  |  http://creativecommons.org/licenses/by/3.0/
+
+massive explosion — Hugofski
+https://freesound.org/s/177556/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+siren.wav — IFartInUrGeneralDirection
+https://freesound.org/s/46092/  |  http://creativecommons.org/licenses/by/3.0/
+
+Airsoft GBB-r M4 — IlDucci
+https://freesound.org/s/198952/  |  http://creativecommons.org/licenses/by/3.0/
+
+warcry.wav — JPolito
+https://freesound.org/s/144337/  |  http://creativecommons.org/licenses/by/3.0/
+
+Dogs barking 1 — Jagadamba
+https://freesound.org/s/387686/  |  http://creativecommons.org/licenses/by/3.0/
+
+Cannonball.mp3 — Kastenfrosch
+https://freesound.org/s/162455/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+VLOG -11 Bij de kinderombudsvrouw .webm — Kindercorrespondent
+https://commons.wikimedia.org/wiki/File:VLOG_-11_Bij_de_kinderombudsvrouw_.webm  |  https://creativecommons.org/licenses/by/3.0
+
+VLOG -11 Bij de kinderombudsvrouw .webm — Kindercorrespondent
+https://commons.wikimedia.org/wiki/File:VLOG_-11_Bij_de_kinderombudsvrouw_.webm  |  https://creativecommons.org/licenses/by/3.0
+
+Alarm Siren, Fast Oscillations — Kinoton
+https://freesound.org/s/420661/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Ship_Hit_Shields.wav — Lambich
+https://freesound.org/s/350602/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+2Ship_Hit_Shields.wav — Lambich
+https://freesound.org/s/350604/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Ambulance Siren — LanDub
+https://freesound.org/s/184623/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Dinosaur_14.wav — LittleRobotSoundFactory
+https://freesound.org/s/316416/  |  http://creativecommons.org/licenses/by/3.0/
+
+Eating a KitKat.wav — Lonewolf239
+https://freesound.org/s/192091/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+DarkDetonation03.wav — M-RED
+https://freesound.org/s/183868/  |  http://creativecommons.org/licenses/by/3.0/
+
+DarkDetonation02.wav — M-RED
+https://freesound.org/s/183869/  |  http://creativecommons.org/licenses/by/3.0/
+
+DarkDetonation01.wav — M-RED
+https://freesound.org/s/183870/  |  http://creativecommons.org/licenses/by/3.0/
+
+SHOTGUN_BERETTA_687_EELL_DIAMOND_PIGEON_SHOT_01.wav — Mattix
+https://freesound.org/s/387336/  |  http://creativecommons.org/licenses/by/3.0/
+
+SHOTGUN_BERETTA_687_EELL_DIAMOND_PIGEON_SHOT_02.wav — Mattix
+https://freesound.org/s/387337/  |  http://creativecommons.org/licenses/by/3.0/
+
+SHOTGUN_BERETTA_SHOT_01.wav — Mattix
+https://freesound.org/s/405504/  |  http://creativecommons.org/licenses/by/3.0/
+
+SHOTGUN_BERETTA_SHOT_02.wav — Mattix
+https://freesound.org/s/408099/  |  http://creativecommons.org/licenses/by/3.0/
+
+Bottle Smash.aif — MegaPenguin13
+https://freesound.org/s/118198/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+chips.wav — Miki_Loz
+https://freesound.org/s/87085/  |  http://creativecommons.org/licenses/by/3.0/
+
+Japanese Ambulance — MrAuralization
+https://freesound.org/s/168621/  |  http://creativecommons.org/licenses/by/3.0/
+
+Barking 4.wav — Mrthenoronha
+https://freesound.org/s/420447/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Police Siren Yelp.mp3 — MultiMax2121
+https://freesound.org/s/156868/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+grenade sound effect.mp3 — MultiMax2121
+https://freesound.org/s/156896/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Glass Smash 9 — MysteryPancake
+https://freesound.org/s/434451/  |  http://creativecommons.org/licenses/by/3.0/
+
+gunshot.mp3 — Omar Alvarado
+https://freesound.org/s/118450/  |  http://creativecommons.org/licenses/by/3.0/
+
+MACA.wav — PauloSilva1
+https://freesound.org/s/428933/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+FUNNIEST Pakistani Village Life Experience.webm — Peace Travels
+https://commons.wikimedia.org/wiki/File:FUNNIEST_Pakistani_Village_Life_Experience.webm  |  https://creativecommons.org/licenses/by/3.0
+
+FUNNIEST Pakistani Village Life Experience.webm — Peace Travels
+https://commons.wikimedia.org/wiki/File:FUNNIEST_Pakistani_Village_Life_Experience.webm  |  https://creativecommons.org/licenses/by/3.0
+
+Loud scream.mp3 — Pep_Molina
+https://freesound.org/s/220694/  |  http://creativecommons.org/licenses/by/3.0/
+
+DSSHOTGN.wav — Pyrocamancer
+https://freesound.org/s/137034/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Synthesized_Explosion_09.wav — RSilveira_88
+https://freesound.org/s/216274/  |  http://creativecommons.org/licenses/by/3.0/
+
+Synthesized_Explosion_04.wav — RSilveira_88
+https://freesound.org/s/216275/  |  http://creativecommons.org/licenses/by/3.0/
+
+Synthesized_Explosion_01.wav — RSilveira_88
+https://freesound.org/s/216278/  |  http://creativecommons.org/licenses/by/3.0/
+
+Gunshot_03.wav — RSilveira_88
+https://freesound.org/s/216315/  |  http://creativecommons.org/licenses/by/3.0/
+
+Gunshot_09.wav — RSilveira_88
+https://freesound.org/s/216317/  |  http://creativecommons.org/licenses/by/3.0/
+
+Gunshot_06.wav — RSilveira_88
+https://freesound.org/s/216318/  |  http://creativecommons.org/licenses/by/3.0/
+
+Gunshot_07.wav — RSilveira_88
+https://freesound.org/s/216319/  |  http://creativecommons.org/licenses/by/3.0/
+
+Golden_Retriever.mp3 — RafaStone
+https://freesound.org/s/264332/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Bottle Smash — Roxis_Boy
+https://freesound.org/s/401619/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Scream_aaa_shorter-1.aif — RutgerMuller
+https://freesound.org/s/104035/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Scary scream 4.wav — Ryding
+https://freesound.org/s/110142/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+MASCAR_MANZANA.wav — SAUL92
+https://freesound.org/s/365009/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+big dog barks closed.wav — Saint Sinner
+https://freesound.org/s/180052/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Glass breaking — Samgd14
+https://freesound.org/s/355340/  |  http://creativecommons.org/licenses/by/3.0/
+
+Art museum conversation.mp3 — ShyBlue
+https://freesound.org/s/348837/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+City Street Ambience Daytime w/ Ambulance Siren Doppler [Florence - Italy] 02 — Skjor1
+https://freesound.org/s/321753/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+TattoodGlass.wav — Sllarson
+https://freesound.org/s/342568/  |  http://creativecommons.org/licenses/by/3.0/
+
+TattooedGlassExplosion2.wav — Sllarson
+https://freesound.org/s/343391/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Losing Mind — Smukey9
+https://freesound.org/s/415376/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+overdriven guitar.wav — Snapper4298
+https://freesound.org/s/160826/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Dogs Barking.wav — SocializedArtist45
+https://freesound.org/s/266603/  |  http://creativecommons.org/licenses/by/3.0/
+
+Picture frame dropped on wood floor, shatters.wav — SpliceSound
+https://freesound.org/s/156578/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Baby Monitor Scream.wav — Stevious42
+https://freesound.org/s/259610/  |  http://creativecommons.org/licenses/by/3.0/
+
+woman scream — Supercolio
+https://freesound.org/s/355741/  |  http://creativecommons.org/licenses/by/3.0/
+
+Dog Bark.wav — TOC1
+https://freesound.org/s/364662/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Sci-Fi Explosion 1.wav — Tazy
+https://freesound.org/s/369935/  |  http://creativecommons.org/licenses/by/3.0/
+
+Chinese Bus — TheWorkingBamboo
+https://freesound.org/s/233766/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Eating a cracker.mp3 — Thedust82
+https://freesound.org/s/215639/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+22 multiple shots — Tito Lahaye
+https://freesound.org/s/200460/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+22multpl3.wav — Tito Lahaye
+https://freesound.org/s/319399/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+22multpl2.wav — Tito Lahaye
+https://freesound.org/s/319400/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+22multpl.wav — Tito Lahaye
+https://freesound.org/s/319401/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Chips eating — Tristan_Lohengrin
+https://freesound.org/s/251484/  |  http://creativecommons.org/licenses/by/3.0/
+
+ahhh.wav — UncleSigmund
+https://freesound.org/s/30988/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Breaking Glass.wav — Unopiate
+https://freesound.org/s/189575/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Woman scream.wav — Vidrik
+https://freesound.org/s/384213/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+two tone fart.wav — Walter_Odington
+https://freesound.org/s/26217/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Keynote from the Wikimedia Foundation Executive Director - Wikimania 2013 Hong Kong.webm — Wikimedia Hong Kong
+https://commons.wikimedia.org/wiki/File:Keynote_from_the_Wikimedia_Foundation_Executive_Director_-_Wikimania_2013_Hong_Kong.webm  |  https://creativecommons.org/licenses/by/3.0
+
+Keynote from the Wikimedia Foundation Executive Director - Wikimania 2013 Hong Kong.webm — Wikimedia Hong Kong
+https://commons.wikimedia.org/wiki/File:Keynote_from_the_Wikimedia_Foundation_Executive_Director_-_Wikimania_2013_Hong_Kong.webm  |  https://creativecommons.org/licenses/by/3.0
+
+Revolveri, (pistooli), laukaus / A revolver (pistol), Smith & Wesson 38, two echoing single shots, exterior — YleArkisto
+https://freesound.org/s/255272/  |  http://creativecommons.org/licenses/by/3.0/
+
+Räjähdys maastossa / Explosion in the woods little further away, echoing — YleArkisto
+https://freesound.org/s/256296/  |  http://creativecommons.org/licenses/by/3.0/
+
+Räjähdys, käsikranaatti / Explosion, hand grenade, an echoing explosion, exterior — YleArkisto
+https://freesound.org/s/256300/  |  http://creativecommons.org/licenses/by/3.0/
+
+Pistooli, laukaus sisällä / Pistol, Mauser 7.65, shot, two gunshots, interior — YleArkisto
+https://freesound.org/s/320135/  |  http://creativecommons.org/licenses/by/3.0/
+
+Pistooli, laukaus sisällä / Pistol, shot, echoing gunshot, interior — YleArkisto
+https://freesound.org/s/320136/  |  http://creativecommons.org/licenses/by/3.0/
+
+Räjähdys sisällä / Explosion, hollow, echoing, edit, interior — YleArkisto
+https://freesound.org/s/347758/  |  http://creativecommons.org/licenses/by/3.0/
+
+Vauva itkee / Baby, newborn, crying. — YleArkisto
+https://freesound.org/s/389774/  |  http://creativecommons.org/licenses/by/3.0/
+
+barking across street.wav — Yuval
+https://freesound.org/s/196127/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+aaronsiler_musket 3.wav — aaronsiler
+https://freesound.org/s/128979/  |  http://creativecommons.org/licenses/by/3.0/
+
+aaronsiler_Musket-Battle.wav — aaronsiler
+https://freesound.org/s/128981/  |  http://creativecommons.org/licenses/by/3.0/
+
+Explosión 1.wav — alfrodou
+https://freesound.org/s/323316/  |  http://creativecommons.org/licenses/by/3.0/
+
+ShotThree.wav — apeiron
+https://freesound.org/s/97966/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Small dog.wav — apolloaiello
+https://freesound.org/s/351876/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Dog Barking — arightwizard
+https://freesound.org/s/253754/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+small explosion — benjaminharveydesign
+https://freesound.org/s/315826/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Huge Explosion Part 3 - Long Crash — benjaminharveydesign
+https://freesound.org/s/366086/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Huge Explosion Part 2 - Impact — benjaminharveydesign
+https://freesound.org/s/366088/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Tectonic Plates Collide — benjaminharveydesign
+https://freesound.org/s/366090/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+96 - C7.aif — beskhu
+https://freesound.org/s/277083/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+pollyBarking.mp3 — bluemaloney
+https://freesound.org/s/147672/  |  http://creativecommons.org/licenses/by/3.0/
+
+Door Alarm.wav — caesar2164
+https://freesound.org/s/34733/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+.22pistol targetside.mp3 — cedarstudios
+https://freesound.org/s/148828/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+.223 gunside automatic.mp3 — cedarstudios
+https://freesound.org/s/148831/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+.45 gunside.mp3 — cedarstudios
+https://freesound.org/s/148832/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+12gauge gunside.mp3 — cedarstudios
+https://freesound.org/s/148836/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+AMB_Siren_Police_Misc_Stationary_001.wav — conleec
+https://freesound.org/s/159743/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Crit Claudia Vila #666moviescreams.m4a — cvila24
+https://freesound.org/s/420018/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Bang_004.mp3 — cydon
+https://freesound.org/s/268550/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Bang_001.mp3 — cydon
+https://freesound.org/s/268553/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Explosion_004.mp3 — cydon
+https://freesound.org/s/268554/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Explosion_001.mp3 — cydon
+https://freesound.org/s/268557/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Male "Yeah" (Elongated) — daehedon
+https://freesound.org/s/340366/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Siren.wav — daveincamas
+https://freesound.org/s/43806/  |  http://creativecommons.org/licenses/by/3.0/
+
+beat on keys with hammer.wav — dcolvin
+https://freesound.org/s/193894/  |  http://creativecommons.org/licenses/by/3.0/
+
+caes a ladrar.wav — dianalsousa310599
+https://freesound.org/s/381434/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Hostess Drops Glass.mp3 — digifishmusic
+https://freesound.org/s/30368/  |  http://creativecommons.org/licenses/by/3.0/
+
+20101031.shots.far.02.wav — dobroide
+https://freesound.org/s/108045/  |  http://creativecommons.org/licenses/by/3.0/
+
+20061105.gunshot.01.wav — dobroide
+https://freesound.org/s/25037/  |  http://creativecommons.org/licenses/by/3.0/
+
+20061105.gunshot.02.wav — dobroide
+https://freesound.org/s/25038/  |  http://creativecommons.org/licenses/by/3.0/
+
+20160102_shot.wav — dobroide
+https://freesound.org/s/332479/  |  http://creativecommons.org/licenses/by/3.0/
+
+20100129.ambulance.01.wav — dobroide
+https://freesound.org/s/89682/  |  http://creativecommons.org/licenses/by/3.0/
+
+20100612.blackbird.fireworks.wav — dobroide
+https://freesound.org/s/99198/  |  http://creativecommons.org/licenses/by/3.0/
+
+Ambulence - WARNING LOUD — eaglechopper
+https://freesound.org/s/238228/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Explosion.wav — eardeer
+https://freesound.org/s/390182/  |  http://creativecommons.org/licenses/by/3.0/
+
+explosion_high_fuse_1.wav — eardeer
+https://freesound.org/s/402007/  |  http://creativecommons.org/licenses/by/3.0/
+
+gunshot__high_1.wav — eardeer
+https://freesound.org/s/402010/  |  http://creativecommons.org/licenses/by/3.0/
+
+gunshot__high_5.wav — eardeer
+https://freesound.org/s/402012/  |  http://creativecommons.org/licenses/by/3.0/
+
+crunch.wav — efeberton
+https://freesound.org/s/324767/  |  http://creativecommons.org/licenses/by/3.0/
+
+얼음씹어먹는소리.mp3 — ekdhs0115
+https://freesound.org/s/270457/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+baby-crying-1_(sounds-AT-ermfilm_pl).wav — ermfilm
+https://freesound.org/s/107351/  |  http://creativecommons.org/licenses/by/3.0/
+
+Shotgun_96kHz-24bit.wav — ermfilm
+https://freesound.org/s/162431/  |  http://creativecommons.org/licenses/by/3.0/
+
+Walter_P99_96kHz-24bit.wav — ermfilm
+https://freesound.org/s/162434/  |  http://creativecommons.org/licenses/by/3.0/
+
+Uzi-serial-fire_96kHz-24bit.wav — ermfilm
+https://freesound.org/s/162436/  |  http://creativecommons.org/licenses/by/3.0/
+
+Dog Bark 3.wav — esperri
+https://freesound.org/s/118963/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+one bark of a poodle dog — fabiopx
+https://freesound.org/s/170015/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+shoot 5 — fins
+https://freesound.org/s/368736/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Explosion — frolickingdp1
+https://freesound.org/s/353928/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+crash.mp3 — fumiya112
+https://freesound.org/s/144321/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+9mm short reverb.wav — gattoangus
+https://freesound.org/s/217805/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+006.wav — gevaroy
+https://freesound.org/s/173576/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+exp_obj_large01.wav — ggctuk
+https://freesound.org/s/80498/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+exp_obj_large02.wav — ggctuk
+https://freesound.org/s/80499/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+exp_obj_large03.wav — ggctuk
+https://freesound.org/s/80500/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+exp_obj_large05.wav — ggctuk
+https://freesound.org/s/80501/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+windexplode reverse.wav — ghettovan
+https://freesound.org/s/378174/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+breaking_glass_mirror_Rode_NTG3.wav — gladkiy
+https://freesound.org/s/276938/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Munching Snack — gmarchisio
+https://freesound.org/s/168249/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Footsteps on Wood — gmarchisio
+https://freesound.org/s/168258/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+My First Recorded Explosion.wav — hoffy1138
+https://freesound.org/s/276968/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Eating a Carrot — iamshort
+https://freesound.org/s/181271/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+police motorcycle drives by.WAV — ikbenraar
+https://freesound.org/s/135718/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+eating a croissant 02.wav — inbeeld
+https://freesound.org/s/320674/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+dogbark.wav — ipears1
+https://freesound.org/s/118072/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Orgelmusic_j008b.wav — j008b
+https://freesound.org/s/84572/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Gurgled Scream — jacksonacademyashmore
+https://freesound.org/s/402861/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+dog barks & bells toll.wav — jcgd2
+https://freesound.org/s/131258/  |  http://creativecommons.org/licenses/by/3.0/
+
+Dog bark 1 — jorickhoofd
+https://freesound.org/s/160092/  |  http://creativecommons.org/licenses/by/3.0/
+
+Sad cry 10 — jorickhoofd
+https://freesound.org/s/180309/  |  http://creativecommons.org/licenses/by/3.0/
+
+Glass breaking.mp3 — justBrando
+https://freesound.org/s/159197/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Rifle-223 cal (take 2) — knufds
+https://freesound.org/s/78776/  |  http://creativecommons.org/licenses/by/3.0/
+
+Rifle-223 cal (take 1) — knufds
+https://freesound.org/s/87562/  |  http://creativecommons.org/licenses/by/3.0/
+
+13GVomackovaK_ambulance.wav — kristynavom98
+https://freesound.org/s/380664/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Polizeisirene.wav — lenja.g
+https://freesound.org/s/338973/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+los29.aif — lsprice
+https://freesound.org/s/88944/  |  http://creativecommons.org/licenses/by/3.0/
+
+doghowlswithsirens.wav — luckylittleraven
+https://freesound.org/s/208652/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+mouth enzymes4.wav — luffy
+https://freesound.org/s/18322/  |  http://creativecommons.org/licenses/by/3.0/
+
+Window breaking.MP3 — m1a2t3z4
+https://freesound.org/s/112213/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+בכי. בית. בת 3.5 חודשים.3gp.mp3 — m3fuss
+https://freesound.org/s/179393/  |  http://creativecommons.org/licenses/by/3.0/
+
+000 - Vocal Siren — madnessxd
+https://freesound.org/s/334084/  |  http://creativecommons.org/licenses/by/3.0/
+
+Scared Group Of Screaming People — marsebastia
+https://freesound.org/s/381895/  |  http://creativecommons.org/licenses/by/3.0/
+
+Bottle Smashes Hammer Hits Finale FF229.aif — martinimeniscus
+https://freesound.org/s/164330/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+wah guitar 1.wav — marvman
+https://freesound.org/s/51319/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+talk about compensation220810.mp3 — miastodzwiekow
+https://freesound.org/s/103390/  |  http://creativecommons.org/licenses/by/3.0/
+
+whimpering and barking.mp3 — moffet
+https://freesound.org/s/72579/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Distant shotgun 1.wav — moosegravy
+https://freesound.org/s/431822/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Medium distance shotgun 1.wav — moosegravy
+https://freesound.org/s/431825/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Very distant shot.wav — moosegravy
+https://freesound.org/s/431828/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Sauer 404 close shot 3.wav — moosegravy
+https://freesound.org/s/431831/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Standard Emergency Warning Signal (SEWS) — mpaol2023
+https://freesound.org/s/372251/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Beagle_Bark_Interior_Hard_Walls 08.wav — n_audioman
+https://freesound.org/s/325481/  |  http://creativecommons.org/licenses/by/3.0/
+
+chew.wav — nathannorby
+https://freesound.org/s/262595/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+dog barking 03.wav — oen
+https://freesound.org/s/36902/  |  http://creativecommons.org/licenses/by/3.0/
+
+Boys Pleasure Scream.mp3 — pablocandel
+https://freesound.org/s/220617/  |  http://creativecommons.org/licenses/by/3.0/
+
+Another Bomb (modal).wav — pcruzn
+https://freesound.org/s/204171/  |  http://creativecommons.org/licenses/by/3.0/
+
+Biting hard on a crunch carrot — pfranzen
+https://freesound.org/s/381726/  |  http://creativecommons.org/licenses/by/3.0/
+
+angry_dogs.wav — polipa
+https://freesound.org/s/117271/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+high pitch horror scream.mp3 — polmdx
+https://freesound.org/s/219871/  |  http://creativecommons.org/licenses/by/3.0/
+
+Explosion, short [sidohzen 165808] — qubodup
+https://freesound.org/s/171971/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Distant Tank Shots.flac — qubodup
+https://freesound.org/s/184275/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+CC-BY 3.0 Excited Dog.flac — qubodup
+https://freesound.org/s/193394/  |  http://creativecommons.org/licenses/by/3.0/
+
+Neighbour's Baby Crying.flac — qubodup
+https://freesound.org/s/197718/  |  http://creativecommons.org/licenses/by/3.0/
+
+explosion_7_no_echo.flac — qubodup
+https://freesound.org/s/67465/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+howitzer_gun_shot_4.flac — qubodup
+https://freesound.org/s/67510/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+howitzer_gun_shots_3.flac — qubodup
+https://freesound.org/s/67518/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+m230_chain_gun_burst_1.flac — qubodup
+https://freesound.org/s/67560/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+m230_chain_gun_burst_4.flac — qubodup
+https://freesound.org/s/67563/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+m240h_machine_gun_burst_recorded_behind_glass_3.flac — qubodup
+https://freesound.org/s/67575/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+MAN SCREAM — queen_westeros
+https://freesound.org/s/222589/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+mp40 Near and far.wav — rakurka
+https://freesound.org/s/187534/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+High Scream — retropttam
+https://freesound.org/s/178105/  |  http://creativecommons.org/licenses/by/3.0/
+
+CinematicBoom_Re-created_Rhapsodize.wav — rhapsodize
+https://freesound.org/s/255111/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+CerealEating_ComiendoCereal.wav — rimolvo
+https://freesound.org/s/381328/  |  http://creativecommons.org/licenses/by/3.0/
+
+Dog bark.wav — sadc0415
+https://freesound.org/s/236967/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Male Death 2 — scorpion67890
+https://freesound.org/s/396799/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Eating Flour — sonicmower
+https://freesound.org/s/414416/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Eating — soundatADM
+https://freesound.org/s/324240/  |  http://creativecommons.org/licenses/by/3.0/
+
+bebe_32_Iz.aif — stevelalonde
+https://freesound.org/s/80482/  |  http://creativecommons.org/licenses/by/3.0/
+
+semtex grenade.wav — superfreq
+https://freesound.org/s/191583/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+very noisey apple eating 1 — swordofkings128
+https://freesound.org/s/400504/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+police siren one loop loop able — szpury
+https://freesound.org/s/268221/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+woman_Susanne_screams_AAH.aiff — thanvannispen
+https://freesound.org/s/9434/  |  http://creativecommons.org/licenses/by/3.0/
+
+LAURENT_Tiphany_2015_2016_explosion.wav — univ_lyon3
+https://freesound.org/s/324384/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+DE_LIMA_LUCIO_Romain_2015_2016_revolving_light.wav — univ_lyon3
+https://freesound.org/s/324579/  |  http://creativecommons.org/licenses/by/3.0/
+
+MALFOY_Florian_2015_2016_Gunshot.wav — univ_lyon3
+https://freesound.org/s/324585/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+PARVY_Lucas_2016_2017_Weapon.wav — univ_lyon3
+https://freesound.org/s/364976/  |  http://creativecommons.org/licenses/by/3.0/
+
+CHATEL_Florian_2016_2017_meteorite.wav.wav — univ_lyon3
+https://freesound.org/s/367093/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Explosion2a-b.wav — usernamenumber
+https://freesound.org/s/331369/  |  http://creativecommons.org/licenses/by/3.0/
+
+Smoke Bomb — vckhaze
+https://freesound.org/s/332602/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+sandwich sounds volume 1 fixed.wav — vedm
+https://freesound.org/s/370214/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+NYC Ambience.wav — wittte
+https://freesound.org/s/320767/  |  http://creativecommons.org/licenses/by/3.0/
+
+marvie_screech1.flac — wjoojoo
+https://freesound.org/s/254475/  |  http://creativecommons.org/licenses/by/3.0/
+
+Warsaw-street-musicians-1.wav — xserra
+https://freesound.org/s/115239/  |  http://creativecommons.org/licenses/by/3.0/
+
+ExplosionBombBlastDistantMuffled_LikeCinematicBoom_1.wav — zimbot
+https://freesound.org/s/120954/  |  http://creativecommons.org/licenses/by/3.0/
+
+ExplosionBombBlastDistantMuffled_LikeCinematicBoom_2.wav — zimbot
+https://freesound.org/s/120955/  |  http://creativecommons.org/licenses/by/3.0/
+
+ExplosionBombBlastDistantMuffled_LikeCinematicBoom_3.wav — zimbot
+https://freesound.org/s/120956/  |  http://creativecommons.org/licenses/by/3.0/
+
+ExplosionBombBlastDistantMuffled_LikeCinematicBoom_4_48k32bit.wav — zimbot
+https://freesound.org/s/121371/  |  http://creativecommons.org/licenses/by/3.0/
+
+(인터뷰) 대학로 연극 끝에서 끝까지.webm — 뉴스패치[E1•NEWS ]
+https://commons.wikimedia.org/wiki/File:(%EC%9D%B8%ED%84%B0%EB%B7%B0)_%EB%8C%80%ED%95%99%EB%A1%9C_%EC%97%B0%EA%B7%B9_%EB%81%9D%EC%97%90%EC%84%9C_%EB%81%9D%EA%B9%8C%EC%A7%80.webm  |  https://creativecommons.org/licenses/by/3.0
+
+(인터뷰) 대학로 연극 끝에서 끝까지.webm — 뉴스패치[E1•NEWS ]
+https://commons.wikimedia.org/wiki/File:(%EC%9D%B8%ED%84%B0%EB%B7%B0)_%EB%8C%80%ED%95%99%EB%A1%9C_%EC%97%B0%EA%B7%B9_%EB%81%9D%EC%97%90%EC%84%9C_%EB%81%9D%EA%B9%8C%EC%A7%80.webm  |  https://creativecommons.org/licenses/by/3.0
+
+validation
+
+unknown language_Part2.wav — AlienXXX
+https://freesound.org/s/243820/  |  http://creativecommons.org/licenses/by/3.0/
+
+glass and scrap metal trash hit — ChrisReierson
+https://freesound.org/s/383988/  |  http://creativecommons.org/licenses/by/3.0/
+
+yell 1.wav — Corsica_S
+https://freesound.org/s/163729/  |  http://creativecommons.org/licenses/by/3.0/
+
+in_crib_2.aif — Corsica_S
+https://freesound.org/s/18284/  |  http://creativecommons.org/licenses/by/3.0/
+
+Small Explosion — Cyberios
+https://freesound.org/s/145788/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Male voice screaming loudly — Dinsfire
+https://freesound.org/s/169628/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+twopeoplescreaming.wav — Ellenskellington
+https://freesound.org/s/220306/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+large light bulb break.wav — FreqMan
+https://freesound.org/s/42906/  |  http://creativecommons.org/licenses/by/3.0/
+
+FALL APART_Guitar.mp3 — GrowingUp
+https://freesound.org/s/252366/  |  http://creativecommons.org/licenses/by/3.0/
+
+highway_patrol.aif — Heigh-hoo
+https://freesound.org/s/30823/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+PrimalScream.aif — HolyGhostParty
+https://freesound.org/s/71139/  |  http://creativecommons.org/licenses/by/3.0/
+
+Glass Hit (16).wav — JohanDeecke
+https://freesound.org/s/368328/  |  http://creativecommons.org/licenses/by/3.0/
+
+Assault Rifle (Single Burst) — Keatonmcq
+https://freesound.org/s/160590/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Apple_Crunch_12.wav — Koops
+https://freesound.org/s/20275/  |  http://creativecommons.org/licenses/by/3.0/
+
+shotgun.wav — Marregheriti
+https://freesound.org/s/266105/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+RIFLE_GUN_TIKKA_T3_TACTICAL_SHOT_03.wav — Mattix145
+https://freesound.org/s/371548/  |  http://creativecommons.org/licenses/by/3.0/
+
+Dog barking.wav — MichelleGrobler
+https://freesound.org/s/410555/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+antiair.ogg — PicassoCT
+https://freesound.org/s/260939/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Organ - loud - C3 (Rode_Pedal_13.wav) — Samulis
+https://freesound.org/s/373699/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Emergency Vehicles — TheSpiderWriter
+https://freesound.org/s/353265/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+HUGE Explosion.mp3 — TristanLuigi
+https://freesound.org/s/110818/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+2020 Soil Health Conference Keynote Speaker- Tom Cannon, Blackwell, OK.webm — USDA NRCS South Dakota
+https://commons.wikimedia.org/wiki/File:2020_Soil_Health_Conference_Keynote_Speaker-_Tom_Cannon,_Blackwell,_OK.webm  |  https://creativecommons.org/licenses/by/3.0
+
+2020 Soil Health Conference Keynote Speaker- Tom Cannon, Blackwell, OK.webm — USDA NRCS South Dakota
+https://commons.wikimedia.org/wiki/File:2020_Soil_Health_Conference_Keynote_Speaker-_Tom_Cannon,_Blackwell,_OK.webm  |  https://creativecommons.org/licenses/by/3.0
+
+Screamer Test — UniqueMAX
+https://freesound.org/s/321230/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+low mid afar explosion 1.wav — Veiler
+https://freesound.org/s/264031/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Little Girl Scream — annatabernero
+https://freesound.org/s/219658/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Young Girl Screaming (2) — arjanvanhoorn0181
+https://freesound.org/s/139087/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Good Morning.wav — barrigan
+https://freesound.org/s/60689/  |  http://creativecommons.org/licenses/by/3.0/
+
+Dog barking London Fields — bengomori
+https://freesound.org/s/381692/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+big_dog_barking.wav — buzzmsc
+https://freesound.org/s/428860/  |  http://creativecommons.org/licenses/by/3.0/
+
+Glass Bottle Break.wav — captainvince
+https://freesound.org/s/223552/  |  http://creativecommons.org/licenses/by/3.0/
+
+Gunnyjack-1.wav — ceeqwa
+https://freesound.org/s/165795/  |  http://creativecommons.org/licenses/by/3.0/
+
+SIREN BLIPS.wav — chripei
+https://freesound.org/s/393665/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+eating_chips_by_fresco.wav — fresco
+https://freesound.org/s/48933/  |  http://creativecommons.org/licenses/by/3.0/
+
+Scream NO - Female.wav — guamorims
+https://freesound.org/s/391358/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+chewing gum 2.mp3 — jontahontas
+https://freesound.org/s/91980/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Breaking glass — jsbarrett
+https://freesound.org/s/321139/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Human crunching on crackers — mewpudding101
+https://freesound.org/s/265636/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Single Gunshot 5.wav — morganpurkis
+https://freesound.org/s/378563/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Explosion.wav — morganpurkis
+https://freesound.org/s/388329/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Bottleandsmallglassbreak.wav — mshahen
+https://freesound.org/s/186767/  |  http://creativecommons.org/licenses/by/3.0/
+
+pandoramachineannalisaloefflerscreams_03.flac — pushkin
+https://freesound.org/s/241591/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+baby_crying_2.wav — reinsamba
+https://freesound.org/s/33670/  |  http://creativecommons.org/licenses/by/3.0/
+
+DOG-Small-1 (7sec Loop).wav — rickdenny
+https://freesound.org/s/221207/  |  http://creativecommons.org/licenses/by/3.0/
+
+Bite potato chips — sammy214
+https://freesound.org/s/316926/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+high-pitched scream.wav — saraonsins
+https://freesound.org/s/219663/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Explosion2.wav — steveygos93
+https://freesound.org/s/80401/  |  http://creativecommons.org/licenses/by/3.0/
+
+Sci Fi Explosion 1.wav — suspensiondigital
+https://freesound.org/s/389706/  |  http://creativecommons.org/publicdomain/zero/1.0/
+
+Glass Break 3 — unfa
+https://freesound.org/s/221531/  |  http://creativecommons.org/licenses/by/3.0/
+
+POTATO CHIP CRUNCH 2.wav — xtrgamr
+https://freesound.org/s/253619/  |  http://creativecommons.org/licenses/by/3.0/

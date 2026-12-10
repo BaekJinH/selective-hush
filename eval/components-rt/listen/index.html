@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>같은 장면에서 소리 비교</title>
+<style>
+:root{color-scheme:light dark;font-family:"Atkinson Hyperlegible Next",system-ui,sans-serif}
+body{max-width:42rem;margin:clamp(1.2rem,6vw,4rem) auto;padding:0 1rem;line-height:1.65}
+h1{font-size:clamp(1.6rem,5vw,2.3rem);line-height:1.2}
+button{font:inherit;cursor:pointer;padding:.35rem .85rem;border:1px solid #888;border-radius:.45rem;background:transparent;color:inherit}
+button[aria-pressed=true]{background:#136350;color:white;border-color:#136350}
+fieldset{display:flex;gap:.5rem;flex-wrap:wrap;border:0;padding:0;margin:1.2rem 0}legend{padding:0;margin:.2rem 0}
+audio{width:100%}a{color:inherit}#error{color:#b23e22}
+</style>
+<main>
+<h1>같은 장면에서 소리 비교</h1>
+<p>대사와 기타 위에 총성, 동전이 금속 상자에 떨어지는 소리, 불꽃놀이 폭음이 세 번 겹칩니다. 재생 중 아래 버튼을 누르면 같은 시점의 다른 크롬 녹음으로 이동합니다.</p>
+<fieldset><legend>듣고 싶은 설정</legend>
+<button type="button" data-start="0" aria-pressed="true">원본</button>
+<button type="button" data-start="4.65" aria-pressed="false">기본 세 효과음 15%</button>
+<button type="button" data-start="9.30" aria-pressed="false">등록한 총성만 0%</button>
+<button type="button" data-start="13.95" aria-pressed="false">등록한 총성·금속음만 0%</button>
+</fieldset>
+<audio controls preload="metadata" src="comparison.wav"></audio>
+<p id="error" role="alert"></p>
+<p>기본 설정은 폭음도 줄이도록 지정했습니다. 등록한 소리만 선택한 두 녹음에서는 대사·기타와 독립된 불꽃놀이 폭음이 원래대로 들리는지 비교할 수 있습니다.</p>
+<p><a href="comparison.wav" download>전체 비교 WAV 내려받기</a> · <a href="SOURCES.md">녹음 출처와 라이선스</a></p>
+</main>
+<script>
+const audio=document.querySelector('audio'),buttons=[...document.querySelectorAll('button[data-start]')];
+let selected=0;
+function choose(i){selected=i;buttons.forEach((b,k)=>b.setAttribute('aria-pressed',String(k===i)));}
+function indexAt(t){for(let i=buttons.length-1;i>=0;i--) if(t>=Number(buttons[i].dataset.start)-.005)return i;return 0;}
+buttons.forEach((b,i)=>b.addEventListener('click',async()=>{
+  if(!Number.isFinite(audio.duration))return;
+  const offset=Math.min(3.98,Math.max(0,audio.currentTime-Number(buttons[indexAt(audio.currentTime)].dataset.start)));
+  audio.currentTime=Number(b.dataset.start)+offset;choose(i);
+  try{await audio.play();}catch{document.querySelector('#error').textContent='재생 버튼을 눌러주세요.';}
+}));
+audio.addEventListener('timeupdate',()=>{const i=indexAt(audio.currentTime);if(i!==selected)choose(i);});
+audio.addEventListener('error',()=>{document.querySelector('#error').textContent='comparison.wav을 이 페이지와 같은 폴더에 두고 열어주세요.';});
+</script>
+</html>

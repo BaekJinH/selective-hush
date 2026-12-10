@@ -1,0 +1,34 @@
+{
+  "browserName": "chrome",
+  "bundle": "extension",
+  "version": "156.0.8078.81",
+  "installation": {
+    "state": "ENABLED",
+    "errors": [],
+    "warnings": []
+  },
+  "guardOn": true,
+  "workerLoaded": true,
+  "captured": [
+    {
+      "fullscreen": false,
+      "status": "active",
+      "tabId": 1021046104
+    }
+  ],
+  "status": {
+    "ok": true,
+    "value": {
+      "active": true,
+      "reason": "pass",
+      "last": null,
+      "bypassed": false,
+      "counts": {},
+      "guardCount": 0,
+      "events": [],
+      "currentEvent": null,
+      "recoveryUntil": 0,
+      "sessionId": "ff357344-d161-41df-b2b7-e6ebe994bf2b"
+    }
+  }
+}

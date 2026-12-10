@@ -1,0 +1,66 @@
+{
+  "earlierZip": "744950647a177bcf9e55c248ec9306cf8a22f878e470e3be062c410ac084d2be",
+  "laterZip": "917b912640f52f6ca92c6bf4d72f96d67185b46aae6fcc15586926b9baa5b669",
+  "inputManifest": "c2e6c20f0a9936cdc9ecb2101a1f046386eaa76c28399ae8ca19eda07c01c8e4",
+  "browser": "Chrome/156.0.8078.81",
+  "registeredCases": [
+    {
+      "scene": "smg",
+      "extraGunReductionDb": 1.8745879457372396,
+      "gunAtLeast6DbQuieter": false,
+      "gunAtLeast3DbLouder": false,
+      "speechAndMusicWithin1DbReduce": false,
+      "speechAndMusicWithin1DbBoost": false
+    },
+    {
+      "scene": "pistol",
+      "extraGunReductionDb": -0.0042386237654779,
+      "gunAtLeast6DbQuieter": false,
+      "gunAtLeast3DbLouder": false,
+      "speechAndMusicWithin1DbReduce": true,
+      "speechAndMusicWithin1DbBoost": true
+    }
+  ],
+  "listeningExcerpts": {
+    "ideal-pistol-reduce.wav": {
+      "seconds": 9.5,
+      "sha256": "78ee0e27ed34d437f047c8fd1a79b2616cee68093c4a7e744a634551586b576b"
+    },
+    "ideal-smg-reduce.wav": {
+      "seconds": 9.5,
+      "sha256": "6bd39cc9858220f964fc26ea4aac469b166ec17bb4826b6e7c3e72371bdb28c7"
+    },
+    "v2/compare-pistol-reduce.wav": {
+      "seconds": 9.5,
+      "sha256": "ef2a32d8bf4f3a5520b2e921f27ce2f46508632d4491392458b1db95625c6e4e"
+    },
+    "v2/compare-smg-reduce.wav": {
+      "seconds": 9.5,
+      "sha256": "a6295e31f6053956fc7baee954431dc81127bf652213042d67120d6ab2140ec3"
+    },
+    "v3/compare-pistol-boost.wav": {
+      "seconds": 9.5,
+      "sha256": "cf41af7f285a2e364ecf1359f8f28eee24b7e214416b22719693fbc32d1702e6"
+    },
+    "v3/compare-pistol-mute.wav": {
+      "seconds": 9.5,
+      "sha256": "7f62c16be3b913aa0022da1277ef2da36fef5f37f660420d66d0aed601ab10db"
+    },
+    "v3/compare-pistol-reduce.wav": {
+      "seconds": 9.5,
+      "sha256": "d969d205a6b57576b891fe67c763259baabd6606a9c8fa4bd3e5d8f5c993090e"
+    },
+    "v3/compare-smg-boost.wav": {
+      "seconds": 9.5,
+      "sha256": "82846300bd6119cc8ea6e24c577dabb6b56b80981c686a63f6932e573eb28628"
+    },
+    "v3/compare-smg-mute.wav": {
+      "seconds": 9.5,
+      "sha256": "4f0646583310ab296876f5a3f280f689f50afc0f5c27af763f6f85e2df227e14"
+    },
+    "v3/compare-smg-reduce.wav": {
+      "seconds": 9.5,
+      "sha256": "35391db908e4e42250116a459abe35ab6f166e6c09d6749f39ae962f253c5b62"
+    }
+  }
+}

@@ -1,0 +1,492 @@
+{
+  "archiveSha256": "f9149d2f5fad2926a0713dad5a413189a2898f07fe082000419bb47db6d1b262",
+  "caseManifestSha256": "c2e6c20f0a9936cdc9ecb2101a1f046386eaa76c28399ae8ca19eda07c01c8e4",
+  "browser": {
+    "protocolVersion": "1.3",
+    "product": "Chrome/157.0.8103.50",
+    "revision": "@049750111b1e5c11565c792b2aeed5541f332bad",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+    "jsVersion": "15.7.112.23"
+  },
+  "offlineDuringCapture": true,
+  "algorithmDelaySamples": 3192,
+  "sampleRate": 48000,
+  "captures": [
+    {
+      "scene": "smg",
+      "mode": "original",
+      "targetGain": 1,
+      "attempts": [
+        {
+          "tapFile": "original-smg-1.npz",
+          "tapSha256": "7d67c4c508a4a6a2400a2a460e42892547a19e436a7289f5172c5eabad79e24f",
+          "referenceCorrelation": 0.9993879492952039,
+          "referenceIntegerCorrelation": 0.9993879492952039,
+          "referenceDelaySamples": -9.833139580361916e-09,
+          "maxAbsWetDry": 0.0
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null
+    },
+    {
+      "scene": "only-speech",
+      "mode": "original",
+      "targetGain": 1,
+      "attempts": [
+        {
+          "tapFile": "original-only-speech-1.npz",
+          "tapSha256": "613c153b0ce26b4aef97fb87500004b54d704b905765011426cb37bef065f3a1",
+          "referenceCorrelation": 1.0000001920407298,
+          "referenceIntegerCorrelation": 1.0000001920407298,
+          "referenceDelaySamples": 1.596655752056364e-09,
+          "maxAbsWetDry": 0.0
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null
+    },
+    {
+      "scene": "only-music",
+      "mode": "original",
+      "targetGain": 1,
+      "attempts": [
+        {
+          "tapFile": "original-only-music-1.npz",
+          "tapSha256": "27abc007918bff2b5bf1bbf663a56af4d50883adc0eae7b96c76127141889dd5",
+          "referenceCorrelation": 0.9996438499580709,
+          "referenceIntegerCorrelation": 0.9996438499580709,
+          "referenceDelaySamples": 2.4716030666560584e-08,
+          "maxAbsWetDry": 0.0
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null
+    },
+    {
+      "scene": "only-body",
+      "mode": "original",
+      "targetGain": 1,
+      "attempts": [
+        {
+          "tapFile": "original-only-body-1.npz",
+          "tapSha256": "f50fc06a4ad37c307fe783a8c0e7053a355d51fd66ec6d192b1a845f566436dc",
+          "referenceCorrelation": 1.0000000977970505,
+          "referenceIntegerCorrelation": 1.0000000977970505,
+          "referenceDelaySamples": 9.014811397367595e-10,
+          "maxAbsWetDry": 0.0
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null
+    },
+    {
+      "scene": "only-debris",
+      "mode": "original",
+      "targetGain": 1,
+      "attempts": [
+        {
+          "tapFile": "original-only-debris-1.npz",
+          "tapSha256": "72d70b60068875b4b405f8a177d2706413025106ca746e3347b92e22c4dd1a3c",
+          "referenceCorrelation": 0.985720248074168,
+          "referenceIntegerCorrelation": 0.9857202480741598,
+          "referenceDelaySamples": 8.976385723613589e-08,
+          "maxAbsWetDry": 0.0
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null
+    },
+    {
+      "scene": "pistol",
+      "mode": "original",
+      "targetGain": 1,
+      "attempts": [
+        {
+          "tapFile": "original-pistol-1.npz",
+          "tapSha256": "4a81678af67b6a0ac325358f7c8d3b154f4d0ccce1f478d16b0f51836800bc36",
+          "referenceCorrelation": 0.9994521749508702,
+          "referenceIntegerCorrelation": 0.9994521749508702,
+          "referenceDelaySamples": 2.0371547698738723e-08,
+          "maxAbsWetDry": 0.0
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null
+    },
+    {
+      "scene": "only-independent-blast",
+      "mode": "original",
+      "targetGain": 1,
+      "attempts": [
+        {
+          "tapFile": "original-only-independent-blast-1.npz",
+          "tapSha256": "d59700d77ed8c91af1d0fde7ee8044ca1d5ec1bf14b96c28138ab10773a1ca40",
+          "referenceCorrelation": 1.0000001038130037,
+          "referenceIntegerCorrelation": 1.0000001038130037,
+          "referenceDelaySamples": 1.1184826120835822e-09,
+          "maxAbsWetDry": 0.0
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null
+    },
+    {
+      "scene": "smg",
+      "mode": "reduce",
+      "targetGain": 0.15,
+      "attempts": [
+        {
+          "tapFile": "reduce-smg-1.npz",
+          "tapSha256": "1eb5c2690ba01cfaaae9b0220d18dbb54d0ac6af3651f6d26385044768f9c605",
+          "referenceCorrelation": 0.9992438402015958,
+          "referenceIntegerCorrelation": 0.9992432627576185,
+          "referenceDelaySamples": 0.0034947087554081093,
+          "maxAbsWetDry": 0.09813593327999115
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null
+    },
+    {
+      "scene": "only-speech",
+      "mode": "reduce",
+      "targetGain": 0.15,
+      "attempts": [
+        {
+          "tapFile": "reduce-only-speech-1.npz",
+          "tapSha256": "c9182ce02477508e480e45858f985a2a33a0ea55b8bd60f1b69dc73907b0d39c",
+          "referenceCorrelation": 0.9999999803874354,
+          "referenceIntegerCorrelation": 0.9999506009289432,
+          "referenceDelaySamples": -0.11800116469467435,
+          "maxAbsWetDry": 0.027623645961284637
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null
+    },
+    {
+      "scene": "only-music",
+      "mode": "reduce",
+      "targetGain": 0.15,
+      "attempts": [
+        {
+          "tapFile": "reduce-only-music-1.npz",
+          "tapSha256": "9ddcfb38ade849d9383b7894adbb6853a1a3e86ce93170ce569eae5f6e2507a7",
+          "referenceCorrelation": 0.9996435801098775,
+          "referenceIntegerCorrelation": 0.9994279802295941,
+          "referenceDelaySamples": -0.11800095197774785,
+          "maxAbsWetDry": 0.000201396644115448
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null
+    },
+    {
+      "scene": "only-body",
+      "mode": "reduce",
+      "targetGain": 0.15,
+      "attempts": [
+        {
+          "tapFile": "reduce-only-body-1.npz",
+          "tapSha256": "b5368abaa993657e1c48e953c3fa9aed68458b3ebc148708796a615e524f3f4d",
+          "referenceCorrelation": 0.9990405926461555,
+          "referenceIntegerCorrelation": 0.9988889440355877,
+          "referenceDelaySamples": 0.08921575250719034,
+          "maxAbsWetDry": 0.12624557316303253
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null
+    },
+    {
+      "scene": "only-debris",
+      "mode": "reduce",
+      "targetGain": 0.15,
+      "attempts": [
+        {
+          "tapFile": "reduce-only-debris-1.npz",
+          "tapSha256": "aa2eec5f77c168c1f268f90ac39ea16dec35be2baefca7dc63ec43bf631166af",
+          "referenceCorrelation": 0.985712771030681,
+          "referenceIntegerCorrelation": 0.878103292927844,
+          "referenceDelaySamples": 0.32299584531565545,
+          "maxAbsWetDry": 0.0003852918744087219
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null
+    },
+    {
+      "scene": "pistol",
+      "mode": "reduce",
+      "targetGain": 0.15,
+      "attempts": [
+        {
+          "tapFile": "reduce-pistol-1.npz",
+          "tapSha256": "b49e890f89cd29497368c1043220a00ee21db95184faf8ecf1b306ca055e15fd",
+          "referenceCorrelation": 0.9994519629815705,
+          "referenceIntegerCorrelation": 0.9946363235397186,
+          "referenceDelaySamples": 0.3229972194770895,
+          "maxAbsWetDry": 0.14628854393959045
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null
+    },
+    {
+      "scene": "only-independent-blast",
+      "mode": "reduce",
+      "targetGain": 0.15,
+      "attempts": [
+        {
+          "tapFile": "reduce-only-independent-blast-1.npz",
+          "tapSha256": "676e33d1e43280473ea2071a8c6b629ce4e29e4678ddef9db8f4de4e9eefde83",
+          "referenceCorrelation": 1.0000000590631828,
+          "referenceIntegerCorrelation": 0.9998780951176619,
+          "referenceDelaySamples": 0.32301392083189195,
+          "maxAbsWetDry": 0.15486392378807068
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null
+    },
+    {
+      "scene": "smg",
+      "mode": "mute",
+      "targetGain": 0,
+      "attempts": [
+        {
+          "tapFile": "mute-smg-1.npz",
+          "tapSha256": "3b76dd55f3fc27926b3335239da24d1147e21ce762f8ec2058303aecf493781a",
+          "referenceCorrelation": 0.9993873299465422,
+          "referenceIntegerCorrelation": 0.9946071404507739,
+          "referenceDelaySamples": 0.3229968833901805,
+          "maxAbsWetDry": 0.1158265769481659
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null
+    },
+    {
+      "scene": "only-speech",
+      "mode": "mute",
+      "targetGain": 0,
+      "attempts": [
+        {
+          "tapFile": "mute-only-speech-1.npz",
+          "tapSha256": "59910cf8a0304528d812032bb526d63b1aeb976d17a31e4ff3f72b176ef825eb",
+          "referenceCorrelation": 0.9999999669231215,
+          "referenceIntegerCorrelation": 0.9996305677011078,
+          "referenceDelaySamples": 0.32300515628592613,
+          "maxAbsWetDry": 0.027487862855196
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null
+    },
+    {
+      "scene": "only-music",
+      "mode": "mute",
+      "targetGain": 0,
+      "attempts": [
+        {
+          "tapFile": "mute-only-music-1.npz",
+          "tapSha256": "04d01e41b8fecb1e0bfdfbcfcec36dc9e037bd69282e295b9c10a5369c99d5e6",
+          "referenceCorrelation": 0.9996434390187984,
+          "referenceIntegerCorrelation": 0.9980877834110314,
+          "referenceDelaySamples": 0.3229968650877052,
+          "maxAbsWetDry": 0.00023565813899040222
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null
+    },
+    {
+      "scene": "only-body",
+      "mode": "mute",
+      "targetGain": 0,
+      "attempts": [
+        {
+          "tapFile": "mute-only-body-1.npz",
+          "tapSha256": "7ddd60302d24393fe3a06ea0b87cfa9c935810bc82ceb2011c1e0e458542a88f",
+          "referenceCorrelation": 1.0000001139394088,
+          "referenceIntegerCorrelation": 0.9979417264966423,
+          "referenceDelaySamples": 0.32299943496962835,
+          "maxAbsWetDry": 0.12023791670799255
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null
+    },
+    {
+      "scene": "only-debris",
+      "mode": "mute",
+      "targetGain": 0,
+      "attempts": [
+        {
+          "tapFile": "mute-only-debris-1.npz",
+          "tapSha256": "ad1d4e74d62c85e4282043d864853927b9ae6b8e442204cfdceb0bcdca4b56d4",
+          "referenceCorrelation": 0.985712771030681,
+          "referenceIntegerCorrelation": 0.878103292927844,
+          "referenceDelaySamples": 0.32299584531565545,
+          "maxAbsWetDry": 0.00035960227251052856
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null
+    },
+    {
+      "scene": "pistol",
+      "mode": "mute",
+      "targetGain": 0,
+      "attempts": [
+        {
+          "tapFile": "mute-pistol-1.npz",
+          "tapSha256": "e81aa77030d41af42c37b82c029de6c693a05f5a6a409dafa1d86138fdd00bff",
+          "referenceCorrelation": 0.9994519629815705,
+          "referenceIntegerCorrelation": 0.9946363235397186,
+          "referenceDelaySamples": 0.3229972194770895,
+          "maxAbsWetDry": 0.172104150056839
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null
+    },
+    {
+      "scene": "only-independent-blast",
+      "mode": "mute",
+      "targetGain": 0,
+      "attempts": [
+        {
+          "tapFile": "mute-only-independent-blast-1.npz",
+          "tapSha256": "ee19ffd0f534901748041b00b695115405ad387001efd1489a90cd55fb3112c0",
+          "referenceCorrelation": 1.0000000590631828,
+          "referenceIntegerCorrelation": 0.9998780951176619,
+          "referenceDelaySamples": 0.32301392083189195,
+          "maxAbsWetDry": 0.182192862033844
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null
+    },
+    {
+      "scene": "smg",
+      "mode": "boost",
+      "targetGain": 2,
+      "attempts": [
+        {
+          "tapFile": "boost-smg-1.npz",
+          "tapSha256": "a67cfd2f97aa7ec4a98f8c8bc953a23db9354a9489513f65ff6e49ba3a899512",
+          "referenceCorrelation": 0.9993873299465422,
+          "referenceIntegerCorrelation": 0.9946071404507739,
+          "referenceDelaySamples": 0.3229968833901805,
+          "maxAbsWetDry": 0.1158265769481659
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null
+    },
+    {
+      "scene": "only-speech",
+      "mode": "boost",
+      "targetGain": 2,
+      "attempts": [
+        {
+          "tapFile": "boost-only-speech-1.npz",
+          "tapSha256": "186d216c8c6d436b13a684ba1eeb00dc8da81d4e1cb58c1dd1f38a5b7c535f6d",
+          "referenceCorrelation": 0.9999999669231215,
+          "referenceIntegerCorrelation": 0.9996305677011078,
+          "referenceDelaySamples": 0.32300515628592613,
+          "maxAbsWetDry": 0.02975916862487793
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null
+    },
+    {
+      "scene": "only-music",
+      "mode": "boost",
+      "targetGain": 2,
+      "attempts": [
+        {
+          "tapFile": "boost-only-music-1.npz",
+          "tapSha256": "1a5b5a27732b45cb4fb409422b3a64b885de32c6dca1309240b4cf506a3fce87",
+          "referenceCorrelation": 0.9996434305089433,
+          "referenceIntegerCorrelation": 0.9990003586499161,
+          "referenceDelaySamples": 0.2050051191955442,
+          "maxAbsWetDry": 0.0002529546618461609
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null
+    },
+    {
+      "scene": "only-body",
+      "mode": "boost",
+      "targetGain": 2,
+      "attempts": [
+        {
+          "tapFile": "boost-only-body-1.npz",
+          "tapSha256": "8c51d640f843835c774ca1433ef7e994734ece369bcf3c38033b9a86d483e74a",
+          "referenceCorrelation": 1.0000000183491446,
+          "referenceIntegerCorrelation": 0.999161575831314,
+          "referenceDelaySamples": 0.2050013668199709,
+          "maxAbsWetDry": 0.1184488832950592
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null
+    },
+    {
+      "scene": "only-debris",
+      "mode": "boost",
+      "targetGain": 2,
+      "attempts": [
+        {
+          "tapFile": "boost-only-debris-1.npz",
+          "tapSha256": "eab46bdaebe8f2acae163ad43c25670773b2eac2e6a8d6723ea15b49d49e7d07",
+          "referenceCorrelation": 0.9857134527635738,
+          "referenceIntegerCorrelation": 0.9414812562516268,
+          "referenceDelaySamples": 0.2049989375556111,
+          "maxAbsWetDry": 0.0003426000475883484
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null
+    },
+    {
+      "scene": "pistol",
+      "mode": "boost",
+      "targetGain": 2,
+      "attempts": [
+        {
+          "tapFile": "boost-pistol-1.npz",
+          "tapSha256": "d3c71076e193828d36c797f8698c6aad2717c42ac68fb337ddbd4fc56cfed68b",
+          "referenceCorrelation": 0.9994518157699944,
+          "referenceIntegerCorrelation": 0.9974795952966083,
+          "referenceDelaySamples": 0.2050000223472015,
+          "maxAbsWetDry": 0.1634487807750702
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null
+    },
+    {
+      "scene": "only-independent-blast",
+      "mode": "boost",
+      "targetGain": 2,
+      "attempts": [
+        {
+          "tapFile": "boost-only-independent-blast-1.npz",
+          "tapSha256": "7f1904543c27f600150d252178afc4d76828c8d177dc2c4387f9a952df6c2dee",
+          "referenceCorrelation": 1.0000000036020698,
+          "referenceIntegerCorrelation": 0.999950567413068,
+          "referenceDelaySamples": 0.2050313443492758,
+          "maxAbsWetDry": 0.18280455470085144
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null
+    }
+  ]
+}

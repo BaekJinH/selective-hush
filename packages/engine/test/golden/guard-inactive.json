@@ -1,0 +1,115 @@
+{
+  "formatVersion": 2,
+  "description": "Only a non-transient mute rule is selected. Even a loud high-band onset stays at unity.",
+  "sampleRate": 16000,
+  "blockMs": 10,
+  "config": {
+    "rules": {
+      "scream": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "gunshot": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "explosion": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "chewing": {
+        "enabled": true,
+        "action": "mute",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "dog_bark": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "siren": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "baby_cry": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "glass_break": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      }
+    },
+    "transientGuard": {
+      "enabled": true,
+      "riseDb": 12,
+      "hfRatio": 0.35,
+      "minDbfs": -30,
+      "holdUntilClassifiedMs": 1100
+    },
+    "attackMs": 15,
+    "holdMs": 250,
+    "releaseMs": 300,
+    "safeLevel": 0.2,
+    "detectionEndOffsetMs": 0
+  },
+  "framesRle": [
+    {
+      "count": 1600,
+      "value": 0.001
+    },
+    {
+      "count": 3200,
+      "pattern": [
+        0.2,
+        -0.2
+      ]
+    },
+    {
+      "count": 19200,
+      "value": 0
+    }
+  ],
+  "events": [],
+  "expectedCommands": [
+    {
+      "atMs": 0,
+      "value": 1,
+      "timeConstantMs": 300,
+      "reason": "pass"
+    }
+  ],
+  "expectedGainEvery10Ms": [
+    1, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0
+  ],
+  "tolerance": 0.02
+}

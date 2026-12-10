@@ -1,0 +1,34 @@
+{
+  "archiveSha256": "f9149d2f5fad2926a0713dad5a413189a2898f07fe082000419bb47db6d1b262",
+  "method": "Node callback only, 1 second warmup then 30 seconds stereo PCM per rate; 128 sample blocks. Wall-time outliers include OS scheduling.",
+  "machine": "Intel(R) Core(TM) i9-10900K CPU @ 3.70GHz",
+  "node": "v22.20.0",
+  "results": [
+    {
+      "sampleRate": 44100,
+      "seconds": 30.00018140589569,
+      "quantum": 128,
+      "deadlineMs": 2.9024943310657596,
+      "medianMs": 0.00430000000005748,
+      "p99Ms": 1.0418999999999414,
+      "maxMs": 1.695799999999963,
+      "overDeadline": 0,
+      "blocks": 10336,
+      "oneCorePercent": 7.239956220975233,
+      "latencySamples": 3182
+    },
+    {
+      "sampleRate": 48000,
+      "seconds": 30,
+      "quantum": 128,
+      "deadlineMs": 2.6666666666666665,
+      "medianMs": 0.004200000000309956,
+      "p99Ms": 0.972400000000107,
+      "maxMs": 1.8207000000002154,
+      "overDeadline": 0,
+      "blocks": 11250,
+      "oneCorePercent": 7.656666666666667,
+      "latencySamples": 3192
+    }
+  ]
+}

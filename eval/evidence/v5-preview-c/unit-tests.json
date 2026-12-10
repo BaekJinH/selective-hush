@@ -1,0 +1,42 @@
+{
+  "passed": 86,
+  "failed": 0,
+  "goldenVectors": 19,
+  "runCommand": "pnpm exec vitest run --reporter=json --outputFile=work/r5-final-vitest.json",
+  "typecheck": "pnpm typecheck",
+  "typecheckExit": 0,
+  "files": [
+    {
+      "suite": "tools/eval/r5-freeze-checks.test.mjs",
+      "passed": 8
+    },
+    {
+      "suite": "tools/eval/r5-truth.test.mjs",
+      "passed": 3
+    },
+    {
+      "suite": "apps/extension/test/compare-port.test.ts",
+      "passed": 1
+    },
+    {
+      "suite": "apps/extension/test/feedback-events.test.ts",
+      "passed": 8
+    },
+    {
+      "suite": "apps/extension/test/settings.test.ts",
+      "passed": 4
+    },
+    {
+      "suite": "packages/engine/test/engine.test.ts",
+      "passed": 54
+    },
+    {
+      "suite": "packages/detector-yamnet/test/window.test.ts",
+      "passed": 6
+    },
+    {
+      "suite": "packages/detector-yamnet/test/worker-packets.test.ts",
+      "passed": 2
+    }
+  ]
+}

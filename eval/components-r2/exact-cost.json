@@ -1,0 +1,43 @@
+{
+  "sampleRate": 48000,
+  "stereo": true,
+  "blockSize": 128,
+  "secondsPerCondition": 4,
+  "processor": "Intel(R) Core(TM) i9-10900K CPU @ 3.70GHz",
+  "node": "v22.20.0",
+  "method": "Warm portable processing only, native 128-sample calls. Three built-in effects remain at 15%. Each exact example has distinct synthesized carrier and noise, all registered effects recur at once every half second. No user recordings or protected fixtures.",
+  "rows": [
+    {
+      "exactReferences": 0,
+      "simultaneousEffects": 0,
+      "realTimePercent": 14.581974999999934,
+      "p99BlockMs": 1.1119999999999663,
+      "blocksOverAudioTime": 0,
+      "totalBlocks": 1500
+    },
+    {
+      "exactReferences": 1,
+      "simultaneousEffects": 1,
+      "realTimePercent": 18.68970250000001,
+      "p99BlockMs": 1.6230000000000473,
+      "blocksOverAudioTime": 0,
+      "totalBlocks": 1500
+    },
+    {
+      "exactReferences": 4,
+      "simultaneousEffects": 4,
+      "realTimePercent": 17.629215000000194,
+      "p99BlockMs": 1.2348000000001775,
+      "blocksOverAudioTime": 0,
+      "totalBlocks": 1500
+    },
+    {
+      "exactReferences": 8,
+      "simultaneousEffects": 8,
+      "realTimePercent": 20.583039999999688,
+      "p99BlockMs": 1.453599999999824,
+      "blocksOverAudioTime": 1,
+      "totalBlocks": 1500
+    }
+  ]
+}

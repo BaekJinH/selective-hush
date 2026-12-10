@@ -1,0 +1,125 @@
+{
+  "inputManifestSha256": "6510e9cce3aa065b2ff2eff158fa4b4ed370bc54ab4a5bbf1deec06551770909",
+  "isolatedId": "125348",
+  "knownClass": "explosion",
+  "referenceFrames": 40320,
+  "referenceSha256": "e825e8e5069ca1ccff2ad68f31a92f5d8699ede705e770eb37da5527df32e28e",
+  "cases": [
+    {
+      "name": "artillery",
+      "durationSec": 4.0,
+      "inputSha256": "77dbe63c4542e2a24c3e9281788ca901c2fbd9da0773f65390800fc382ea2604",
+      "events": [
+        {
+          "sourceId": "259758",
+          "class": "gunshot",
+          "start": 0.79,
+          "end": 1.34
+        },
+        {
+          "sourceId": "125348",
+          "class": "explosion",
+          "start": 0.65,
+          "end": 1.49
+        },
+        {
+          "sourceId": "240273",
+          "class": "fragment",
+          "start": 0.735,
+          "end": 1.185
+        },
+        {
+          "sourceId": "259758",
+          "class": "gunshot",
+          "start": 1.6520000000000001,
+          "end": 2.202
+        },
+        {
+          "sourceId": "125348",
+          "class": "explosion",
+          "start": 1.512,
+          "end": 2.352
+        },
+        {
+          "sourceId": "240273",
+          "class": "fragment",
+          "start": 1.597,
+          "end": 2.047
+        },
+        {
+          "sourceId": "259758",
+          "class": "gunshot",
+          "start": 2.664,
+          "end": 3.2140000000000004
+        },
+        {
+          "sourceId": "125348",
+          "class": "explosion",
+          "start": 2.524,
+          "end": 3.364
+        },
+        {
+          "sourceId": "240273",
+          "class": "fragment",
+          "start": 2.609,
+          "end": 3.059
+        }
+      ],
+      "modes": [
+        "unselected"
+      ],
+      "stemPeaks": {
+        "speech": 0.21,
+        "music": 0.15,
+        "gunshot": 0.09,
+        "explosion": 0.11,
+        "fragment": 0.065
+      }
+    },
+    {
+      "name": "isolated-cannon",
+      "durationSec": 4.0,
+      "inputSha256": "48a0d45b84abdffd577328fe9d85254f488b6eb2021b51c3794fb8eab185e303",
+      "events": [
+        {
+          "sourceId": "125348",
+          "class": "explosion",
+          "start": 0.65,
+          "end": 1.49
+        },
+        {
+          "sourceId": "125348",
+          "class": "explosion",
+          "start": 1.512,
+          "end": 2.352
+        },
+        {
+          "sourceId": "125348",
+          "class": "explosion",
+          "start": 2.524,
+          "end": 3.364
+        }
+      ],
+      "modes": [
+        "unselected"
+      ],
+      "stemPeaks": {
+        "explosion": 0.11
+      }
+    },
+    {
+      "name": "clean-bed",
+      "durationSec": 4.0,
+      "inputSha256": "51b91db78e0a0b2cb5419dd383f07ed68f90f9cdb46ccd2140f6f0995d6d1887",
+      "events": [],
+      "modes": [
+        "unselected"
+      ],
+      "stemPeaks": {
+        "speech": 0.21,
+        "music": 0.15
+      }
+    }
+  ],
+  "meaning": "unselected disables all built-in classes; one exact reference is registered, enabled and set to 0%."
+}

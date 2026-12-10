@@ -1,0 +1,15 @@
+{
+  "sourceCommit": "9358796",
+  "pnpmInstall": "--frozen-lockfile --offline, 63 packages reused, 0 downloaded",
+  "ciTest": {
+    "passed": 18,
+    "total": 18,
+    "golden": 6
+  },
+  "buildExitCode": 0,
+  "archiveEntries": 22,
+  "cleanArchiveSha256": "658f93328d8cbf11baaaac9b6efbc65d4cd5599d40ec72eac81c2c32df3ec221",
+  "deliveredArchiveSha256": "658f93328d8cbf11baaaac9b6efbc65d4cd5599d40ec72eac81c2c32df3ec221",
+  "differences": [],
+  "byteIdentical": true
+}

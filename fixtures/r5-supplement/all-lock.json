@@ -1,0 +1,12 @@
+{
+  "primaryLockSha256LF": "cefa1e12c685adaaf6c1f4da6f1d5ef7155fe81c9335d764638bf1cce5c51ae8",
+  "allSourcesSha256LF": "19466cf9a86c0d5d051a0eb2c7081b71e91b5cae69a89b4fe3f0a66c4322c178",
+  "allPolicySha256LF": "f07495aa0b5d43b9f93936cdf982b5001f4d266b90deed63d297a35749ceaba6",
+  "uniqueRecordists": 33,
+  "strata": {
+    "unknown": 27,
+    "present": 3,
+    "clean": 15
+  },
+  "audioListSha256": "a67f1555e7d439739fc8e0a410704bfcf72038bd16b9542d7fc523af7e6d1e6d"
+}

@@ -1,0 +1,28 @@
+{
+  "qaSourceIds": [
+    "210102",
+    "330847",
+    "351963",
+    "364662",
+    "519623",
+    "67307",
+    "811927",
+    "855654"
+  ],
+  "qaAuthors": [
+    "claforet",
+    "claywh",
+    "grayjoy",
+    "nathanchurchyard",
+    "nicstage",
+    "serøutōnin//deprivəd",
+    "thatjeffcarter",
+    "toc1"
+  ],
+  "fitAndValidationRosterSize": 325,
+  "authorOverlap": [],
+  "recordIdOverlap": [],
+  "sourceInputSha256": "b0399254ac13c4fd90053dcaea9ef57cc21914b2eaf475826491bbbcf4a8dfe1",
+  "trainingManifestSha256": "177b4e0d08513527cb0828bcaa5e2ddfd0162a197e070b158cd4a4424abcefba",
+  "scope": "Case-folded author strings and source IDs recorded in these two manifests only. No original art acoustically compared to all global recordings."
+}

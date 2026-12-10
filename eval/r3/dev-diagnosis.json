@@ -1,0 +1,1783 @@
+{
+  "baseline": "4f51a609becba4f420730d8408547920df1c3eed",
+  "method": "r2 production engine on dev only. Values relative to annotated foreground placement in milliseconds; missing first fields did not occur before offset. Early counts use first 105 ms because the 15 ms attack needs 42.5 ms to reach 0.20 from unity. Duty timestamps sampled every 5 ms.",
+  "records": [
+    {
+      "file": "audio/scream-220368.wav",
+      "id": "scream",
+      "onsetMs": 1318,
+      "first": {
+        "rise": 2,
+        "level": 72,
+        "classifierWindowEnd": 157,
+        "classifierArrival": 167,
+        "command": 167,
+        "reason": "rule:scream",
+        "hf": 192,
+        "joint": 192,
+        "endpoint": 212
+      },
+      "early": {
+        "frames": 11,
+        "rise": 11,
+        "hf": 0,
+        "level": 4,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": {
+        "firstWindowEndMs": 157,
+        "firstDeliveredMs": 167,
+        "score": 0.08203125,
+        "arrivesAfterOffset": false
+      },
+      "quietMs": 1745,
+      "episodes": 1,
+      "durationMs": 4519.6875
+    },
+    {
+      "file": "audio/scream-139087.wav",
+      "id": "scream",
+      "onsetMs": 1287,
+      "first": {
+        "rise": 3,
+        "level": 73,
+        "hf": 173,
+        "joint": 173,
+        "guard": 173,
+        "command": 173,
+        "reason": "transient",
+        "endpoint": 218,
+        "classifierWindowEnd": 288,
+        "classifierArrival": 298
+      },
+      "early": {
+        "frames": 11,
+        "rise": 11,
+        "hf": 0,
+        "level": 4,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": {
+        "firstWindowEndMs": 288,
+        "firstDeliveredMs": 298,
+        "score": 0.19921875,
+        "arrivesAfterOffset": false
+      },
+      "quietMs": 7470,
+      "episodes": 1,
+      "durationMs": 9147
+    },
+    {
+      "file": "audio/scream-180309.wav",
+      "id": "scream",
+      "onsetMs": 1259,
+      "first": {
+        "rise": 1,
+        "level": 301,
+        "classifierWindowEnd": 416,
+        "classifierArrival": 426,
+        "command": 426,
+        "reason": "rule:scream",
+        "endpoint": 471
+      },
+      "early": {
+        "frames": 11,
+        "rise": 11,
+        "hf": 0,
+        "level": 0,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": {
+        "firstWindowEndMs": 416,
+        "firstDeliveredMs": 426,
+        "score": 0.08203125,
+        "arrivesAfterOffset": false
+      },
+      "quietMs": 3945,
+      "episodes": 1,
+      "durationMs": 5879
+    },
+    {
+      "file": "audio/scream-9434.wav",
+      "id": "scream",
+      "onsetMs": 1384,
+      "first": {
+        "rise": 6,
+        "hf": 6,
+        "level": 56,
+        "classifierWindowEnd": 191,
+        "classifierArrival": 201,
+        "command": 201,
+        "reason": "rule:scream",
+        "endpoint": 246
+      },
+      "early": {
+        "frames": 10,
+        "rise": 10,
+        "hf": 4,
+        "level": 5,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": {
+        "firstWindowEndMs": 191,
+        "firstDeliveredMs": 201,
+        "score": 0.26171875,
+        "arrivesAfterOffset": false
+      },
+      "quietMs": 2545,
+      "episodes": 1,
+      "durationMs": 4434
+    },
+    {
+      "file": "audio/scream-110142.wav",
+      "id": "scream",
+      "onsetMs": 1342,
+      "first": {
+        "rise": 8,
+        "level": 148,
+        "classifierWindowEnd": 333,
+        "classifierArrival": 343,
+        "command": 343,
+        "reason": "rule:scream",
+        "endpoint": 388,
+        "hf": 518,
+        "joint": 518
+      },
+      "early": {
+        "frames": 10,
+        "rise": 10,
+        "hf": 0,
+        "level": 0,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": {
+        "firstWindowEndMs": 333,
+        "firstDeliveredMs": 343,
+        "score": 0.19921875,
+        "arrivesAfterOffset": false
+      },
+      "quietMs": 6885,
+      "episodes": 2,
+      "durationMs": 11522
+    },
+    {
+      "file": "audio/scream-169628.wav",
+      "id": "scream",
+      "onsetMs": 1328,
+      "first": {
+        "rise": 2,
+        "level": 42,
+        "classifierWindowEnd": 147,
+        "classifierArrival": 152,
+        "command": 152,
+        "reason": "rule:scream",
+        "endpoint": 197
+      },
+      "early": {
+        "frames": 11,
+        "rise": 11,
+        "hf": 0,
+        "level": 7,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": {
+        "firstWindowEndMs": 147,
+        "firstDeliveredMs": 152,
+        "score": 0.1484375,
+        "arrivesAfterOffset": false
+      },
+      "quietMs": 7850,
+      "episodes": 1,
+      "durationMs": 9568
+    },
+    {
+      "file": "audio/scream-316416.wav",
+      "id": "scream",
+      "onsetMs": 1366,
+      "first": {
+        "rise": 4,
+        "hf": 104,
+        "level": 114,
+        "joint": 114,
+        "guard": 114,
+        "command": 114,
+        "reason": "transient",
+        "classifierWindowEnd": 109,
+        "classifierArrival": 119,
+        "endpoint": 159
+      },
+      "early": {
+        "frames": 11,
+        "rise": 11,
+        "hf": 1,
+        "level": 0,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": {
+        "firstWindowEndMs": 109,
+        "firstDeliveredMs": 119,
+        "score": 0.08203125,
+        "arrivesAfterOffset": false
+      },
+      "quietMs": 2550,
+      "episodes": 1,
+      "durationMs": 5221
+    },
+    {
+      "file": "audio/scream-104035.wav",
+      "id": "scream",
+      "onsetMs": 1235,
+      "first": {
+        "rise": 5,
+        "level": 145,
+        "classifierWindowEnd": 140,
+        "classifierArrival": 150,
+        "command": 150,
+        "reason": "rule:scream",
+        "endpoint": 195
+      },
+      "early": {
+        "frames": 11,
+        "rise": 11,
+        "hf": 0,
+        "level": 0,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": {
+        "firstWindowEndMs": 140,
+        "firstDeliveredMs": 150,
+        "score": 0.109375,
+        "arrivesAfterOffset": false
+      },
+      "quietMs": 2990,
+      "episodes": 2,
+      "durationMs": 8965
+    },
+    {
+      "file": "audio/scream-163729.wav",
+      "id": "scream",
+      "onsetMs": 1429,
+      "first": {
+        "rise": 1,
+        "hf": 21,
+        "level": 91,
+        "classifierWindowEnd": 146,
+        "classifierArrival": 151,
+        "command": 151,
+        "reason": "rule:scream",
+        "endpoint": 196
+      },
+      "early": {
+        "frames": 11,
+        "rise": 11,
+        "hf": 2,
+        "level": 2,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": {
+        "firstWindowEndMs": 146,
+        "firstDeliveredMs": 151,
+        "score": 0.109375,
+        "arrivesAfterOffset": false
+      },
+      "quietMs": 7550,
+      "episodes": 1,
+      "durationMs": 9449
+    },
+    {
+      "file": "audio/scream-178105.wav",
+      "id": "scream",
+      "onsetMs": 1305,
+      "first": {
+        "rise": 5,
+        "hf": 2775,
+        "classifierWindowEnd": 3670,
+        "classifierArrival": 3680,
+        "command": 3680,
+        "reason": "rule:scream",
+        "endpoint": 3725
+      },
+      "early": {
+        "frames": 11,
+        "rise": 11,
+        "hf": 0,
+        "level": 0,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": {
+        "firstWindowEndMs": 3670,
+        "firstDeliveredMs": 3680,
+        "score": 0.05859375,
+        "arrivesAfterOffset": false
+      },
+      "quietMs": 4740,
+      "episodes": 1,
+      "durationMs": 10935
+    },
+    {
+      "file": "audio/gunshot-160590.wav",
+      "id": "gunshot",
+      "onsetMs": 1290,
+      "first": {
+        "rise": 10,
+        "level": 20,
+        "classifierWindowEnd": 285,
+        "classifierArrival": 290,
+        "command": 290,
+        "reason": "rule:gunshot",
+        "endpoint": 335
+      },
+      "early": {
+        "frames": 11,
+        "rise": 10,
+        "hf": 0,
+        "level": 9,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": {
+        "firstWindowEndMs": 285,
+        "firstDeliveredMs": 290,
+        "score": 0.33203125,
+        "arrivesAfterOffset": false
+      },
+      "quietMs": 1045,
+      "episodes": 1,
+      "durationMs": 3710
+    },
+    {
+      "file": "audio/gunshot-255216.wav",
+      "id": "gunshot",
+      "onsetMs": 1416,
+      "first": {
+        "rise": 4,
+        "hf": 14,
+        "level": 14,
+        "joint": 14,
+        "guard": 14,
+        "command": 14,
+        "reason": "transient",
+        "endpoint": 59,
+        "classifierWindowEnd": 59,
+        "classifierArrival": 64
+      },
+      "early": {
+        "frames": 11,
+        "rise": 11,
+        "hf": 3,
+        "level": 10,
+        "all": 3,
+        "veto": 0
+      },
+      "classifier": {
+        "firstWindowEndMs": 59,
+        "firstDeliveredMs": 64,
+        "score": 0.33203125,
+        "arrivesAfterOffset": false
+      },
+      "quietMs": 5695,
+      "episodes": 1,
+      "durationMs": 7576
+    },
+    {
+      "file": "audio/gunshot-371548.wav",
+      "id": "gunshot",
+      "onsetMs": 1248,
+      "first": {
+        "rise": 2,
+        "hf": 2,
+        "level": 12,
+        "classifierWindowEnd": 127,
+        "classifierArrival": 137,
+        "command": 137,
+        "reason": "rule:gunshot",
+        "endpoint": 182
+      },
+      "early": {
+        "frames": 11,
+        "rise": 11,
+        "hf": 1,
+        "level": 10,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": {
+        "firstWindowEndMs": 127,
+        "firstDeliveredMs": 137,
+        "score": 0.33203125,
+        "arrivesAfterOffset": false
+      },
+      "quietMs": 1945,
+      "episodes": 1,
+      "durationMs": 4018
+    },
+    {
+      "file": "audio/gunshot-184275.wav",
+      "id": "gunshot",
+      "onsetMs": 1225,
+      "first": {
+        "rise": 5,
+        "level": 15,
+        "classifierWindowEnd": 250,
+        "classifierArrival": 255,
+        "command": 255,
+        "reason": "rule:gunshot",
+        "endpoint": 300,
+        "hf": 5465
+      },
+      "early": {
+        "frames": 11,
+        "rise": 11,
+        "hf": 0,
+        "level": 10,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": {
+        "firstWindowEndMs": 250,
+        "firstDeliveredMs": 255,
+        "score": 0.33203125,
+        "arrivesAfterOffset": false
+      },
+      "quietMs": 9480,
+      "episodes": 6,
+      "durationMs": 20425
+    },
+    {
+      "file": "audio/gunshot-396276.wav",
+      "id": "gunshot",
+      "onsetMs": 1226,
+      "first": {
+        "rise": 4,
+        "hf": 4,
+        "level": 4,
+        "joint": 4,
+        "guard": 4,
+        "command": 4,
+        "reason": "transient",
+        "endpoint": 49,
+        "classifierWindowEnd": 149,
+        "classifierArrival": 154
+      },
+      "early": {
+        "frames": 11,
+        "rise": 11,
+        "hf": 3,
+        "level": 11,
+        "all": 3,
+        "veto": 0
+      },
+      "classifier": {
+        "firstWindowEndMs": 149,
+        "firstDeliveredMs": 154,
+        "score": 0.5,
+        "arrivesAfterOffset": false
+      },
+      "quietMs": 2195,
+      "episodes": 1,
+      "durationMs": 3906
+    },
+    {
+      "file": "audio/gunshot-266105.wav",
+      "id": "gunshot",
+      "onsetMs": 1305,
+      "first": {
+        "rise": 5,
+        "level": 5,
+        "classifierWindowEnd": 170,
+        "classifierArrival": 175,
+        "command": 175,
+        "reason": "rule:gunshot",
+        "endpoint": 220,
+        "hf": 505,
+        "joint": 535
+      },
+      "early": {
+        "frames": 11,
+        "rise": 11,
+        "hf": 0,
+        "level": 11,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": {
+        "firstWindowEndMs": 170,
+        "firstDeliveredMs": 175,
+        "score": 0.4140625,
+        "arrivesAfterOffset": false
+      },
+      "quietMs": 1945,
+      "episodes": 1,
+      "durationMs": 4365
+    },
+    {
+      "file": "audio/gunshot-378563.wav",
+      "id": "gunshot",
+      "onsetMs": 1263,
+      "first": {
+        "rise": 7,
+        "hf": 7,
+        "level": 7,
+        "joint": 7,
+        "guard": 7,
+        "command": 7,
+        "reason": "transient",
+        "endpoint": 52,
+        "classifierWindowEnd": 212,
+        "classifierArrival": 217
+      },
+      "early": {
+        "frames": 10,
+        "rise": 10,
+        "hf": 3,
+        "level": 10,
+        "all": 3,
+        "veto": 0
+      },
+      "classifier": {
+        "firstWindowEndMs": 212,
+        "firstDeliveredMs": 217,
+        "score": 0.5859375,
+        "arrivesAfterOffset": false
+      },
+      "quietMs": 2155,
+      "episodes": 1,
+      "durationMs": 3853
+    },
+    {
+      "file": "audio/gunshot-216315.wav",
+      "id": "gunshot",
+      "onsetMs": 1265,
+      "first": {
+        "rise": 5,
+        "level": 15
+      },
+      "early": {
+        "frames": 11,
+        "rise": 11,
+        "hf": 0,
+        "level": 6,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": null,
+      "quietMs": 0,
+      "episodes": 0,
+      "durationMs": 3625
+    },
+    {
+      "file": "audio/gunshot-108045.wav",
+      "id": "gunshot",
+      "onsetMs": 1245,
+      "first": {
+        "rise": 5,
+        "level": 45,
+        "hf": 775
+      },
+      "early": {
+        "frames": 11,
+        "rise": 11,
+        "hf": 0,
+        "level": 2,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": {
+        "firstWindowEndMs": 1930,
+        "firstDeliveredMs": 1935,
+        "score": 0.33203125,
+        "arrivesAfterOffset": true
+      },
+      "quietMs": 945,
+      "episodes": 1,
+      "durationMs": 4883.1875
+    },
+    {
+      "file": "audio/gunshot-159706.wav",
+      "id": "gunshot",
+      "onsetMs": 1406,
+      "first": {
+        "rise": 4,
+        "level": 214,
+        "classifierWindowEnd": 269,
+        "classifierArrival": 274,
+        "command": 274,
+        "reason": "rule:gunshot",
+        "endpoint": 319,
+        "hf": 2824
+      },
+      "early": {
+        "frames": 11,
+        "rise": 11,
+        "hf": 0,
+        "level": 0,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": {
+        "firstWindowEndMs": 269,
+        "firstDeliveredMs": 274,
+        "score": 0.5,
+        "arrivesAfterOffset": false
+      },
+      "quietMs": 3045,
+      "episodes": 1,
+      "durationMs": 6356
+    },
+    {
+      "file": "audio/explosion-120955.wav",
+      "id": "explosion",
+      "onsetMs": 1405,
+      "first": {
+        "rise": 5,
+        "level": 15
+      },
+      "early": {
+        "frames": 11,
+        "rise": 11,
+        "hf": 0,
+        "level": 10,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": null,
+      "quietMs": 0,
+      "episodes": 0,
+      "durationMs": 5615
+    },
+    {
+      "file": "audio/explosion-165910.wav",
+      "id": "explosion",
+      "onsetMs": 1360,
+      "first": {
+        "rise": 10,
+        "level": 40,
+        "hf": 530,
+        "classifierWindowEnd": 2015,
+        "classifierArrival": 2025,
+        "command": 2025,
+        "reason": "rule:explosion",
+        "endpoint": 2070
+      },
+      "early": {
+        "frames": 11,
+        "rise": 10,
+        "hf": 0,
+        "level": 5,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": {
+        "firstWindowEndMs": 2015,
+        "firstDeliveredMs": 2025,
+        "score": 0.4140625,
+        "arrivesAfterOffset": false
+      },
+      "quietMs": 2140,
+      "episodes": 1,
+      "durationMs": 7340
+    },
+    {
+      "file": "audio/explosion-183870.wav",
+      "id": "explosion",
+      "onsetMs": 1320,
+      "first": {
+        "rise": 10,
+        "level": 10,
+        "classifierWindowEnd": 155,
+        "classifierArrival": 165,
+        "command": 165,
+        "reason": "rule:explosion",
+        "endpoint": 210
+      },
+      "early": {
+        "frames": 11,
+        "rise": 10,
+        "hf": 0,
+        "level": 10,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": {
+        "firstWindowEndMs": 155,
+        "firstDeliveredMs": 165,
+        "score": 0.4140625,
+        "arrivesAfterOffset": false
+      },
+      "quietMs": 3345,
+      "episodes": 1,
+      "durationMs": 5220
+    },
+    {
+      "file": "audio/explosion-323316.wav",
+      "id": "explosion",
+      "onsetMs": 1266,
+      "first": {
+        "rise": 4,
+        "level": 224,
+        "classifierWindowEnd": 409,
+        "classifierArrival": 414,
+        "command": 414,
+        "reason": "rule:explosion",
+        "endpoint": 459,
+        "hf": 2304
+      },
+      "early": {
+        "frames": 11,
+        "rise": 11,
+        "hf": 0,
+        "level": 0,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": {
+        "firstWindowEndMs": 409,
+        "firstDeliveredMs": 414,
+        "score": 0.73828125,
+        "arrivesAfterOffset": false
+      },
+      "quietMs": 5345,
+      "episodes": 1,
+      "durationMs": 7596
+    },
+    {
+      "file": "audio/explosion-80498.wav",
+      "id": "explosion",
+      "onsetMs": 1448,
+      "first": {
+        "rise": 2,
+        "level": 12,
+        "classifierWindowEnd": 227,
+        "classifierArrival": 232,
+        "command": 232,
+        "reason": "rule:explosion",
+        "endpoint": 277,
+        "hf": 912
+      },
+      "early": {
+        "frames": 11,
+        "rise": 11,
+        "hf": 0,
+        "level": 9,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": {
+        "firstWindowEndMs": 227,
+        "firstDeliveredMs": 232,
+        "score": 0.5,
+        "arrivesAfterOffset": false
+      },
+      "quietMs": 2345,
+      "episodes": 1,
+      "durationMs": 6308
+    },
+    {
+      "file": "audio/explosion-80401.wav",
+      "id": "explosion",
+      "onsetMs": 1351,
+      "first": {
+        "rise": 9,
+        "level": 9,
+        "classifierWindowEnd": 124,
+        "classifierArrival": 129,
+        "command": 129,
+        "reason": "rule:explosion",
+        "endpoint": 174
+      },
+      "early": {
+        "frames": 10,
+        "rise": 10,
+        "hf": 0,
+        "level": 10,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": {
+        "firstWindowEndMs": 124,
+        "firstDeliveredMs": 129,
+        "score": 0.4140625,
+        "arrivesAfterOffset": false
+      },
+      "quietMs": 2745,
+      "episodes": 1,
+      "durationMs": 6831
+    },
+    {
+      "file": "audio/explosion-366088.wav",
+      "id": "explosion",
+      "onsetMs": 1288,
+      "first": {
+        "rise": 2,
+        "level": 2,
+        "classifierWindowEnd": 287,
+        "classifierArrival": 292,
+        "command": 292,
+        "reason": "rule:explosion",
+        "endpoint": 337
+      },
+      "early": {
+        "frames": 11,
+        "rise": 11,
+        "hf": 0,
+        "level": 11,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": {
+        "firstWindowEndMs": 287,
+        "firstDeliveredMs": 292,
+        "score": 0.5,
+        "arrivesAfterOffset": false
+      },
+      "quietMs": 6245,
+      "episodes": 1,
+      "durationMs": 10458
+    },
+    {
+      "file": "audio/explosion-388329.wav",
+      "id": "explosion",
+      "onsetMs": 1279,
+      "first": {
+        "rise": 1,
+        "level": 1,
+        "classifierWindowEnd": 196,
+        "classifierArrival": 201,
+        "command": 201,
+        "reason": "rule:explosion",
+        "endpoint": 246
+      },
+      "early": {
+        "frames": 11,
+        "rise": 11,
+        "hf": 0,
+        "level": 11,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": {
+        "firstWindowEndMs": 196,
+        "firstDeliveredMs": 201,
+        "score": 0.33203125,
+        "arrivesAfterOffset": false
+      },
+      "quietMs": 3845,
+      "episodes": 1,
+      "durationMs": 6059
+    },
+    {
+      "file": "audio/explosion-268557.wav",
+      "id": "explosion",
+      "onsetMs": 1257,
+      "first": {
+        "rise": 3,
+        "level": 3,
+        "classifierWindowEnd": 118,
+        "classifierArrival": 123,
+        "command": 123,
+        "reason": "rule:explosion",
+        "endpoint": 168
+      },
+      "early": {
+        "frames": 11,
+        "rise": 11,
+        "hf": 0,
+        "level": 11,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": {
+        "firstWindowEndMs": 118,
+        "firstDeliveredMs": 123,
+        "score": 0.33203125,
+        "arrivesAfterOffset": false
+      },
+      "quietMs": 5345,
+      "episodes": 1,
+      "durationMs": 7307
+    },
+    {
+      "file": "audio/explosion-331369.wav",
+      "id": "explosion",
+      "onsetMs": 1319,
+      "first": {
+        "rise": 1,
+        "level": 121
+      },
+      "early": {
+        "frames": 11,
+        "rise": 11,
+        "hf": 0,
+        "level": 0,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": null,
+      "quietMs": 0,
+      "episodes": 0,
+      "durationMs": 6589
+    },
+    {
+      "file": "audio/glass_break-88944.wav",
+      "id": "glass_break",
+      "onsetMs": 1394,
+      "first": {
+        "rise": 6,
+        "hf": 16
+      },
+      "early": {
+        "frames": 10,
+        "rise": 10,
+        "hf": 9,
+        "level": 0,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": null,
+      "quietMs": 0,
+      "episodes": 0,
+      "durationMs": 3594
+    },
+    {
+      "file": "audio/glass_break-173576.wav",
+      "id": "glass_break",
+      "onsetMs": 1276,
+      "first": {
+        "rise": 4,
+        "hf": 14,
+        "level": 14,
+        "joint": 14,
+        "guard": 14,
+        "command": 14,
+        "reason": "transient",
+        "endpoint": 59,
+        "classifierWindowEnd": 99,
+        "classifierArrival": 109
+      },
+      "early": {
+        "frames": 11,
+        "rise": 11,
+        "hf": 10,
+        "level": 10,
+        "all": 10,
+        "veto": 0
+      },
+      "classifier": {
+        "firstWindowEndMs": 99,
+        "firstDeliveredMs": 109,
+        "score": 0.33203125,
+        "arrivesAfterOffset": false
+      },
+      "quietMs": 4235,
+      "episodes": 1,
+      "durationMs": 6056
+    },
+    {
+      "file": "audio/glass_break-156578.wav",
+      "id": "glass_break",
+      "onsetMs": 1278,
+      "first": {
+        "rise": 2,
+        "level": 12,
+        "hf": 22,
+        "joint": 22,
+        "guard": 22,
+        "command": 22,
+        "reason": "transient",
+        "endpoint": 67,
+        "classifierWindowEnd": 197,
+        "classifierArrival": 202
+      },
+      "early": {
+        "frames": 11,
+        "rise": 11,
+        "hf": 8,
+        "level": 10,
+        "all": 8,
+        "veto": 0
+      },
+      "classifier": {
+        "firstWindowEndMs": 197,
+        "firstDeliveredMs": 202,
+        "score": 0.5859375,
+        "arrivesAfterOffset": false
+      },
+      "quietMs": 2525,
+      "episodes": 1,
+      "durationMs": 4088
+    },
+    {
+      "file": "audio/glass_break-164330.wav",
+      "id": "glass_break",
+      "onsetMs": 1280,
+      "first": {
+        "rise": 10,
+        "hf": 40,
+        "level": 60,
+        "joint": 60,
+        "guard": 60,
+        "command": 60,
+        "reason": "transient",
+        "endpoint": 105,
+        "classifierWindowEnd": 195,
+        "classifierArrival": 200
+      },
+      "early": {
+        "frames": 11,
+        "rise": 10,
+        "hf": 4,
+        "level": 2,
+        "all": 1,
+        "veto": 0
+      },
+      "classifier": {
+        "firstWindowEndMs": 195,
+        "firstDeliveredMs": 200,
+        "score": 0.4140625,
+        "arrivesAfterOffset": false
+      },
+      "quietMs": 3990,
+      "episodes": 1,
+      "durationMs": 5650
+    },
+    {
+      "file": "audio/glass_break-221531.wav",
+      "id": "glass_break",
+      "onsetMs": 1231,
+      "first": {
+        "rise": 9,
+        "hf": 69,
+        "level": 99,
+        "joint": 99,
+        "guard": 99,
+        "command": 99,
+        "reason": "transient",
+        "endpoint": 144,
+        "classifierWindowEnd": 344,
+        "classifierArrival": 354
+      },
+      "early": {
+        "frames": 10,
+        "rise": 10,
+        "hf": 4,
+        "level": 1,
+        "all": 1,
+        "veto": 0
+      },
+      "classifier": {
+        "firstWindowEndMs": 344,
+        "firstDeliveredMs": 354,
+        "score": 0.26171875,
+        "arrivesAfterOffset": false
+      },
+      "quietMs": 2195,
+      "episodes": 1,
+      "durationMs": 3901
+    },
+    {
+      "file": "audio/glass_break-145562.wav",
+      "id": "glass_break",
+      "onsetMs": 1262,
+      "first": {
+        "rise": 8,
+        "level": 8,
+        "hf": 118,
+        "joint": 118,
+        "guard": 118,
+        "command": 118,
+        "reason": "transient",
+        "endpoint": 163,
+        "classifierWindowEnd": 313,
+        "classifierArrival": 318
+      },
+      "early": {
+        "frames": 10,
+        "rise": 10,
+        "hf": 0,
+        "level": 10,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": {
+        "firstWindowEndMs": 313,
+        "firstDeliveredMs": 318,
+        "score": 0.33203125,
+        "arrivesAfterOffset": false
+      },
+      "quietMs": 3450,
+      "episodes": 1,
+      "durationMs": 6022
+    },
+    {
+      "file": "audio/glass_break-376197.wav",
+      "id": "glass_break",
+      "onsetMs": 1397,
+      "first": {
+        "rise": 3,
+        "hf": 33,
+        "classifierWindowEnd": 78,
+        "classifierArrival": 83,
+        "command": 83,
+        "reason": "rule:glass_break",
+        "endpoint": 128,
+        "level": 533,
+        "joint": 533,
+        "guard": 2043
+      },
+      "early": {
+        "frames": 11,
+        "rise": 11,
+        "hf": 7,
+        "level": 0,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": {
+        "firstWindowEndMs": 78,
+        "firstDeliveredMs": 83,
+        "score": 0.19921875,
+        "arrivesAfterOffset": false
+      },
+      "quietMs": 7180,
+      "episodes": 3,
+      "durationMs": 10597
+    },
+    {
+      "file": "audio/glass_break-118198.wav",
+      "id": "glass_break",
+      "onsetMs": 1398,
+      "first": {
+        "rise": 2,
+        "hf": 12,
+        "level": 12,
+        "joint": 12,
+        "guard": 12,
+        "command": 12,
+        "reason": "transient",
+        "endpoint": 57,
+        "classifierWindowEnd": 977,
+        "classifierArrival": 982
+      },
+      "early": {
+        "frames": 11,
+        "rise": 11,
+        "hf": 10,
+        "level": 6,
+        "all": 6,
+        "veto": 0
+      },
+      "classifier": {
+        "firstWindowEndMs": 977,
+        "firstDeliveredMs": 982,
+        "score": 0.19921875,
+        "arrivesAfterOffset": false
+      },
+      "quietMs": 2915,
+      "episodes": 1,
+      "durationMs": 4588
+    },
+    {
+      "file": "audio/glass_break-42906.wav",
+      "id": "glass_break",
+      "onsetMs": 1356,
+      "first": {
+        "rise": 4,
+        "hf": 4,
+        "level": 14,
+        "joint": 14,
+        "guard": 14,
+        "command": 14,
+        "reason": "transient",
+        "endpoint": 59,
+        "classifierWindowEnd": 119,
+        "classifierArrival": 124
+      },
+      "early": {
+        "frames": 11,
+        "rise": 11,
+        "hf": 11,
+        "level": 7,
+        "all": 7,
+        "veto": 0
+      },
+      "classifier": {
+        "firstWindowEndMs": 119,
+        "firstDeliveredMs": 124,
+        "score": 0.66796875,
+        "arrivesAfterOffset": false
+      },
+      "quietMs": 2555,
+      "episodes": 1,
+      "durationMs": 4286
+    },
+    {
+      "file": "audio/glass_break-368328.wav",
+      "id": "glass_break",
+      "onsetMs": 1278,
+      "first": {
+        "rise": 2,
+        "hf": 2,
+        "level": 12,
+        "joint": 12,
+        "guard": 12,
+        "command": 12,
+        "reason": "transient",
+        "endpoint": 57,
+        "classifierWindowEnd": 97,
+        "classifierArrival": 102
+      },
+      "early": {
+        "frames": 11,
+        "rise": 11,
+        "hf": 11,
+        "level": 1,
+        "all": 1,
+        "veto": 0
+      },
+      "classifier": {
+        "firstWindowEndMs": 97,
+        "firstDeliveredMs": 102,
+        "score": 0.73828125,
+        "arrivesAfterOffset": false
+      },
+      "quietMs": 2135,
+      "episodes": 1,
+      "durationMs": 3678
+    },
+    {
+      "file": "audio/talk-lila-30.wav",
+      "id": "negative",
+      "onsetMs": 0,
+      "first": {
+        "hf": 420,
+        "rise": 790,
+        "level": 790
+      },
+      "early": {
+        "frames": 10,
+        "rise": 0,
+        "hf": 0,
+        "level": 0,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": null,
+      "quietMs": 0,
+      "episodes": 0,
+      "durationMs": 60000
+    },
+    {
+      "file": "audio/talk-lila-150.wav",
+      "id": "negative",
+      "onsetMs": 0,
+      "first": {
+        "level": 260,
+        "hf": 430,
+        "rise": 2960
+      },
+      "early": {
+        "frames": 10,
+        "rise": 0,
+        "hf": 0,
+        "level": 0,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": null,
+      "quietMs": 0,
+      "episodes": 0,
+      "durationMs": 60000
+    },
+    {
+      "file": "audio/talk-strategy-60.wav",
+      "id": "negative",
+      "onsetMs": 0,
+      "first": {
+        "rise": 70,
+        "level": 90,
+        "hf": 1820
+      },
+      "early": {
+        "frames": 10,
+        "rise": 4,
+        "hf": 0,
+        "level": 2,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": null,
+      "quietMs": 0,
+      "episodes": 0,
+      "durationMs": 60000
+    },
+    {
+      "file": "audio/talk-strategy-190.wav",
+      "id": "negative",
+      "onsetMs": 0,
+      "first": {
+        "level": 80,
+        "hf": 1190,
+        "rise": 3100
+      },
+      "early": {
+        "frames": 10,
+        "rise": 0,
+        "hf": 0,
+        "level": 3,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": null,
+      "quietMs": 0,
+      "episodes": 0,
+      "durationMs": 60000
+    },
+    {
+      "file": "audio/music-gamba-25.wav",
+      "id": "negative",
+      "onsetMs": 0,
+      "first": {
+        "level": 8380
+      },
+      "early": {
+        "frames": 10,
+        "rise": 0,
+        "hf": 0,
+        "level": 0,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": null,
+      "quietMs": 0,
+      "episodes": 0,
+      "durationMs": 60000
+    },
+    {
+      "file": "audio/music-gamba-150.wav",
+      "id": "negative",
+      "onsetMs": 0,
+      "first": {
+        "level": 730
+      },
+      "early": {
+        "frames": 10,
+        "rise": 0,
+        "hf": 0,
+        "level": 0,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": null,
+      "quietMs": 0,
+      "episodes": 0,
+      "durationMs": 60000
+    },
+    {
+      "file": "audio/music-chopin-30.wav",
+      "id": "negative",
+      "onsetMs": 0,
+      "first": {
+        "level": 150
+      },
+      "early": {
+        "frames": 10,
+        "rise": 0,
+        "hf": 0,
+        "level": 0,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": null,
+      "quietMs": 0,
+      "episodes": 0,
+      "durationMs": 60000
+    },
+    {
+      "file": "audio/music-chopin-165.wav",
+      "id": "negative",
+      "onsetMs": 0,
+      "first": {
+        "level": 70
+      },
+      "early": {
+        "frames": 10,
+        "rise": 0,
+        "hf": 0,
+        "level": 2,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": null,
+      "quietMs": 0,
+      "episodes": 0,
+      "durationMs": 60000
+    },
+    {
+      "file": "audio/vlog-pakistan-40.wav",
+      "id": "negative",
+      "onsetMs": 0,
+      "first": {
+        "level": 510,
+        "hf": 2750
+      },
+      "early": {
+        "frames": 10,
+        "rise": 0,
+        "hf": 0,
+        "level": 0,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": null,
+      "quietMs": 0,
+      "episodes": 0,
+      "durationMs": 60000
+    },
+    {
+      "file": "audio/vlog-pakistan-170.wav",
+      "id": "negative",
+      "onsetMs": 0,
+      "first": {
+        "hf": 140,
+        "level": 300,
+        "rise": 3230
+      },
+      "early": {
+        "frames": 10,
+        "rise": 0,
+        "hf": 0,
+        "level": 0,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": null,
+      "quietMs": 0,
+      "episodes": 0,
+      "durationMs": 60000
+    },
+    {
+      "file": "audio/vlog-wikiindaba-30.wav",
+      "id": "negative",
+      "onsetMs": 0,
+      "first": {
+        "hf": 3520,
+        "level": 3520,
+        "rise": 3530
+      },
+      "early": {
+        "frames": 10,
+        "rise": 0,
+        "hf": 0,
+        "level": 0,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": null,
+      "quietMs": 0,
+      "episodes": 0,
+      "durationMs": 60000
+    },
+    {
+      "file": "audio/vlog-wikiindaba-150.wav",
+      "id": "negative",
+      "onsetMs": 0,
+      "first": {
+        "level": 10,
+        "hf": 2330
+      },
+      "early": {
+        "frames": 10,
+        "rise": 0,
+        "hf": 0,
+        "level": 8,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": null,
+      "quietMs": 0,
+      "episodes": 0,
+      "durationMs": 60000
+    },
+    {
+      "file": "audio/lecture-hong-kong-80.wav",
+      "id": "negative",
+      "onsetMs": 0,
+      "first": {
+        "hf": 100,
+        "rise": 4150
+      },
+      "early": {
+        "frames": 10,
+        "rise": 0,
+        "hf": 1,
+        "level": 0,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": null,
+      "quietMs": 0,
+      "episodes": 0,
+      "durationMs": 60000
+    },
+    {
+      "file": "audio/lecture-hong-kong-230.wav",
+      "id": "negative",
+      "onsetMs": 0,
+      "first": {
+        "hf": 480,
+        "rise": 12830
+      },
+      "early": {
+        "frames": 10,
+        "rise": 0,
+        "hf": 0,
+        "level": 0,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": null,
+      "quietMs": 0,
+      "episodes": 0,
+      "durationMs": 60000
+    },
+    {
+      "file": "audio/lecture-stockholm-150.wav",
+      "id": "negative",
+      "onsetMs": 0,
+      "first": {
+        "hf": 70,
+        "rise": 3670,
+        "level": 3670,
+        "joint": 3690
+      },
+      "early": {
+        "frames": 10,
+        "rise": 0,
+        "hf": 1,
+        "level": 0,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": null,
+      "quietMs": 0,
+      "episodes": 0,
+      "durationMs": 60000
+    },
+    {
+      "file": "audio/lecture-stockholm-280.wav",
+      "id": "negative",
+      "onsetMs": 0,
+      "first": {
+        "hf": 680,
+        "rise": 1500,
+        "level": 1550
+      },
+      "early": {
+        "frames": 10,
+        "rise": 0,
+        "hf": 0,
+        "level": 0,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": null,
+      "quietMs": 0,
+      "episodes": 0,
+      "durationMs": 60000
+    },
+    {
+      "file": "audio/game-kart-90.wav",
+      "id": "negative",
+      "onsetMs": 0,
+      "first": {
+        "level": 50,
+        "hf": 17090
+      },
+      "early": {
+        "frames": 10,
+        "rise": 0,
+        "hf": 0,
+        "level": 1,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": null,
+      "quietMs": 0,
+      "episodes": 0,
+      "durationMs": 60000
+    },
+    {
+      "file": "audio/game-kart-210.wav",
+      "id": "negative",
+      "onsetMs": 0,
+      "first": {
+        "level": 10,
+        "hf": 8630
+      },
+      "early": {
+        "frames": 10,
+        "rise": 0,
+        "hf": 0,
+        "level": 9,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": null,
+      "quietMs": 0,
+      "episodes": 0,
+      "durationMs": 60000
+    },
+    {
+      "file": "audio/game-minetest-60.wav",
+      "id": "negative",
+      "onsetMs": 0,
+      "first": {
+        "rise": 20,
+        "hf": 20,
+        "level": 36630
+      },
+      "early": {
+        "frames": 10,
+        "rise": 1,
+        "hf": 8,
+        "level": 0,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": null,
+      "quietMs": 0,
+      "episodes": 0,
+      "durationMs": 60000
+    },
+    {
+      "file": "audio/game-minetest-175.wav",
+      "id": "negative",
+      "onsetMs": 0,
+      "first": {
+        "hf": 230,
+        "rise": 490,
+        "level": 32570
+      },
+      "early": {
+        "frames": 10,
+        "rise": 0,
+        "hf": 0,
+        "level": 0,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": null,
+      "quietMs": 0,
+      "episodes": 0,
+      "durationMs": 60000
+    },
+    {
+      "file": "audio/korean-talk-hanbid-10.wav",
+      "id": "negative",
+      "onsetMs": 0,
+      "first": {
+        "level": 10,
+        "rise": 6480,
+        "hf": 25290
+      },
+      "early": {
+        "frames": 10,
+        "rise": 0,
+        "hf": 0,
+        "level": 9,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": null,
+      "quietMs": 0,
+      "episodes": 0,
+      "durationMs": 60000
+    },
+    {
+      "file": "audio/korean-talk-hanbid-82.wav",
+      "id": "negative",
+      "onsetMs": 0,
+      "first": {
+        "level": 1360,
+        "rise": 24310,
+        "hf": 31150
+      },
+      "early": {
+        "frames": 10,
+        "rise": 0,
+        "hf": 0,
+        "level": 0,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": null,
+      "quietMs": 0,
+      "episodes": 0,
+      "durationMs": 60000
+    },
+    {
+      "file": "audio/korean-talk-kwiki-45.wav",
+      "id": "negative",
+      "onsetMs": 0,
+      "first": {
+        "hf": 130,
+        "level": 280,
+        "rise": 4360,
+        "joint": 20660,
+        "guard": 22090,
+        "command": 22090,
+        "reason": "transient",
+        "endpoint": 22135
+      },
+      "early": {
+        "frames": 10,
+        "rise": 0,
+        "hf": 0,
+        "level": 0,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": null,
+      "quietMs": 1945,
+      "episodes": 1,
+      "durationMs": 60000
+    },
+    {
+      "file": "audio/korean-talk-kwiki-175.wav",
+      "id": "negative",
+      "onsetMs": 0,
+      "first": {
+        "hf": 30,
+        "level": 650,
+        "rise": 1720,
+        "joint": 6050,
+        "guard": 24690,
+        "command": 24690,
+        "reason": "transient",
+        "endpoint": 24735
+      },
+      "early": {
+        "frames": 10,
+        "rise": 0,
+        "hf": 8,
+        "level": 0,
+        "all": 0,
+        "veto": 0
+      },
+      "classifier": null,
+      "quietMs": 1945,
+      "episodes": 1,
+      "durationMs": 60000
+    }
+  ]
+}

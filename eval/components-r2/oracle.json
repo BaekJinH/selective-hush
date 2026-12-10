@@ -1,0 +1,578 @@
+{
+  "developmentOnly": true,
+  "seed": 18112931,
+  "rate": 48000,
+  "fft": 512,
+  "hop": 256,
+  "estimator": "Oracle requires clean target, voice and music, with per-mixture operating point.",
+  "scope": "Attainable examples for one real-valued mask family, not a fundamental impossibility bound.",
+  "sourceLedger": "eval\\component-preview\\training-sources.json",
+  "summary": {
+    "0": {
+      "n": 24,
+      "medianWholeDb": -6.393448753248421,
+      "medianFirst20Db": -5.384126832010075,
+      "passEarlyAndWhole": 0
+    },
+    "0.15": {
+      "n": 24,
+      "medianWholeDb": -5.609395338869888,
+      "medianFirst20Db": -5.322749848700932,
+      "passEarlyAndWhole": 6
+    }
+  },
+  "rows": [
+    {
+      "kind": "gunshot",
+      "target": "https://freesound.org/s/160590/",
+      "voice": "https://freesound.org/s/60689/",
+      "music": "https://freesound.org/s/373699/",
+      "activeSnrDb": -12,
+      "metrics": {
+        "0": {
+          "offsetDb": -6,
+          "wholeDb": -10.848762822575823,
+          "first20Db": -4.96394275091843,
+          "speechDb": -0.3162006136464574,
+          "musicDb": -0.5530901569973585
+        },
+        "0.15": {
+          "offsetDb": -12,
+          "wholeDb": -11.069652444434508,
+          "first20Db": -6.636690293898024,
+          "speechDb": -0.5849507359442928,
+          "musicDb": -0.95734772168957
+        }
+      }
+    },
+    {
+      "kind": "gunshot",
+      "target": "https://freesound.org/s/160590/",
+      "voice": "https://freesound.org/s/60689/",
+      "music": "https://freesound.org/s/252366/",
+      "activeSnrDb": 0,
+      "metrics": {
+        "0": {
+          "offsetDb": 0,
+          "wholeDb": -14.688596977304762,
+          "first20Db": -5.403807899560551,
+          "speechDb": -0.4819991705267952,
+          "musicDb": -0.8734017291676681
+        },
+        "0.15": {
+          "offsetDb": 0,
+          "wholeDb": -11.799981225963448,
+          "first20Db": -7.893997546280445,
+          "speechDb": -0.4173264546069081,
+          "musicDb": -0.7487848471712975
+        }
+      }
+    },
+    {
+      "kind": "gunshot",
+      "target": "https://freesound.org/s/371548/",
+      "voice": "https://freesound.org/s/243820/",
+      "music": "https://freesound.org/s/373699/",
+      "activeSnrDb": -12,
+      "metrics": {
+        "0": {
+          "offsetDb": 0,
+          "wholeDb": -4.16216210277012,
+          "first20Db": -4.552627083085931,
+          "speechDb": -0.09873339789999337,
+          "musicDb": -0.5132420590398991
+        },
+        "0.15": {
+          "offsetDb": 0,
+          "wholeDb": -3.587370484078296,
+          "first20Db": -3.9421530057953107,
+          "speechDb": -0.08482067970578495,
+          "musicDb": -0.44002585023129503
+        }
+      }
+    },
+    {
+      "kind": "gunshot",
+      "target": "https://freesound.org/s/371548/",
+      "voice": "https://freesound.org/s/60689/",
+      "music": "https://freesound.org/s/373699/",
+      "activeSnrDb": 0,
+      "metrics": {
+        "0": {
+          "offsetDb": 6,
+          "wholeDb": -6.363014893910313,
+          "first20Db": -6.820510517768296,
+          "speechDb": -0.8458826734320269,
+          "musicDb": -0.8515721457300346
+        },
+        "0.15": {
+          "offsetDb": 6,
+          "wholeDb": -5.353900640730014,
+          "first20Db": -5.728706241457209,
+          "speechDb": -0.7307988081414274,
+          "musicDb": -0.7342461231619046
+        }
+      }
+    },
+    {
+      "kind": "gunshot",
+      "target": "https://freesound.org/s/266105/",
+      "voice": "https://freesound.org/s/243820/",
+      "music": "https://freesound.org/s/373699/",
+      "activeSnrDb": -12,
+      "metrics": {
+        "0": {
+          "offsetDb": 0,
+          "wholeDb": -3.393131601196755,
+          "first20Db": -3.7848542302696737,
+          "speechDb": -0.17261239781280813,
+          "musicDb": -0.6987439711338985
+        },
+        "0.15": {
+          "offsetDb": 0,
+          "wholeDb": -2.8824812097976507,
+          "first20Db": -3.204276039879219,
+          "speechDb": -0.14759328112594425,
+          "musicDb": -0.5976871614072607
+        }
+      }
+    },
+    {
+      "kind": "gunshot",
+      "target": "https://freesound.org/s/266105/",
+      "voice": "https://freesound.org/s/60689/",
+      "music": "https://freesound.org/s/373699/",
+      "activeSnrDb": 0,
+      "metrics": {
+        "0": {
+          "offsetDb": 12,
+          "wholeDb": -3.401949208742496,
+          "first20Db": -4.42508364487813,
+          "speechDb": -0.219631901590076,
+          "musicDb": -0.6940024438288936
+        },
+        "0.15": {
+          "offsetDb": 12,
+          "wholeDb": -2.87638002442782,
+          "first20Db": -3.693463847119764,
+          "speechDb": -0.1887672782750101,
+          "musicDb": -0.5944144933120385
+        }
+      }
+    },
+    {
+      "kind": "gunshot",
+      "target": "https://freesound.org/s/378563/",
+      "voice": "https://freesound.org/s/60689/",
+      "music": "https://freesound.org/s/373699/",
+      "activeSnrDb": -12,
+      "metrics": {
+        "0": {
+          "offsetDb": -6,
+          "wholeDb": -6.593140614419488,
+          "first20Db": -16.19311490107056,
+          "speechDb": -0.5819347884910353,
+          "musicDb": -0.9175043062410003
+        },
+        "0.15": {
+          "offsetDb": -6,
+          "wholeDb": -5.635958520435561,
+          "first20Db": -13.00323876202108,
+          "speechDb": -0.501418666659918,
+          "musicDb": -0.7904692711196004
+        }
+      }
+    },
+    {
+      "kind": "gunshot",
+      "target": "https://freesound.org/s/378563/",
+      "voice": "https://freesound.org/s/60689/",
+      "music": "https://freesound.org/s/252366/",
+      "activeSnrDb": 0,
+      "metrics": {
+        "0": {
+          "offsetDb": 6,
+          "wholeDb": -6.261848151811514,
+          "first20Db": -16.820338836509514,
+          "speechDb": -0.8793192586203575,
+          "musicDb": -0.7369487515396336
+        },
+        "0.15": {
+          "offsetDb": 6,
+          "wholeDb": -5.327618126038065,
+          "first20Db": -13.226814578347504,
+          "speechDb": -0.7571525284141513,
+          "musicDb": -0.6311830240520121
+        }
+      }
+    },
+    {
+      "kind": "gunshot",
+      "target": "https://freesound.org/s/165795/",
+      "voice": "https://freesound.org/s/243820/",
+      "music": "https://freesound.org/s/252366/",
+      "activeSnrDb": -12,
+      "metrics": {
+        "0": {
+          "offsetDb": -6,
+          "wholeDb": -6.423882612586529,
+          "first20Db": -5.3644457644595995,
+          "speechDb": -0.7186104698498863,
+          "musicDb": -0.9663818358326826
+        },
+        "0.15": {
+          "offsetDb": -6,
+          "wholeDb": -5.396133615870209,
+          "first20Db": -4.571253324719211,
+          "speechDb": -0.6166527712900817,
+          "musicDb": -0.831306545152868
+        }
+      }
+    },
+    {
+      "kind": "gunshot",
+      "target": "https://freesound.org/s/165795/",
+      "voice": "https://freesound.org/s/243820/",
+      "music": "https://freesound.org/s/252366/",
+      "activeSnrDb": 0,
+      "metrics": {
+        "0": {
+          "offsetDb": 12,
+          "wholeDb": -3.8837607755720494,
+          "first20Db": -3.437021083570574,
+          "speechDb": -0.24265714519749326,
+          "musicDb": -0.4157995369056702
+        },
+        "0.15": {
+          "offsetDb": 6,
+          "wholeDb": -5.539897139051435,
+          "first20Db": -5.359423849455776,
+          "speechDb": -0.5767188218767784,
+          "musicDb": -0.8800498303798592
+        }
+      }
+    },
+    {
+      "kind": "gunshot",
+      "target": "https://freesound.org/s/260939/",
+      "voice": "https://freesound.org/s/243820/",
+      "music": "https://freesound.org/s/252366/",
+      "activeSnrDb": -12,
+      "metrics": {
+        "0": {
+          "offsetDb": -6,
+          "wholeDb": -9.045800670554993,
+          "first20Db": -6.2992656908711,
+          "speechDb": -0.2774419823324895,
+          "musicDb": -0.7856881892774142
+        },
+        "0.15": {
+          "offsetDb": -6,
+          "wholeDb": -7.669620757393183,
+          "first20Db": -5.286075847946087,
+          "speechDb": -0.23801166348957287,
+          "musicDb": -0.6714745797222925
+        }
+      }
+    },
+    {
+      "kind": "gunshot",
+      "target": "https://freesound.org/s/260939/",
+      "voice": "https://freesound.org/s/243820/",
+      "music": "https://freesound.org/s/373699/",
+      "activeSnrDb": 0,
+      "metrics": {
+        "0": {
+          "offsetDb": 12,
+          "wholeDb": -6.092702380614656,
+          "first20Db": -3.962955591291265,
+          "speechDb": -0.12154714304673822,
+          "musicDb": -0.44042733763664993
+        },
+        "0.15": {
+          "offsetDb": 6,
+          "wholeDb": -7.290280428804108,
+          "first20Db": -5.140327053965871,
+          "speechDb": -0.28271496571153015,
+          "musicDb": -0.9029980060042917
+        }
+      }
+    },
+    {
+      "kind": "explosion",
+      "target": "https://freesound.org/s/80401/",
+      "voice": "https://freesound.org/s/243820/",
+      "music": "https://freesound.org/s/252366/",
+      "activeSnrDb": -12,
+      "metrics": {
+        "0": {
+          "offsetDb": -6,
+          "wholeDb": -8.356840384561789,
+          "first20Db": -6.597266180620691,
+          "speechDb": -0.3925490458093784,
+          "musicDb": -0.9216961199937392
+        },
+        "0.15": {
+          "offsetDb": -6,
+          "wholeDb": -6.963269150059488,
+          "first20Db": -5.5049076120148825,
+          "speechDb": -0.3378944775308306,
+          "musicDb": -0.7843625390832283
+        }
+      }
+    },
+    {
+      "kind": "explosion",
+      "target": "https://freesound.org/s/80401/",
+      "voice": "https://freesound.org/s/243820/",
+      "music": "https://freesound.org/s/373699/",
+      "activeSnrDb": 0,
+      "metrics": {
+        "0": {
+          "offsetDb": 6,
+          "wholeDb": -8.754745731824237,
+          "first20Db": -8.594954017551913,
+          "speechDb": -0.5509162095976821,
+          "musicDb": -0.4731958596905963
+        },
+        "0.15": {
+          "offsetDb": 6,
+          "wholeDb": -7.301038946500834,
+          "first20Db": -7.162800969199638,
+          "speechDb": -0.4703032662087319,
+          "musicDb": -0.4064791925247366
+        }
+      }
+    },
+    {
+      "kind": "explosion",
+      "target": "https://freesound.org/s/388329/",
+      "voice": "https://freesound.org/s/243820/",
+      "music": "https://freesound.org/s/252366/",
+      "activeSnrDb": -12,
+      "metrics": {
+        "0": {
+          "offsetDb": -6,
+          "wholeDb": -8.774233696989612,
+          "first20Db": -6.06457910473117,
+          "speechDb": -0.28447177327440437,
+          "musicDb": -0.8817636684696373
+        },
+        "0.15": {
+          "offsetDb": -6,
+          "wholeDb": -7.4102543284616935,
+          "first20Db": -5.276829056278615,
+          "speechDb": -0.2458104798797242,
+          "musicDb": -0.7559712436871113
+        }
+      }
+    },
+    {
+      "kind": "explosion",
+      "target": "https://freesound.org/s/388329/",
+      "voice": "https://freesound.org/s/243820/",
+      "music": "https://freesound.org/s/373699/",
+      "activeSnrDb": 0,
+      "metrics": {
+        "0": {
+          "offsetDb": 12,
+          "wholeDb": -4.9403025810015535,
+          "first20Db": -4.050288613160083,
+          "speechDb": -0.14430599749009504,
+          "musicDb": -0.4903684965340028
+        },
+        "0.15": {
+          "offsetDb": 12,
+          "wholeDb": -4.28267128174557,
+          "first20Db": -3.469227009963933,
+          "speechDb": -0.12365796558472796,
+          "musicDb": -0.41952620300616245
+        }
+      }
+    },
+    {
+      "kind": "explosion",
+      "target": "https://freesound.org/s/110818/",
+      "voice": "https://freesound.org/s/243820/",
+      "music": "https://freesound.org/s/252366/",
+      "activeSnrDb": -12,
+      "metrics": {
+        "0": {
+          "offsetDb": -6,
+          "wholeDb": -6.5200516338765135,
+          "first20Db": -6.492890433016278,
+          "speechDb": -0.6598257109782092,
+          "musicDb": -0.9529157541731594
+        },
+        "0.15": {
+          "offsetDb": -6,
+          "wholeDb": -5.582832157304215,
+          "first20Db": -5.551223691809689,
+          "speechDb": -0.5635334502150586,
+          "musicDb": -0.8145977645379304
+        }
+      }
+    },
+    {
+      "kind": "explosion",
+      "target": "https://freesound.org/s/110818/",
+      "voice": "https://freesound.org/s/60689/",
+      "music": "https://freesound.org/s/252366/",
+      "activeSnrDb": 0,
+      "metrics": {
+        "0": {
+          "offsetDb": 12,
+          "wholeDb": -3.368696699492868,
+          "first20Db": -2.2027606094942573,
+          "speechDb": -0.3031368923928534,
+          "musicDb": -0.3687681891775735
+        },
+        "0.15": {
+          "offsetDb": 6,
+          "wholeDb": -4.787953787387126,
+          "first20Db": -3.0321747416015388,
+          "speechDb": -0.7471334512126795,
+          "musicDb": -0.8990652228058029
+        }
+      }
+    },
+    {
+      "kind": "explosion",
+      "target": "https://freesound.org/s/264031/",
+      "voice": "https://freesound.org/s/243820/",
+      "music": "https://freesound.org/s/373699/",
+      "activeSnrDb": -12,
+      "metrics": {
+        "0": {
+          "offsetDb": -6,
+          "wholeDb": -7.397485449206708,
+          "first20Db": -4.994654354822044,
+          "speechDb": -0.7932753393069529,
+          "musicDb": -0.6247392812873482
+        },
+        "0.15": {
+          "offsetDb": -6,
+          "wholeDb": -6.122785065557819,
+          "first20Db": -4.1541491380050894,
+          "speechDb": -0.6746621463804842,
+          "musicDb": -0.5477644590994363
+        }
+      }
+    },
+    {
+      "kind": "explosion",
+      "target": "https://freesound.org/s/264031/",
+      "voice": "https://freesound.org/s/243820/",
+      "music": "https://freesound.org/s/252366/",
+      "activeSnrDb": 0,
+      "metrics": {
+        "0": {
+          "offsetDb": 12,
+          "wholeDb": -2.971147985092003,
+          "first20Db": -3.1809503598781546,
+          "speechDb": -0.2752577940193607,
+          "musicDb": -0.5458477105803244
+        },
+        "0.15": {
+          "offsetDb": 12,
+          "wholeDb": -2.4918417173346676,
+          "first20Db": -2.650002312984903,
+          "speechDb": -0.23573418180782357,
+          "musicDb": -0.4682111593274839
+        }
+      }
+    },
+    {
+      "kind": "explosion",
+      "target": "https://freesound.org/s/389706/",
+      "voice": "https://freesound.org/s/243820/",
+      "music": "https://freesound.org/s/252366/",
+      "activeSnrDb": -12,
+      "metrics": {
+        "0": {
+          "offsetDb": 0,
+          "wholeDb": -4.5797912056493315,
+          "first20Db": -5.914744029436383,
+          "speechDb": -0.15477481742088633,
+          "musicDb": -0.4247442248890422
+        },
+        "0.15": {
+          "offsetDb": -6,
+          "wholeDb": -6.068024496720073,
+          "first20Db": -7.484892216694851,
+          "speechDb": -0.361646178052685,
+          "musicDb": -0.9007957964615165
+        }
+      }
+    },
+    {
+      "kind": "explosion",
+      "target": "https://freesound.org/s/389706/",
+      "voice": "https://freesound.org/s/243820/",
+      "music": "https://freesound.org/s/373699/",
+      "activeSnrDb": 0,
+      "metrics": {
+        "0": {
+          "offsetDb": 12,
+          "wholeDb": -2.943117016144254,
+          "first20Db": -3.711811099104285,
+          "speechDb": -0.24975485378531231,
+          "musicDb": -0.6402097482896334
+        },
+        "0.15": {
+          "offsetDb": 12,
+          "wholeDb": -2.5023404048762203,
+          "first20Db": -3.1068132967590505,
+          "speechDb": -0.21336027823519374,
+          "musicDb": -0.5482953614604329
+        }
+      }
+    },
+    {
+      "kind": "explosion",
+      "target": "https://freesound.org/s/145788/",
+      "voice": "https://freesound.org/s/60689/",
+      "music": "https://freesound.org/s/252366/",
+      "activeSnrDb": -12,
+      "metrics": {
+        "0": {
+          "offsetDb": -6,
+          "wholeDb": -9.650560615087224,
+          "first20Db": -11.23353555423625,
+          "speechDb": -0.38542682859195143,
+          "musicDb": -0.43374764684165684
+        },
+        "0.15": {
+          "offsetDb": -12,
+          "wholeDb": -10.370966257812505,
+          "first20Db": -11.699072223257561,
+          "speechDb": -0.8035043987432078,
+          "musicDb": -0.9199441100069083
+        }
+      }
+    },
+    {
+      "kind": "explosion",
+      "target": "https://freesound.org/s/145788/",
+      "voice": "https://freesound.org/s/60689/",
+      "music": "https://freesound.org/s/373699/",
+      "activeSnrDb": 0,
+      "metrics": {
+        "0": {
+          "offsetDb": 6,
+          "wholeDb": -9.535570177474229,
+          "first20Db": -11.148331102281762,
+          "speechDb": -0.3314319314441794,
+          "musicDb": -0.6009837018740456
+        },
+        "0.15": {
+          "offsetDb": 6,
+          "wholeDb": -7.987717073974666,
+          "first20Db": -8.981424337394634,
+          "speechDb": -0.2869306636360746,
+          "musicDb": -0.5184824020784506
+        }
+      }
+    }
+  ]
+}

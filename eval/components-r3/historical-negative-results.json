@@ -1,0 +1,4286 @@
+{
+  "planSha256": "86e7bff8616370892e43401121659b0cc57238ef1b20619405fd50186ea887b6",
+  "sampleRate": 48000,
+  "frameSamples": 960,
+  "minimumEventMs": 40,
+  "thresholdDb": -6,
+  "dryActiveMinDbfs": -45,
+  "distinctMinutes": 31.5,
+  "implementation": "Frozen portable engine in Node, same stereo independent-channel path. Warmup and tail align the known 512-sample delay, no raw audio leaves the computer.",
+  "builds": {
+    "candidate": {
+      "commit": "c372925b60921a0203410dda1650f6ca2f771114",
+      "all": {
+        "minutes": 31.5,
+        "activeMinutes": 26.82,
+        "activeFrames": 80460,
+        "medianActiveFrameDb": -0.00018961689885097277,
+        "worstActiveFrameDb": -16.4781366469525,
+        "activeFramePercentAtMinus6": 8.635346756152126,
+        "starts": 284,
+        "startsPer10min": 90.15873015873017,
+        "medianEventMinimumDb": -12.192572365553445,
+        "worstEventMinimumDb": -16.4781366469525,
+        "longestEventMs": 3160
+      },
+      "speech": {
+        "minutes": 16,
+        "activeMinutes": 11.378333333333334,
+        "activeFrames": 34135,
+        "medianActiveFrameDb": -6.86957957402896e-10,
+        "worstActiveFrameDb": -16.4781366469525,
+        "activeFramePercentAtMinus6": 0.36912260143547676,
+        "starts": 28,
+        "startsPer10min": 17.5,
+        "medianEventMinimumDb": -13.24645962733571,
+        "worstEventMinimumDb": -16.4781366469525,
+        "longestEventMs": 140
+      },
+      "music": {
+        "minutes": 15.5,
+        "activeMinutes": 15.441666666666666,
+        "activeFrames": 46325,
+        "medianActiveFrameDb": -0.2753196583538264,
+        "worstActiveFrameDb": -16.466999431166116,
+        "activeFramePercentAtMinus6": 14.726389638424177,
+        "starts": 256,
+        "startsPer10min": 165.16129032258064,
+        "medianEventMinimumDb": -12.124281787432189,
+        "worstEventMinimumDb": -16.466999431166116,
+        "longestEventMs": 3160
+      },
+      "recordings": [
+        {
+          "id": "2277-149896-0026",
+          "kind": "speech",
+          "minutes": 0.082,
+          "activeMinutes": 0.06566666666666666,
+          "activeFrames": 197,
+          "medianActiveFrameDb": -4.676988212783468e-14,
+          "worstActiveFrameDb": -0.43357008960254717,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149896-0005",
+          "kind": "speech",
+          "minutes": 0.09333333333333334,
+          "activeMinutes": 0.069,
+          "activeFrames": 207,
+          "medianActiveFrameDb": 0,
+          "worstActiveFrameDb": -9.334694925884133,
+          "activeFramePercentAtMinus6": 0.4830917874396135,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149896-0033",
+          "kind": "speech",
+          "minutes": 0.04733333333333333,
+          "activeMinutes": 0.026,
+          "activeFrames": 78,
+          "medianActiveFrameDb": -5.08755063167166e-12,
+          "worstActiveFrameDb": -13.186184436175047,
+          "activeFramePercentAtMinus6": 2.5641025641025643,
+          "starts": 1,
+          "startsPer10min": 211.26760563380282,
+          "medianEventMinimumDb": -13.186184436175047,
+          "worstEventMinimumDb": -13.186184436175047,
+          "longestEventMs": 40,
+          "events": [
+            {
+              "startSec": 2.4,
+              "durationMs": 40,
+              "minFrameDb": -13.186184436175047
+            }
+          ]
+        },
+        {
+          "id": "2277-149896-0006",
+          "kind": "speech",
+          "minutes": 0.08266666666666667,
+          "activeMinutes": 0.059333333333333335,
+          "activeFrames": 178,
+          "medianActiveFrameDb": -1.6473123947399819e-12,
+          "worstActiveFrameDb": -0.134913335781074,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149896-0018",
+          "kind": "speech",
+          "minutes": 0.07566666666666666,
+          "activeMinutes": 0.05366666666666667,
+          "activeFrames": 161,
+          "medianActiveFrameDb": -5.36737917624461e-10,
+          "worstActiveFrameDb": -0.1006682674896485,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149896-0034",
+          "kind": "speech",
+          "minutes": 0.06666666666666667,
+          "activeMinutes": 0.03866666666666667,
+          "activeFrames": 116,
+          "medianActiveFrameDb": -2.0886368598128497e-11,
+          "worstActiveFrameDb": -0.05640290236241082,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149896-0021",
+          "kind": "speech",
+          "minutes": 0.056,
+          "activeMinutes": 0.033666666666666664,
+          "activeFrames": 101,
+          "medianActiveFrameDb": -1.2541078702527309e-12,
+          "worstActiveFrameDb": -0.06086756407181769,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149896-0015",
+          "kind": "speech",
+          "minutes": 0.061,
+          "activeMinutes": 0.044333333333333336,
+          "activeFrames": 133,
+          "medianActiveFrameDb": 0,
+          "worstActiveFrameDb": -0.007044319300314359,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149896-0012",
+          "kind": "speech",
+          "minutes": 0.04133333333333333,
+          "activeMinutes": 0.03166666666666667,
+          "activeFrames": 95,
+          "medianActiveFrameDb": 0,
+          "worstActiveFrameDb": -0.006925983520935869,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149896-0027",
+          "kind": "speech",
+          "minutes": 0.059666666666666666,
+          "activeMinutes": 0.042,
+          "activeFrames": 126,
+          "medianActiveFrameDb": -1.494351666686607e-8,
+          "worstActiveFrameDb": -1.1948944055114732,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149896-0007",
+          "kind": "speech",
+          "minutes": 0.08933333333333333,
+          "activeMinutes": 0.06766666666666667,
+          "activeFrames": 203,
+          "medianActiveFrameDb": 0,
+          "worstActiveFrameDb": -3.6464404058414326,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149896-0030",
+          "kind": "speech",
+          "minutes": 0.105,
+          "activeMinutes": 0.078,
+          "activeFrames": 234,
+          "medianActiveFrameDb": 0,
+          "worstActiveFrameDb": -0.006805536561586086,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149896-0011",
+          "kind": "speech",
+          "minutes": 0.07433333333333333,
+          "activeMinutes": 0.057,
+          "activeFrames": 171,
+          "medianActiveFrameDb": -5.448450186026106e-14,
+          "worstActiveFrameDb": -0.1411904536576461,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149896-0009",
+          "kind": "speech",
+          "minutes": 0.09666666666666666,
+          "activeMinutes": 0.07866666666666666,
+          "activeFrames": 236,
+          "medianActiveFrameDb": 0,
+          "worstActiveFrameDb": -0.06305088204565379,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149896-0003",
+          "kind": "speech",
+          "minutes": 0.04733333333333333,
+          "activeMinutes": 0.033,
+          "activeFrames": 99,
+          "medianActiveFrameDb": 0,
+          "worstActiveFrameDb": -4.252180273629669,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149896-0004",
+          "kind": "speech",
+          "minutes": 0.03233333333333333,
+          "activeMinutes": 0.022333333333333334,
+          "activeFrames": 67,
+          "medianActiveFrameDb": -1.4148428907933798e-8,
+          "worstActiveFrameDb": -0.0035931511957078455,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149896-0017",
+          "kind": "speech",
+          "minutes": 0.083,
+          "activeMinutes": 0.06666666666666667,
+          "activeFrames": 200,
+          "medianActiveFrameDb": 0,
+          "worstActiveFrameDb": -0.12923291406027734,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149896-0031",
+          "kind": "speech",
+          "minutes": 0.06,
+          "activeMinutes": 0.038,
+          "activeFrames": 114,
+          "medianActiveFrameDb": 0,
+          "worstActiveFrameDb": -0.000013339036127587811,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149896-0002",
+          "kind": "speech",
+          "minutes": 0.08033333333333334,
+          "activeMinutes": 0.056666666666666664,
+          "activeFrames": 170,
+          "medianActiveFrameDb": 0,
+          "worstActiveFrameDb": -5.785621136259508,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149896-0013",
+          "kind": "speech",
+          "minutes": 0.10133333333333333,
+          "activeMinutes": 0.06933333333333333,
+          "activeFrames": 208,
+          "medianActiveFrameDb": -9.932572905498971e-14,
+          "worstActiveFrameDb": -0.05225895506004583,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149896-0024",
+          "kind": "speech",
+          "minutes": 0.075,
+          "activeMinutes": 0.059333333333333335,
+          "activeFrames": 178,
+          "medianActiveFrameDb": 0,
+          "worstActiveFrameDb": -3.9090206560706378,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149896-0028",
+          "kind": "speech",
+          "minutes": 0.04833333333333333,
+          "activeMinutes": 0.033,
+          "activeFrames": 99,
+          "medianActiveFrameDb": -9.16111093225624e-15,
+          "worstActiveFrameDb": -2.9518095100636526,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149896-0023",
+          "kind": "speech",
+          "minutes": 0.06466666666666666,
+          "activeMinutes": 0.05,
+          "activeFrames": 150,
+          "medianActiveFrameDb": -2.989415146315203e-14,
+          "worstActiveFrameDb": -5.3674542608047195,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149896-0000",
+          "kind": "speech",
+          "minutes": 0.10966666666666666,
+          "activeMinutes": 0.08433333333333333,
+          "activeFrames": 253,
+          "medianActiveFrameDb": 0,
+          "worstActiveFrameDb": -15.862748034193395,
+          "activeFramePercentAtMinus6": 0.3952569169960474,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149896-0010",
+          "kind": "speech",
+          "minutes": 0.08766666666666667,
+          "activeMinutes": 0.071,
+          "activeFrames": 213,
+          "medianActiveFrameDb": -3.3751461329365063e-15,
+          "worstActiveFrameDb": -1.7838246273215774,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149896-0001",
+          "kind": "speech",
+          "minutes": 0.119,
+          "activeMinutes": 0.08966666666666667,
+          "activeFrames": 269,
+          "medianActiveFrameDb": 0,
+          "worstActiveFrameDb": -1.2051706401004703,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149896-0019",
+          "kind": "speech",
+          "minutes": 0.059333333333333335,
+          "activeMinutes": 0.046,
+          "activeFrames": 138,
+          "medianActiveFrameDb": -1.2278299467891567e-12,
+          "worstActiveFrameDb": -1.0881253025044417,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149896-0008",
+          "kind": "speech",
+          "minutes": 0.11566666666666667,
+          "activeMinutes": 0.09466666666666666,
+          "activeFrames": 284,
+          "medianActiveFrameDb": -7.473537865787982e-15,
+          "worstActiveFrameDb": -1.3832104610931715,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149896-0032",
+          "kind": "speech",
+          "minutes": 0.17933333333333334,
+          "activeMinutes": 0.13033333333333333,
+          "activeFrames": 391,
+          "medianActiveFrameDb": -5.491844922021318e-13,
+          "worstActiveFrameDb": -2.4550660748555844,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149896-0016",
+          "kind": "speech",
+          "minutes": 0.04633333333333333,
+          "activeMinutes": 0.033,
+          "activeFrames": 99,
+          "medianActiveFrameDb": -1.0266567723660938e-10,
+          "worstActiveFrameDb": -1.2295713689971697,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149896-0014",
+          "kind": "speech",
+          "minutes": 0.06766666666666667,
+          "activeMinutes": 0.053,
+          "activeFrames": 159,
+          "medianActiveFrameDb": 0,
+          "worstActiveFrameDb": -0.4075687040765585,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149896-0022",
+          "kind": "speech",
+          "minutes": 0.05633333333333333,
+          "activeMinutes": 0.039,
+          "activeFrames": 117,
+          "medianActiveFrameDb": -2.9508420476531586e-13,
+          "worstActiveFrameDb": -0.03231744418453711,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149896-0025",
+          "kind": "speech",
+          "minutes": 0.056666666666666664,
+          "activeMinutes": 0.04033333333333333,
+          "activeFrames": 121,
+          "medianActiveFrameDb": -2.410818666383218e-15,
+          "worstActiveFrameDb": -0.0008294392244351754,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149896-0029",
+          "kind": "speech",
+          "minutes": 0.043333333333333335,
+          "activeMinutes": 0.027333333333333334,
+          "activeFrames": 82,
+          "medianActiveFrameDb": -1.2239124405068344e-8,
+          "worstActiveFrameDb": -0.02949441211966131,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149896-0020",
+          "kind": "speech",
+          "minutes": 0.088,
+          "activeMinutes": 0.06366666666666666,
+          "activeFrames": 191,
+          "medianActiveFrameDb": 0,
+          "worstActiveFrameDb": -1.0983826042801212,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149897-0021",
+          "kind": "speech",
+          "minutes": 0.078,
+          "activeMinutes": 0.05366666666666667,
+          "activeFrames": 161,
+          "medianActiveFrameDb": -3.6644443729025065e-14,
+          "worstActiveFrameDb": -0.11032864678695309,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149897-0001",
+          "kind": "speech",
+          "minutes": 0.04566666666666667,
+          "activeMinutes": 0.034333333333333334,
+          "activeFrames": 103,
+          "medianActiveFrameDb": 0,
+          "worstActiveFrameDb": -3.3380891196173925,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149897-0031",
+          "kind": "speech",
+          "minutes": 0.07333333333333333,
+          "activeMinutes": 0.05333333333333334,
+          "activeFrames": 160,
+          "medianActiveFrameDb": -3.924376430883269e-10,
+          "worstActiveFrameDb": -0.009875042043198962,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149897-0017",
+          "kind": "speech",
+          "minutes": 0.12166666666666667,
+          "activeMinutes": 0.08633333333333333,
+          "activeFrames": 259,
+          "medianActiveFrameDb": -5.074773292739638e-12,
+          "worstActiveFrameDb": -1.988397768949365,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149897-0005",
+          "kind": "speech",
+          "minutes": 0.191,
+          "activeMinutes": 0.13433333333333333,
+          "activeFrames": 403,
+          "medianActiveFrameDb": -4.339473599489794e-15,
+          "worstActiveFrameDb": -0.3841534749500985,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149897-0025",
+          "kind": "speech",
+          "minutes": 0.07133333333333333,
+          "activeMinutes": 0.05533333333333333,
+          "activeFrames": 166,
+          "medianActiveFrameDb": -1.205409333191609e-15,
+          "worstActiveFrameDb": -0.01876315786829385,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149897-0034",
+          "kind": "speech",
+          "minutes": 0.20266666666666666,
+          "activeMinutes": 0.143,
+          "activeFrames": 429,
+          "medianActiveFrameDb": -8.389648959013679e-14,
+          "worstActiveFrameDb": -1.0672591769810627,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149897-0036",
+          "kind": "speech",
+          "minutes": 0.07366666666666667,
+          "activeMinutes": 0.046,
+          "activeFrames": 138,
+          "medianActiveFrameDb": 0,
+          "worstActiveFrameDb": -0.03422112611401082,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149897-0026",
+          "kind": "speech",
+          "minutes": 0.11333333333333333,
+          "activeMinutes": 0.083,
+          "activeFrames": 249,
+          "medianActiveFrameDb": -1.2729122558505254e-12,
+          "worstActiveFrameDb": -0.36057605020667066,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149897-0028",
+          "kind": "speech",
+          "minutes": 0.060333333333333336,
+          "activeMinutes": 0.044333333333333336,
+          "activeFrames": 133,
+          "medianActiveFrameDb": -9.643274665532873e-16,
+          "worstActiveFrameDb": -2.1714183806833014,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149897-0037",
+          "kind": "speech",
+          "minutes": 0.05,
+          "activeMinutes": 0.035333333333333335,
+          "activeFrames": 106,
+          "medianActiveFrameDb": 0,
+          "worstActiveFrameDb": -0.36919261040992124,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149897-0007",
+          "kind": "speech",
+          "minutes": 0.13066666666666665,
+          "activeMinutes": 0.07733333333333334,
+          "activeFrames": 232,
+          "medianActiveFrameDb": -1.6760011368699796e-12,
+          "worstActiveFrameDb": -0.40183692148354144,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149897-0003",
+          "kind": "speech",
+          "minutes": 0.08066666666666666,
+          "activeMinutes": 0.06,
+          "activeFrames": 180,
+          "medianActiveFrameDb": -1.4537236558291057e-13,
+          "worstActiveFrameDb": -2.356286145578916,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149897-0013",
+          "kind": "speech",
+          "minutes": 0.07333333333333333,
+          "activeMinutes": 0.053,
+          "activeFrames": 159,
+          "medianActiveFrameDb": -2.410818666383218e-15,
+          "worstActiveFrameDb": -0.06099134412043364,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149897-0004",
+          "kind": "speech",
+          "minutes": 0.09533333333333334,
+          "activeMinutes": 0.06666666666666667,
+          "activeFrames": 200,
+          "medianActiveFrameDb": -1.2005876958588617e-13,
+          "worstActiveFrameDb": -0.025797006766968437,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149897-0018",
+          "kind": "speech",
+          "minutes": 0.11233333333333333,
+          "activeMinutes": 0.07766666666666666,
+          "activeFrames": 233,
+          "medianActiveFrameDb": -1.0125438398809526e-14,
+          "worstActiveFrameDb": -1.3264978132351966,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149897-0016",
+          "kind": "speech",
+          "minutes": 0.109,
+          "activeMinutes": 0.06666666666666667,
+          "activeFrames": 200,
+          "medianActiveFrameDb": -1.9831394349672885e-12,
+          "worstActiveFrameDb": -0.4945888939308804,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149897-0027",
+          "kind": "speech",
+          "minutes": 0.058333333333333334,
+          "activeMinutes": 0.043,
+          "activeFrames": 129,
+          "medianActiveFrameDb": -9.156289294924425e-13,
+          "worstActiveFrameDb": -0.3356446517728643,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149897-0029",
+          "kind": "speech",
+          "minutes": 0.12733333333333333,
+          "activeMinutes": 0.102,
+          "activeFrames": 306,
+          "medianActiveFrameDb": 0,
+          "worstActiveFrameDb": -0.08739262634367387,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149897-0019",
+          "kind": "speech",
+          "minutes": 0.08066666666666666,
+          "activeMinutes": 0.038,
+          "activeFrames": 114,
+          "medianActiveFrameDb": -7.232455999149654e-16,
+          "worstActiveFrameDb": -0.869723315555842,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149897-0023",
+          "kind": "speech",
+          "minutes": 0.055,
+          "activeMinutes": 0.034,
+          "activeFrames": 102,
+          "medianActiveFrameDb": -1.205409333191609e-15,
+          "worstActiveFrameDb": -0.00013480795581609288,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149897-0030",
+          "kind": "speech",
+          "minutes": 0.042333333333333334,
+          "activeMinutes": 0.025333333333333333,
+          "activeFrames": 76,
+          "medianActiveFrameDb": -2.1990186033267744e-10,
+          "worstActiveFrameDb": -0.006973205694313955,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149897-0009",
+          "kind": "speech",
+          "minutes": 0.062,
+          "activeMinutes": 0.043,
+          "activeFrames": 129,
+          "medianActiveFrameDb": 0,
+          "worstActiveFrameDb": -0.032736406152376656,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149897-0010",
+          "kind": "speech",
+          "minutes": 0.060333333333333336,
+          "activeMinutes": 0.042666666666666665,
+          "activeFrames": 128,
+          "medianActiveFrameDb": -2.306671299996096e-12,
+          "worstActiveFrameDb": -0.01142475591356315,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149897-0014",
+          "kind": "speech",
+          "minutes": 0.077,
+          "activeMinutes": 0.058,
+          "activeFrames": 174,
+          "medianActiveFrameDb": -2.379478023720309e-13,
+          "worstActiveFrameDb": -7.310087392821057,
+          "activeFramePercentAtMinus6": 0.5747126436781609,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149897-0032",
+          "kind": "speech",
+          "minutes": 0.14466666666666667,
+          "activeMinutes": 0.10566666666666667,
+          "activeFrames": 317,
+          "medianActiveFrameDb": -3.616227999574841e-14,
+          "worstActiveFrameDb": -0.08872453235163347,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149897-0002",
+          "kind": "speech",
+          "minutes": 0.109,
+          "activeMinutes": 0.09266666666666666,
+          "activeFrames": 278,
+          "medianActiveFrameDb": -2.410818666383218e-15,
+          "worstActiveFrameDb": -1.6646635699650794,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149897-0006",
+          "kind": "speech",
+          "minutes": 0.05633333333333333,
+          "activeMinutes": 0.034,
+          "activeFrames": 102,
+          "medianActiveFrameDb": -2.6519005330215403e-15,
+          "worstActiveFrameDb": -0.056113879636535406,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149897-0015",
+          "kind": "speech",
+          "minutes": 0.050666666666666665,
+          "activeMinutes": 0.034333333333333334,
+          "activeFrames": 103,
+          "medianActiveFrameDb": -5.303801066043082e-15,
+          "worstActiveFrameDb": -0.050888658680803195,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149897-0022",
+          "kind": "speech",
+          "minutes": 0.16733333333333333,
+          "activeMinutes": 0.12766666666666668,
+          "activeFrames": 383,
+          "medianActiveFrameDb": -6.282593444595121e-13,
+          "worstActiveFrameDb": -10.114776042592995,
+          "activeFramePercentAtMinus6": 0.5221932114882507,
+          "starts": 1,
+          "startsPer10min": 59.7609561752988,
+          "medianEventMinimumDb": -10.114776042592995,
+          "worstEventMinimumDb": -10.114776042592995,
+          "longestEventMs": 40,
+          "events": [
+            {
+              "startSec": 9.34,
+              "durationMs": 40,
+              "minFrameDb": -10.114776042592995
+            }
+          ]
+        },
+        {
+          "id": "2277-149897-0035",
+          "kind": "speech",
+          "minutes": 0.05733333333333333,
+          "activeMinutes": 0.030666666666666665,
+          "activeFrames": 92,
+          "medianActiveFrameDb": -1.2054093331916108e-14,
+          "worstActiveFrameDb": -2.129126860840428,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149897-0008",
+          "kind": "speech",
+          "minutes": 0.048,
+          "activeMinutes": 0.017,
+          "activeFrames": 51,
+          "medianActiveFrameDb": -5.641315679336766e-14,
+          "worstActiveFrameDb": -4.268601445562119,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149897-0012",
+          "kind": "speech",
+          "minutes": 0.051333333333333335,
+          "activeMinutes": 0.03333333333333333,
+          "activeFrames": 100,
+          "medianActiveFrameDb": -7.493041388864284e-11,
+          "worstActiveFrameDb": -0.0007978943987129318,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149897-0000",
+          "kind": "speech",
+          "minutes": 0.073,
+          "activeMinutes": 0.052333333333333336,
+          "activeFrames": 157,
+          "medianActiveFrameDb": -2.160929597530474e-9,
+          "worstActiveFrameDb": -2.4769222272656215,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149897-0011",
+          "kind": "speech",
+          "minutes": 0.055,
+          "activeMinutes": 0.034333333333333334,
+          "activeFrames": 103,
+          "medianActiveFrameDb": -2.410818666383218e-15,
+          "worstActiveFrameDb": -0.1158845415546294,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149897-0020",
+          "kind": "speech",
+          "minutes": 0.077,
+          "activeMinutes": 0.05433333333333333,
+          "activeFrames": 163,
+          "medianActiveFrameDb": -3.089174822741114e-11,
+          "worstActiveFrameDb": -0.36060577084555573,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149897-0033",
+          "kind": "speech",
+          "minutes": 0.08433333333333333,
+          "activeMinutes": 0.05566666666666667,
+          "activeFrames": 167,
+          "medianActiveFrameDb": -1.9286549331065747e-15,
+          "worstActiveFrameDb": -0.027495539559185357,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149897-0024",
+          "kind": "speech",
+          "minutes": 0.048666666666666664,
+          "activeMinutes": 0.033666666666666664,
+          "activeFrames": 101,
+          "medianActiveFrameDb": -3.3672916858519696e-10,
+          "worstActiveFrameDb": -0.00019218156327526655,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149874-0000",
+          "kind": "speech",
+          "minutes": 0.25833333333333336,
+          "activeMinutes": 0.20733333333333334,
+          "activeFrames": 622,
+          "medianActiveFrameDb": -8.93916045372233e-7,
+          "worstActiveFrameDb": -15.654175793149527,
+          "activeFramePercentAtMinus6": 1.7684887459807075,
+          "starts": 2,
+          "startsPer10min": 77.41935483870968,
+          "medianEventMinimumDb": -13.530955675547775,
+          "worstEventMinimumDb": -15.33770646382189,
+          "longestEventMs": 80,
+          "events": [
+            {
+              "startSec": 12.68,
+              "durationMs": 80,
+              "minFrameDb": -11.72420488727366
+            },
+            {
+              "startSec": 14.92,
+              "durationMs": 60,
+              "minFrameDb": -15.33770646382189
+            }
+          ]
+        },
+        {
+          "id": "2277-149874-0008",
+          "kind": "speech",
+          "minutes": 0.08966666666666667,
+          "activeMinutes": 0.063,
+          "activeFrames": 189,
+          "medianActiveFrameDb": -2.7415105131205377e-7,
+          "worstActiveFrameDb": -1.996666711919778,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149874-0006",
+          "kind": "speech",
+          "minutes": 0.04566666666666667,
+          "activeMinutes": 0.036333333333333336,
+          "activeFrames": 109,
+          "medianActiveFrameDb": -0.0000021897327251951704,
+          "worstActiveFrameDb": -12.21165163296823,
+          "activeFramePercentAtMinus6": 1.834862385321101,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149874-0012",
+          "kind": "speech",
+          "minutes": 0.08466666666666667,
+          "activeMinutes": 0.06166666666666667,
+          "activeFrames": 185,
+          "medianActiveFrameDb": -0.0007269524976769165,
+          "worstActiveFrameDb": -11.226033252131751,
+          "activeFramePercentAtMinus6": 2.7027027027027026,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149874-0011",
+          "kind": "speech",
+          "minutes": 0.041,
+          "activeMinutes": 0.024333333333333332,
+          "activeFrames": 73,
+          "medianActiveFrameDb": -0.00021865321161401976,
+          "worstActiveFrameDb": -13.306734818496375,
+          "activeFramePercentAtMinus6": 4.109589041095891,
+          "starts": 1,
+          "startsPer10min": 243.90243902439025,
+          "medianEventMinimumDb": -13.306734818496375,
+          "worstEventMinimumDb": -13.306734818496375,
+          "longestEventMs": 40,
+          "events": [
+            {
+              "startSec": 1.8,
+              "durationMs": 40,
+              "minFrameDb": -13.306734818496375
+            }
+          ]
+        },
+        {
+          "id": "2277-149874-0015",
+          "kind": "speech",
+          "minutes": 0.07866666666666666,
+          "activeMinutes": 0.06266666666666666,
+          "activeFrames": 188,
+          "medianActiveFrameDb": -7.705780485629838e-7,
+          "worstActiveFrameDb": -10.3491172742584,
+          "activeFramePercentAtMinus6": 1.0638297872340425,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149874-0005",
+          "kind": "speech",
+          "minutes": 0.106,
+          "activeMinutes": 0.07366666666666667,
+          "activeFrames": 221,
+          "medianActiveFrameDb": -3.7702901800488375e-7,
+          "worstActiveFrameDb": -1.6458235292014625,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149874-0003",
+          "kind": "speech",
+          "minutes": 0.12833333333333333,
+          "activeMinutes": 0.10533333333333333,
+          "activeFrames": 316,
+          "medianActiveFrameDb": -0.000007123114267756815,
+          "worstActiveFrameDb": -11.15850158103531,
+          "activeFramePercentAtMinus6": 0.6329113924050633,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149874-0007",
+          "kind": "speech",
+          "minutes": 0.07333333333333333,
+          "activeMinutes": 0.056,
+          "activeFrames": 168,
+          "medianActiveFrameDb": -1.351382135046767e-7,
+          "worstActiveFrameDb": -10.389666485054356,
+          "activeFramePercentAtMinus6": 0.5952380952380952,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149874-0004",
+          "kind": "speech",
+          "minutes": 0.05333333333333334,
+          "activeMinutes": 0.03766666666666667,
+          "activeFrames": 113,
+          "medianActiveFrameDb": -4.842037675412356e-7,
+          "worstActiveFrameDb": -9.876950569321224,
+          "activeFramePercentAtMinus6": 2.6548672566371683,
+          "starts": 1,
+          "startsPer10min": 187.5,
+          "medianEventMinimumDb": -9.876950569321224,
+          "worstEventMinimumDb": -9.876950569321224,
+          "longestEventMs": 40,
+          "events": [
+            {
+              "startSec": 2.54,
+              "durationMs": 40,
+              "minFrameDb": -9.876950569321224
+            }
+          ]
+        },
+        {
+          "id": "2277-149874-0009",
+          "kind": "speech",
+          "minutes": 0.05566666666666667,
+          "activeMinutes": 0.042666666666666665,
+          "activeFrames": 128,
+          "medianActiveFrameDb": -0.0000014254725883175076,
+          "worstActiveFrameDb": -13.412919204770509,
+          "activeFramePercentAtMinus6": 3.90625,
+          "starts": 2,
+          "startsPer10min": 359.2814371257485,
+          "medianEventMinimumDb": -10.704706168691395,
+          "worstEventMinimumDb": -13.412919204770509,
+          "longestEventMs": 40,
+          "events": [
+            {
+              "startSec": 2.8000000000000003,
+              "durationMs": 40,
+              "minFrameDb": -13.412919204770509
+            },
+            {
+              "startSec": 2.86,
+              "durationMs": 40,
+              "minFrameDb": -7.9964931326122795
+            }
+          ]
+        },
+        {
+          "id": "2277-149874-0013",
+          "kind": "speech",
+          "minutes": 0.05266666666666667,
+          "activeMinutes": 0.03766666666666667,
+          "activeFrames": 113,
+          "medianActiveFrameDb": -0.0000013538504243850917,
+          "worstActiveFrameDb": -6.780158632684121,
+          "activeFramePercentAtMinus6": 0.8849557522123894,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149874-0017",
+          "kind": "speech",
+          "minutes": 0.056,
+          "activeMinutes": 0.04066666666666666,
+          "activeFrames": 122,
+          "medianActiveFrameDb": -0.000006802227760821933,
+          "worstActiveFrameDb": -2.986329825648676,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149874-0019",
+          "kind": "speech",
+          "minutes": 0.14066666666666666,
+          "activeMinutes": 0.10866666666666666,
+          "activeFrames": 326,
+          "medianActiveFrameDb": -0.00001765184477887793,
+          "worstActiveFrameDb": -13.97998110161896,
+          "activeFramePercentAtMinus6": 1.8404907975460123,
+          "starts": 2,
+          "startsPer10min": 142.18009478672985,
+          "medianEventMinimumDb": -8.999366975303534,
+          "worstEventMinimumDb": -9.807622783402476,
+          "longestEventMs": 60,
+          "events": [
+            {
+              "startSec": 6.92,
+              "durationMs": 60,
+              "minFrameDb": -9.807622783402476
+            },
+            {
+              "startSec": 7.48,
+              "durationMs": 40,
+              "minFrameDb": -8.19111116720459
+            }
+          ]
+        },
+        {
+          "id": "2277-149874-0002",
+          "kind": "speech",
+          "minutes": 0.08466666666666667,
+          "activeMinutes": 0.059666666666666666,
+          "activeFrames": 179,
+          "medianActiveFrameDb": -0.000016853565070162715,
+          "worstActiveFrameDb": -16.354617515131324,
+          "activeFramePercentAtMinus6": 1.675977653631285,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149874-0020",
+          "kind": "speech",
+          "minutes": 0.123,
+          "activeMinutes": 0.104,
+          "activeFrames": 312,
+          "medianActiveFrameDb": -0.00000837711877571874,
+          "worstActiveFrameDb": -6.218131465932545,
+          "activeFramePercentAtMinus6": 0.32051282051282054,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149874-0001",
+          "kind": "speech",
+          "minutes": 0.11733333333333333,
+          "activeMinutes": 0.097,
+          "activeFrames": 291,
+          "medianActiveFrameDb": -0.0000010163437296613354,
+          "worstActiveFrameDb": -9.469711933316633,
+          "activeFramePercentAtMinus6": 1.3745704467353952,
+          "starts": 1,
+          "startsPer10min": 85.22727272727273,
+          "medianEventMinimumDb": -9.469711933316633,
+          "worstEventMinimumDb": -9.469711933316633,
+          "longestEventMs": 40,
+          "events": [
+            {
+              "startSec": 5.68,
+              "durationMs": 40,
+              "minFrameDb": -9.469711933316633
+            }
+          ]
+        },
+        {
+          "id": "2277-149874-0014",
+          "kind": "speech",
+          "minutes": 0.14333333333333334,
+          "activeMinutes": 0.11833333333333333,
+          "activeFrames": 355,
+          "medianActiveFrameDb": -9.522539504701083e-7,
+          "worstActiveFrameDb": -16.355020985735777,
+          "activeFramePercentAtMinus6": 2.2535211267605635,
+          "starts": 2,
+          "startsPer10min": 139.53488372093022,
+          "medianEventMinimumDb": -12.200981442348507,
+          "worstEventMinimumDb": -16.355020985735777,
+          "longestEventMs": 60,
+          "events": [
+            {
+              "startSec": 2.06,
+              "durationMs": 60,
+              "minFrameDb": -16.355020985735777
+            },
+            {
+              "startSec": 7.3,
+              "durationMs": 40,
+              "minFrameDb": -8.046941898961238
+            }
+          ]
+        },
+        {
+          "id": "2277-149874-0018",
+          "kind": "speech",
+          "minutes": 0.08366666666666667,
+          "activeMinutes": 0.06733333333333333,
+          "activeFrames": 202,
+          "medianActiveFrameDb": -0.00007443037305513994,
+          "worstActiveFrameDb": -16.418912104743526,
+          "activeFramePercentAtMinus6": 3.4653465346534653,
+          "starts": 2,
+          "startsPer10min": 239.0438247011952,
+          "medianEventMinimumDb": -16.09346392152287,
+          "worstEventMinimumDb": -16.418912104743526,
+          "longestEventMs": 80,
+          "events": [
+            {
+              "startSec": 0.58,
+              "durationMs": 40,
+              "minFrameDb": -15.768015738302207
+            },
+            {
+              "startSec": 4.54,
+              "durationMs": 80,
+              "minFrameDb": -16.418912104743526
+            }
+          ]
+        },
+        {
+          "id": "2277-149874-0010",
+          "kind": "speech",
+          "minutes": 0.12366666666666666,
+          "activeMinutes": 0.08633333333333333,
+          "activeFrames": 259,
+          "medianActiveFrameDb": -8.147452454464242e-8,
+          "worstActiveFrameDb": -3.7825574551433006,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2277-149874-0016",
+          "kind": "speech",
+          "minutes": 0.08866666666666667,
+          "activeMinutes": 0.06466666666666666,
+          "activeFrames": 194,
+          "medianActiveFrameDb": -4.306504209877451e-9,
+          "worstActiveFrameDb": -16.07309608427233,
+          "activeFramePercentAtMinus6": 2.0618556701030926,
+          "starts": 1,
+          "startsPer10min": 112.78195488721805,
+          "medianEventMinimumDb": -16.07309608427233,
+          "worstEventMinimumDb": -16.07309608427233,
+          "longestEventMs": 40,
+          "events": [
+            {
+              "startSec": 5.0200000000000005,
+              "durationMs": 40,
+              "minFrameDb": -16.07309608427233
+            }
+          ]
+        },
+        {
+          "id": "2277-149874-0021",
+          "kind": "speech",
+          "minutes": 0.049666666666666665,
+          "activeMinutes": 0.029333333333333333,
+          "activeFrames": 88,
+          "medianActiveFrameDb": -1.9462733267530046e-7,
+          "worstActiveFrameDb": -0.341147563350909,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147960-0013",
+          "kind": "speech",
+          "minutes": 0.044333333333333336,
+          "activeMinutes": 0.029,
+          "activeFrames": 87,
+          "medianActiveFrameDb": -2.711370625018581e-7,
+          "worstActiveFrameDb": -0.14659957940843274,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147960-0008",
+          "kind": "speech",
+          "minutes": 0.10333333333333333,
+          "activeMinutes": 0.07266666666666667,
+          "activeFrames": 218,
+          "medianActiveFrameDb": -4.73815213065326e-8,
+          "worstActiveFrameDb": -4.531641508668141,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147960-0014",
+          "kind": "speech",
+          "minutes": 0.07433333333333333,
+          "activeMinutes": 0.05266666666666667,
+          "activeFrames": 158,
+          "medianActiveFrameDb": -1.7580864785141487e-8,
+          "worstActiveFrameDb": -0.1686765866977899,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147960-0011",
+          "kind": "speech",
+          "minutes": 0.073,
+          "activeMinutes": 0.04933333333333333,
+          "activeFrames": 148,
+          "medianActiveFrameDb": -1.0736033676230713e-9,
+          "worstActiveFrameDb": -0.3526431451711686,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147960-0000",
+          "kind": "speech",
+          "minutes": 0.15033333333333335,
+          "activeMinutes": 0.11466666666666667,
+          "activeFrames": 344,
+          "medianActiveFrameDb": -7.764195573352837e-9,
+          "worstActiveFrameDb": -14.982077279140311,
+          "activeFramePercentAtMinus6": 0.29069767441860467,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147960-0010",
+          "kind": "speech",
+          "minutes": 0.15966666666666668,
+          "activeMinutes": 0.12433333333333334,
+          "activeFrames": 373,
+          "medianActiveFrameDb": -4.487618815455589e-8,
+          "worstActiveFrameDb": -4.820668644755417,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147960-0005",
+          "kind": "speech",
+          "minutes": 0.10966666666666666,
+          "activeMinutes": 0.08133333333333333,
+          "activeFrames": 244,
+          "medianActiveFrameDb": -4.66744817048131e-8,
+          "worstActiveFrameDb": -9.460203936113418,
+          "activeFramePercentAtMinus6": 0.4098360655737705,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147960-0001",
+          "kind": "speech",
+          "minutes": 0.06533333333333333,
+          "activeMinutes": 0.043333333333333335,
+          "activeFrames": 130,
+          "medianActiveFrameDb": -2.794936907767252e-7,
+          "worstActiveFrameDb": -0.20131357732019572,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147960-0015",
+          "kind": "speech",
+          "minutes": 0.026,
+          "activeMinutes": 0.018,
+          "activeFrames": 54,
+          "medianActiveFrameDb": -0.00008350726488166315,
+          "worstActiveFrameDb": -3.884903936816918,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147960-0016",
+          "kind": "speech",
+          "minutes": 0.08133333333333333,
+          "activeMinutes": 0.063,
+          "activeFrames": 189,
+          "medianActiveFrameDb": -3.3962166880939735e-11,
+          "worstActiveFrameDb": -12.993285414439482,
+          "activeFramePercentAtMinus6": 1.0582010582010581,
+          "starts": 1,
+          "startsPer10min": 122.95081967213115,
+          "medianEventMinimumDb": -12.993285414439482,
+          "worstEventMinimumDb": -12.993285414439482,
+          "longestEventMs": 40,
+          "events": [
+            {
+              "startSec": 4.44,
+              "durationMs": 40,
+              "minFrameDb": -12.993285414439482
+            }
+          ]
+        },
+        {
+          "id": "2035-147960-0003",
+          "kind": "speech",
+          "minutes": 0.09733333333333333,
+          "activeMinutes": 0.06766666666666667,
+          "activeFrames": 203,
+          "medianActiveFrameDb": -6.196919840128142e-8,
+          "worstActiveFrameDb": -9.6612321476102,
+          "activeFramePercentAtMinus6": 1.477832512315271,
+          "starts": 1,
+          "startsPer10min": 102.73972602739725,
+          "medianEventMinimumDb": -9.6612321476102,
+          "worstEventMinimumDb": -9.6612321476102,
+          "longestEventMs": 40,
+          "events": [
+            {
+              "startSec": 2.72,
+              "durationMs": 40,
+              "minFrameDb": -9.6612321476102
+            }
+          ]
+        },
+        {
+          "id": "2035-147960-0002",
+          "kind": "speech",
+          "minutes": 0.14733333333333334,
+          "activeMinutes": 0.107,
+          "activeFrames": 321,
+          "medianActiveFrameDb": -3.3939914192808195e-8,
+          "worstActiveFrameDb": -0.4365024985518889,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147960-0006",
+          "kind": "speech",
+          "minutes": 0.055,
+          "activeMinutes": 0.03866666666666667,
+          "activeFrames": 116,
+          "medianActiveFrameDb": -7.905773544558826e-11,
+          "worstActiveFrameDb": -1.1594559623649479,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147960-0007",
+          "kind": "speech",
+          "minutes": 0.07666666666666666,
+          "activeMinutes": 0.05333333333333334,
+          "activeFrames": 160,
+          "medianActiveFrameDb": -1.816021485054222e-10,
+          "worstActiveFrameDb": -2.2906600562672033,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147960-0004",
+          "kind": "speech",
+          "minutes": 0.06933333333333333,
+          "activeMinutes": 0.04566666666666667,
+          "activeFrames": 137,
+          "medianActiveFrameDb": -1.8661004608516442e-8,
+          "worstActiveFrameDb": -0.2570738386402252,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147960-0009",
+          "kind": "speech",
+          "minutes": 0.058333333333333334,
+          "activeMinutes": 0.031,
+          "activeFrames": 93,
+          "medianActiveFrameDb": -9.546939709543655e-7,
+          "worstActiveFrameDb": -1.1709582601145336,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147960-0012",
+          "kind": "speech",
+          "minutes": 0.07066666666666667,
+          "activeMinutes": 0.048,
+          "activeFrames": 144,
+          "medianActiveFrameDb": -3.4239883561534547e-9,
+          "worstActiveFrameDb": -0.6138007253872012,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-152373-0003",
+          "kind": "speech",
+          "minutes": 0.10666666666666667,
+          "activeMinutes": 0.074,
+          "activeFrames": 222,
+          "medianActiveFrameDb": -3.847423573961655e-8,
+          "worstActiveFrameDb": -3.963538115575963,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-152373-0014",
+          "kind": "speech",
+          "minutes": 0.12233333333333334,
+          "activeMinutes": 0.08933333333333333,
+          "activeFrames": 268,
+          "medianActiveFrameDb": -2.860755886991845e-8,
+          "worstActiveFrameDb": -7.66615116002969,
+          "activeFramePercentAtMinus6": 0.373134328358209,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-152373-0005",
+          "kind": "speech",
+          "minutes": 0.4003333333333333,
+          "activeMinutes": 0.3016666666666667,
+          "activeFrames": 905,
+          "medianActiveFrameDb": -1.9525330356260576e-8,
+          "worstActiveFrameDb": -4.545182208416259,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-152373-0006",
+          "kind": "speech",
+          "minutes": 0.12833333333333333,
+          "activeMinutes": 0.08666666666666667,
+          "activeFrames": 260,
+          "medianActiveFrameDb": -3.887955230514778e-9,
+          "worstActiveFrameDb": -2.0369026921961138,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-152373-0002",
+          "kind": "speech",
+          "minutes": 0.15566666666666668,
+          "activeMinutes": 0.10533333333333333,
+          "activeFrames": 316,
+          "medianActiveFrameDb": -4.418357999338368e-9,
+          "worstActiveFrameDb": -2.3680023287235654,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-152373-0013",
+          "kind": "speech",
+          "minutes": 0.341,
+          "activeMinutes": 0.248,
+          "activeFrames": 744,
+          "medianActiveFrameDb": -2.3063659759626857e-8,
+          "worstActiveFrameDb": -8.91613753623886,
+          "activeFramePercentAtMinus6": 0.13440860215053763,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-152373-0016",
+          "kind": "speech",
+          "minutes": 0.10966666666666666,
+          "activeMinutes": 0.073,
+          "activeFrames": 219,
+          "medianActiveFrameDb": -3.14770467842665e-10,
+          "worstActiveFrameDb": -0.1947288407377382,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-152373-0012",
+          "kind": "speech",
+          "minutes": 0.17033333333333334,
+          "activeMinutes": 0.12766666666666668,
+          "activeFrames": 383,
+          "medianActiveFrameDb": -4.5009868805402585e-9,
+          "worstActiveFrameDb": -8.142658673893642,
+          "activeFramePercentAtMinus6": 0.5221932114882507,
+          "starts": 1,
+          "startsPer10min": 58.708414872798436,
+          "medianEventMinimumDb": -8.142658673893642,
+          "worstEventMinimumDb": -8.142658673893642,
+          "longestEventMs": 40,
+          "events": [
+            {
+              "startSec": 9.64,
+              "durationMs": 40,
+              "minFrameDb": -8.142658673893642
+            }
+          ]
+        },
+        {
+          "id": "2035-152373-0015",
+          "kind": "speech",
+          "minutes": 0.14166666666666666,
+          "activeMinutes": 0.10833333333333334,
+          "activeFrames": 325,
+          "medianActiveFrameDb": -7.98019551678839e-11,
+          "worstActiveFrameDb": -3.357923714326085,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-152373-0008",
+          "kind": "speech",
+          "minutes": 0.111,
+          "activeMinutes": 0.07866666666666666,
+          "activeFrames": 236,
+          "medianActiveFrameDb": -7.103203437838508e-8,
+          "worstActiveFrameDb": -0.6566250119906663,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-152373-0017",
+          "kind": "speech",
+          "minutes": 0.13066666666666665,
+          "activeMinutes": 0.09533333333333334,
+          "activeFrames": 286,
+          "medianActiveFrameDb": -5.441386972911941e-9,
+          "worstActiveFrameDb": -0.7232892442677108,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-152373-0000",
+          "kind": "speech",
+          "minutes": 0.131,
+          "activeMinutes": 0.093,
+          "activeFrames": 279,
+          "medianActiveFrameDb": -2.861764709691739e-9,
+          "worstActiveFrameDb": -0.7921658725775099,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-152373-0011",
+          "kind": "speech",
+          "minutes": 0.17433333333333334,
+          "activeMinutes": 0.12566666666666668,
+          "activeFrames": 377,
+          "medianActiveFrameDb": -2.007194009661886e-8,
+          "worstActiveFrameDb": -16.33081352027708,
+          "activeFramePercentAtMinus6": 0.7957559681697612,
+          "starts": 1,
+          "startsPer10min": 57.361376673040155,
+          "medianEventMinimumDb": -16.33081352027708,
+          "worstEventMinimumDb": -16.33081352027708,
+          "longestEventMs": 60,
+          "events": [
+            {
+              "startSec": 10.02,
+              "durationMs": 60,
+              "minFrameDb": -16.33081352027708
+            }
+          ]
+        },
+        {
+          "id": "2035-152373-0010",
+          "kind": "speech",
+          "minutes": 0.12666666666666668,
+          "activeMinutes": 0.089,
+          "activeFrames": 267,
+          "medianActiveFrameDb": -9.830055263654516e-9,
+          "worstActiveFrameDb": -1.844008039233315,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-152373-0004",
+          "kind": "speech",
+          "minutes": 0.12233333333333334,
+          "activeMinutes": 0.082,
+          "activeFrames": 246,
+          "medianActiveFrameDb": -6.23816398233508e-8,
+          "worstActiveFrameDb": -0.5339826622271706,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-152373-0009",
+          "kind": "speech",
+          "minutes": 0.2886666666666667,
+          "activeMinutes": 0.206,
+          "activeFrames": 618,
+          "medianActiveFrameDb": -1.3454894698592157e-9,
+          "worstActiveFrameDb": -3.7857373522838147,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-152373-0018",
+          "kind": "speech",
+          "minutes": 0.1,
+          "activeMinutes": 0.07166666666666667,
+          "activeFrames": 215,
+          "medianActiveFrameDb": -1.687395103112378e-8,
+          "worstActiveFrameDb": -14.616895990164572,
+          "activeFramePercentAtMinus6": 1.3953488372093024,
+          "starts": 1,
+          "startsPer10min": 100,
+          "medianEventMinimumDb": -14.616895990164572,
+          "worstEventMinimumDb": -14.616895990164572,
+          "longestEventMs": 40,
+          "events": [
+            {
+              "startSec": 3.14,
+              "durationMs": 40,
+              "minFrameDb": -14.616895990164572
+            }
+          ]
+        },
+        {
+          "id": "2035-152373-0007",
+          "kind": "speech",
+          "minutes": 0.21566666666666667,
+          "activeMinutes": 0.152,
+          "activeFrames": 456,
+          "medianActiveFrameDb": -6.932141964749169e-8,
+          "worstActiveFrameDb": -16.46191506428274,
+          "activeFramePercentAtMinus6": 0.8771929824561403,
+          "starts": 1,
+          "startsPer10min": 46.36785162287481,
+          "medianEventMinimumDb": -16.46191506428274,
+          "worstEventMinimumDb": -16.46191506428274,
+          "longestEventMs": 80,
+          "events": [
+            {
+              "startSec": 12.3,
+              "durationMs": 80,
+              "minFrameDb": -16.46191506428274
+            }
+          ]
+        },
+        {
+          "id": "2035-152373-0001",
+          "kind": "speech",
+          "minutes": 0.2776666666666667,
+          "activeMinutes": 0.19933333333333333,
+          "activeFrames": 598,
+          "medianActiveFrameDb": -5.453725783963751e-9,
+          "worstActiveFrameDb": -1.932110458120081,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147961-0017",
+          "kind": "speech",
+          "minutes": 0.03333333333333333,
+          "activeMinutes": 0.02266666666666667,
+          "activeFrames": 68,
+          "medianActiveFrameDb": -9.634836800213258e-12,
+          "worstActiveFrameDb": -0.7905825618634086,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147961-0032",
+          "kind": "speech",
+          "minutes": 0.231,
+          "activeMinutes": 0.153,
+          "activeFrames": 459,
+          "medianActiveFrameDb": -1.120548516135064e-12,
+          "worstActiveFrameDb": -2.8049280878352945,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147961-0016",
+          "kind": "speech",
+          "minutes": 0.05433333333333333,
+          "activeMinutes": 0.037333333333333336,
+          "activeFrames": 112,
+          "medianActiveFrameDb": -3.941929601404991e-12,
+          "worstActiveFrameDb": -0.2739728213126769,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147961-0015",
+          "kind": "speech",
+          "minutes": 0.04633333333333333,
+          "activeMinutes": 0.02666666666666667,
+          "activeFrames": 80,
+          "medianActiveFrameDb": -3.874185596880107e-12,
+          "worstActiveFrameDb": -0.06489514018730397,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147961-0029",
+          "kind": "speech",
+          "minutes": 0.062,
+          "activeMinutes": 0.045,
+          "activeFrames": 135,
+          "medianActiveFrameDb": -7.232455999149659e-15,
+          "worstActiveFrameDb": -0.09849799351386031,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147961-0039",
+          "kind": "speech",
+          "minutes": 0.089,
+          "activeMinutes": 0.06433333333333334,
+          "activeFrames": 193,
+          "medianActiveFrameDb": -6.600676859487427e-11,
+          "worstActiveFrameDb": -16.020387253036546,
+          "activeFramePercentAtMinus6": 0.5181347150259067,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147961-0026",
+          "kind": "speech",
+          "minutes": 0.04766666666666667,
+          "activeMinutes": 0.034,
+          "activeFrames": 102,
+          "medianActiveFrameDb": -6.7502922658730165e-15,
+          "worstActiveFrameDb": -0.002462697046993623,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147961-0035",
+          "kind": "speech",
+          "minutes": 0.09066666666666667,
+          "activeMinutes": 0.06166666666666667,
+          "activeFrames": 185,
+          "medianActiveFrameDb": -7.290315647143462e-13,
+          "worstActiveFrameDb": -0.5395528221116256,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147961-0010",
+          "kind": "speech",
+          "minutes": 0.04833333333333333,
+          "activeMinutes": 0.036333333333333336,
+          "activeFrames": 109,
+          "medianActiveFrameDb": -1.9417685373669006e-8,
+          "worstActiveFrameDb": -2.2068420634435086,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147961-0007",
+          "kind": "speech",
+          "minutes": 0.051666666666666666,
+          "activeMinutes": 0.03233333333333333,
+          "activeFrames": 97,
+          "medianActiveFrameDb": -8.974513567487439e-12,
+          "worstActiveFrameDb": -0.03661982747211401,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147961-0040",
+          "kind": "speech",
+          "minutes": 0.08233333333333333,
+          "activeMinutes": 0.059666666666666666,
+          "activeFrames": 179,
+          "medianActiveFrameDb": -2.965306959651459e-13,
+          "worstActiveFrameDb": -0.40055830148592264,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147961-0005",
+          "kind": "speech",
+          "minutes": 0.157,
+          "activeMinutes": 0.105,
+          "activeFrames": 315,
+          "medianActiveFrameDb": -9.181586507059126e-9,
+          "worstActiveFrameDb": -1.0756200199552306,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147961-0013",
+          "kind": "speech",
+          "minutes": 0.083,
+          "activeMinutes": 0.058,
+          "activeFrames": 174,
+          "medianActiveFrameDb": -2.6204122357024685e-8,
+          "worstActiveFrameDb": -1.302261104816301,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147961-0006",
+          "kind": "speech",
+          "minutes": 0.04633333333333333,
+          "activeMinutes": 0.030666666666666665,
+          "activeFrames": 92,
+          "medianActiveFrameDb": -5.2099961117705827e-11,
+          "worstActiveFrameDb": -0.5116101605314184,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147961-0034",
+          "kind": "speech",
+          "minutes": 0.04666666666666667,
+          "activeMinutes": 0.03166666666666667,
+          "activeFrames": 95,
+          "medianActiveFrameDb": -6.635482335756673e-9,
+          "worstActiveFrameDb": -16.477768309761633,
+          "activeFramePercentAtMinus6": 5.2631578947368425,
+          "starts": 1,
+          "startsPer10min": 214.28571428571428,
+          "medianEventMinimumDb": -16.477768309761633,
+          "worstEventMinimumDb": -16.477768309761633,
+          "longestEventMs": 100,
+          "events": [
+            {
+              "startSec": 2.4,
+              "durationMs": 100,
+              "minFrameDb": -16.477768309761633
+            }
+          ]
+        },
+        {
+          "id": "2035-147961-0008",
+          "kind": "speech",
+          "minutes": 0.07066666666666667,
+          "activeMinutes": 0.051666666666666666,
+          "activeFrames": 155,
+          "medianActiveFrameDb": -8.787676576215323e-9,
+          "worstActiveFrameDb": -0.21900441633682705,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147961-0031",
+          "kind": "speech",
+          "minutes": 0.059,
+          "activeMinutes": 0.038,
+          "activeFrames": 114,
+          "medianActiveFrameDb": -2.6398464396897043e-13,
+          "worstActiveFrameDb": -6.143426426520293,
+          "activeFramePercentAtMinus6": 0.8771929824561403,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147961-0024",
+          "kind": "speech",
+          "minutes": 0.06333333333333334,
+          "activeMinutes": 0.033666666666666664,
+          "activeFrames": 101,
+          "medianActiveFrameDb": -0.0000012681437510309847,
+          "worstActiveFrameDb": -16.457948754449554,
+          "activeFramePercentAtMinus6": 3.9603960396039604,
+          "starts": 1,
+          "startsPer10min": 157.89473684210526,
+          "medianEventMinimumDb": -16.457948754449554,
+          "worstEventMinimumDb": -16.457948754449554,
+          "longestEventMs": 80,
+          "events": [
+            {
+              "startSec": 2.24,
+              "durationMs": 80,
+              "minFrameDb": -16.457948754449554
+            }
+          ]
+        },
+        {
+          "id": "2035-147961-0027",
+          "kind": "speech",
+          "minutes": 0.04766666666666667,
+          "activeMinutes": 0.013,
+          "activeFrames": 39,
+          "medianActiveFrameDb": -5.4966665593537714e-14,
+          "worstActiveFrameDb": -4.776080704175698,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147961-0022",
+          "kind": "speech",
+          "minutes": 0.056666666666666664,
+          "activeMinutes": 0.034333333333333334,
+          "activeFrames": 103,
+          "medianActiveFrameDb": -3.956892590340552e-9,
+          "worstActiveFrameDb": -16.4781366469525,
+          "activeFramePercentAtMinus6": 4.854368932038835,
+          "starts": 1,
+          "startsPer10min": 176.47058823529412,
+          "medianEventMinimumDb": -16.4781366469525,
+          "worstEventMinimumDb": -16.4781366469525,
+          "longestEventMs": 100,
+          "events": [
+            {
+              "startSec": 2.7800000000000002,
+              "durationMs": 100,
+              "minFrameDb": -16.4781366469525
+            }
+          ]
+        },
+        {
+          "id": "2035-147961-0018",
+          "kind": "speech",
+          "minutes": 0.093,
+          "activeMinutes": 0.06633333333333333,
+          "activeFrames": 199,
+          "medianActiveFrameDb": -8.303516684130235e-9,
+          "worstActiveFrameDb": -2.9649525799943586,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147961-0023",
+          "kind": "speech",
+          "minutes": 0.07166666666666667,
+          "activeMinutes": 0.056666666666666664,
+          "activeFrames": 170,
+          "medianActiveFrameDb": 0,
+          "worstActiveFrameDb": -1.8169533732217322,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147961-0000",
+          "kind": "speech",
+          "minutes": 0.251,
+          "activeMinutes": 0.16533333333333333,
+          "activeFrames": 496,
+          "medianActiveFrameDb": -6.340887040003796e-11,
+          "worstActiveFrameDb": -15.5975512337439,
+          "activeFramePercentAtMinus6": 0.20161290322580644,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147961-0003",
+          "kind": "speech",
+          "minutes": 0.04466666666666667,
+          "activeMinutes": 0.023666666666666666,
+          "activeFrames": 71,
+          "medianActiveFrameDb": -2.039167343416045e-9,
+          "worstActiveFrameDb": -2.772548678660343,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147961-0012",
+          "kind": "speech",
+          "minutes": 0.067,
+          "activeMinutes": 0.03866666666666667,
+          "activeFrames": 116,
+          "medianActiveFrameDb": -1.570054363846714e-7,
+          "worstActiveFrameDb": -11.223343981005844,
+          "activeFramePercentAtMinus6": 1.7241379310344827,
+          "starts": 1,
+          "startsPer10min": 149.2537313432836,
+          "medianEventMinimumDb": -11.223343981005844,
+          "worstEventMinimumDb": -11.223343981005844,
+          "longestEventMs": 40,
+          "events": [
+            {
+              "startSec": 1.94,
+              "durationMs": 40,
+              "minFrameDb": -11.223343981005844
+            }
+          ]
+        },
+        {
+          "id": "2035-147961-0025",
+          "kind": "speech",
+          "minutes": 0.092,
+          "activeMinutes": 0.03933333333333333,
+          "activeFrames": 118,
+          "medianActiveFrameDb": -3.688812654519176e-8,
+          "worstActiveFrameDb": -0.9712537790903554,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147961-0011",
+          "kind": "speech",
+          "minutes": 0.09533333333333334,
+          "activeMinutes": 0.06366666666666666,
+          "activeFrames": 191,
+          "medianActiveFrameDb": -1.0363274173543062e-7,
+          "worstActiveFrameDb": -3.1762706579603184,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147961-0021",
+          "kind": "speech",
+          "minutes": 0.18133333333333335,
+          "activeMinutes": 0.126,
+          "activeFrames": 378,
+          "medianActiveFrameDb": -1.62164681925798e-10,
+          "worstActiveFrameDb": -3.451169976075861,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147961-0014",
+          "kind": "speech",
+          "minutes": 0.06533333333333333,
+          "activeMinutes": 0.043666666666666666,
+          "activeFrames": 131,
+          "medianActiveFrameDb": -2.686905531936389e-8,
+          "worstActiveFrameDb": -9.40496690773982,
+          "activeFramePercentAtMinus6": 1.5267175572519085,
+          "starts": 1,
+          "startsPer10min": 153.0612244897959,
+          "medianEventMinimumDb": -9.40496690773982,
+          "worstEventMinimumDb": -9.40496690773982,
+          "longestEventMs": 40,
+          "events": [
+            {
+              "startSec": 3.2600000000000002,
+              "durationMs": 40,
+              "minFrameDb": -9.40496690773982
+            }
+          ]
+        },
+        {
+          "id": "2035-147961-0019",
+          "kind": "speech",
+          "minutes": 0.07933333333333334,
+          "activeMinutes": 0.052,
+          "activeFrames": 156,
+          "medianActiveFrameDb": -2.3720872857894875e-7,
+          "worstActiveFrameDb": -0.5384313012091285,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147961-0004",
+          "kind": "speech",
+          "minutes": 0.09933333333333333,
+          "activeMinutes": 0.075,
+          "activeFrames": 225,
+          "medianActiveFrameDb": -1.3450298732503226e-8,
+          "worstActiveFrameDb": -6.800056065641358,
+          "activeFramePercentAtMinus6": 0.4444444444444444,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147961-0033",
+          "kind": "speech",
+          "minutes": 0.03233333333333333,
+          "activeMinutes": 0.023666666666666666,
+          "activeFrames": 71,
+          "medianActiveFrameDb": 0,
+          "worstActiveFrameDb": -0.027624809806704474,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147961-0009",
+          "kind": "speech",
+          "minutes": 0.04766666666666667,
+          "activeMinutes": 0.028666666666666667,
+          "activeFrames": 86,
+          "medianActiveFrameDb": -4.833691426098785e-13,
+          "worstActiveFrameDb": -0.817039813472628,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147961-0037",
+          "kind": "speech",
+          "minutes": 0.08033333333333334,
+          "activeMinutes": 0.058,
+          "activeFrames": 174,
+          "medianActiveFrameDb": -3.582958701997448e-11,
+          "worstActiveFrameDb": -3.5592487172816423,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147961-0030",
+          "kind": "speech",
+          "minutes": 0.064,
+          "activeMinutes": 0.050666666666666665,
+          "activeFrames": 152,
+          "medianActiveFrameDb": -2.5043552974647385e-9,
+          "worstActiveFrameDb": -2.7395763748473874,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147961-0001",
+          "kind": "speech",
+          "minutes": 0.07333333333333333,
+          "activeMinutes": 0.052333333333333336,
+          "activeFrames": 157,
+          "medianActiveFrameDb": -3.4039023781225186e-10,
+          "worstActiveFrameDb": -5.986821776959866,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147961-0002",
+          "kind": "speech",
+          "minutes": 0.11633333333333333,
+          "activeMinutes": 0.082,
+          "activeFrames": 246,
+          "medianActiveFrameDb": -7.809972433021461e-10,
+          "worstActiveFrameDb": -16.478131484599356,
+          "activeFramePercentAtMinus6": 2.845528455284553,
+          "starts": 1,
+          "startsPer10min": 85.95988538681948,
+          "medianEventMinimumDb": -16.478131484599356,
+          "worstEventMinimumDb": -16.478131484599356,
+          "longestEventMs": 140,
+          "events": [
+            {
+              "startSec": 6.1000000000000005,
+              "durationMs": 140,
+              "minFrameDb": -16.478131484599356
+            }
+          ]
+        },
+        {
+          "id": "2035-147961-0020",
+          "kind": "speech",
+          "minutes": 0.060333333333333336,
+          "activeMinutes": 0.04733333333333333,
+          "activeFrames": 142,
+          "medianActiveFrameDb": -7.627933341916549e-8,
+          "worstActiveFrameDb": -7.00307874237636,
+          "activeFramePercentAtMinus6": 0.704225352112676,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147961-0038",
+          "kind": "speech",
+          "minutes": 0.07833333333333334,
+          "activeMinutes": 0.058,
+          "activeFrames": 174,
+          "medianActiveFrameDb": -3.1967913573024197e-10,
+          "worstActiveFrameDb": -2.0819207092425747,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "2035-147961-0036",
+          "kind": "speech",
+          "minutes": 0.026,
+          "activeMinutes": 0.019666666666666666,
+          "activeFrames": 59,
+          "medianActiveFrameDb": 0,
+          "worstActiveFrameDb": -0.3007385924750136,
+          "activeFramePercentAtMinus6": 0,
+          "starts": 0,
+          "startsPer10min": 0,
+          "medianEventMinimumDb": null,
+          "worstEventMinimumDb": null,
+          "longestEventMs": 0,
+          "events": []
+        },
+        {
+          "id": "dreams",
+          "kind": "music",
+          "minutes": 6,
+          "activeMinutes": 5.941666666666666,
+          "activeFrames": 17825,
+          "medianActiveFrameDb": -0.31289879678821575,
+          "worstActiveFrameDb": -16.419525619668846,
+          "activeFramePercentAtMinus6": 1.4474053295932678,
+          "starts": 6,
+          "startsPer10min": 10,
+          "medianEventMinimumDb": -9.676429463184856,
+          "worstEventMinimumDb": -16.419525619668846,
+          "longestEventMs": 3120,
+          "events": [
+            {
+              "startSec": 95.04,
+              "durationMs": 3120,
+              "minFrameDb": -16.38302097935086
+            },
+            {
+              "startSec": 98.24000000000001,
+              "durationMs": 40,
+              "minFrameDb": -6.517220090697297
+            },
+            {
+              "startSec": 98.34,
+              "durationMs": 200,
+              "minFrameDb": -9.79824003414423
+            },
+            {
+              "startSec": 164.98,
+              "durationMs": 120,
+              "minFrameDb": -8.818655125365584
+            },
+            {
+              "startSec": 288.5,
+              "durationMs": 320,
+              "minFrameDb": -9.55461889222548
+            },
+            {
+              "startSec": 289.74,
+              "durationMs": 1260,
+              "minFrameDb": -16.419525619668846
+            }
+          ]
+        },
+        {
+          "id": "long-dark",
+          "kind": "music",
+          "minutes": 6,
+          "activeMinutes": 6,
+          "activeFrames": 18000,
+          "medianActiveFrameDb": -0.018092363391568927,
+          "worstActiveFrameDb": -14.066027546732922,
+          "activeFramePercentAtMinus6": 0.5,
+          "starts": 19,
+          "startsPer10min": 31.666666666666668,
+          "medianEventMinimumDb": -7.420974917928436,
+          "worstEventMinimumDb": -14.066027546732922,
+          "longestEventMs": 400,
+          "events": [
+            {
+              "startSec": 86.84,
+              "durationMs": 60,
+              "minFrameDb": -7.8268104538565915
+            },
+            {
+              "startSec": 97.86,
+              "durationMs": 40,
+              "minFrameDb": -9.15504107259379
+            },
+            {
+              "startSec": 158.92000000000002,
+              "durationMs": 100,
+              "minFrameDb": -7.873284103694068
+            },
+            {
+              "startSec": 159.1,
+              "durationMs": 40,
+              "minFrameDb": -6.810512365564976
+            },
+            {
+              "startSec": 159.16,
+              "durationMs": 40,
+              "minFrameDb": -6.3499585330151795
+            },
+            {
+              "startSec": 161.46,
+              "durationMs": 40,
+              "minFrameDb": -7.420974917928436
+            },
+            {
+              "startSec": 167.06,
+              "durationMs": 40,
+              "minFrameDb": -7.032870537246608
+            },
+            {
+              "startSec": 167.12,
+              "durationMs": 40,
+              "minFrameDb": -6.995155426806939
+            },
+            {
+              "startSec": 167.22,
+              "durationMs": 40,
+              "minFrameDb": -6.416698129698963
+            },
+            {
+              "startSec": 217.04,
+              "durationMs": 400,
+              "minFrameDb": -9.677382868269614
+            },
+            {
+              "startSec": 217.46,
+              "durationMs": 100,
+              "minFrameDb": -6.722443387761401
+            },
+            {
+              "startSec": 219.72,
+              "durationMs": 40,
+              "minFrameDb": -6.420955023066464
+            },
+            {
+              "startSec": 221.44,
+              "durationMs": 40,
+              "minFrameDb": -7.556609686861499
+            },
+            {
+              "startSec": 244.62,
+              "durationMs": 40,
+              "minFrameDb": -10.78948645329893
+            },
+            {
+              "startSec": 255.66,
+              "durationMs": 40,
+              "minFrameDb": -11.096645446244757
+            },
+            {
+              "startSec": 283.40000000000003,
+              "durationMs": 60,
+              "minFrameDb": -14.066027546732922
+            },
+            {
+              "startSec": 294.82,
+              "durationMs": 40,
+              "minFrameDb": -6.13343271192352
+            },
+            {
+              "startSec": 302.88,
+              "durationMs": 40,
+              "minFrameDb": -8.036473406107842
+            },
+            {
+              "startSec": 358.26,
+              "durationMs": 100,
+              "minFrameDb": -6.937581428277295
+            }
+          ]
+        },
+        {
+          "id": "cipher",
+          "kind": "music",
+          "minutes": 3.5,
+          "activeMinutes": 3.5,
+          "activeFrames": 10500,
+          "medianActiveFrameDb": -8.49521868440763,
+          "worstActiveFrameDb": -16.466999431166116,
+          "activeFramePercentAtMinus6": 61.65714285714286,
+          "starts": 231,
+          "startsPer10min": 660,
+          "medianEventMinimumDb": -12.336893160366714,
+          "worstEventMinimumDb": -16.466999431166116,
+          "longestEventMs": 3160,
+          "events": [
+            {
+              "startSec": 3.64,
+              "durationMs": 620,
+              "minFrameDb": -12.202224831566543
+            },
+            {
+              "startSec": 4.84,
+              "durationMs": 360,
+              "minFrameDb": -9.420910345532942
+            },
+            {
+              "startSec": 5.24,
+              "durationMs": 140,
+              "minFrameDb": -8.593198271648246
+            },
+            {
+              "startSec": 5.46,
+              "durationMs": 100,
+              "minFrameDb": -7.7039895713111335
+            },
+            {
+              "startSec": 5.66,
+              "durationMs": 360,
+              "minFrameDb": -8.308852466824302
+            },
+            {
+              "startSec": 6.0600000000000005,
+              "durationMs": 760,
+              "minFrameDb": -11.389592489795245
+            },
+            {
+              "startSec": 6.88,
+              "durationMs": 100,
+              "minFrameDb": -9.374286961014974
+            },
+            {
+              "startSec": 7.0200000000000005,
+              "durationMs": 40,
+              "minFrameDb": -6.774147391978357
+            },
+            {
+              "startSec": 8.16,
+              "durationMs": 120,
+              "minFrameDb": -7.181584214311379
+            },
+            {
+              "startSec": 8.44,
+              "durationMs": 380,
+              "minFrameDb": -9.41526805381939
+            },
+            {
+              "startSec": 9.26,
+              "durationMs": 240,
+              "minFrameDb": -8.837433654162208
+            },
+            {
+              "startSec": 9.52,
+              "durationMs": 80,
+              "minFrameDb": -7.520862287504969
+            },
+            {
+              "startSec": 9.620000000000001,
+              "durationMs": 40,
+              "minFrameDb": -6.799485218839292
+            },
+            {
+              "startSec": 9.84,
+              "durationMs": 180,
+              "minFrameDb": -9.261620618162272
+            },
+            {
+              "startSec": 10.06,
+              "durationMs": 620,
+              "minFrameDb": -10.630066005076245
+            },
+            {
+              "startSec": 11.040000000000001,
+              "durationMs": 60,
+              "minFrameDb": -6.899915590420093
+            },
+            {
+              "startSec": 11.18,
+              "durationMs": 420,
+              "minFrameDb": -9.141379158485064
+            },
+            {
+              "startSec": 11.64,
+              "durationMs": 160,
+              "minFrameDb": -8.75450855266596
+            },
+            {
+              "startSec": 12.120000000000001,
+              "durationMs": 200,
+              "minFrameDb": -6.849813768978237
+            },
+            {
+              "startSec": 12.46,
+              "durationMs": 760,
+              "minFrameDb": -12.638847588443483
+            },
+            {
+              "startSec": 13.280000000000001,
+              "durationMs": 60,
+              "minFrameDb": -7.347666171675115
+            },
+            {
+              "startSec": 13.42,
+              "durationMs": 80,
+              "minFrameDb": -8.20447087263068
+            },
+            {
+              "startSec": 13.76,
+              "durationMs": 60,
+              "minFrameDb": -6.690424945243597
+            },
+            {
+              "startSec": 14.620000000000001,
+              "durationMs": 60,
+              "minFrameDb": -6.972365386513544
+            },
+            {
+              "startSec": 14.76,
+              "durationMs": 40,
+              "minFrameDb": -6.424440584985768
+            },
+            {
+              "startSec": 14.84,
+              "durationMs": 800,
+              "minFrameDb": -12.262335279491118
+            },
+            {
+              "startSec": 16.16,
+              "durationMs": 140,
+              "minFrameDb": -10.329947886624888
+            },
+            {
+              "startSec": 16.32,
+              "durationMs": 920,
+              "minFrameDb": -15.290242637685967
+            },
+            {
+              "startSec": 17.32,
+              "durationMs": 60,
+              "minFrameDb": -6.830422121875975
+            },
+            {
+              "startSec": 17.46,
+              "durationMs": 100,
+              "minFrameDb": -13.236718580598815
+            },
+            {
+              "startSec": 17.62,
+              "durationMs": 2620,
+              "minFrameDb": -15.512829297517523
+            },
+            {
+              "startSec": 20.26,
+              "durationMs": 60,
+              "minFrameDb": -12.338047254292796
+            },
+            {
+              "startSec": 20.52,
+              "durationMs": 80,
+              "minFrameDb": -10.373888922545426
+            },
+            {
+              "startSec": 20.66,
+              "durationMs": 40,
+              "minFrameDb": -12.100094861450252
+            },
+            {
+              "startSec": 20.82,
+              "durationMs": 1800,
+              "minFrameDb": -14.373001272930196
+            },
+            {
+              "startSec": 22.66,
+              "durationMs": 980,
+              "minFrameDb": -15.32936471172084
+            },
+            {
+              "startSec": 23.72,
+              "durationMs": 220,
+              "minFrameDb": -12.574284708433922
+            },
+            {
+              "startSec": 24.02,
+              "durationMs": 2620,
+              "minFrameDb": -15.982173937001638
+            },
+            {
+              "startSec": 26.66,
+              "durationMs": 40,
+              "minFrameDb": -11.160830489629097
+            },
+            {
+              "startSec": 26.92,
+              "durationMs": 200,
+              "minFrameDb": -13.238578942421263
+            },
+            {
+              "startSec": 27.22,
+              "durationMs": 2820,
+              "minFrameDb": -15.292481000117483
+            },
+            {
+              "startSec": 30.12,
+              "durationMs": 40,
+              "minFrameDb": -6.718441069440141
+            },
+            {
+              "startSec": 30.26,
+              "durationMs": 60,
+              "minFrameDb": -12.204623972361315
+            },
+            {
+              "startSec": 30.42,
+              "durationMs": 1220,
+              "minFrameDb": -15.247437059394265
+            },
+            {
+              "startSec": 31.7,
+              "durationMs": 1340,
+              "minFrameDb": -15.189447749462314
+            },
+            {
+              "startSec": 33.06,
+              "durationMs": 40,
+              "minFrameDb": -11.778148908770888
+            },
+            {
+              "startSec": 33.46,
+              "durationMs": 60,
+              "minFrameDb": -12.901780239223513
+            },
+            {
+              "startSec": 33.56,
+              "durationMs": 40,
+              "minFrameDb": -7.191292824813749
+            },
+            {
+              "startSec": 33.62,
+              "durationMs": 300,
+              "minFrameDb": -13.386782108579833
+            },
+            {
+              "startSec": 33.96,
+              "durationMs": 40,
+              "minFrameDb": -6.6064782186031445
+            },
+            {
+              "startSec": 34.02,
+              "durationMs": 2420,
+              "minFrameDb": -15.077358382631745
+            },
+            {
+              "startSec": 36.5,
+              "durationMs": 60,
+              "minFrameDb": -9.920756470785008
+            },
+            {
+              "startSec": 36.660000000000004,
+              "durationMs": 60,
+              "minFrameDb": -11.716031408296798
+            },
+            {
+              "startSec": 36.800000000000004,
+              "durationMs": 1260,
+              "minFrameDb": -16.060968050713374
+            },
+            {
+              "startSec": 38.08,
+              "durationMs": 1360,
+              "minFrameDb": -14.809641372242018
+            },
+            {
+              "startSec": 39.46,
+              "durationMs": 180,
+              "minFrameDb": -12.134606180906784
+            },
+            {
+              "startSec": 39.7,
+              "durationMs": 60,
+              "minFrameDb": -11.131912566443024
+            },
+            {
+              "startSec": 39.86,
+              "durationMs": 140,
+              "minFrameDb": -11.895603699872828
+            },
+            {
+              "startSec": 40.02,
+              "durationMs": 60,
+              "minFrameDb": -11.240408744082806
+            },
+            {
+              "startSec": 40.1,
+              "durationMs": 2740,
+              "minFrameDb": -16.387685860839582
+            },
+            {
+              "startSec": 42.9,
+              "durationMs": 3140,
+              "minFrameDb": -16.393854131181207
+            },
+            {
+              "startSec": 46.1,
+              "durationMs": 3160,
+              "minFrameDb": -16.466999431166116
+            },
+            {
+              "startSec": 49.300000000000004,
+              "durationMs": 3140,
+              "minFrameDb": -16.327400271012138
+            },
+            {
+              "startSec": 52.480000000000004,
+              "durationMs": 320,
+              "minFrameDb": -16.407118668689474
+            },
+            {
+              "startSec": 52.82,
+              "durationMs": 220,
+              "minFrameDb": -12.93909571748085
+            },
+            {
+              "startSec": 53.06,
+              "durationMs": 2580,
+              "minFrameDb": -16.46507947489961
+            },
+            {
+              "startSec": 55.7,
+              "durationMs": 3140,
+              "minFrameDb": -16.453020899259386
+            },
+            {
+              "startSec": 58.92,
+              "durationMs": 120,
+              "minFrameDb": -11.368872730716696
+            },
+            {
+              "startSec": 59.06,
+              "durationMs": 80,
+              "minFrameDb": -13.630871732967496
+            },
+            {
+              "startSec": 59.22,
+              "durationMs": 2820,
+              "minFrameDb": -16.40574064846542
+            },
+            {
+              "startSec": 62.1,
+              "durationMs": 3140,
+              "minFrameDb": -16.353592083671764
+            },
+            {
+              "startSec": 65.32000000000001,
+              "durationMs": 40,
+              "minFrameDb": -9.67358698675553
+            },
+            {
+              "startSec": 65.46000000000001,
+              "durationMs": 60,
+              "minFrameDb": -13.788677229892983
+            },
+            {
+              "startSec": 65.62,
+              "durationMs": 2820,
+              "minFrameDb": -16.28032349935846
+            },
+            {
+              "startSec": 68.46000000000001,
+              "durationMs": 1320,
+              "minFrameDb": -15.108960007258446
+            },
+            {
+              "startSec": 69.86,
+              "durationMs": 180,
+              "minFrameDb": -11.156563001717227
+            },
+            {
+              "startSec": 70.10000000000001,
+              "durationMs": 140,
+              "minFrameDb": -12.907987507718397
+            },
+            {
+              "startSec": 70.26,
+              "durationMs": 60,
+              "minFrameDb": -13.39561103812567
+            },
+            {
+              "startSec": 70.42,
+              "durationMs": 40,
+              "minFrameDb": -12.62050000155974
+            },
+            {
+              "startSec": 70.5,
+              "durationMs": 100,
+              "minFrameDb": -7.1302893006608965
+            },
+            {
+              "startSec": 70.66,
+              "durationMs": 980,
+              "minFrameDb": -14.28981651313509
+            },
+            {
+              "startSec": 71.66,
+              "durationMs": 1140,
+              "minFrameDb": -14.345982033586003
+            },
+            {
+              "startSec": 72.82000000000001,
+              "durationMs": 200,
+              "minFrameDb": -13.911123432861858
+            },
+            {
+              "startSec": 73.06,
+              "durationMs": 60,
+              "minFrameDb": -11.91163926154903
+            },
+            {
+              "startSec": 73.3,
+              "durationMs": 100,
+              "minFrameDb": -11.537029782062874
+            },
+            {
+              "startSec": 73.46000000000001,
+              "durationMs": 380,
+              "minFrameDb": -13.707443576806142
+            },
+            {
+              "startSec": 73.86,
+              "durationMs": 1020,
+              "minFrameDb": -15.68051952538359
+            },
+            {
+              "startSec": 74.9,
+              "durationMs": 1060,
+              "minFrameDb": -15.324712248139639
+            },
+            {
+              "startSec": 76.02,
+              "durationMs": 420,
+              "minFrameDb": -11.20918823965168
+            },
+            {
+              "startSec": 76.48,
+              "durationMs": 260,
+              "minFrameDb": -14.438033291264244
+            },
+            {
+              "startSec": 76.82000000000001,
+              "durationMs": 40,
+              "minFrameDb": -12.182919899540348
+            },
+            {
+              "startSec": 76.92,
+              "durationMs": 40,
+              "minFrameDb": -6.364095514934483
+            },
+            {
+              "startSec": 77.06,
+              "durationMs": 340,
+              "minFrameDb": -13.9989039564087
+            },
+            {
+              "startSec": 77.46000000000001,
+              "durationMs": 600,
+              "minFrameDb": -14.98154856238977
+            },
+            {
+              "startSec": 78.08,
+              "durationMs": 920,
+              "minFrameDb": -15.698872828324589
+            },
+            {
+              "startSec": 79.06,
+              "durationMs": 120,
+              "minFrameDb": -11.901166595439612
+            },
+            {
+              "startSec": 79.22,
+              "durationMs": 200,
+              "minFrameDb": -13.715950717849639
+            },
+            {
+              "startSec": 79.46000000000001,
+              "durationMs": 60,
+              "minFrameDb": -13.441331046405498
+            },
+            {
+              "startSec": 79.7,
+              "durationMs": 120,
+              "minFrameDb": -9.474164930037121
+            },
+            {
+              "startSec": 79.86,
+              "durationMs": 320,
+              "minFrameDb": -13.326480742746618
+            },
+            {
+              "startSec": 80.26,
+              "durationMs": 1000,
+              "minFrameDb": -15.418481259967713
+            },
+            {
+              "startSec": 81.28,
+              "durationMs": 1320,
+              "minFrameDb": -15.262468140527323
+            },
+            {
+              "startSec": 82.66,
+              "durationMs": 180,
+              "minFrameDb": -11.502833822264748
+            },
+            {
+              "startSec": 82.9,
+              "durationMs": 220,
+              "minFrameDb": -13.693792225240829
+            },
+            {
+              "startSec": 83.22,
+              "durationMs": 40,
+              "minFrameDb": -12.033552049426362
+            },
+            {
+              "startSec": 83.3,
+              "durationMs": 60,
+              "minFrameDb": -7.7907765864641965
+            },
+            {
+              "startSec": 83.38,
+              "durationMs": 820,
+              "minFrameDb": -14.471924787279406
+            },
+            {
+              "startSec": 84.22,
+              "durationMs": 160,
+              "minFrameDb": -12.67319540004847
+            },
+            {
+              "startSec": 84.4,
+              "durationMs": 40,
+              "minFrameDb": -8.518445446190837
+            },
+            {
+              "startSec": 84.48,
+              "durationMs": 1120,
+              "minFrameDb": -14.650762150119444
+            },
+            {
+              "startSec": 85.62,
+              "durationMs": 220,
+              "minFrameDb": -14.45821443133511
+            },
+            {
+              "startSec": 85.86,
+              "durationMs": 40,
+              "minFrameDb": -12.808140220621878
+            },
+            {
+              "startSec": 86.12,
+              "durationMs": 80,
+              "minFrameDb": -8.715515666351326
+            },
+            {
+              "startSec": 86.26,
+              "durationMs": 320,
+              "minFrameDb": -12.603156982586139
+            },
+            {
+              "startSec": 86.66,
+              "durationMs": 980,
+              "minFrameDb": -14.409829899946011
+            },
+            {
+              "startSec": 87.66,
+              "durationMs": 1100,
+              "minFrameDb": -15.29967373415322
+            },
+            {
+              "startSec": 88.82000000000001,
+              "durationMs": 220,
+              "minFrameDb": -9.781279774345235
+            },
+            {
+              "startSec": 89.06,
+              "durationMs": 180,
+              "minFrameDb": -11.489108908041679
+            },
+            {
+              "startSec": 89.26,
+              "durationMs": 300,
+              "minFrameDb": -14.059669403183337
+            },
+            {
+              "startSec": 89.62,
+              "durationMs": 840,
+              "minFrameDb": -15.37704497921494
+            },
+            {
+              "startSec": 90.48,
+              "durationMs": 1520,
+              "minFrameDb": -12.079248000047096
+            },
+            {
+              "startSec": 92.26,
+              "durationMs": 40,
+              "minFrameDb": -6.6813049814195296
+            },
+            {
+              "startSec": 93.26,
+              "durationMs": 1560,
+              "minFrameDb": -14.65779525668915
+            },
+            {
+              "startSec": 94.84,
+              "durationMs": 140,
+              "minFrameDb": -8.525578372224548
+            },
+            {
+              "startSec": 95.7,
+              "durationMs": 200,
+              "minFrameDb": -9.119880511808429
+            },
+            {
+              "startSec": 96.08,
+              "durationMs": 200,
+              "minFrameDb": -10.222875656555694
+            },
+            {
+              "startSec": 118.82000000000001,
+              "durationMs": 820,
+              "minFrameDb": -16.36314296284654
+            },
+            {
+              "startSec": 119.7,
+              "durationMs": 3140,
+              "minFrameDb": -16.417082305670757
+            },
+            {
+              "startSec": 122.92,
+              "durationMs": 40,
+              "minFrameDb": -7.602435331228166
+            },
+            {
+              "startSec": 123.06,
+              "durationMs": 60,
+              "minFrameDb": -13.070495537298415
+            },
+            {
+              "startSec": 123.16,
+              "durationMs": 40,
+              "minFrameDb": -6.638667224449949
+            },
+            {
+              "startSec": 123.22,
+              "durationMs": 2820,
+              "minFrameDb": -16.417045989274502
+            },
+            {
+              "startSec": 126.10000000000001,
+              "durationMs": 3040,
+              "minFrameDb": -16.443171764090142
+            },
+            {
+              "startSec": 129.32,
+              "durationMs": 60,
+              "minFrameDb": -9.378862974449799
+            },
+            {
+              "startSec": 129.46,
+              "durationMs": 140,
+              "minFrameDb": -15.19691419860636
+            },
+            {
+              "startSec": 129.62,
+              "durationMs": 2820,
+              "minFrameDb": -16.416675047506246
+            },
+            {
+              "startSec": 132.5,
+              "durationMs": 3020,
+              "minFrameDb": -16.45561949000541
+            },
+            {
+              "startSec": 135.86,
+              "durationMs": 2980,
+              "minFrameDb": -16.421920155125594
+            },
+            {
+              "startSec": 138.9,
+              "durationMs": 3040,
+              "minFrameDb": -16.415898765534564
+            },
+            {
+              "startSec": 142.1,
+              "durationMs": 2400,
+              "minFrameDb": -16.40647635092514
+            },
+            {
+              "startSec": 144.82,
+              "durationMs": 220,
+              "minFrameDb": -12.336893160366714
+            },
+            {
+              "startSec": 145.26,
+              "durationMs": 1340,
+              "minFrameDb": -15.463831871797883
+            },
+            {
+              "startSec": 146.62,
+              "durationMs": 40,
+              "minFrameDb": -6.761600061792917
+            },
+            {
+              "startSec": 146.82,
+              "durationMs": 40,
+              "minFrameDb": -9.727858140221176
+            },
+            {
+              "startSec": 146.88,
+              "durationMs": 160,
+              "minFrameDb": -13.449822386536747
+            },
+            {
+              "startSec": 147.22,
+              "durationMs": 280,
+              "minFrameDb": -12.113957393957591
+            },
+            {
+              "startSec": 147.62,
+              "durationMs": 240,
+              "minFrameDb": -13.476253378666403
+            },
+            {
+              "startSec": 148.02,
+              "durationMs": 160,
+              "minFrameDb": -14.543982262597417
+            },
+            {
+              "startSec": 148.22,
+              "durationMs": 100,
+              "minFrameDb": -9.284871207515668
+            },
+            {
+              "startSec": 148.42000000000002,
+              "durationMs": 960,
+              "minFrameDb": -15.560745894192396
+            },
+            {
+              "startSec": 149.4,
+              "durationMs": 200,
+              "minFrameDb": -10.177057839382048
+            },
+            {
+              "startSec": 149.62,
+              "durationMs": 220,
+              "minFrameDb": -13.700422169351778
+            },
+            {
+              "startSec": 150.02,
+              "durationMs": 40,
+              "minFrameDb": -8.919491885400031
+            },
+            {
+              "startSec": 150.1,
+              "durationMs": 100,
+              "minFrameDb": -11.886698541466767
+            },
+            {
+              "startSec": 150.42000000000002,
+              "durationMs": 40,
+              "minFrameDb": -11.211751222561988
+            },
+            {
+              "startSec": 150.82,
+              "durationMs": 60,
+              "minFrameDb": -11.452083031641969
+            },
+            {
+              "startSec": 151.22,
+              "durationMs": 140,
+              "minFrameDb": -12.800179305162345
+            },
+            {
+              "startSec": 151.6,
+              "durationMs": 60,
+              "minFrameDb": -10.804200285295252
+            },
+            {
+              "startSec": 151.68,
+              "durationMs": 180,
+              "minFrameDb": -8.84821012864313
+            },
+            {
+              "startSec": 151.98,
+              "durationMs": 760,
+              "minFrameDb": -15.687677306642202
+            },
+            {
+              "startSec": 152.82,
+              "durationMs": 220,
+              "minFrameDb": -14.845519029965669
+            },
+            {
+              "startSec": 153.3,
+              "durationMs": 160,
+              "minFrameDb": -12.763832576846973
+            },
+            {
+              "startSec": 153.48,
+              "durationMs": 40,
+              "minFrameDb": -6.7441143378968125
+            },
+            {
+              "startSec": 153.62,
+              "durationMs": 260,
+              "minFrameDb": -12.62419085704882
+            },
+            {
+              "startSec": 153.9,
+              "durationMs": 60,
+              "minFrameDb": -12.438460778871486
+            },
+            {
+              "startSec": 153.98,
+              "durationMs": 220,
+              "minFrameDb": -12.349973796128012
+            },
+            {
+              "startSec": 154.42000000000002,
+              "durationMs": 280,
+              "minFrameDb": -13.768441316195403
+            },
+            {
+              "startSec": 154.72,
+              "durationMs": 1260,
+              "minFrameDb": -15.43402779997569
+            },
+            {
+              "startSec": 156.02,
+              "durationMs": 200,
+              "minFrameDb": -14.62127258045321
+            },
+            {
+              "startSec": 156.52,
+              "durationMs": 80,
+              "minFrameDb": -11.557232159154765
+            },
+            {
+              "startSec": 156.82,
+              "durationMs": 40,
+              "minFrameDb": -10.972647873708059
+            },
+            {
+              "startSec": 156.92000000000002,
+              "durationMs": 80,
+              "minFrameDb": -8.247545483104993
+            },
+            {
+              "startSec": 157.22,
+              "durationMs": 60,
+              "minFrameDb": -14.930583590136477
+            },
+            {
+              "startSec": 157.62,
+              "durationMs": 240,
+              "minFrameDb": -13.56921886933172
+            },
+            {
+              "startSec": 158,
+              "durationMs": 60,
+              "minFrameDb": -9.624860626851373
+            },
+            {
+              "startSec": 158.12,
+              "durationMs": 140,
+              "minFrameDb": -8.490232391348796
+            },
+            {
+              "startSec": 158.28,
+              "durationMs": 500,
+              "minFrameDb": -13.983307654774023
+            },
+            {
+              "startSec": 158.8,
+              "durationMs": 600,
+              "minFrameDb": -15.074152235287574
+            },
+            {
+              "startSec": 159.42000000000002,
+              "durationMs": 40,
+              "minFrameDb": -8.048445652302421
+            },
+            {
+              "startSec": 159.5,
+              "durationMs": 60,
+              "minFrameDb": -7.2510287549903705
+            },
+            {
+              "startSec": 159.70000000000002,
+              "durationMs": 140,
+              "minFrameDb": -12.476229025691673
+            },
+            {
+              "startSec": 160.02,
+              "durationMs": 240,
+              "minFrameDb": -10.877412650961064
+            },
+            {
+              "startSec": 160.42000000000002,
+              "durationMs": 160,
+              "minFrameDb": -14.51727412044782
+            },
+            {
+              "startSec": 160.82,
+              "durationMs": 200,
+              "minFrameDb": -14.216951418534428
+            },
+            {
+              "startSec": 161.04,
+              "durationMs": 100,
+              "minFrameDb": -8.086904944037585
+            },
+            {
+              "startSec": 161.20000000000002,
+              "durationMs": 40,
+              "minFrameDb": -9.79184587771914
+            },
+            {
+              "startSec": 161.26,
+              "durationMs": 940,
+              "minFrameDb": -13.743035503036246
+            },
+            {
+              "startSec": 162.24,
+              "durationMs": 140,
+              "minFrameDb": -8.09613063315213
+            },
+            {
+              "startSec": 162.42000000000002,
+              "durationMs": 220,
+              "minFrameDb": -14.71236265261572
+            },
+            {
+              "startSec": 162.82,
+              "durationMs": 40,
+              "minFrameDb": -12.211053123981706
+            },
+            {
+              "startSec": 163.22,
+              "durationMs": 160,
+              "minFrameDb": -14.419021459826586
+            },
+            {
+              "startSec": 163.4,
+              "durationMs": 40,
+              "minFrameDb": -6.434428501693903
+            },
+            {
+              "startSec": 163.48,
+              "durationMs": 220,
+              "minFrameDb": -15.571529361206881
+            },
+            {
+              "startSec": 164.02,
+              "durationMs": 240,
+              "minFrameDb": -13.124485118343381
+            },
+            {
+              "startSec": 164.4,
+              "durationMs": 1140,
+              "minFrameDb": -14.904045640372805
+            },
+            {
+              "startSec": 165.62,
+              "durationMs": 240,
+              "minFrameDb": -14.233557343603332
+            },
+            {
+              "startSec": 166.02,
+              "durationMs": 40,
+              "minFrameDb": -9.334249373212275
+            },
+            {
+              "startSec": 166.08,
+              "durationMs": 180,
+              "minFrameDb": -12.290100914842357
+            },
+            {
+              "startSec": 166.3,
+              "durationMs": 40,
+              "minFrameDb": -6.444476981243442
+            },
+            {
+              "startSec": 166.42000000000002,
+              "durationMs": 160,
+              "minFrameDb": -12.6482820987378
+            },
+            {
+              "startSec": 166.72,
+              "durationMs": 140,
+              "minFrameDb": -12.21027727049599
+            },
+            {
+              "startSec": 167.66,
+              "durationMs": 60,
+              "minFrameDb": -6.709521924328348
+            },
+            {
+              "startSec": 168.18,
+              "durationMs": 160,
+              "minFrameDb": -8.44516026742966
+            },
+            {
+              "startSec": 168.66,
+              "durationMs": 40,
+              "minFrameDb": -7.121079524562305
+            },
+            {
+              "startSec": 171.36,
+              "durationMs": 40,
+              "minFrameDb": -11.667389205133016
+            },
+            {
+              "startSec": 172.62,
+              "durationMs": 80,
+              "minFrameDb": -16.246955294694427
+            },
+            {
+              "startSec": 172.92000000000002,
+              "durationMs": 180,
+              "minFrameDb": -13.19541901579119
+            },
+            {
+              "startSec": 179.44,
+              "durationMs": 60,
+              "minFrameDb": -7.181417063551077
+            },
+            {
+              "startSec": 182.3,
+              "durationMs": 200,
+              "minFrameDb": -16.451670417944076
+            },
+            {
+              "startSec": 185.76,
+              "durationMs": 140,
+              "minFrameDb": -8.944118425073203
+            },
+            {
+              "startSec": 194.82,
+              "durationMs": 820,
+              "minFrameDb": -16.178182724343873
+            },
+            {
+              "startSec": 195.68,
+              "durationMs": 760,
+              "minFrameDb": -15.683578449383962
+            },
+            {
+              "startSec": 196.8,
+              "durationMs": 420,
+              "minFrameDb": -11.248263171877635
+            },
+            {
+              "startSec": 197.28,
+              "durationMs": 40,
+              "minFrameDb": -7.563584375418718
+            },
+            {
+              "startSec": 197.36,
+              "durationMs": 60,
+              "minFrameDb": -6.21812876519077
+            },
+            {
+              "startSec": 197.76,
+              "durationMs": 260,
+              "minFrameDb": -8.311873148345908
+            },
+            {
+              "startSec": 198.04,
+              "durationMs": 780,
+              "minFrameDb": -13.852557728315753
+            },
+            {
+              "startSec": 198.84,
+              "durationMs": 80,
+              "minFrameDb": -9.405055243480126
+            },
+            {
+              "startSec": 200.04,
+              "durationMs": 780,
+              "minFrameDb": -14.091066534842325
+            },
+            {
+              "startSec": 200.88,
+              "durationMs": 40,
+              "minFrameDb": -6.572876779380492
+            },
+            {
+              "startSec": 201.28,
+              "durationMs": 180,
+              "minFrameDb": -11.86035350858388
+            },
+            {
+              "startSec": 201.84,
+              "durationMs": 180,
+              "minFrameDb": -10.653944961157656
+            },
+            {
+              "startSec": 202.06,
+              "durationMs": 760,
+              "minFrameDb": -13.559723573857951
+            },
+            {
+              "startSec": 203.04,
+              "durationMs": 580,
+              "minFrameDb": -12.330517009945028
+            },
+            {
+              "startSec": 203.64000000000001,
+              "durationMs": 100,
+              "minFrameDb": -10.099165143461434
+            },
+            {
+              "startSec": 203.76,
+              "durationMs": 60,
+              "minFrameDb": -7.429032053831316
+            },
+            {
+              "startSec": 204.18,
+              "durationMs": 240,
+              "minFrameDb": -10.393171726283462
+            },
+            {
+              "startSec": 204.44,
+              "durationMs": 780,
+              "minFrameDb": -13.867751820797416
+            },
+            {
+              "startSec": 206.44,
+              "durationMs": 1180,
+              "minFrameDb": -13.014163249711611
+            },
+            {
+              "startSec": 208.26,
+              "durationMs": 160,
+              "minFrameDb": -10.727759161928812
+            },
+            {
+              "startSec": 209.1,
+              "durationMs": 900,
+              "minFrameDb": -14.442225593840233
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,2779 @@
+{
+  "method": "Post-freeze, stored dip start timestamps and ORIGINAL dry PCM only. Immediately preceding 200ms is ten complete frames. Boundary = fewer than ten observed frames at the start of the recording; quiet = all ten <-55 dBFS; ongoing = at least 8/10 >=-45 dBFS; mixed = remainder. Eligible onset positions require current and next original frames active (>=-45 dBFS); times overlap and represent 20ms candidate positions, not independent events. Additional metric checks any complete 200ms quiet run in the preceding 500ms, and reports starts before 500ms of the file separately. No parameter has been changed.",
+  "all": {
+    "events": {
+      "boundary": 25,
+      "quiet": 3,
+      "ongoing": 1459,
+      "mixed": 229
+    },
+    "eligible20msStarts": {
+      "boundary": 579,
+      "quiet": 29,
+      "ongoing": 71651,
+      "mixed": 7225
+    },
+    "afterCompleteSilenceInPrevious500ms": 7,
+    "eligibleAfterCompleteSilenceInPrevious500ms": 766,
+    "withinFirst500ms": 67,
+    "eligibleWithinFirst500ms": 1898,
+    "eligibleMinutesByHistory": {
+      "boundary": 0.193,
+      "quiet": 0.009666666666666667,
+      "ongoing": 23.883666666666667,
+      "mixed": 2.408333333333333
+    }
+  },
+  "byKind": {
+    "speech": {
+      "events": {
+        "boundary": 25,
+        "quiet": 3,
+        "ongoing": 568,
+        "mixed": 229
+      },
+      "eligible20msStarts": {
+        "boundary": 549,
+        "quiet": 29,
+        "ongoing": 33759,
+        "mixed": 7217
+      },
+      "afterCompleteSilenceInPrevious500ms": 7,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 766,
+      "withinFirst500ms": 65,
+      "eligibleWithinFirst500ms": 1823,
+      "eligibleMinutesByHistory": {
+        "boundary": 0.183,
+        "quiet": 0.009666666666666667,
+        "ongoing": 11.253,
+        "mixed": 2.405666666666667
+      }
+    },
+    "music": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 891,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 30,
+        "quiet": 0,
+        "ongoing": 37892,
+        "mixed": 8
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 2,
+      "eligibleWithinFirst500ms": 75,
+      "eligibleMinutesByHistory": {
+        "boundary": 0.01,
+        "quiet": 0.0,
+        "ongoing": 12.630666666666666,
+        "mixed": 0.0026666666666666666
+      }
+    }
+  },
+  "bySource": {
+    "6930-75918-0000": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 0,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 61,
+        "mixed": 40
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 0
+    },
+    "6930-75918-0007": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 0,
+        "mixed": 1
+      },
+      "eligible20msStarts": {
+        "boundary": 5,
+        "quiet": 0,
+        "ongoing": 57,
+        "mixed": 28
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 10
+    },
+    "6930-75918-0006": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 1,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 3,
+        "quiet": 0,
+        "ongoing": 185,
+        "mixed": 43
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 7
+    },
+    "6930-75918-0005": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 4,
+        "mixed": 3
+      },
+      "eligible20msStarts": {
+        "boundary": 1,
+        "quiet": 0,
+        "ongoing": 375,
+        "mixed": 116
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 10
+    },
+    "6930-75918-0004": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 4,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 9,
+        "quiet": 0,
+        "ongoing": 292,
+        "mixed": 110
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 13
+    },
+    "6930-75918-0002": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 1,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 2,
+        "quiet": 0,
+        "ongoing": 149,
+        "mixed": 41
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 12
+    },
+    "6930-75918-0011": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 0,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 99,
+        "mixed": 15
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 11
+    },
+    "6930-75918-0015": {
+      "events": {
+        "boundary": 1,
+        "quiet": 0,
+        "ongoing": 3,
+        "mixed": 5
+      },
+      "eligible20msStarts": {
+        "boundary": 7,
+        "quiet": 0,
+        "ongoing": 157,
+        "mixed": 61
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 2,
+      "eligibleWithinFirst500ms": 19
+    },
+    "6930-75918-0003": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 7,
+        "mixed": 2
+      },
+      "eligible20msStarts": {
+        "boundary": 5,
+        "quiet": 0,
+        "ongoing": 757,
+        "mixed": 177
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 19
+    },
+    "6930-75918-0010": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 0,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 6,
+        "quiet": 0,
+        "ongoing": 77,
+        "mixed": 15
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 8
+    },
+    "6930-75918-0001": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 1,
+        "mixed": 1
+      },
+      "eligible20msStarts": {
+        "boundary": 8,
+        "quiet": 0,
+        "ongoing": 423,
+        "mixed": 131
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 19
+    },
+    "6930-75918-0018": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 0,
+        "mixed": 1
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 340,
+        "mixed": 78
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 15,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 10
+    },
+    "6930-75918-0008": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 1,
+        "mixed": 5
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 1,
+        "ongoing": 119,
+        "mixed": 44
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 16,
+      "withinFirst500ms": 3,
+      "eligibleWithinFirst500ms": 8
+    },
+    "6930-75918-0017": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 1,
+        "mixed": 1
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 178,
+        "mixed": 53
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 13
+    },
+    "6930-75918-0016": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 2,
+        "mixed": 1
+      },
+      "eligible20msStarts": {
+        "boundary": 9,
+        "quiet": 0,
+        "ongoing": 292,
+        "mixed": 87
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 16
+    },
+    "6930-75918-0013": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 0,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 85,
+        "mixed": 24
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 13
+    },
+    "6930-75918-0019": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 3,
+        "mixed": 2
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 371,
+        "mixed": 100
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 1,
+      "eligibleWithinFirst500ms": 7
+    },
+    "6930-75918-0014": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 6,
+        "mixed": 7
+      },
+      "eligible20msStarts": {
+        "boundary": 8,
+        "quiet": 0,
+        "ongoing": 480,
+        "mixed": 156
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 1,
+      "eligibleWithinFirst500ms": 11
+    },
+    "6930-75918-0009": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 0,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 2,
+        "quiet": 0,
+        "ongoing": 225,
+        "mixed": 56
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 9
+    },
+    "6930-75918-0020": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 1,
+        "mixed": 3
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 406,
+        "mixed": 127
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 12,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 3
+    },
+    "6930-75918-0012": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 0,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 1,
+        "quiet": 0,
+        "ongoing": 37,
+        "mixed": 10
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 1
+    },
+    "6930-76324-0006": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 3,
+        "mixed": 1
+      },
+      "eligible20msStarts": {
+        "boundary": 3,
+        "quiet": 0,
+        "ongoing": 137,
+        "mixed": 37
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 17
+    },
+    "6930-76324-0026": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 2,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 5,
+        "quiet": 0,
+        "ongoing": 74,
+        "mixed": 39
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 18
+    },
+    "6930-76324-0015": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 3,
+        "mixed": 1
+      },
+      "eligible20msStarts": {
+        "boundary": 10,
+        "quiet": 0,
+        "ongoing": 368,
+        "mixed": 95
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 15
+    },
+    "6930-76324-0003": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 1,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 5,
+        "quiet": 1,
+        "ongoing": 98,
+        "mixed": 24
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 16,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 18
+    },
+    "6930-76324-0024": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 3,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 6,
+        "quiet": 0,
+        "ongoing": 156,
+        "mixed": 17
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 19
+    },
+    "6930-76324-0007": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 1,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 6,
+        "quiet": 0,
+        "ongoing": 91,
+        "mixed": 8
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 19
+    },
+    "6930-76324-0013": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 2,
+        "mixed": 1
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 125,
+        "mixed": 39
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 13,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 12
+    },
+    "6930-76324-0012": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 6,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 177,
+        "mixed": 15
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 11
+    },
+    "6930-76324-0005": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 1,
+        "mixed": 1
+      },
+      "eligible20msStarts": {
+        "boundary": 6,
+        "quiet": 0,
+        "ongoing": 132,
+        "mixed": 47
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 1,
+      "eligibleWithinFirst500ms": 15
+    },
+    "6930-76324-0025": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 2,
+        "mixed": 1
+      },
+      "eligible20msStarts": {
+        "boundary": 4,
+        "quiet": 0,
+        "ongoing": 110,
+        "mixed": 45
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 12
+    },
+    "6930-76324-0028": {
+      "events": {
+        "boundary": 1,
+        "quiet": 0,
+        "ongoing": 3,
+        "mixed": 4
+      },
+      "eligible20msStarts": {
+        "boundary": 4,
+        "quiet": 0,
+        "ongoing": 312,
+        "mixed": 84
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 1,
+      "eligibleWithinFirst500ms": 19
+    },
+    "6930-76324-0011": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 3,
+        "mixed": 1
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 240,
+        "mixed": 104
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 13
+    },
+    "6930-76324-0001": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 0,
+        "mixed": 1
+      },
+      "eligible20msStarts": {
+        "boundary": 8,
+        "quiet": 0,
+        "ongoing": 94,
+        "mixed": 28
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 17
+    },
+    "6930-76324-0021": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 1,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 222,
+        "mixed": 55
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 12
+    },
+    "6930-76324-0002": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 2,
+        "mixed": 2
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 141,
+        "mixed": 67
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 11
+    },
+    "6930-76324-0022": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 2,
+        "mixed": 3
+      },
+      "eligible20msStarts": {
+        "boundary": 7,
+        "quiet": 0,
+        "ongoing": 50,
+        "mixed": 19
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 2,
+      "eligibleWithinFirst500ms": 17
+    },
+    "6930-76324-0014": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 4,
+        "mixed": 1
+      },
+      "eligible20msStarts": {
+        "boundary": 10,
+        "quiet": 0,
+        "ongoing": 156,
+        "mixed": 24
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 19
+    },
+    "6930-76324-0000": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 1,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 42,
+        "mixed": 35
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 1
+    },
+    "6930-76324-0004": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 1,
+        "mixed": 2
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 158,
+        "mixed": 68
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 1,
+      "eligibleWithinFirst500ms": 9
+    },
+    "6930-76324-0019": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 2,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 1,
+        "quiet": 0,
+        "ongoing": 63,
+        "mixed": 27
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 12
+    },
+    "6930-76324-0023": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 1,
+        "mixed": 1
+      },
+      "eligible20msStarts": {
+        "boundary": 7,
+        "quiet": 0,
+        "ongoing": 158,
+        "mixed": 23
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 1,
+      "eligibleWithinFirst500ms": 20
+    },
+    "6930-76324-0009": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 2,
+        "mixed": 2
+      },
+      "eligible20msStarts": {
+        "boundary": 2,
+        "quiet": 0,
+        "ongoing": 66,
+        "mixed": 46
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 15
+    },
+    "6930-76324-0020": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 2,
+        "mixed": 2
+      },
+      "eligible20msStarts": {
+        "boundary": 8,
+        "quiet": 0,
+        "ongoing": 186,
+        "mixed": 55
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 1,
+      "eligibleWithinFirst500ms": 21
+    },
+    "6930-76324-0008": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 1,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 2,
+        "quiet": 1,
+        "ongoing": 175,
+        "mixed": 31
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 13,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 17
+    },
+    "6930-76324-0018": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 0,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 7,
+        "quiet": 0,
+        "ongoing": 59,
+        "mixed": 18
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 22
+    },
+    "6930-76324-0010": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 2,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 62,
+        "mixed": 16
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 12,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 0
+    },
+    "6930-76324-0016": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 2,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 2,
+        "quiet": 0,
+        "ongoing": 265,
+        "mixed": 95
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 11
+    },
+    "6930-76324-0017": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 1,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 10,
+        "quiet": 0,
+        "ongoing": 171,
+        "mixed": 44
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 16
+    },
+    "6930-76324-0027": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 4,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 2,
+        "quiet": 0,
+        "ongoing": 300,
+        "mixed": 55
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 13
+    },
+    "6930-81414-0007": {
+      "events": {
+        "boundary": 1,
+        "quiet": 0,
+        "ongoing": 1,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 4,
+        "quiet": 0,
+        "ongoing": 135,
+        "mixed": 37
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 1,
+      "eligibleWithinFirst500ms": 19
+    },
+    "6930-81414-0021": {
+      "events": {
+        "boundary": 1,
+        "quiet": 0,
+        "ongoing": 0,
+        "mixed": 2
+      },
+      "eligible20msStarts": {
+        "boundary": 9,
+        "quiet": 0,
+        "ongoing": 114,
+        "mixed": 11
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 1,
+      "eligibleWithinFirst500ms": 9
+    },
+    "6930-81414-0001": {
+      "events": {
+        "boundary": 1,
+        "quiet": 0,
+        "ongoing": 3,
+        "mixed": 1
+      },
+      "eligible20msStarts": {
+        "boundary": 8,
+        "quiet": 0,
+        "ongoing": 567,
+        "mixed": 138
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 1,
+      "eligibleWithinFirst500ms": 23
+    },
+    "6930-81414-0005": {
+      "events": {
+        "boundary": 1,
+        "quiet": 0,
+        "ongoing": 0,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 10,
+        "quiet": 0,
+        "ongoing": 28,
+        "mixed": 11
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 1,
+      "eligibleWithinFirst500ms": 11
+    },
+    "6930-81414-0002": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 0,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 4,
+        "quiet": 0,
+        "ongoing": 74,
+        "mixed": 31
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 6
+    },
+    "6930-81414-0020": {
+      "events": {
+        "boundary": 1,
+        "quiet": 0,
+        "ongoing": 0,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 7,
+        "quiet": 0,
+        "ongoing": 142,
+        "mixed": 35
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 1,
+      "eligibleWithinFirst500ms": 14
+    },
+    "6930-81414-0000": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 3,
+        "mixed": 1
+      },
+      "eligible20msStarts": {
+        "boundary": 10,
+        "quiet": 0,
+        "ongoing": 464,
+        "mixed": 65
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 10
+    },
+    "6930-81414-0023": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 1,
+        "mixed": 1
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 170,
+        "mixed": 16
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 1,
+      "eligibleWithinFirst500ms": 11
+    },
+    "6930-81414-0004": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 5,
+        "mixed": 1
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 366,
+        "mixed": 34
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 4
+    },
+    "6930-81414-0022": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 0,
+        "mixed": 1
+      },
+      "eligible20msStarts": {
+        "boundary": 1,
+        "quiet": 0,
+        "ongoing": 136,
+        "mixed": 34
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 16
+    },
+    "6930-81414-0003": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 0,
+        "mixed": 1
+      },
+      "eligible20msStarts": {
+        "boundary": 10,
+        "quiet": 0,
+        "ongoing": 93,
+        "mixed": 26
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 1,
+      "eligibleWithinFirst500ms": 19
+    },
+    "6930-81414-0011": {
+      "events": {
+        "boundary": 1,
+        "quiet": 0,
+        "ongoing": 0,
+        "mixed": 1
+      },
+      "eligible20msStarts": {
+        "boundary": 5,
+        "quiet": 0,
+        "ongoing": 142,
+        "mixed": 12
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 1,
+      "eligibleWithinFirst500ms": 20
+    },
+    "6930-81414-0016": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 0,
+        "mixed": 1
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 63,
+        "mixed": 14
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 1,
+      "eligibleWithinFirst500ms": 6
+    },
+    "6930-81414-0019": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 3,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 96,
+        "mixed": 23
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 7
+    },
+    "6930-81414-0008": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 2,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 7,
+        "quiet": 0,
+        "ongoing": 188,
+        "mixed": 37
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 15
+    },
+    "6930-81414-0009": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 4,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 400,
+        "mixed": 77
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 1
+    },
+    "6930-81414-0012": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 0,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 1,
+        "quiet": 0,
+        "ongoing": 135,
+        "mixed": 23
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 16
+    },
+    "6930-81414-0024": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 1,
+        "mixed": 2
+      },
+      "eligible20msStarts": {
+        "boundary": 3,
+        "quiet": 0,
+        "ongoing": 143,
+        "mixed": 47
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 14
+    },
+    "6930-81414-0014": {
+      "events": {
+        "boundary": 1,
+        "quiet": 0,
+        "ongoing": 1,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 7,
+        "quiet": 0,
+        "ongoing": 255,
+        "mixed": 31
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 1,
+      "eligibleWithinFirst500ms": 16
+    },
+    "6930-81414-0027": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 0,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 2,
+        "quiet": 0,
+        "ongoing": 122,
+        "mixed": 26
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 5
+    },
+    "6930-81414-0010": {
+      "events": {
+        "boundary": 2,
+        "quiet": 0,
+        "ongoing": 0,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 8,
+        "quiet": 0,
+        "ongoing": 111,
+        "mixed": 26
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 2,
+      "eligibleWithinFirst500ms": 18
+    },
+    "6930-81414-0026": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 1,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 124,
+        "mixed": 8
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 9
+    },
+    "6930-81414-0018": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 0,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 71,
+        "mixed": 26
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 15
+    },
+    "6930-81414-0013": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 3,
+        "mixed": 2
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 243,
+        "mixed": 45
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 4
+    },
+    "6930-81414-0025": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 2,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 87,
+        "mixed": 8
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 8
+    },
+    "6930-81414-0017": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 0,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 3,
+        "quiet": 0,
+        "ongoing": 74,
+        "mixed": 16
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 18
+    },
+    "6930-81414-0006": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 8,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 259,
+        "mixed": 33
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 8
+    },
+    "6930-81414-0015": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 3,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 10,
+        "quiet": 0,
+        "ongoing": 123,
+        "mixed": 24
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 20
+    },
+    "1320-122617-0003": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 6,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 10,
+        "quiet": 0,
+        "ongoing": 241,
+        "mixed": 16
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 19
+    },
+    "1320-122617-0012": {
+      "events": {
+        "boundary": 1,
+        "quiet": 0,
+        "ongoing": 11,
+        "mixed": 4
+      },
+      "eligible20msStarts": {
+        "boundary": 8,
+        "quiet": 0,
+        "ongoing": 255,
+        "mixed": 49
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 2,
+      "eligibleWithinFirst500ms": 19
+    },
+    "1320-122617-0026": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 9,
+        "mixed": 3
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 173,
+        "mixed": 24
+      },
+      "afterCompleteSilenceInPrevious500ms": 1,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 1,
+      "withinFirst500ms": 1,
+      "eligibleWithinFirst500ms": 2
+    },
+    "1320-122617-0022": {
+      "events": {
+        "boundary": 1,
+        "quiet": 0,
+        "ongoing": 5,
+        "mixed": 2
+      },
+      "eligible20msStarts": {
+        "boundary": 2,
+        "quiet": 0,
+        "ongoing": 111,
+        "mixed": 24
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 1,
+      "eligibleWithinFirst500ms": 17
+    },
+    "1320-122617-0002": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 9,
+        "mixed": 1
+      },
+      "eligible20msStarts": {
+        "boundary": 5,
+        "quiet": 0,
+        "ongoing": 484,
+        "mixed": 67
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 13
+    },
+    "1320-122617-0025": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 9,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 7,
+        "quiet": 0,
+        "ongoing": 204,
+        "mixed": 36
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 17
+    },
+    "1320-122617-0036": {
+      "events": {
+        "boundary": 0,
+        "quiet": 1,
+        "ongoing": 14,
+        "mixed": 2
+      },
+      "eligible20msStarts": {
+        "boundary": 5,
+        "quiet": 1,
+        "ongoing": 461,
+        "mixed": 34
+      },
+      "afterCompleteSilenceInPrevious500ms": 2,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 29,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 14
+    },
+    "1320-122617-0010": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 9,
+        "mixed": 2
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 365,
+        "mixed": 23
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 0
+    },
+    "1320-122617-0001": {
+      "events": {
+        "boundary": 1,
+        "quiet": 0,
+        "ongoing": 13,
+        "mixed": 5
+      },
+      "eligible20msStarts": {
+        "boundary": 4,
+        "quiet": 0,
+        "ongoing": 478,
+        "mixed": 98
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 2,
+      "eligibleWithinFirst500ms": 15
+    },
+    "1320-122617-0005": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 4,
+        "mixed": 1
+      },
+      "eligible20msStarts": {
+        "boundary": 5,
+        "quiet": 0,
+        "ongoing": 166,
+        "mixed": 17
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 17
+    },
+    "1320-122617-0033": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 9,
+        "mixed": 6
+      },
+      "eligible20msStarts": {
+        "boundary": 10,
+        "quiet": 0,
+        "ongoing": 398,
+        "mixed": 46
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 1,
+      "eligibleWithinFirst500ms": 21
+    },
+    "1320-122617-0041": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 1,
+        "mixed": 4
+      },
+      "eligible20msStarts": {
+        "boundary": 10,
+        "quiet": 0,
+        "ongoing": 138,
+        "mixed": 26
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 1,
+      "eligibleWithinFirst500ms": 21
+    },
+    "1320-122617-0017": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 4,
+        "mixed": 2
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 181,
+        "mixed": 37
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 1,
+      "eligibleWithinFirst500ms": 9
+    },
+    "1320-122617-0006": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 8,
+        "mixed": 1
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 201,
+        "mixed": 25
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 0
+    },
+    "1320-122617-0015": {
+      "events": {
+        "boundary": 1,
+        "quiet": 0,
+        "ongoing": 5,
+        "mixed": 3
+      },
+      "eligible20msStarts": {
+        "boundary": 9,
+        "quiet": 0,
+        "ongoing": 154,
+        "mixed": 27
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 3,
+      "eligibleWithinFirst500ms": 20
+    },
+    "1320-122617-0013": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 4,
+        "mixed": 2
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 402,
+        "mixed": 42
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 15
+    },
+    "1320-122617-0019": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 5,
+        "mixed": 5
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 288,
+        "mixed": 36
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 1,
+      "eligibleWithinFirst500ms": 6
+    },
+    "1320-122617-0020": {
+      "events": {
+        "boundary": 1,
+        "quiet": 0,
+        "ongoing": 10,
+        "mixed": 6
+      },
+      "eligible20msStarts": {
+        "boundary": 8,
+        "quiet": 0,
+        "ongoing": 280,
+        "mixed": 61
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 2,
+      "eligibleWithinFirst500ms": 16
+    },
+    "1320-122617-0021": {
+      "events": {
+        "boundary": 1,
+        "quiet": 0,
+        "ongoing": 6,
+        "mixed": 1
+      },
+      "eligible20msStarts": {
+        "boundary": 2,
+        "quiet": 0,
+        "ongoing": 177,
+        "mixed": 23
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 1,
+      "eligibleWithinFirst500ms": 13
+    },
+    "1320-122617-0011": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 13,
+        "mixed": 2
+      },
+      "eligible20msStarts": {
+        "boundary": 3,
+        "quiet": 0,
+        "ongoing": 394,
+        "mixed": 28
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 13
+    },
+    "1320-122617-0040": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 5,
+        "mixed": 3
+      },
+      "eligible20msStarts": {
+        "boundary": 5,
+        "quiet": 0,
+        "ongoing": 302,
+        "mixed": 31
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 2,
+      "eligibleWithinFirst500ms": 15
+    },
+    "1320-122617-0004": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 7,
+        "mixed": 4
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 446,
+        "mixed": 67
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 0
+    },
+    "1320-122617-0016": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 4,
+        "mixed": 2
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 366,
+        "mixed": 35
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 0
+    },
+    "1320-122617-0007": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 24,
+        "mixed": 6
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 687,
+        "mixed": 94
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 1,
+      "eligibleWithinFirst500ms": 14
+    },
+    "1320-122617-0014": {
+      "events": {
+        "boundary": 1,
+        "quiet": 0,
+        "ongoing": 8,
+        "mixed": 2
+      },
+      "eligible20msStarts": {
+        "boundary": 5,
+        "quiet": 0,
+        "ongoing": 182,
+        "mixed": 18
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 2,
+      "eligibleWithinFirst500ms": 16
+    },
+    "1320-122617-0009": {
+      "events": {
+        "boundary": 1,
+        "quiet": 0,
+        "ongoing": 2,
+        "mixed": 1
+      },
+      "eligible20msStarts": {
+        "boundary": 8,
+        "quiet": 0,
+        "ongoing": 309,
+        "mixed": 18
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 1,
+      "eligibleWithinFirst500ms": 23
+    },
+    "1320-122617-0008": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 2,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 1,
+        "quiet": 0,
+        "ongoing": 143,
+        "mixed": 23
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 1
+    },
+    "1320-122617-0028": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 19,
+        "mixed": 4
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 580,
+        "mixed": 74
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 5
+    },
+    "1320-122617-0024": {
+      "events": {
+        "boundary": 1,
+        "quiet": 0,
+        "ongoing": 9,
+        "mixed": 2
+      },
+      "eligible20msStarts": {
+        "boundary": 10,
+        "quiet": 0,
+        "ongoing": 259,
+        "mixed": 34
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 2,
+      "eligibleWithinFirst500ms": 22
+    },
+    "1320-122617-0037": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 4,
+        "mixed": 3
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 233,
+        "mixed": 57
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 6
+    },
+    "1320-122617-0027": {
+      "events": {
+        "boundary": 1,
+        "quiet": 0,
+        "ongoing": 7,
+        "mixed": 2
+      },
+      "eligible20msStarts": {
+        "boundary": 2,
+        "quiet": 0,
+        "ongoing": 213,
+        "mixed": 21
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 2,
+      "eligibleWithinFirst500ms": 17
+    },
+    "1320-122617-0029": {
+      "events": {
+        "boundary": 1,
+        "quiet": 0,
+        "ongoing": 12,
+        "mixed": 2
+      },
+      "eligible20msStarts": {
+        "boundary": 1,
+        "quiet": 0,
+        "ongoing": 268,
+        "mixed": 50
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 2,
+      "eligibleWithinFirst500ms": 16
+    },
+    "1320-122617-0018": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 7,
+        "mixed": 6
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 285,
+        "mixed": 82
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 12
+    },
+    "1320-122617-0035": {
+      "events": {
+        "boundary": 0,
+        "quiet": 1,
+        "ongoing": 20,
+        "mixed": 7
+      },
+      "eligible20msStarts": {
+        "boundary": 8,
+        "quiet": 1,
+        "ongoing": 620,
+        "mixed": 78
+      },
+      "afterCompleteSilenceInPrevious500ms": 1,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 16,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 8
+    },
+    "1320-122617-0023": {
+      "events": {
+        "boundary": 1,
+        "quiet": 0,
+        "ongoing": 8,
+        "mixed": 5
+      },
+      "eligible20msStarts": {
+        "boundary": 8,
+        "quiet": 0,
+        "ongoing": 261,
+        "mixed": 46
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 1,
+      "eligibleWithinFirst500ms": 17
+    },
+    "1320-122617-0000": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 8,
+        "mixed": 3
+      },
+      "eligible20msStarts": {
+        "boundary": 2,
+        "quiet": 0,
+        "ongoing": 274,
+        "mixed": 34
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 13
+    },
+    "1320-122617-0030": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 2,
+        "mixed": 2
+      },
+      "eligible20msStarts": {
+        "boundary": 9,
+        "quiet": 0,
+        "ongoing": 116,
+        "mixed": 15
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 21
+    },
+    "1320-122617-0039": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 11,
+        "mixed": 3
+      },
+      "eligible20msStarts": {
+        "boundary": 8,
+        "quiet": 0,
+        "ongoing": 259,
+        "mixed": 24
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 2,
+      "eligibleWithinFirst500ms": 20
+    },
+    "1320-122617-0031": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 7,
+        "mixed": 2
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 239,
+        "mixed": 16
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 1,
+      "eligibleWithinFirst500ms": 10
+    },
+    "1320-122617-0034": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 15,
+        "mixed": 2
+      },
+      "eligible20msStarts": {
+        "boundary": 1,
+        "quiet": 0,
+        "ongoing": 366,
+        "mixed": 30
+      },
+      "afterCompleteSilenceInPrevious500ms": 1,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 8,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 10
+    },
+    "1320-122617-0038": {
+      "events": {
+        "boundary": 1,
+        "quiet": 0,
+        "ongoing": 1,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 8,
+        "quiet": 0,
+        "ongoing": 82,
+        "mixed": 0
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 1,
+      "eligibleWithinFirst500ms": 23
+    },
+    "1320-122617-0032": {
+      "events": {
+        "boundary": 1,
+        "quiet": 0,
+        "ongoing": 8,
+        "mixed": 1
+      },
+      "eligible20msStarts": {
+        "boundary": 6,
+        "quiet": 0,
+        "ongoing": 457,
+        "mixed": 34
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 2,
+      "eligibleWithinFirst500ms": 16
+    },
+    "1320-122612-0005": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 5,
+        "mixed": 1
+      },
+      "eligible20msStarts": {
+        "boundary": 10,
+        "quiet": 0,
+        "ongoing": 214,
+        "mixed": 24
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 21
+    },
+    "1320-122612-0002": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 9,
+        "mixed": 3
+      },
+      "eligible20msStarts": {
+        "boundary": 10,
+        "quiet": 0,
+        "ongoing": 256,
+        "mixed": 30
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 1,
+      "eligibleWithinFirst500ms": 16
+    },
+    "1320-122612-0009": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 3,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 106,
+        "mixed": 30
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 0
+    },
+    "1320-122612-0004": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 7,
+        "mixed": 2
+      },
+      "eligible20msStarts": {
+        "boundary": 9,
+        "quiet": 0,
+        "ongoing": 205,
+        "mixed": 37
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 18
+    },
+    "1320-122612-0015": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 3,
+        "mixed": 4
+      },
+      "eligible20msStarts": {
+        "boundary": 3,
+        "quiet": 0,
+        "ongoing": 180,
+        "mixed": 61
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 1,
+      "eligibleWithinFirst500ms": 18
+    },
+    "1320-122612-0001": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 11,
+        "mixed": 1
+      },
+      "eligible20msStarts": {
+        "boundary": 4,
+        "quiet": 0,
+        "ongoing": 387,
+        "mixed": 16
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 13
+    },
+    "1320-122612-0016": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 2,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 3,
+        "quiet": 0,
+        "ongoing": 107,
+        "mixed": 23
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 12
+    },
+    "1320-122612-0011": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 4,
+        "mixed": 3
+      },
+      "eligible20msStarts": {
+        "boundary": 7,
+        "quiet": 0,
+        "ongoing": 475,
+        "mixed": 86
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 17
+    },
+    "1320-122612-0014": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 0,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 4,
+        "quiet": 0,
+        "ongoing": 119,
+        "mixed": 19
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 13
+    },
+    "1320-122612-0013": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 3,
+        "mixed": 3
+      },
+      "eligible20msStarts": {
+        "boundary": 7,
+        "quiet": 0,
+        "ongoing": 194,
+        "mixed": 49
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 1,
+      "eligibleWithinFirst500ms": 21
+    },
+    "1320-122612-0007": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 3,
+        "mixed": 3
+      },
+      "eligible20msStarts": {
+        "boundary": 6,
+        "quiet": 0,
+        "ongoing": 141,
+        "mixed": 47
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 16
+    },
+    "1320-122612-0012": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 11,
+        "mixed": 2
+      },
+      "eligible20msStarts": {
+        "boundary": 5,
+        "quiet": 0,
+        "ongoing": 347,
+        "mixed": 55
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 13
+    },
+    "1320-122612-0010": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 6,
+        "mixed": 3
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 335,
+        "mixed": 62
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 7
+    },
+    "1320-122612-0006": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 1,
+        "mixed": 1
+      },
+      "eligible20msStarts": {
+        "boundary": 2,
+        "quiet": 0,
+        "ongoing": 168,
+        "mixed": 24
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 12
+    },
+    "1320-122612-0008": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 4,
+        "mixed": 2
+      },
+      "eligible20msStarts": {
+        "boundary": 9,
+        "quiet": 0,
+        "ongoing": 274,
+        "mixed": 36
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 18
+    },
+    "1320-122612-0000": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 7,
+        "mixed": 4
+      },
+      "eligible20msStarts": {
+        "boundary": 4,
+        "quiet": 0,
+        "ongoing": 501,
+        "mixed": 72
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 13
+    },
+    "1320-122612-0003": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 5,
+        "mixed": 4
+      },
+      "eligible20msStarts": {
+        "boundary": 6,
+        "quiet": 0,
+        "ongoing": 332,
+        "mixed": 55
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 1,
+      "eligibleWithinFirst500ms": 17
+    },
+    "5639-40744-0032": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 0,
+        "mixed": 1
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 2,
+        "ongoing": 314,
+        "mixed": 211
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 44,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 9
+    },
+    "5639-40744-0002": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 0,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 1,
+        "ongoing": 221,
+        "mixed": 70
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 52,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 6
+    },
+    "5639-40744-0030": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 1,
+        "mixed": 3
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 5,
+        "ongoing": 354,
+        "mixed": 218
+      },
+      "afterCompleteSilenceInPrevious500ms": 1,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 154,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 0
+    },
+    "5639-40744-0033": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 0,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 2,
+        "ongoing": 230,
+        "mixed": 67
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 60,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 0
+    },
+    "5639-40744-0023": {
+      "events": {
+        "boundary": 0,
+        "quiet": 1,
+        "ongoing": 1,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 5,
+        "ongoing": 288,
+        "mixed": 137
+      },
+      "afterCompleteSilenceInPrevious500ms": 1,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 74,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 0
+    },
+    "5639-40744-0001": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 1,
+        "mixed": 2
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 3,
+        "ongoing": 265,
+        "mixed": 136
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 51,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 6
+    },
+    "5639-40744-0011": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 1,
+        "mixed": 1
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 50,
+        "mixed": 27
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 11,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 6
+    },
+    "5639-40744-0038": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 0,
+        "mixed": 1
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 2,
+        "ongoing": 257,
+        "mixed": 154
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 68,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 0
+    },
+    "5639-40744-0014": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 2,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 2,
+        "ongoing": 183,
+        "mixed": 67
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 42,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 9
+    },
+    "5639-40744-0034": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 0,
+        "mixed": 1
+      },
+      "eligible20msStarts": {
+        "boundary": 0,
+        "quiet": 2,
+        "ongoing": 280,
+        "mixed": 98
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 59,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 8
+    },
+    "joyfully": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 674,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 10,
+        "quiet": 0,
+        "ongoing": 12739,
+        "mixed": 0
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 2,
+      "eligibleWithinFirst500ms": 25
+    },
+    "delayed-chiptune": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 60,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 10,
+        "quiet": 0,
+        "ongoing": 12739,
+        "mixed": 0
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 25
+    },
+    "slowly-running": {
+      "events": {
+        "boundary": 0,
+        "quiet": 0,
+        "ongoing": 157,
+        "mixed": 0
+      },
+      "eligible20msStarts": {
+        "boundary": 10,
+        "quiet": 0,
+        "ongoing": 12414,
+        "mixed": 8
+      },
+      "afterCompleteSilenceInPrevious500ms": 0,
+      "eligibleAfterCompleteSilenceInPrevious500ms": 0,
+      "withinFirst500ms": 0,
+      "eligibleWithinFirst500ms": 25
+    }
+  }
+}

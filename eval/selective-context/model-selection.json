@@ -1,0 +1,221 @@
+{
+  "decisionDateKst": "2026-11-11",
+  "trainingStage": "percussion-retained",
+  "sourceManifestPath": "fixtures/selective-context-dev/sources-expanded.json",
+  "sourceManifestSha256": "04a875cfd7bb9f9119d52b8330ca87612f6efd1c5850b9fa6fe629669e353aed",
+  "trainingRecord": "eval/selective-context/training-percussion.json",
+  "calibrationRecord": "eval/selective-context/training-calibration-percussion.json",
+  "selectedOffset": 0.65,
+  "candidateModelSha256": "8b92584d338a41d9c2cd192f97851b942a0257efd6f280d036c9b03b7e8d8610",
+  "finalModelPath": "packages/engine/src/gunshot-mask-v4.json",
+  "finalModelSha256": "31ce782d6f7b33ac28575e7315569779ad02312e6054bfee4d239f0336b113ae",
+  "parameterSha256": "566a5d03f4929398a55d714b5a10b7ce8aa61c201c115e931f14a780006ec960",
+  "caseInputsSha256": "7fa822e80b63f984d000005a9b7e24fbd8a9cd95a511f0026f666bf4941c4c79",
+  "caseCount": 196,
+  "finalQaOutputsUsedForSelection": 0,
+  "protectedHoldoutAudioOpened": 0,
+  "denseMacsPerChannelFrame": 301600,
+  "authorCounts": {
+    "train": {
+      "shot": 29,
+      "explosion": 34,
+      "bed": 16,
+      "distractor": 125
+    },
+    "validation": {
+      "shot": 6,
+      "explosion": 6,
+      "bed": 5,
+      "distractor": 31
+    }
+  },
+  "strictSelected": {
+    "offset": "3.2",
+    "targetDb": -0.34031909941201466,
+    "bedDb": -0.09360266793156385,
+    "bodyDb": -0.5478051002887128,
+    "fragmentsDb": -0.9803387167243972,
+    "linkedBoomDb": -0.4910203888655828,
+    "compoundTargetDb": -0.5639547191828622,
+    "independentExplosionDb": -0.026837301623455875,
+    "pureExplosionDb": -0.19399646834586526,
+    "pureExplosionWorstAbsDb": 3.706333194265139,
+    "independentTailDb": -0.025729220426108645,
+    "independentTailWorstAbsDb": 1.264215682193407,
+    "independentExplosionP95AbsDb": 1.6036223064473882,
+    "independentExplosionWorstAbsDb": 3.706333194265139,
+    "fragmentsAbove8kHzDb": -0.9731525224061931,
+    "compoundAbove8kHzErrorChangeDb": -1.10052325285846,
+    "delayedExplosionDb": -0.06657769713623637,
+    "cleanChanged3dbPercent": 0.0,
+    "targetSixDb": 1,
+    "jointTargetSixBedOne": 0,
+    "positives": 64,
+    "positivesWithBed": 63,
+    "percussionPreservation": {
+      "offset": "3.2",
+      "rates": {
+        "16000": {
+          "cases": 32,
+          "medianPulseDb": -7.892049790529239e-05,
+          "p95AbsPulseDb": 0.013046077074471342,
+          "worstAbsPulseDb": 0.022788778641189122,
+          "changed3dbPercent": 0.0,
+          "qualifies": true
+        },
+        "48000": {
+          "cases": 32,
+          "medianPulseDb": -1.2484323199372194e-05,
+          "p95AbsPulseDb": 0.007989261828896872,
+          "worstAbsPulseDb": 0.04192961332552937,
+          "changed3dbPercent": 0.0,
+          "qualifies": true
+        }
+      },
+      "qualifies": true
+    }
+  },
+  "researchSelected": {
+    "offset": "0.65",
+    "targetDb": -2.8074661507589913,
+    "bedDb": -0.8504665138030678,
+    "bodyDb": -3.742729052903059,
+    "fragmentsDb": -5.774357141302361,
+    "linkedBoomDb": -3.3660353843620774,
+    "compoundTargetDb": -3.8762740955192596,
+    "independentExplosionDb": -0.321448313139983,
+    "pureExplosionDb": -1.3813593087878107,
+    "pureExplosionWorstAbsDb": 10.79698354558018,
+    "independentTailDb": -0.30779406387098884,
+    "independentTailWorstAbsDb": 5.78091228912141,
+    "independentExplosionP95AbsDb": 6.261643703123232,
+    "independentExplosionWorstAbsDb": 10.79698354558018,
+    "fragmentsAbove8kHzDb": -5.636333949665026,
+    "compoundAbove8kHzErrorChangeDb": -5.335343043544959,
+    "delayedExplosionDb": -0.7190988075631349,
+    "cleanChanged3dbPercent": 0.24524831391784183,
+    "targetSixDb": 9,
+    "jointTargetSixBedOne": 1,
+    "positives": 64,
+    "positivesWithBed": 63,
+    "percussionPreservation": {
+      "offset": "0.65",
+      "rates": {
+        "16000": {
+          "cases": 32,
+          "medianPulseDb": -0.0010100683396040695,
+          "p95AbsPulseDb": 0.15653569299213205,
+          "worstAbsPulseDb": 0.2704503839245897,
+          "changed3dbPercent": 0.01953125,
+          "qualifies": true
+        },
+        "48000": {
+          "cases": 32,
+          "medianPulseDb": -0.0001598525558227784,
+          "p95AbsPulseDb": 0.08341215210678325,
+          "worstAbsPulseDb": 0.336756897543202,
+          "changed3dbPercent": 0.078125,
+          "qualifies": true
+        }
+      },
+      "qualifies": true
+    }
+  },
+  "absoluteQualityGate": "FAIL",
+  "selection": "research partial improvement",
+  "fallbackReason": "Strict preservation selection suppresses too little target audio; the predeclared research policy retains target strength and improves high-frequency fragments and independent-explosion precision, while the absolute gate remains failed.",
+  "baseline": {
+    "offset": "v3",
+    "targetDb": -3.2582331739924335,
+    "bedDb": -0.51497940921595,
+    "bodyDb": -3.2454859887827796,
+    "fragmentsDb": -3.780951223553237,
+    "linkedBoomDb": -2.427162740638048,
+    "compoundTargetDb": -3.1083956988023913,
+    "independentExplosionDb": -1.6721033361551643,
+    "pureExplosionDb": -6.443193309186427,
+    "pureExplosionWorstAbsDb": 16.330801885476994,
+    "independentTailDb": -0.8596195771094354,
+    "independentTailWorstAbsDb": 5.896865458630279,
+    "independentExplosionP95AbsDb": 9.22805441337309,
+    "independentExplosionWorstAbsDb": 16.330801885476994,
+    "fragmentsAbove8kHzDb": -3.7461265917400324,
+    "compoundAbove8kHzErrorChangeDb": -3.515325128417639,
+    "delayedExplosionDb": -4.419068148370119,
+    "cleanChanged3dbPercent": 0.10559302404795967,
+    "targetSixDb": 8,
+    "jointTargetSixBedOne": 6,
+    "positives": 64,
+    "positivesWithBed": 63,
+    "percussionPreservation": {
+      "offset": "v3",
+      "rates": {
+        "16000": {
+          "cases": 32,
+          "medianPulseDb": -0.003734122125869406,
+          "p95AbsPulseDb": 0.6457516557741313,
+          "worstAbsPulseDb": 1.4569064249046602,
+          "changed3dbPercent": 0.400390625,
+          "qualifies": true
+        },
+        "48000": {
+          "cases": 32,
+          "medianPulseDb": -0.010169746489228589,
+          "p95AbsPulseDb": 0.5686346331411898,
+          "worstAbsPulseDb": 0.9505699601628997,
+          "changed3dbPercent": 0.361328125,
+          "qualifies": true
+        }
+      },
+      "qualifies": true
+    }
+  },
+  "worstPureExplosion": {
+    "case": 189,
+    "source": "https://freesound.org/s/145788/",
+    "title": "Small Explosion",
+    "measuredDb": -10.79698354558018
+  },
+  "limitations": [
+    "Independent-explosion 95th-percentile change is 6.262 dB; the budget is two dB.",
+    "Worst pure development explosion change is -10.797 dB.",
+    "Median mixed-background change is -0.850 dB; individual mixtures can be worse.",
+    "Joint six-dB target and one-dB background success is 1 of 63 mixtures, versus 6 for v3.",
+    "New real Chrome quality, timing and runtime integrity are not yet measured at this source freeze."
+  ],
+  "attemptedStages": [
+    "training-initial.json",
+    "training-refinement.json",
+    "training-paired.json",
+    "training-auxiliary.json",
+    "training-percussion-narrow.json",
+    "training-percussion.json"
+  ],
+  "rejectedIntermediateCandidates": [
+    {
+      "stage": "initial",
+      "record": "training-calibration-initial.json",
+      "reason": "Pure-explosion negatives were missing; preservation selected near-identity."
+    },
+    {
+      "stage": "real-explosion-refinement",
+      "record": "training-calibration-refinement.json",
+      "reason": "Preservation improved but selected target/fragment attenuation was too weak."
+    },
+    {
+      "stage": "wider-paired",
+      "record": "training-calibration-paired-fine.json",
+      "reason": "No point qualified under the retained target/HF/background criteria."
+    },
+    {
+      "stage": "auxiliary-expanded",
+      "record": "model-selection-before-percussion-preflight.json",
+      "reason": "Existing repeated-noise percussion preflight failed; withdrawn before final QA."
+    },
+    {
+      "stage": "narrow-percussion-refinement",
+      "record": "training-percussion-narrow-preservation.json",
+      "reason": "Native colored/Gaussian percussion controls still suffered large reductions; final branch restarts from the auxiliary model."
+    }
+  ]
+}

@@ -1,0 +1,485 @@
+{
+  "render": {
+    "modelSha256": "56bb1f505ff11a443b7654b99f2c6bfaca2629e47acb68ab84b87a97be1fd9dd",
+    "dspBundleSha256": "a11c9cd09f362e5e2880554b661594aad90f1f403c436f9ebe8d3b6f871bb406",
+    "casesSha256": "74129181ef2467cf51edea5eca76735cce1ffb420cf4a875186f7e77a4d33ed0",
+    "latencySamples": 256
+  },
+  "sampleRate": 16000,
+  "caseSeconds": 8,
+  "placementSeconds": {
+    "rapid": [
+      1.2,
+      1.31,
+      1.42,
+      1.53,
+      1.64,
+      1.75,
+      1.8599999999999999,
+      1.97,
+      2.08
+    ],
+    "single": [
+      4.13,
+      5.07,
+      6.21
+    ]
+  },
+  "mixedActiveTargetToMusicDb": 6,
+  "results": [
+    {
+      "case": "field",
+      "clean": false,
+      "bed": "field",
+      "shotSamples": 4096,
+      "sourceStartSample": 58685,
+      "source": {
+        "id": "field",
+        "source": "https://freesound.org/s/197322/",
+        "title": "9mm in the Forest - Clipping",
+        "author": "hendmik",
+        "license": "http://creativecommons.org/licenses/by/3.0/",
+        "sha256": "d826d4ec951158ba36ebac34b37ec9430ee07be2b4cccab446a96dfacf07f5e2"
+      },
+      "sha256": "29e8f852c0630bbcbf587e15268216a0c468640259a81298657d68e47cea3775",
+      "modes": {
+        "mute": {
+          "rapid": {
+            "gunshotDb": -2.1419248098290877,
+            "musicDb": -0.8423901473354867,
+            "residualRelativeToMusicDb": -3.1808222066526017,
+            "errorRelativeToUnprocessedDb": -1.4059314942313144
+          },
+          "single": {
+            "gunshotDb": -7.06865545124627,
+            "musicDb": -2.719524787895209,
+            "residualRelativeToMusicDb": -1.7605733098539975,
+            "errorRelativeToUnprocessedDb": -3.8621118679456674
+          },
+          "all": {
+            "gunshotDb": -3.5960762163795423,
+            "musicDb": -1.5927853879708702,
+            "residualRelativeToMusicDb": -1.7445173547073969,
+            "errorRelativeToUnprocessedDb": -2.129014881947598
+          }
+        },
+        "reduce": {
+          "rapid": {
+            "gunshotDb": -1.7849895092842964,
+            "musicDb": -0.7107045915352568,
+            "residualRelativeToMusicDb": -4.5924436840859,
+            "errorRelativeToUnprocessedDb": -1.4059314988639073
+          },
+          "single": {
+            "gunshotDb": -5.5688690456066245,
+            "musicDb": -2.253256359680502,
+            "residualRelativeToMusicDb": -3.172194796789625,
+            "errorRelativeToUnprocessedDb": -3.8621118661529295
+          },
+          "all": {
+            "gunshotDb": -2.952313410882061,
+            "musicDb": -1.3344393448019032,
+            "residualRelativeToMusicDb": -3.15613884293257,
+            "errorRelativeToUnprocessedDb": -2.129014885084624
+          }
+        },
+        "original": {
+          "rapid": {
+            "gunshotDb": -1.6843232830692755e-09,
+            "musicDb": -6.371692483203893e-09,
+            "residualRelativeToMusicDb": -144.56761241833047,
+            "errorRelativeToUnprocessedDb": null
+          },
+          "single": {
+            "gunshotDb": 6.25752093044174e-11,
+            "musicDb": -3.4883900010167532e-09,
+            "residualRelativeToMusicDb": -145.2821096433301,
+            "errorRelativeToUnprocessedDb": null
+          },
+          "all": {
+            "gunshotDb": -1.058437148406178e-09,
+            "musicDb": -5.171390227477581e-09,
+            "residualRelativeToMusicDb": -144.84771431961983,
+            "errorRelativeToUnprocessedDb": null
+          }
+        },
+        "boost": {
+          "rapid": {
+            "gunshotDb": 1.7168341884497875,
+            "musicDb": 0.7678663482723892,
+            "residualRelativeToMusicDb": -3.1808222697333632,
+            "errorRelativeToUnprocessedDb": -1.4059314995861034
+          },
+          "single": {
+            "gunshotDb": 3.844841629535737,
+            "musicDb": 2.068006551596396,
+            "residualRelativeToMusicDb": -1.7605733434226003,
+            "errorRelativeToUnprocessedDb": -3.8621118808744317
+          },
+          "all": {
+            "gunshotDb": 2.5356635681560125,
+            "musicDb": 1.3454730551882266,
+            "residualRelativeToMusicDb": -1.744517395361505,
+            "errorRelativeToUnprocessedDb": -2.1290148887083156
+          }
+        }
+      }
+    },
+    {
+      "case": "field-clean",
+      "clean": true,
+      "bed": "field",
+      "shotSamples": 4096,
+      "sourceStartSample": 58685,
+      "source": {
+        "id": "field",
+        "source": "https://freesound.org/s/197322/",
+        "title": "9mm in the Forest - Clipping",
+        "author": "hendmik",
+        "license": "http://creativecommons.org/licenses/by/3.0/",
+        "sha256": "d826d4ec951158ba36ebac34b37ec9430ee07be2b4cccab446a96dfacf07f5e2"
+      },
+      "sha256": "a7bb087ff2200700df5e6b813aa29111cc278c4851f551e31b239ddc52328d53",
+      "modes": {
+        "mute": {
+          "musicDb": -0.0019989711321787887,
+          "errorRelativeToMusicDb": -52.5184733966948,
+          "active10ms": 800,
+          "framesOver3dB": 0
+        },
+        "reduce": {
+          "musicDb": -0.0016990960587131695,
+          "errorRelativeToMusicDb": -53.9300931113479,
+          "active10ms": 800,
+          "framesOver3dB": 0
+        },
+        "original": {
+          "musicDb": 1.2777512509835205e-09,
+          "errorRelativeToMusicDb": -151.98332240451828,
+          "active10ms": 800,
+          "framesOver3dB": 0
+        },
+        "boost": {
+          "musicDb": 0.001998513710906101,
+          "errorRelativeToMusicDb": -52.518473745183776,
+          "active10ms": 800,
+          "framesOver3dB": 0
+        }
+      }
+    },
+    {
+      "case": "rifle",
+      "clean": false,
+      "bed": "rifle",
+      "shotSamples": 4096,
+      "sourceStartSample": 1711,
+      "source": {
+        "id": "rifle",
+        "source": "https://raw.githubusercontent.com/redeclipse/sounds/3b1f0288623111172b86ea7bf58a77d969b7c920/weapons/rifle/primary3.ogg",
+        "title": "weapons/rifle/primary3.ogg",
+        "author": "Red Eclipse Team, 2009\u20132015",
+        "license": "CC BY-SA 3.0 or later",
+        "terms": "https://raw.githubusercontent.com/redeclipse/sounds/3b1f0288623111172b86ea7bf58a77d969b7c920/readme.txt",
+        "sha256": "0471e8541d7d4666632a64114b07fda3f802dea7345e59eca325a31a507c233f"
+      },
+      "sha256": "3b4a25bea11b9ef14a30edb626542f635a434fa25439be509c4eff647231d39d",
+      "modes": {
+        "mute": {
+          "rapid": {
+            "gunshotDb": -1.8916000290300417,
+            "musicDb": -1.8429083350612472,
+            "residualRelativeToMusicDb": -0.63919516127239,
+            "errorRelativeToUnprocessedDb": -1.1322632396516163
+          },
+          "single": {
+            "gunshotDb": -0.5177864645310372,
+            "musicDb": -0.15691167268864048,
+            "residualRelativeToMusicDb": -10.976888102215504,
+            "errorRelativeToUnprocessedDb": -0.2997392440244761
+          },
+          "all": {
+            "gunshotDb": -1.5622382026444235,
+            "musicDb": -0.9055769241728729,
+            "residualRelativeToMusicDb": -3.4331309879090015,
+            "errorRelativeToUnprocessedDb": -0.9148969449773513
+          }
+        },
+        "reduce": {
+          "rapid": {
+            "gunshotDb": -1.5802411662698366,
+            "musicDb": -1.5402904477001318,
+            "residualRelativeToMusicDb": -2.0508166431571033,
+            "errorRelativeToUnprocessedDb": -1.1322632432653321
+          },
+          "single": {
+            "gunshotDb": -0.43812325411419395,
+            "musicDb": -0.1331934520335268,
+            "residualRelativeToMusicDb": -12.38850957625926,
+            "errorRelativeToUnprocessedDb": -0.29973924531665486
+          },
+          "all": {
+            "gunshotDb": -1.3092274015853205,
+            "musicDb": -0.7635738359100197,
+            "residualRelativeToMusicDb": -4.844752468678953,
+            "errorRelativeToUnprocessedDb": -0.9148969479599305
+          }
+        },
+        "original": {
+          "rapid": {
+            "gunshotDb": 1.1470790933189907e-09,
+            "musicDb": 3.732205734520419e-09,
+            "residualRelativeToMusicDb": -142.84455194993564,
+            "errorRelativeToUnprocessedDb": null
+          },
+          "single": {
+            "gunshotDb": -1.5710842373056355e-09,
+            "musicDb": 4.181516760458299e-11,
+            "residualRelativeToMusicDb": -147.46681375718853,
+            "errorRelativeToUnprocessedDb": null
+          },
+          "all": {
+            "gunshotDb": 5.379520058550255e-10,
+            "musicDb": 1.76363535954106e-09,
+            "residualRelativeToMusicDb": -144.7881849070988,
+            "errorRelativeToUnprocessedDb": null
+          }
+        },
+        "boost": {
+          "rapid": {
+            "gunshotDb": 1.5524186267088425,
+            "musicDb": 1.5195111810829265,
+            "residualRelativeToMusicDb": -0.6391951412563899,
+            "errorRelativeToUnprocessedDb": -1.1322632393573455
+          },
+          "single": {
+            "gunshotDb": 0.4886488076881926,
+            "musicDb": 0.15412726928147946,
+            "residualRelativeToMusicDb": -10.976888078764063,
+            "errorRelativeToUnprocessedDb": -0.299739244349195
+          },
+          "all": {
+            "gunshotDb": 1.323627263865144,
+            "musicDb": 0.8200134903786485,
+            "residualRelativeToMusicDb": -3.4331309657171163,
+            "errorRelativeToUnprocessedDb": -0.9148969446459827
+          }
+        }
+      }
+    },
+    {
+      "case": "rifle-clean",
+      "clean": true,
+      "bed": "rifle",
+      "shotSamples": 4096,
+      "sourceStartSample": 1711,
+      "source": {
+        "id": "rifle",
+        "source": "https://raw.githubusercontent.com/redeclipse/sounds/3b1f0288623111172b86ea7bf58a77d969b7c920/weapons/rifle/primary3.ogg",
+        "title": "weapons/rifle/primary3.ogg",
+        "author": "Red Eclipse Team, 2009\u20132015",
+        "license": "CC BY-SA 3.0 or later",
+        "terms": "https://raw.githubusercontent.com/redeclipse/sounds/3b1f0288623111172b86ea7bf58a77d969b7c920/readme.txt",
+        "sha256": "0471e8541d7d4666632a64114b07fda3f802dea7345e59eca325a31a507c233f"
+      },
+      "sha256": "11768f8c9e72f4835f15e1ee39b017b2b8a044ab119fb57a9b7c952168463320",
+      "modes": {
+        "mute": {
+          "musicDb": -1.835570331609072e-09,
+          "errorRelativeToMusicDb": -152.04573909253568,
+          "active10ms": 800,
+          "framesOver3dB": 0
+        },
+        "reduce": {
+          "musicDb": -1.835570331609072e-09,
+          "errorRelativeToMusicDb": -152.04573909253568,
+          "active10ms": 800,
+          "framesOver3dB": 0
+        },
+        "original": {
+          "musicDb": -1.835570331609072e-09,
+          "errorRelativeToMusicDb": -152.04573909253568,
+          "active10ms": 800,
+          "framesOver3dB": 0
+        },
+        "boost": {
+          "musicDb": -1.835570331609072e-09,
+          "errorRelativeToMusicDb": -152.04573909253568,
+          "active10ms": 800,
+          "framesOver3dB": 0
+        }
+      }
+    },
+    {
+      "case": "shotgun",
+      "clean": false,
+      "bed": "shotgun",
+      "shotSamples": 4096,
+      "sourceStartSample": 0,
+      "source": {
+        "id": "shotgun",
+        "source": "https://raw.githubusercontent.com/redeclipse/sounds/3b1f0288623111172b86ea7bf58a77d969b7c920/weapons/shotgun/primary2.ogg",
+        "title": "weapons/shotgun/primary2.ogg",
+        "author": "Red Eclipse Team, 2009\u20132015",
+        "license": "CC BY-SA 3.0 or later",
+        "terms": "https://raw.githubusercontent.com/redeclipse/sounds/3b1f0288623111172b86ea7bf58a77d969b7c920/readme.txt",
+        "sha256": "2278ccad25b1eca2f3712a22d65b16e0b084381bc0dad0219b072a1ac0a725ee"
+      },
+      "sha256": "ab0a7779e9f49f740f17a4fe39ad633edd5cc994478bb57c0f2ca2c061474f28",
+      "modes": {
+        "mute": {
+          "rapid": {
+            "gunshotDb": -0.09741482899851897,
+            "musicDb": -0.0367751249286538,
+            "residualRelativeToMusicDb": -15.061730382655977,
+            "errorRelativeToUnprocessedDb": -0.06932023720980089
+          },
+          "single": {
+            "gunshotDb": 3.0194018726903268e-09,
+            "musicDb": 1.819564036488423e-08,
+            "residualRelativeToMusicDb": -146.67068840477893,
+            "errorRelativeToUnprocessedDb": 0.0
+          },
+          "all": {
+            "gunshotDb": -0.0744585015659291,
+            "musicDb": -0.020802525797632157,
+            "residualRelativeToMusicDb": -17.2128111973809,
+            "errorRelativeToUnprocessedDb": -0.0531289941928741
+          }
+        },
+        "reduce": {
+          "rapid": {
+            "gunshotDb": -0.08273277334491003,
+            "musicDb": -0.031248920461000994,
+            "residualRelativeToMusicDb": -16.473351885268453,
+            "errorRelativeToUnprocessedDb": -0.06932023776797978
+          },
+          "single": {
+            "gunshotDb": 3.0194018726903268e-09,
+            "musicDb": 1.819564036488423e-08,
+            "residualRelativeToMusicDb": -146.67068840477893,
+            "errorRelativeToUnprocessedDb": 0.0
+          },
+          "all": {
+            "gunshotDb": -0.06324895436614215,
+            "musicDb": -0.01767896798369336,
+            "residualRelativeToMusicDb": -18.624432699370246,
+            "errorRelativeToUnprocessedDb": -0.05312899461857547
+          }
+        },
+        "original": {
+          "rapid": {
+            "gunshotDb": 3.846740837094544e-10,
+            "musicDb": -5.004946342325514e-09,
+            "residualRelativeToMusicDb": -144.49931201367428,
+            "errorRelativeToUnprocessedDb": null
+          },
+          "single": {
+            "gunshotDb": 3.0194018726903268e-09,
+            "musicDb": 1.819564036488423e-08,
+            "residualRelativeToMusicDb": -146.67068840477893,
+            "errorRelativeToUnprocessedDb": null
+          },
+          "all": {
+            "gunshotDb": 1.1371638783091936e-09,
+            "musicDb": 4.1737230648809065e-09,
+            "residualRelativeToMusicDb": -145.2274361439372,
+            "errorRelativeToUnprocessedDb": null
+          }
+        },
+        "boost": {
+          "rapid": {
+            "gunshotDb": 0.09633439902803764,
+            "musicDb": 0.036620069307592054,
+            "residualRelativeToMusicDb": -15.061730472077095,
+            "errorRelativeToUnprocessedDb": -0.06932023710293032
+          },
+          "single": {
+            "gunshotDb": 3.0194018726903268e-09,
+            "musicDb": 1.819564036488423e-08,
+            "residualRelativeToMusicDb": -146.67068840477893,
+            "errorRelativeToUnprocessedDb": 0.0
+          },
+          "all": {
+            "gunshotDb": 0.07382564011931905,
+            "musicDb": 0.020752831568914207,
+            "residualRelativeToMusicDb": -17.21281129118226,
+            "errorRelativeToUnprocessedDb": -0.05312899412588651
+          }
+        }
+      }
+    },
+    {
+      "case": "shotgun-clean",
+      "clean": true,
+      "bed": "shotgun",
+      "shotSamples": 4096,
+      "sourceStartSample": 0,
+      "source": {
+        "id": "shotgun",
+        "source": "https://raw.githubusercontent.com/redeclipse/sounds/3b1f0288623111172b86ea7bf58a77d969b7c920/weapons/shotgun/primary2.ogg",
+        "title": "weapons/shotgun/primary2.ogg",
+        "author": "Red Eclipse Team, 2009\u20132015",
+        "license": "CC BY-SA 3.0 or later",
+        "terms": "https://raw.githubusercontent.com/redeclipse/sounds/3b1f0288623111172b86ea7bf58a77d969b7c920/readme.txt",
+        "sha256": "2278ccad25b1eca2f3712a22d65b16e0b084381bc0dad0219b072a1ac0a725ee"
+      },
+      "sha256": "106a558b776f9be36a9fb3b4d9c1f49d876a8ae857f1fd9b8a977fbdf91d1eff",
+      "modes": {
+        "mute": {
+          "musicDb": 1.9770525997729455e-09,
+          "errorRelativeToMusicDb": -151.90999932873783,
+          "active10ms": 800,
+          "framesOver3dB": 0
+        },
+        "reduce": {
+          "musicDb": 1.9770525997729455e-09,
+          "errorRelativeToMusicDb": -151.90999932873783,
+          "active10ms": 800,
+          "framesOver3dB": 0
+        },
+        "original": {
+          "musicDb": 1.9770525997729455e-09,
+          "errorRelativeToMusicDb": -151.90999932873783,
+          "active10ms": 800,
+          "framesOver3dB": 0
+        },
+        "boost": {
+          "musicDb": 1.9770525997729455e-09,
+          "errorRelativeToMusicDb": -151.90999932873783,
+          "active10ms": 800,
+          "framesOver3dB": 0
+        }
+      }
+    }
+  ],
+  "summary": {
+    "mute": {
+      "medianGunshotDb": -1.5622382026444235,
+      "medianMusicDb": -0.9055769241728729,
+      "musicWithin1dB": 2,
+      "musicOnlyActive10ms": 2400,
+      "musicOnlyOver3dB": 0
+    },
+    "reduce": {
+      "medianGunshotDb": -1.3092274015853205,
+      "medianMusicDb": -0.7635738359100197,
+      "musicWithin1dB": 2,
+      "musicOnlyActive10ms": 2400,
+      "musicOnlyOver3dB": 0
+    },
+    "original": {
+      "medianGunshotDb": 5.379520058550255e-10,
+      "medianMusicDb": 1.76363535954106e-09,
+      "musicWithin1dB": 3,
+      "musicOnlyActive10ms": 2400,
+      "musicOnlyOver3dB": 0
+    },
+    "boost": {
+      "medianGunshotDb": 1.323627263865144,
+      "medianMusicDb": 0.8200134903786485,
+      "musicWithin1dB": 2,
+      "musicOnlyActive10ms": 2400,
+      "musicOnlyOver3dB": 0
+    }
+  }
+}

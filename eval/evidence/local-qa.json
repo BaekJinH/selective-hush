@@ -1,0 +1,926 @@
+{
+  "method": "Isolated Chromium, shipped unpacked extension, genuine tab capture. QA observes a parallel post-gain tap using DevTools.",
+  "attempts": [
+    {
+      "activation": {
+        "ok": true,
+        "value": {
+          "active": true,
+          "reason": "pass",
+          "last": null
+        }
+      }
+    }
+  ],
+  "fixture": "dog_bark-115535.wav",
+  "version": {
+    "protocolVersion": "1.3",
+    "product": "Chrome/156.0.8078.4",
+    "revision": "@f842f52ef39fd97b449eb27cff414bf05a98ddce",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+    "jsVersion": "15.6.75"
+  },
+  "latency": {
+    "preDelayMs": 0,
+    "markers": [
+      {
+        "sourceStartMs": 2782,
+        "referenceWall": 1793930365884.1353,
+        "destWall": 1793930365961.9153,
+        "addedMs": 77.780029296875,
+        "offsetFromPreCaptureMs": 53.88134765625,
+        "outputBlock": {
+          "tMs": 1650,
+          "rms": 0.13662053943430483,
+          "first": 285,
+          "received": 2189.6999999997206,
+          "sampleRate": 48000,
+          "outputClockMs": 1608.422,
+          "outputWallMs": 1793930365914.4
+        }
+      },
+      {
+        "sourceStartMs": 3211.333333333333,
+        "referenceWall": 1793930366314.2712,
+        "destWall": 1793930366391.2087,
+        "addedMs": 76.9375,
+        "offsetFromPreCaptureMs": 53.841552734375,
+        "outputBlock": {
+          "tMs": 2080,
+          "rms": 0.1456470040240219,
+          "first": 253,
+          "received": 2619.600000000093,
+          "sampleRate": 48000,
+          "outputClockMs": 2038.5620000000001,
+          "outputWallMs": 1793930366344.5
+        }
+      },
+      {
+        "sourceStartMs": 3640.6666666666665,
+        "referenceWall": 1793930366743.526,
+        "destWall": 1793930366820.5142,
+        "addedMs": 76.98828125,
+        "offsetFromPreCaptureMs": 53.8134765625,
+        "outputBlock": {
+          "tMs": 2509.9999999999995,
+          "rms": 0.15612428208012005,
+          "first": 221,
+          "received": 3049.2999999998137,
+          "sampleRate": 48000,
+          "outputClockMs": 2468.0899999999997,
+          "outputWallMs": 1793930366774
+        }
+      },
+      {
+        "sourceStartMs": 4070.0000000000005,
+        "referenceWall": 1793930367171.952,
+        "destWall": 1793930367249.9434,
+        "addedMs": 77.991455078125,
+        "offsetFromPreCaptureMs": 53.909423828125,
+        "outputBlock": {
+          "tMs": 2940.0000000000005,
+          "rms": 0.16602754123857294,
+          "first": 189,
+          "received": 3479.399999999907,
+          "sampleRate": 48000,
+          "outputClockMs": 2898.194,
+          "outputWallMs": 1793930367204.2
+        }
+      },
+      {
+        "sourceStartMs": 4502.000000000001,
+        "referenceWall": 1793930367604.7332,
+        "destWall": 1793930367681.9126,
+        "addedMs": 77.179443359375,
+        "offsetFromPreCaptureMs": 53.878662109375,
+        "outputBlock": {
+          "tMs": 3370,
+          "rms": 0.13662054086020986,
+          "first": 285,
+          "received": 3909.1999999997206,
+          "sampleRate": 48000,
+          "outputClockMs": 3328.125,
+          "outputWallMs": 1793930367634.1
+        }
+      },
+      {
+        "sourceStartMs": 4920.666666666667,
+        "referenceWall": 1793930368023.3928,
+        "destWall": 1793930368100.5532,
+        "addedMs": 77.160400390625,
+        "offsetFromPreCaptureMs": 53.8525390625,
+        "outputBlock": {
+          "tMs": 3790,
+          "rms": 0.15612428415506116,
+          "first": 221,
+          "received": 4329.600000000093,
+          "sampleRate": 48000,
+          "outputClockMs": 3748.351,
+          "outputWallMs": 1793930368054.3
+        }
+      },
+      {
+        "sourceStartMs": 5342.000000000001,
+        "referenceWall": 1793930368444.235,
+        "destWall": 1793930368521.8755,
+        "addedMs": 77.640380859375,
+        "offsetFromPreCaptureMs": 53.841552734375,
+        "outputBlock": {
+          "tMs": 4210,
+          "rms": 0.13662054086020986,
+          "first": 285,
+          "received": 4749.600000000093,
+          "sampleRate": 48000,
+          "outputClockMs": 4168.562,
+          "outputWallMs": 1793930368474.5
+        }
+      }
+    ],
+    "sourceClocks": [
+      {
+        "wallMs": 1793930363713.8,
+        "contextMs": 587.766,
+        "renderMs": 640,
+        "perfMs": 1793930363720.2002,
+        "baseLatencyMs": 10,
+        "outputLatencyMs": 40
+      },
+      {
+        "wallMs": 1793930366122.2002,
+        "contextMs": 3020.065,
+        "renderMs": 3061.333333333333,
+        "perfMs": 1793930366123.5,
+        "baseLatencyMs": 10,
+        "outputLatencyMs": 32
+      },
+      {
+        "wallMs": 1793930366553,
+        "contextMs": 3450.062,
+        "renderMs": 3490.666666666667,
+        "perfMs": 1793930366555,
+        "baseLatencyMs": 10,
+        "outputLatencyMs": 32
+      },
+      {
+        "wallMs": 1793930366982.9001,
+        "contextMs": 3880.041,
+        "renderMs": 3920,
+        "perfMs": 1793930366985.3,
+        "baseLatencyMs": 10,
+        "outputLatencyMs": 32
+      },
+      {
+        "wallMs": 1793930367412,
+        "contextMs": 4310.047999999999,
+        "renderMs": 4352,
+        "perfMs": 1793930367417.1,
+        "baseLatencyMs": 10,
+        "outputLatencyMs": 32
+      },
+      {
+        "wallMs": 1793930367832.8,
+        "contextMs": 4730.067,
+        "renderMs": 4770.666666666667,
+        "perfMs": 1793930367834.3,
+        "baseLatencyMs": 10,
+        "outputLatencyMs": 32
+      },
+      {
+        "wallMs": 1793930368242.8,
+        "contextMs": 5140.074,
+        "renderMs": 5181.333333333333,
+        "perfMs": 1793930368251.3,
+        "baseLatencyMs": 10,
+        "outputLatencyMs": 32
+      },
+      {
+        "wallMs": 1793930368672.3,
+        "contextMs": 5570.065,
+        "renderMs": 5610.666666666667,
+        "perfMs": 1793930368681.8,
+        "baseLatencyMs": 10,
+        "outputLatencyMs": 32
+      }
+    ],
+    "medianAddedMs": 77.179443359375,
+    "caveat": "Browser output-clock differential. Physical speaker latency is outside this measurement. A run without a progressing output clock is inconclusive."
+  },
+  "workerKill": {
+    "method": "Worker.terminate() from DevTools without signaling the engine. Production heartbeat handles the failure.",
+    "baselineRms": 0.19999969005584717,
+    "safeTargetCommandMs": 977.8999999999069,
+    "withinToleranceMs": 1047.3999999999069,
+    "tolerance": 0.02,
+    "status": {
+      "ok": true,
+      "value": {
+        "settings": {
+          "preset": "startle",
+          "rules": {
+            "scream": {
+              "enabled": true,
+              "action": "reduce",
+              "level": 0.15,
+              "threshold": 0.45
+            },
+            "gunshot": {
+              "enabled": true,
+              "action": "reduce",
+              "level": 0.15,
+              "threshold": 0.45
+            },
+            "explosion": {
+              "enabled": true,
+              "action": "reduce",
+              "level": 0.15,
+              "threshold": 0.45
+            },
+            "chewing": {
+              "enabled": false,
+              "action": "reduce",
+              "level": 0.15,
+              "threshold": 0.45
+            },
+            "dog_bark": {
+              "enabled": false,
+              "action": "reduce",
+              "level": 0.15,
+              "threshold": 0.45
+            },
+            "siren": {
+              "enabled": false,
+              "action": "reduce",
+              "level": 0.15,
+              "threshold": 0.45
+            },
+            "baby_cry": {
+              "enabled": false,
+              "action": "reduce",
+              "level": 0.15,
+              "threshold": 0.45
+            },
+            "glass_break": {
+              "enabled": true,
+              "action": "reduce",
+              "level": 0.15,
+              "threshold": 0.45
+            }
+          },
+          "preDelayMs": 0,
+          "guard": false
+        },
+        "status": {
+          "active": true,
+          "reason": "fault",
+          "last": {
+            "reason": "fault",
+            "level": 0.2,
+            "at": 1793930371175
+          },
+          "error": "workerTimeout"
+        }
+      }
+    },
+    "rmsAfter": [
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6479.600000000093
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6489.799999999814
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6499.399999999907
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6509.299999999814
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6519.5
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6529.600000000093
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6539.299999999814
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6549.600000000093
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6559.600000000093
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6569.699999999721
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6579.100000000093
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6589.399999999907
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6599.5
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6609.600000000093
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6619.399999999907
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6629.5
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6639.5
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6649.699999999721
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6659.299999999814
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6669.399999999907
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6679.600000000093
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6689.799999999814
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6699.100000000093
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6709.399999999907
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6719.399999999907
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6729.399999999907
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6739.399999999907
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6749.699999999721
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6759.199999999721
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6769.299999999814
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6779.5
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6790
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6799.199999999721
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6809.399999999907
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6819.5
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6829.5
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6839.5
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6849.799999999814
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6859.699999999721
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6869.100000000093
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6879.299999999814
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6889.600000000093
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6899.799999999814
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6909.199999999721
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6919.299999999814
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6929.399999999907
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6939.699999999721
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6949.100000000093
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6959.399999999907
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6969.699999999721
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6979.600000000093
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6989.100000000093
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 6999.5
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7009.399999999907
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7019.699999999721
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7029.100000000093
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7039.399999999907
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7049.5
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7059.899999999907
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7069.199999999721
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7079.299999999814
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7089.399999999907
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7100
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7109.399999999907
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7119.299999999814
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7129.399999999907
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7140.299999999814
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7149.100000000093
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7159.399999999907
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7169.600000000093
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7179.799999999814
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7189.399999999907
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7199.199999999721
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7209.5
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7219.699999999721
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7229.100000000093
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7240.699999999721
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7249.699999999721
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7259.299999999814
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7269.399999999907
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7279.600000000093
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7289.699999999721
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7299.199999999721
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7309.5
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7319.600000000093
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7329.699999999721
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7339.100000000093
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7349.5
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7359.600000000093
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7369.699999999721
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7379.100000000093
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7389.299999999814
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7399.600000000093
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7409.600000000093
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7419.899999999907
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7429.299999999814
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7439.600000000093
+      },
+      {
+        "rms": 0.19999969005584717,
+        "ms": 7449.699999999721
+      },
+      {
+        "rms": 0.15845308850289683,
+        "ms": 7459
+      },
+      {
+        "rms": 0.10065785935529409,
+        "ms": 7469.5
+      },
+      {
+        "rms": 0.07105006506673975,
+        "ms": 7479.5
+      },
+      {
+        "rms": 0.05589766144438772,
+        "ms": 7489.600000000093
+      },
+      {
+        "rms": 0.04814502241042783,
+        "ms": 7499.199999999721
+      },
+      {
+        "rms": 0.044176067028488905,
+        "ms": 7509.5
+      },
+      {
+        "rms": 0.0421423215902499,
+        "ms": 7519.799999999814
+      },
+      {
+        "rms": 0.041099391941085625,
+        "ms": 7529.799999999814
+      },
+      {
+        "rms": 0.04056428244744552,
+        "ms": 7539.299999999814
+      },
+      {
+        "rms": 0.040289650055855504,
+        "ms": 7549.399999999907
+      },
+      {
+        "rms": 0.04014867805553726,
+        "ms": 7559.399999999907
+      },
+      {
+        "rms": 0.04007630170993946,
+        "ms": 7569.699999999721
+      },
+      {
+        "rms": 0.040039141321073994,
+        "ms": 7579.100000000093
+      },
+      {
+        "rms": 0.040020059840467755,
+        "ms": 7589.399999999907
+      },
+      {
+        "rms": 0.04001026867054042,
+        "ms": 7599.600000000093
+      },
+      {
+        "rms": 0.04000129943352368,
+        "ms": 7609.600000000093
+      },
+      {
+        "rms": 0.03999993950128531,
+        "ms": 7619.199999999721
+      },
+      {
+        "rms": 0.03999993950128531,
+        "ms": 7629.399999999907
+      },
+      {
+        "rms": 0.03999993950128531,
+        "ms": 7639.5
+      },
+      {
+        "rms": 0.03999993950128531,
+        "ms": 7649.899999999907
+      },
+      {
+        "rms": 0.03999993950128531,
+        "ms": 7659.299999999814
+      },
+      {
+        "rms": 0.03999993950128531,
+        "ms": 7669.299999999814
+      },
+      {
+        "rms": 0.03999993950128531,
+        "ms": 7679.5
+      }
+    ]
+  },
+  "recovery": {
+    "ok": true,
+    "value": {
+      "settings": {
+        "preset": "startle",
+        "rules": {
+          "scream": {
+            "enabled": true,
+            "action": "reduce",
+            "level": 0.15,
+            "threshold": 0.45
+          },
+          "gunshot": {
+            "enabled": true,
+            "action": "reduce",
+            "level": 0.15,
+            "threshold": 0.45
+          },
+          "explosion": {
+            "enabled": true,
+            "action": "reduce",
+            "level": 0.15,
+            "threshold": 0.45
+          },
+          "chewing": {
+            "enabled": false,
+            "action": "reduce",
+            "level": 0.15,
+            "threshold": 0.45
+          },
+          "dog_bark": {
+            "enabled": false,
+            "action": "reduce",
+            "level": 0.15,
+            "threshold": 0.45
+          },
+          "siren": {
+            "enabled": false,
+            "action": "reduce",
+            "level": 0.15,
+            "threshold": 0.45
+          },
+          "baby_cry": {
+            "enabled": false,
+            "action": "reduce",
+            "level": 0.15,
+            "threshold": 0.45
+          },
+          "glass_break": {
+            "enabled": true,
+            "action": "reduce",
+            "level": 0.15,
+            "threshold": 0.45
+          }
+        },
+        "preDelayMs": 0,
+        "guard": false
+      },
+      "status": {
+        "active": true,
+        "reason": "pass",
+        "last": {
+          "reason": "fault",
+          "level": 0.2,
+          "at": 1793930371175
+        }
+      }
+    }
+  },
+  "duck": {
+    "fixture": "dog_bark-115535.wav",
+    "status": {
+      "active": true,
+      "reason": "rule:dog_bark",
+      "last": {
+        "reason": "rule:dog_bark",
+        "level": 0.15,
+        "at": 1793930377624
+      }
+    },
+    "elapsedMs": 1962
+  },
+  "recording": {
+    "file": "local-duck.mp4",
+    "frames": 173,
+    "captureDurationS": 30.019,
+    "recordedAudioS": 30.02,
+    "scope": "Real local test player target with live extension state overlay and post-gain audio; target-only screencast."
+  },
+  "classifier": {
+    "detections": 153,
+    "last": {
+      "tStartMs": 41610,
+      "tEndMs": 42585,
+      "scores": {
+        "scream": 0,
+        "gunshot": 0,
+        "explosion": 0,
+        "chewing": 0,
+        "dog_bark": 0,
+        "siren": 0,
+        "baby_cry": 0,
+        "glass_break": 0
+      }
+    },
+    "error": null
+  },
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Graph successfully started running.",
+    "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.",
+    "W1106 01:59:25.525000  659936 inference_feedback_manager.cc:121] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Graph successfully started running.",
+    "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.",
+    "W1106 01:59:33.679000  659936 inference_feedback_manager.cc:121] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors."
+  ],
+  "network": {
+    "netLogRequestJobs": 9,
+    "extensionRequests": [],
+    "external": [],
+    "cdpExtension": [
+      {
+        "url": "chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/detector-worker.js"
+      },
+      {
+        "url": "chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/assets/models/wasm/audio_wasm_internal.js",
+        "initiator": "chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/detector-worker.js"
+      },
+      {
+        "url": "chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/assets/models/wasm/audio_wasm_internal.wasm",
+        "initiator": "chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/assets/models/wasm/audio_wasm_internal.js"
+      },
+      {
+        "url": "chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/assets/models/yamnet.tflite",
+        "initiator": "chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/detector-worker.js"
+      },
+      {
+        "url": "chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/detector-worker.js"
+      },
+      {
+        "url": "chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/assets/models/wasm/audio_wasm_internal.js",
+        "initiator": "chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/detector-worker.js"
+      },
+      {
+        "url": "chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/assets/models/wasm/audio_wasm_internal.wasm",
+        "initiator": "chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/assets/models/wasm/audio_wasm_internal.js"
+      },
+      {
+        "url": "chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/assets/models/yamnet.tflite",
+        "initiator": "chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/detector-worker.js"
+      }
+    ],
+    "cdpExternal": []
+  }
+}

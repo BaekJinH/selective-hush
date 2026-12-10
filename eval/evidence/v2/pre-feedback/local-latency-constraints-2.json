@@ -1,0 +1,181 @@
+{
+  "method": "Isolated Chromium, shipped unpacked extension, genuine tab capture. QA observes a parallel post-gain tap using DevTools.",
+  "attempts": [],
+  "version": {
+    "protocolVersion": "1.3",
+    "product": "Chrome/156.0.8078.4",
+    "revision": "@f842f52ef39fd97b449eb27cff414bf05a98ddce",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+    "jsVersion": "15.6.75"
+  },
+  "bundleSha256": {
+    "offscreen.js": "aa88b61af81e7ac125f67e5a7d318202475beebc3816f0f71ecfae9a47fed7a3",
+    "detector-worker.js": "9ffde64311c717ef1569c8dac50297b01ac904c50189b6abcf6b9f1bb4de5acd",
+    "sw.js": "54394d70c0b0bb1fd85d16dd4578c7c2f026166407989a6c36f18beef63a8172",
+    "tap.js": "106bc45a89ccfa4a8fa5fcc588c491b4347a92efad2e65b4a3f11714f06de416"
+  },
+  "loopback": {
+    "method": "Seven paired markers per phase in fresh headed Chromium. Compare captured vs direct using the uncaptured control and output timestamps. Windows process loopback is reported separately.",
+    "mode": "constraints-2",
+    "guardOn": true,
+    "preDelayMs": 0,
+    "cadence": {
+      "windows": 112,
+      "hops": 111,
+      "minMs": 99.99999999999818,
+      "maxMs": 100.00000000000182,
+      "gaps": 0
+    },
+    "direct": {
+      "schedules": [
+        {
+          "base": 2.5703000976564363,
+          "rate": 48000,
+          "leadMs": 10
+        },
+        {
+          "base": 1.719633333333147,
+          "rate": 48000,
+          "leadMs": 10
+        }
+      ],
+      "clockDiff": {
+        "offsets": [
+          0.4287109375,
+          0.4287109375,
+          0.4287109375,
+          0.4287109375,
+          0.4287109375,
+          0.4287109375,
+          0.4287109375
+        ],
+        "medianMs": 0.4287109375
+      },
+      "sampleRate": 48000,
+      "testOnsetsMs": [],
+      "controlOnsetsMs": [],
+      "testMinusControlMs": [],
+      "medianMs": null
+    },
+    "captured": {
+      "schedules": [
+        {
+          "base": 15.848800097656436,
+          "rate": 48000,
+          "leadMs": 10
+        },
+        {
+          "base": 14.987566666667039,
+          "rate": 48000,
+          "leadMs": 10
+        }
+      ],
+      "clockDiff": {
+        "offsets": [
+          83.0517578125,
+          83.06787109375,
+          82.953857421875,
+          83.07080078125,
+          83.107666015625,
+          82.98974609375,
+          83.072998046875
+        ],
+        "medianMs": 83.06787109375
+      },
+      "sampleRate": 48000,
+      "testOnsetsMs": [],
+      "controlOnsetsMs": [],
+      "testMinusControlMs": [],
+      "medianMs": null
+    },
+    "track": {
+      "settings": {
+        "autoGainControl": false,
+        "channelCount": 2,
+        "deviceId": "web-contents-media-stream://6:1?local_echo=false",
+        "echoCancellation": false,
+        "latency": 0.009187,
+        "noiseSuppression": false,
+        "sampleRate": 48000,
+        "sampleSize": 16,
+        "voiceIsolation": false
+      },
+      "constraints": {
+        "autoGainControl": false,
+        "echoCancellation": false,
+        "latency": 0,
+        "noiseSuppression": false
+      },
+      "supported": {
+        "aspectRatio": true,
+        "autoGainControl": true,
+        "brightness": true,
+        "channelCount": true,
+        "colorTemperature": true,
+        "contrast": true,
+        "deviceId": true,
+        "displaySurface": true,
+        "echoCancellation": true,
+        "exposureCompensation": true,
+        "exposureMode": true,
+        "exposureTime": true,
+        "facingMode": true,
+        "focusDistance": true,
+        "focusMode": true,
+        "frameRate": true,
+        "groupId": true,
+        "height": true,
+        "iso": true,
+        "latency": true,
+        "noiseSuppression": true,
+        "pan": true,
+        "pointsOfInterest": true,
+        "resizeMode": true,
+        "restrictOwnAudio": true,
+        "sampleRate": true,
+        "sampleSize": true,
+        "saturation": true,
+        "sharpness": true,
+        "suppressLocalAudioPlayback": true,
+        "tilt": true,
+        "torch": true,
+        "voiceIsolation": true,
+        "whiteBalanceMode": true,
+        "width": true,
+        "zoom": true
+      }
+    },
+    "addedMs": null,
+    "directCalibratedBrowserMs": 82.63916015625
+  },
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Graph successfully started running.",
+    "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.",
+    "W1106 02:56:07.224000  659936 inference_feedback_manager.cc:121] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors."
+  ],
+  "network": {
+    "netLogRequestJobs": 6,
+    "extensionRequests": [],
+    "external": [],
+    "cdpExtension": [
+      {
+        "url": "chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/detector-worker.js"
+      },
+      {
+        "url": "chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/assets/models/wasm/audio_wasm_internal.js",
+        "initiator": "chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/detector-worker.js"
+      },
+      {
+        "url": "chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/assets/models/wasm/audio_wasm_internal.wasm",
+        "initiator": "chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/assets/models/wasm/audio_wasm_internal.js"
+      },
+      {
+        "url": "chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/assets/models/yamnet.tflite",
+        "initiator": "chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/detector-worker.js"
+      }
+    ],
+    "cdpExternal": []
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "protocol": "hush-release-v2-1",
+  "baselineCommit": "aa02cd324b318d5260c9a2f12e13219a5f0eabb7",
+  "devLabelsSha256": "42400fc9c8bd74c45621c4e2973a4a12ae679e1fd8e16c314ded78020165beb6",
+  "modelSha256": "4d8b4a53282dc83ef04e3e7dbc4fbc98082e34e44ed798e16c3a0cdd4c584faf",
+  "devAudioFingerprint": "bfa41aef1e3ccaba465311d6a34cae82e536ff265fcccbc2c488360e2202bd9b",
+  "frozenHashMode": "SHA-256 over UTF-8 with LF line endings",
+  "frozenFiles": {
+    "tools/eval/release-protocol.json": "8a0bf7db1e7b5a1e8efb1dcf3873b35f0f2358d8bf1726a702517184f6478b3f",
+    "tools/eval/release-replay.mjs": "5d71d6ba8894c8383afcd8986217f253b1f81802d0eed44207e59a5387e4ae74",
+    "tools/eval/run.mjs": "1bd5888af37fcde108e8486136123fa219fd892a31038c649e83f20f42e10818",
+    "tools/eval/calibrate.mjs": "ae4be4b7d2b58b4e0c9385012ee80ba3dddf0ce28c11ecf498b03f3e4c3d5cf2",
+    "packages/engine/src/calibration.json": "99e833d7dca3501cc17a494ef45dfa5abe81885ac7acec4f4a5f8a3a6620cdf5",
+    "eval/dev-results.json": "ac9fb04b9305295410f5b4b01328f40e64577ffb059391d3b87c9677edb3c78b",
+    "eval/calibration-search.json": "c511a7fae62275ddbf4e14eb1873f3f94e8a9f4b72ec368785ab3ac2ac27bb20"
+  }
+}

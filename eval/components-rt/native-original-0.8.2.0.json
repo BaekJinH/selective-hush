@@ -1,0 +1,271 @@
+{
+  "zip": "selective-hush-components-0.8.2.0.zip",
+  "sha256": "cd9aebe7b509b68608795771f0022b6cf69d96c31839711e00c34fb483fdd677",
+  "method": "Generated stereo test bed plus superimposed registered signals. Default built-in selections remain enabled. Observe process-only WASAPI output, no microphone, other-app or user audio. Numerical silence check at 5 ms; separate from audible quality, source suppression and long default-only CPU.",
+  "fixtures": {
+    "mixture-0.f32": "8a60a67a82baf962a7a4ffaa579c6a97ed2aa04c1b3416b54749dfac577c3d56",
+    "mixture-1.f32": "589ee8d61e32c9cc7b58257174b0a65555a7b585c8f0e5563fb58b9e0913b184",
+    "mixture-4.f32": "4ab6a8dec2c5f9a2806d7f824d280761eb699b134a99c7a43f3b011becd26447",
+    "mixture-8.f32": "e417143d37f6f290f0c78b7dd0ffe6b34ad7bb8dfe74ecf97eff250b690cb171",
+    "reference-controls.json": "fa17b90a9cb886b7d05af1d70e7572e08a6bc35e889b2ae5e985669cabd93101",
+    "stem-0.f32": "a140d67496c7ef45776800f0b8caabe65ac3d5dcfb36ebbbb6f0b7b2348b17cb",
+    "stem-1.f32": "8d68dfcdc71b88cb30ebd6c027501951dd2c2ba7629c91bd5478a70806724c41",
+    "stem-2.f32": "0012097ae0e0b7f59e34f02a458d90c756329d8de940aec099c24cc25d095b79",
+    "stem-3.f32": "60c33a77d305d1664715733a7352a2c2d1e9748b1d093b021147b8b86790f31f",
+    "stem-4.f32": "bf91e86b4f6d0dfe42bb5431ecff87111721029d1c1a678701c61d4ff83f99eb",
+    "stem-5.f32": "7483c3b00eca5c92e645cffb0d2d64756b9badb001f3034abc58d98d70078c9d",
+    "stem-6.f32": "75aba565aee2acea6b689ab790d9857faae67ca2499107f2d956908be39b3adc",
+    "stem-7.f32": "5787f66f1334d00776c0a4ab1afc3d86da9c14fa7d6e1a11a409f620e9930c40"
+  },
+  "cases": [
+    {
+      "exactRegistrations": 0,
+      "simultaneouslyMixedSamples": 4,
+      "before": {
+        "currentTime": 2.04,
+        "state": "running",
+        "stats": {
+          "underrunDuration": 0.0195,
+          "underrunEvents": 2,
+          "totalDuration": 2.0324,
+          "averageLatency": 0.046200000000000005,
+          "minimumLatency": 0,
+          "maximumLatency": 0.0517
+        }
+      },
+      "after": {
+        "currentTime": 7.04,
+        "state": "running",
+        "stats": {
+          "underrunDuration": 0.0195,
+          "underrunEvents": 2,
+          "totalDuration": 7.0445,
+          "averageLatency": 0.0466,
+          "minimumLatency": 0,
+          "maximumLatency": 0.0517
+        }
+      },
+      "output": {
+        "sampleRate": 48000,
+        "blockMs": 5,
+        "blocks": 796,
+        "minRms": 0.012661340841604824,
+        "medianRms": 0.014641115925408059,
+        "quietBlocks": 0,
+        "longestQuietMs": 0
+      },
+      "ready": true
+    },
+    {
+      "exactRegistrations": 4,
+      "simultaneouslyMixedSamples": 4,
+      "before": {
+        "currentTime": 7.736,
+        "state": "running",
+        "stats": {
+          "underrunDuration": 0.0195,
+          "underrunEvents": 2,
+          "totalDuration": 7.0445,
+          "averageLatency": 0.0466,
+          "minimumLatency": 0,
+          "maximumLatency": 0.0517
+        }
+      },
+      "after": {
+        "currentTime": 12.773333333333333,
+        "state": "running",
+        "stats": {
+          "underrunDuration": 2.2595,
+          "underrunEvents": 226,
+          "totalDuration": 14.2912,
+          "averageLatency": 0.0466,
+          "minimumLatency": 0,
+          "maximumLatency": 0.0517
+        }
+      },
+      "output": {
+        "sampleRate": 48000,
+        "blockMs": 5,
+        "blocks": 798,
+        "minRms": 0.0,
+        "medianRms": 0.013229000022761714,
+        "quietBlocks": 356,
+        "longestQuietMs": 325
+      },
+      "ready": true
+    },
+    {
+      "exactRegistrations": 8,
+      "simultaneouslyMixedSamples": 8,
+      "before": {
+        "currentTime": 13.621333333333334,
+        "state": "running",
+        "stats": {
+          "underrunDuration": 2.8196,
+          "underrunEvents": 282,
+          "totalDuration": 15.8509,
+          "averageLatency": 0.0466,
+          "minimumLatency": 0,
+          "maximumLatency": 0.0517
+        }
+      },
+      "after": {
+        "currentTime": 18.64,
+        "state": "running",
+        "stats": {
+          "underrunDuration": 2.8196,
+          "underrunEvents": 282,
+          "totalDuration": 20.8551,
+          "averageLatency": 0.046700000000000005,
+          "minimumLatency": 0,
+          "maximumLatency": 0.0517
+        }
+      },
+      "output": {
+        "sampleRate": 48000,
+        "blockMs": 5,
+        "blocks": 798,
+        "minRms": 0.012798955751682904,
+        "medianRms": 0.014679123705200418,
+        "quietBlocks": 0,
+        "longestQuietMs": 0
+      },
+      "ready": true
+    }
+  ],
+  "audition": [
+    {
+      "mode": "original",
+      "dryBedCorrelation": 0.9999758581023128,
+      "firstSampleInFullCapture": 25676,
+      "sampleRate": 48000,
+      "frames": 192000,
+      "sha256": "829cf730749f4e66437454762b38c6525987001690f0115cbfaaff75e60c09e8",
+      "fullSha256": "c9605246111a290fdb210ffe8d0868bf86a4940f28ab97a8f68e470453aa3db1",
+      "alignment": "Matched shared initial bed with preceding silence. Fixed four-second crop, no warp, leveling or silence removal."
+    },
+    {
+      "mode": "four-registered",
+      "dryBedCorrelation": 0.9999758580844005,
+      "firstSampleInFullCapture": 26636,
+      "sampleRate": 48000,
+      "frames": 192000,
+      "sha256": "d7b46912b03d9f08f3b758efa208772c207a8bbba1ae526a9b98f21c501e4f74",
+      "fullSha256": "4c1aee691e59418f839c46a24d26cf1a00e317826506ecc8fbd38ce17a9c124a",
+      "alignment": "Matched shared initial bed with preceding silence. Fixed four-second crop, no warp, leveling or silence removal."
+    }
+  ],
+  "browser": "157.0.8103.79",
+  "projection": [
+    {
+      "registrations": 4,
+      "signalsPresent": 4,
+      "pairedFrames": 230912,
+      "delaySamples": 512,
+      "terminalLevelChangeDb": -0.37750855248665516,
+      "correctionRelativeToDryDb": -11.164761835379274,
+      "events": [
+        {
+          "fixtureStartSample": 16384,
+          "capturedStartSample": 187568,
+          "dryCorrelation": 0.9924732597025027
+        },
+        {
+          "fixtureStartSample": 40384,
+          "capturedStartSample": 19568,
+          "dryCorrelation": 0.9917926699774358
+        },
+        {
+          "fixtureStartSample": 64384,
+          "capturedStartSample": 43568,
+          "dryCorrelation": 0.9923896993941204
+        },
+        {
+          "fixtureStartSample": 88384,
+          "capturedStartSample": 67568,
+          "dryCorrelation": 0.9918590654322726
+        },
+        {
+          "fixtureStartSample": 112384,
+          "capturedStartSample": 91568,
+          "dryCorrelation": 0.992391074155869
+        },
+        {
+          "fixtureStartSample": 136384,
+          "capturedStartSample": 115568,
+          "dryCorrelation": 0.9919521566486493
+        },
+        {
+          "fixtureStartSample": 160384,
+          "capturedStartSample": 139568,
+          "dryCorrelation": 0.992330506204228
+        }
+      ],
+      "matchedEvents": 7,
+      "bedGainDb": -0.0034428838346342154,
+      "sourceGainDb": [
+        -16.07216725737425,
+        -16.67658307756209,
+        -17.984705078377058,
+        -16.36187155170819
+      ]
+    },
+    {
+      "registrations": 8,
+      "signalsPresent": 8,
+      "pairedFrames": 243200,
+      "delaySamples": 512,
+      "terminalLevelChangeDb": -0.2828557310315523,
+      "correctionRelativeToDryDb": -14.61656790806015,
+      "events": [
+        {
+          "fixtureStartSample": 16384,
+          "capturedStartSample": 199600,
+          "dryCorrelation": 0.9881275830724396
+        },
+        {
+          "fixtureStartSample": 40384,
+          "capturedStartSample": 31600,
+          "dryCorrelation": 0.9872966795093451
+        },
+        {
+          "fixtureStartSample": 64384,
+          "capturedStartSample": 55600,
+          "dryCorrelation": 0.9880740316670171
+        },
+        {
+          "fixtureStartSample": 88384,
+          "capturedStartSample": 79600,
+          "dryCorrelation": 0.9873911343643264
+        },
+        {
+          "fixtureStartSample": 112384,
+          "capturedStartSample": 103600,
+          "dryCorrelation": 0.9881463592652371
+        },
+        {
+          "fixtureStartSample": 136384,
+          "capturedStartSample": 127600,
+          "dryCorrelation": 0.9875526746741911
+        },
+        {
+          "fixtureStartSample": 160384,
+          "capturedStartSample": 151600,
+          "dryCorrelation": 0.988071421307026
+        }
+      ],
+      "matchedEvents": 7,
+      "bedGainDb": -0.0006704030738569435,
+      "sourceGainDb": [
+        -1.9210160357193589,
+        -2.1542095594180073,
+        -2.516731199954625,
+        -3.05497266609787,
+        -3.101022842841431,
+        -3.1507360875338053,
+        -2.685511841438583,
+        -2.621491226614361
+      ]
+    }
+  ]
+}

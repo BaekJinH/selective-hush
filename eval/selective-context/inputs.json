@@ -1,0 +1,260 @@
+{
+  "protocol": "source-separated context checks v1",
+  "sampleRate": 48000,
+  "sources": [
+    {
+      "id": "855654",
+      "author": "serøutōnin//deprivəd",
+      "title": "An automatic rifle being shot once // punchy sounding",
+      "url": "https://freesound.org/people/ser%C3%B8ut%C5%8Dnin--depriv%C9%99d/sounds/855654/",
+      "license": "CC0-1.0",
+      "retrievedDate": "2026-11-11",
+      "previewUrl": "https://cdn.freesound.org/previews/855/855654_7157894-hq.mp3",
+      "file": "work/context-chrome/sources/855654-hq.mp3",
+      "sha256": "ab528d8a2619958ed9e60637b0c4dd053ad47b6a78a84c586c72e7fad0be72f2",
+      "pageSha256": "63d221465b86824978404e66d86797112636fbe229628671513c77a8b5f549eb"
+    },
+    {
+      "id": "519623",
+      "author": "nathanchurchyard",
+      "title": "gunshots.mp3",
+      "url": "https://freesound.org/people/nathanchurchyard/sounds/519623/",
+      "license": "CC0-1.0",
+      "retrievedDate": "2026-11-11",
+      "previewUrl": "https://cdn.freesound.org/previews/519/519623_11286721-hq.mp3",
+      "file": "work/context-chrome/sources/519623-hq.mp3",
+      "sha256": "c9dd28157593f52e752e1461041319d7edd442d2fc3e4cb1360386289592de89",
+      "pageSha256": "802c2038b8310903ef93aca2a9f20c2f5e6127b598d1bea6fe167ba521fe8f6b"
+    },
+    {
+      "id": "210102",
+      "author": "GrayJoy",
+      "title": "Brass bullet shell casing drop onto concrete, multiple takes",
+      "url": "https://freesound.org/people/GrayJoy/sounds/210102/",
+      "license": "CC0-1.0",
+      "retrievedDate": "2026-11-11",
+      "previewUrl": "https://cdn.freesound.org/previews/210/210102_3278936-hq.mp3",
+      "file": "work/context-chrome/sources/210102-hq.mp3",
+      "sha256": "c4d13474edaea1767888320f3b2e63aff14b56919b66eb6b098b91e702fef135",
+      "pageSha256": "2ca4c2405a66500786bd90296b1799ef926e8cd9b031cfb7cf55cac2ebcce7a0"
+    },
+    {
+      "id": "811927",
+      "author": "claywh",
+      "title": "explosion",
+      "url": "https://freesound.org/people/claywh/sounds/811927/",
+      "license": "CC0-1.0",
+      "retrievedDate": "2026-11-11",
+      "previewUrl": "https://cdn.freesound.org/previews/811/811927_14549132-hq.mp3",
+      "file": "work/context-chrome/sources/811927-hq.mp3",
+      "sha256": "5738ecc498781a603f5d5c5717619ee40c9ed3254f4f6362a8aa86700b8e47bc",
+      "pageSha256": "feadd35d3102205eb9435a8a1d16fecac010235d9452593a241873fc69326720"
+    }
+  ],
+  "edits": {
+    "rifle-linked": {
+      "gunSource": "855654",
+      "gunCrop": {
+        "startSample": 1377,
+        "frames": 14400,
+        "fadeMs": 1
+      },
+      "casingCrop": {
+        "startSample": 501035,
+        "frames": 8640,
+        "fadeMs": 1
+      },
+      "boomCrop": {
+        "startSample": 18461,
+        "frames": 43200,
+        "fadeMs": 1
+      },
+      "speech": {
+        "id": "67307",
+        "rawTags": [
+          "Child_speech_and_kid_speaking",
+          "Conversation",
+          "Male_speech_and_man_speaking"
+        ],
+        "status": "clean",
+        "positiveClasses": [],
+        "uncertainTags": [],
+        "author": "nicStage",
+        "title": "azraLightOfWisconsin.WAV",
+        "license": "http://creativecommons.org/licenses/by/3.0/",
+        "source": "https://freesound.org/s/67307/",
+        "datasetPath": "clips/eval/67307.wav",
+        "gitOid": "1efc032f5954f2ee0994c2f64ffd2ded78be8f93",
+        "lfsSha256": "b5156445d116bcbb75ee2b8651ef4817d3208389448c4664c588795dfee95a13",
+        "exclusion": "prior uploader",
+        "file": "audio/conversation-67307.wav",
+        "sha256": "a753b1f677d71f4c4c2a3e532400d8a585622310e0f77bd9fc6379d2d59d500c",
+        "durationMs": 20108.25,
+        "edits": "Whole original, resampled to 16 kHz mono PCM16, no padding or cropping",
+        "originalCropSeconds": [
+          0.5,
+          8.5
+        ]
+      },
+      "commonPeakFactor": 0.299036271956956,
+      "independentBlastSeconds": []
+    },
+    "burst-and-independent": {
+      "gunSource": "519623",
+      "gunCrop": {
+        "startSample": 39692,
+        "frames": 21600,
+        "fadeMs": 1
+      },
+      "casingCrop": {
+        "startSample": 501035,
+        "frames": 8640,
+        "fadeMs": 1
+      },
+      "boomCrop": {
+        "startSample": 18461,
+        "frames": 43200,
+        "fadeMs": 1
+      },
+      "speech": {
+        "id": "330847",
+        "rawTags": [
+          "Child_speech_and_kid_speaking",
+          "Conversation",
+          "Male_speech_and_man_speaking"
+        ],
+        "status": "clean",
+        "positiveClasses": [],
+        "uncertainTags": [],
+        "author": "thatjeffcarter",
+        "title": "chatter.wav",
+        "license": "http://creativecommons.org/licenses/by/3.0/",
+        "source": "https://freesound.org/s/330847/",
+        "datasetPath": "clips/eval/330847.wav",
+        "gitOid": "1f541d2c25242abbca22d0a149adbd1b390065e7",
+        "lfsSha256": "9cf59e094c0b6be673b3f608a015afebf71c972ea285dd0aadd497ce705e835d",
+        "exclusion": "one recording per uploader, fixed digest order",
+        "file": "audio/conversation-330847.wav",
+        "sha256": "fd45d0a31efa99245d09748249326425b89039fc7a0a6b74bc3ab53fea0b51b8",
+        "durationMs": 14125.0,
+        "edits": "Whole original, resampled to 16 kHz mono PCM16, no padding or cropping",
+        "originalCropSeconds": [
+          0.5,
+          8.5
+        ]
+      },
+      "commonPeakFactor": 0.4091602751846324,
+      "independentBlastSeconds": [
+        5.5,
+        6.4
+      ]
+    }
+  },
+  "cases": [
+    {
+      "name": "rifle-linked",
+      "group": "compound",
+      "onsets": [
+        0.71,
+        0.825,
+        0.951,
+        1.084,
+        1.207,
+        1.331,
+        2.42,
+        2.561,
+        2.696,
+        2.842
+      ],
+      "durationSeconds": 8.0,
+      "inputSha256": "95300651923c73e47713044e09d7013831c79f435f2c31557eaf142d6e084254",
+      "referenceSha256": "ab319bad9e25e28d7748908cc270516203270ca0827bc80655f1e852e8ba8bb6"
+    },
+    {
+      "name": "rifle-linked-without-report",
+      "group": "counterfactual",
+      "onsets": [],
+      "durationSeconds": 8.0,
+      "inputSha256": "484f1cc6062ee9277c5bdc6baa722b7e2e50e55c1f3d686e1842d70e4240a89d",
+      "referenceSha256": "ec2e3d0a1e8988ebe3ffb22f8bc0aae8ece3386fce538bbe1c2dda7c60012946"
+    },
+    {
+      "name": "burst-and-independent",
+      "group": "compound",
+      "onsets": [
+        0.75,
+        0.922,
+        1.107,
+        1.291,
+        1.479,
+        1.663,
+        2.7,
+        2.895,
+        3.078
+      ],
+      "durationSeconds": 8.0,
+      "inputSha256": "cf3eaa5c7a22475a86043ba15af3661496f03da9b29aa0bc8829c513a13fe31e",
+      "referenceSha256": "6c50816d70cb5b526f27bbc712da31a83ad3e46fa69c7c89de00d11a24167e61"
+    },
+    {
+      "name": "burst-and-independent-without-report",
+      "group": "counterfactual",
+      "onsets": [],
+      "durationSeconds": 8.0,
+      "inputSha256": "46850bded6e4b8c535074c60931d241df22356001c050efc8f8bbddb3d76c07a",
+      "referenceSha256": "b3d5829e29c3b6deb2f470cb317920b65886bc1f438fa81aabadf2930417fc38"
+    },
+    {
+      "name": "only-body",
+      "group": "control",
+      "onsets": [],
+      "durationSeconds": 8.0,
+      "inputSha256": "69f7a52bf4fa12baab726aad6028a3c0b70bfd6ea53f594a7583263212048dfd",
+      "referenceSha256": "586f76585540136450703d110b8986c75b33a8f2e19173728d62bdb72de7c339"
+    },
+    {
+      "name": "only-debris",
+      "group": "control",
+      "onsets": [],
+      "durationSeconds": 8.0,
+      "inputSha256": "57157abdb1d90225813152dd42eb1726d51a83d29248d8ac51fbac920aa561d3",
+      "referenceSha256": "eba257738d160932ec04e810dddbb117e1fae6463671124305fe94f860c59163"
+    },
+    {
+      "name": "only-speech",
+      "group": "control",
+      "onsets": [],
+      "durationSeconds": 8.0,
+      "inputSha256": "e2a975712fa53b1afcdb76b19379f2068e44f13933f3ca54087014afe9504aca",
+      "referenceSha256": "464645ead533c52d1f4b2b5aa004d08a85c7960a6cc557ccfc9c01ce223aabb4"
+    },
+    {
+      "name": "only-music",
+      "group": "control",
+      "onsets": [],
+      "durationSeconds": 8.0,
+      "inputSha256": "b4124b000785ebcd84c942347e787524919c37cdec14d45800f2c1ebd62fa056",
+      "referenceSha256": "2404510606179784e6e9429e5984e7194476bb514e85fcf35fbdc74ecbedbcc6"
+    },
+    {
+      "name": "only-unrelated-explosion",
+      "group": "control",
+      "onsets": [],
+      "durationSeconds": 8.0,
+      "inputSha256": "0aae46c5ca5382916c40c588b6817e5774384172ddcc8f9a5e7b69bad42ee178",
+      "referenceSha256": "57c07260c3c9b5ba577817da9330f23ebb0405a2608448c7ab0d6e6ef071c2ba"
+    }
+  ],
+  "selection": "Inputs constructed before candidate outputs. No protected holdout audio or scores opened.",
+  "limitations": "Constructed mixtures, not natural all-source annotated video; two speech beds appeared in earlier diagnostic-only evaluation. All sources excluded from model training and parameter selection.",
+  "targets": [
+    "body",
+    "debris",
+    "blast"
+  ],
+  "preserve": [
+    "independentBlast",
+    "speech",
+    "music"
+  ]
+}

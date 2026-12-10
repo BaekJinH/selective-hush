@@ -1,0 +1,1886 @@
+{
+  "sha256": "de17f9d9504091d4cad2809ba443e46b3eca3a4124589840d4536ddaf1ee8fba",
+  "inputManifestSha256": "b0399254ac13c4fd90053dcaea9ef57cc21914b2eaf475826491bbbcf4a8dfe1",
+  "rows": [
+    {
+      "mode": "reduce",
+      "scene": "quiet-rifle",
+      "dryRegistration": 0.9998357859789826,
+      "minimumDry100msCorrelation": 0.9986186954569635,
+      "dryPeak": 0.24016422033309937,
+      "wetPeak": 0.24016410112380981,
+      "overallMixGainDb": -0.2205304306821636,
+      "maxAbsWetMinusDry": 0.07220027782022953,
+      "active": {
+        "ms": 2016.0,
+        "mixtureChangeDb": -0.42110926435631824,
+        "waveDifferenceVsDryDb": -16.02960473911488,
+        "condition": 1.0426947112765113,
+        "dryGainByStem": {
+          "speech": 1.0001214983613915,
+          "music": 0.999311204022666,
+          "gunshot": 0.9999340121954674,
+          "fragment": 0.9998794766783216,
+          "explosion": 0.9999859752107394
+        },
+        "dryReferenceResidualDb": -35.66407065415174,
+        "signedGainByStem": {
+          "speech": 0.9853297168605192,
+          "music": 0.9931546029999204,
+          "gunshot": 0.8386182606626875,
+          "fragment": 0.9277130409387822,
+          "explosion": 0.9451950908762472
+        },
+        "projectedChangeDb": {
+          "speech": -0.12836837985093946,
+          "music": -0.05966280444417521,
+          "gunshot": -1.528713703931667,
+          "fragment": -0.65172676892486,
+          "explosion": -0.48957085316944865
+        },
+        "unexplainedWetVsDryDb": -17.5933139408116,
+        "selectedProjectedDb": -1.0575602680952225,
+        "idealErrorVsUntreatedErrorDb": -0.9762060849756651,
+        "idealErrorVsOriginalTargetDb": -2.3878275706898124
+      },
+      "fragmentAbove8k": {
+        "ms": 870.0,
+        "mixtureChangeDb": -0.960646807968797,
+        "waveDifferenceVsDryDb": -13.303387993046416,
+        "condition": 1.026785571163545,
+        "dryGainByStem": {
+          "speech": 0.9947537310382639,
+          "music": 0.8936527806021743,
+          "gunshot": 0.999766116612451,
+          "fragment": 0.9997598313556788,
+          "explosion": 1.0001731590479335
+        },
+        "dryReferenceResidualDb": -22.650884319170203,
+        "signedGainByStem": {
+          "speech": 1.0101804151060194,
+          "music": 0.9204769637261201,
+          "gunshot": 0.8692705451258871,
+          "fragment": 0.9144645594764043,
+          "explosion": 0.944885006147223
+        },
+        "projectedChangeDb": {
+          "speech": 0.08797888729150784,
+          "music": -0.7197415174919432,
+          "gunshot": -1.216900720300254,
+          "fragment": -0.7766624231517133,
+          "explosion": -0.4924208506517342
+        },
+        "unexplainedWetVsDryDb": -14.421968664854036,
+        "selectedProjectedDb": -1.1648740593567726,
+        "idealErrorVsUntreatedErrorDb": -1.1155146726852683,
+        "idealErrorVsOriginalTargetDb": -2.5271361583994127
+      },
+      "firstEvent": {
+        "sourceClass": "gunshot",
+        "startMs": 920.0,
+        "windows": {
+          "10": {
+            "ms": 10.0,
+            "mixtureChangeDb": -2.2899480968997805,
+            "waveDifferenceVsDryDb": -7.827385534684556,
+            "condition": 2.063612393876234,
+            "dryGainByStem": {
+              "speech": 1.000040610053601,
+              "music": 0.999941970519599,
+              "gunshot": 0.9999888713460833
+            },
+            "dryReferenceResidualDb": -74.42751231097017,
+            "signedGainByStem": {
+              "speech": 0.738678108466041,
+              "music": 1.202703779376112,
+              "gunshot": 0.6314144172709745
+            },
+            "projectedChangeDb": {
+              "speech": -2.6308954316089137,
+              "music": 1.6031735139844003,
+              "gunshot": -3.9937101191407027
+            },
+            "unexplainedWetVsDryDb": -12.066634400946459,
+            "selectedProjectedDb": -3.9937101191407027,
+            "idealErrorVsUntreatedErrorDb": -3.4778846475908276,
+            "idealErrorVsOriginalTargetDb": -4.889506133304971
+          },
+          "20": {
+            "ms": 20.0,
+            "mixtureChangeDb": -1.6948574013436843,
+            "waveDifferenceVsDryDb": -9.28452333901509,
+            "condition": 2.033241846494929,
+            "dryGainByStem": {
+              "speech": 0.9999959323915409,
+              "music": 0.9999665136416116,
+              "gunshot": 0.9999621394916796
+            },
+            "dryReferenceResidualDb": -73.96283261461049,
+            "signedGainByStem": {
+              "speech": 0.8112179580048849,
+              "music": 1.0173098965750003,
+              "gunshot": 0.737305126490117
+            },
+            "projectedChangeDb": {
+              "speech": -1.8172488777664955,
+              "music": 0.1490653882741784,
+              "gunshot": -2.6470549286482106
+            },
+            "unexplainedWetVsDryDb": -12.211384798720479,
+            "selectedProjectedDb": -2.6470549286482106,
+            "idealErrorVsUntreatedErrorDb": -2.300985401929711,
+            "idealErrorVsOriginalTargetDb": -3.7126068876438554
+          },
+          "50": {
+            "ms": 50.0,
+            "mixtureChangeDb": -0.8733562340389316,
+            "waveDifferenceVsDryDb": -12.259970375684954,
+            "condition": 1.8631501980182952,
+            "dryGainByStem": {
+              "speech": 0.9999804655035481,
+              "music": 0.9999845197211563,
+              "gunshot": 0.9999516562330513
+            },
+            "dryReferenceResidualDb": -73.9841606705052,
+            "signedGainByStem": {
+              "speech": 0.9292442243907426,
+              "music": 0.9956005808314616,
+              "gunshot": 0.8540975838122637
+            },
+            "projectedChangeDb": {
+              "speech": -0.6374025906124493,
+              "music": -0.03829717393612113,
+              "gunshot": -1.3698501344621778
+            },
+            "unexplainedWetVsDryDb": -13.78149189956382,
+            "selectedProjectedDb": -1.3698501344621765,
+            "idealErrorVsUntreatedErrorDb": -1.1859000974534635,
+            "idealErrorVsOriginalTargetDb": -2.597521583167608
+          }
+        }
+      }
+    },
+    {
+      "mode": "reduce",
+      "scene": "clean-bed",
+      "dryRegistration": 0.9997835137599053,
+      "minimumDry100msCorrelation": 0.9985787494098117,
+      "dryPeak": 0.24016422033309937,
+      "wetPeak": 0.24016410112380981,
+      "overallMixGainDb": -0.01800499793864733,
+      "maxAbsWetMinusDry": 0.03752841055393219,
+      "active": {
+        "ms": 5000.0,
+        "mixtureChangeDb": -0.01800499793864733,
+        "waveDifferenceVsDryDb": -30.76775962396505,
+        "condition": 1.0039430491194388,
+        "dryGainByStem": {
+          "speech": 0.9999847704025572,
+          "music": 0.9993291908222283
+        },
+        "dryReferenceResidualDb": -33.635396179751005,
+        "signedGainByStem": {
+          "speech": 0.9979940288391311,
+          "music": 0.9973774147781261
+        },
+        "projectedChangeDb": {
+          "speech": -0.01744114318992824,
+          "music": -0.022809408703384874
+        },
+        "unexplainedWetVsDryDb": -28.792995026350702
+      }
+    },
+    {
+      "mode": "reduce",
+      "scene": "dog-over-bed",
+      "dryRegistration": 0.9998880807743094,
+      "minimumDry100msCorrelation": 0.998618695444366,
+      "dryPeak": 0.24016422033309937,
+      "wetPeak": 0.2401641607284546,
+      "overallMixGainDb": -0.007120938674185637,
+      "maxAbsWetMinusDry": 0.02185524720698595,
+      "active": {
+        "ms": 5000.0,
+        "mixtureChangeDb": -0.007120938674185637,
+        "waveDifferenceVsDryDb": -35.31822318772181,
+        "condition": 1.0048980242947443,
+        "dryGainByStem": {
+          "dog_bark": 0.999982360445631,
+          "speech": 0.999984525447228,
+          "music": 0.9993292336266371
+        },
+        "dryReferenceResidualDb": -36.502205479896816,
+        "signedGainByStem": {
+          "dog_bark": 0.9999807553209626,
+          "speech": 0.999518396244787,
+          "music": 0.9978288150010698
+        },
+        "projectedChangeDb": {
+          "dog_bark": -0.00016715876670202125,
+          "speech": -0.004184164702667597,
+          "music": -0.018879175800677023
+        },
+        "unexplainedWetVsDryDb": -32.63767536411709
+      },
+      "firstEvent": {
+        "sourceClass": "dog_bark",
+        "startMs": 980.0,
+        "windows": {
+          "10": {
+            "ms": 10.0,
+            "mixtureChangeDb": -1.0505024894835461e-05,
+            "waveDifferenceVsDryDb": -110.93199768940833,
+            "condition": 1.7968695288992924,
+            "dryGainByStem": {
+              "dog_bark": 0.9999900957970127,
+              "speech": 0.9999713148829508,
+              "music": 0.999954937551847
+            },
+            "dryReferenceResidualDb": -77.87743509693092,
+            "signedGainByStem": {
+              "dog_bark": 0.9999987715906414,
+              "speech": 0.9999984083015768,
+              "music": 0.999999499704858
+            },
+            "projectedChangeDb": {
+              "dog_bark": -1.0669834672341462e-05,
+              "speech": -1.3825327843664899e-05,
+              "music": -4.345509476724037e-06
+            },
+            "unexplainedWetVsDryDb": -77.8716813686504
+          },
+          "20": {
+            "ms": 20.0,
+            "mixtureChangeDb": -6.628590105667103e-06,
+            "waveDifferenceVsDryDb": -113.80438777655657,
+            "condition": 1.5180743946981488,
+            "dryGainByStem": {
+              "dog_bark": 0.9999939534285452,
+              "speech": 0.9999662346234043,
+              "music": 0.9999615308815775
+            },
+            "dryReferenceResidualDb": -78.62437211371528,
+            "signedGainByStem": {
+              "dog_bark": 0.9999992285933966,
+              "speech": 0.9999995770438472,
+              "music": 0.9999992722471559
+            },
+            "projectedChangeDb": {
+              "dog_bark": -6.700355207318506e-06,
+              "speech": -3.673751241601279e-06,
+              "music": -6.321183187757662e-06
+            },
+            "unexplainedWetVsDryDb": -78.62632088590698
+          },
+          "50": {
+            "ms": 50.0,
+            "mixtureChangeDb": -3.931814758861411e-06,
+            "waveDifferenceVsDryDb": -117.64669501407812,
+            "condition": 1.273831967573699,
+            "dryGainByStem": {
+              "dog_bark": 0.9999876574316716,
+              "speech": 0.9999755487424211,
+              "music": 0.9999683548426584
+            },
+            "dryReferenceResidualDb": -79.20895119584571,
+            "signedGainByStem": {
+              "dog_bark": 0.9999995517607017,
+              "speech": 0.9999993549343074,
+              "music": 0.999999434432152
+            },
+            "projectedChangeDb": {
+              "dog_bark": -3.893357949447706e-06,
+              "speech": -5.602971222709696e-06,
+              "music": -4.912461299720483e-06
+            },
+            "unexplainedWetVsDryDb": -79.21382733398723
+          }
+        }
+      }
+    },
+    {
+      "mode": "reduce",
+      "scene": "quiet-gunshot-alone",
+      "dryRegistration": 0.9999999887753591,
+      "minimumDry100msCorrelation": 0.9999999377629412,
+      "dryPeak": 0.08491554856300354,
+      "wetPeak": 0.05137365311384201,
+      "overallMixGainDb": -4.935881335550515,
+      "maxAbsWetMinusDry": 0.08019376944866963,
+      "active": {
+        "ms": 220.0,
+        "mixtureChangeDb": -4.943487051395543,
+        "waveDifferenceVsDryDb": -4.614389456360265,
+        "condition": 1.0,
+        "dryGainByStem": {
+          "gunshot": 0.9999459067581786
+        },
+        "dryReferenceResidualDb": -69.13066324574064,
+        "signedGainByStem": {
+          "gunshot": 0.4873845083145358
+        },
+        "projectedChangeDb": {
+          "gunshot": -6.242565582649875
+        },
+        "unexplainedWetVsDryDb": -10.818334848471565,
+        "selectedProjectedDb": -6.242565582649872,
+        "idealErrorVsUntreatedErrorDb": -5.651579985627109,
+        "idealErrorVsOriginalTargetDb": -7.0632014713412525
+      },
+      "firstEvent": {
+        "sourceClass": "gunshot",
+        "startMs": 720.0,
+        "windows": {
+          "10": {
+            "ms": 10.0,
+            "mixtureChangeDb": -6.490046695372963,
+            "waveDifferenceVsDryDb": -4.27760056818747,
+            "condition": 1.0,
+            "dryGainByStem": {
+              "gunshot": 0.9999888890699696
+            },
+            "dryReferenceResidualDb": -73.53094876010024,
+            "signedGainByStem": {
+              "gunshot": 0.42545933141718467
+            },
+            "projectedChangeDb": {
+              "gunshot": -7.422838934159728
+            },
+            "unexplainedWetVsDryDb": -13.628091248032987,
+            "selectedProjectedDb": -7.422838934159728,
+            "idealErrorVsUntreatedErrorDb": -7.824256759364206,
+            "idealErrorVsOriginalTargetDb": -9.235878245078354
+          },
+          "20": {
+            "ms": 20.0,
+            "mixtureChangeDb": -6.986686980889603,
+            "waveDifferenceVsDryDb": -3.739668447310504,
+            "condition": 1.0,
+            "dryGainByStem": {
+              "gunshot": 0.9999707466299013
+            },
+            "dryReferenceResidualDb": -73.54597714924327,
+            "signedGainByStem": {
+              "gunshot": 0.38871244549209
+            },
+            "projectedChangeDb": {
+              "gunshot": -8.207431084878573
+            },
+            "unexplainedWetVsDryDb": -13.094367312687483,
+            "selectedProjectedDb": -8.207431084878573,
+            "idealErrorVsUntreatedErrorDb": -8.334825808734086,
+            "idealErrorVsOriginalTargetDb": -9.746447294448231
+          },
+          "50": {
+            "ms": 50.0,
+            "mixtureChangeDb": -6.907457366389242,
+            "waveDifferenceVsDryDb": -3.6133992107182578,
+            "condition": 1.0,
+            "dryGainByStem": {
+              "gunshot": 0.9999511279792361
+            },
+            "dryReferenceResidualDb": -73.10698801479819,
+            "signedGainByStem": {
+              "gunshot": 0.3843172680892863
+            },
+            "projectedChangeDb": {
+              "gunshot": -8.30620202877674
+            },
+            "unexplainedWetVsDryDb": -12.508533290925396,
+            "selectedProjectedDb": -8.30620202877674,
+            "idealErrorVsUntreatedErrorDb": -8.134737529201761,
+            "idealErrorVsOriginalTargetDb": -9.546359014915906
+          }
+        }
+      }
+    },
+    {
+      "mode": "reduce",
+      "scene": "barrage",
+      "dryRegistration": 0.9999356450227385,
+      "minimumDry100msCorrelation": 0.9989900130479088,
+      "dryPeak": 0.26426127552986145,
+      "wetPeak": 0.26425689458847046,
+      "overallMixGainDb": -0.010985196980989648,
+      "maxAbsWetMinusDry": 0.03112189471721649,
+      "active": {
+        "ms": 2310.0,
+        "mixtureChangeDb": -0.021154299891302304,
+        "waveDifferenceVsDryDb": -30.73218410146033,
+        "condition": 1.0231884722914577,
+        "dryGainByStem": {
+          "speech": 0.999865295839981,
+          "music": 0.9992223229876696,
+          "gunshot": 0.9999373822893503,
+          "fragment": 0.9997100185096716,
+          "explosion": 0.999870997968855
+        },
+        "dryReferenceResidualDb": -36.65181125243593,
+        "signedGainByStem": {
+          "speech": 0.9986047269566976,
+          "music": 0.9973769116065463,
+          "gunshot": 0.9994961034468464,
+          "fragment": 0.9661067050737839,
+          "explosion": 0.988342724377253
+        },
+        "projectedChangeDb": {
+          "speech": -0.012127650329753725,
+          "music": -0.02281379068943072,
+          "gunshot": -0.004377892944932929,
+          "fragment": -0.2994980748895142,
+          "explosion": -0.10184860833007374
+        },
+        "unexplainedWetVsDryDb": -29.721744283678618,
+        "selectedProjectedDb": -0.05394084944646499,
+        "idealErrorVsUntreatedErrorDb": -0.03901703595438573,
+        "idealErrorVsOriginalTargetDb": -1.4506385216685311
+      },
+      "fragmentAbove8k": {
+        "ms": 730.0,
+        "mixtureChangeDb": -0.22500435163801785,
+        "waveDifferenceVsDryDb": -22.100073864646696,
+        "condition": 1.0344366604091288,
+        "dryGainByStem": {
+          "speech": 0.9995547384415058,
+          "music": 0.9874470672737428,
+          "gunshot": 0.9999503539181808,
+          "fragment": 0.9998202976654502,
+          "explosion": 1.001715089547892
+        },
+        "dryReferenceResidualDb": -29.61135018239866,
+        "signedGainByStem": {
+          "speech": 0.9977468067357367,
+          "music": 0.9752786302144208,
+          "gunshot": 0.9868202389131673,
+          "fragment": 0.9652605990282319,
+          "explosion": 0.9558638923079521
+        },
+        "projectedChangeDb": {
+          "speech": -0.01959306981174296,
+          "music": -0.21742583418382797,
+          "gunshot": -0.11523904099963433,
+          "fragment": -0.30710841828541513,
+          "explosion": -0.39207887054212154
+        },
+        "unexplainedWetVsDryDb": -22.037841671090458,
+        "selectedProjectedDb": -0.30194845033803536,
+        "idealErrorVsUntreatedErrorDb": -0.30957676028979964,
+        "idealErrorVsOriginalTargetDb": -1.721198246003945
+      },
+      "firstEvent": {
+        "sourceClass": "explosion",
+        "startMs": 870.0,
+        "windows": {
+          "10": {
+            "ms": 10.0,
+            "mixtureChangeDb": -1.2907819162051322e-05,
+            "waveDifferenceVsDryDb": -97.10420869213847,
+            "condition": 1.358923852779042,
+            "dryGainByStem": {
+              "speech": 0.99998551682521,
+              "music": 0.9999747546110536,
+              "explosion": 0.9999675434069284
+            },
+            "dryReferenceResidualDb": -79.75805751144557,
+            "signedGainByStem": {
+              "speech": 0.9999989113528966,
+              "music": 0.9999974827317306,
+              "explosion": 0.9999979981207566
+            },
+            "projectedChangeDb": {
+              "speech": -9.455873741581867e-06,
+              "music": -2.1864741897014965e-05,
+              "explosion": -1.738811958114358e-05
+            },
+            "unexplainedWetVsDryDb": -79.62766362816956,
+            "selectedProjectedDb": -1.7388119583072242e-05,
+            "idealErrorVsUntreatedErrorDb": -1.8431895783063347e-05,
+            "idealErrorVsOriginalTargetDb": -1.4116399176099292
+          },
+          "20": {
+            "ms": 20.0,
+            "mixtureChangeDb": -3.7506231904607025e-05,
+            "waveDifferenceVsDryDb": -91.64407904438431,
+            "condition": 1.2105754499586874,
+            "dryGainByStem": {
+              "speech": 0.9999854567931293,
+              "music": 0.9999758285763569,
+              "explosion": 0.9999659164609087
+            },
+            "dryReferenceResidualDb": -78.43772566352271,
+            "signedGainByStem": {
+              "speech": 0.9999983184318768,
+              "music": 0.9999949117769947,
+              "explosion": 0.9999882062258606
+            },
+            "projectedChangeDb": {
+              "speech": -1.4605927417357493e-05,
+              "music": -4.4195855916896535e-05,
+              "explosion": -0.00010244002466955043
+            },
+            "unexplainedWetVsDryDb": -78.17272216247333,
+            "selectedProjectedDb": -0.00010244002467147911,
+            "idealErrorVsUntreatedErrorDb": -0.0001183676934961678,
+            "idealErrorVsOriginalTargetDb": -1.411739853407643
+          },
+          "50": {
+            "ms": 50.0,
+            "mixtureChangeDb": -0.0036918738715085915,
+            "waveDifferenceVsDryDb": -41.13132745706118,
+            "condition": 1.1186188153009378,
+            "dryGainByStem": {
+              "speech": 0.9999820103921573,
+              "music": 0.9999742649578239,
+              "explosion": 0.9999699140409759
+            },
+            "dryReferenceResidualDb": -75.445369389441,
+            "signedGainByStem": {
+              "speech": 1.0000154053593553,
+              "music": 0.998991828975688,
+              "explosion": 0.9988529157289019
+            },
+            "projectedChangeDb": {
+              "speech": 0.00013380822051558134,
+              "music": -0.008761279429959199,
+              "explosion": -0.009969166214947426
+            },
+            "unexplainedWetVsDryDb": -41.156822619954596,
+            "selectedProjectedDb": -0.009969166214945497,
+            "idealErrorVsUntreatedErrorDb": -0.007955439019972687,
+            "idealErrorVsOriginalTargetDb": -1.419576924734118
+          }
+        }
+      }
+    },
+    {
+      "mode": "reduce",
+      "scene": "quiet-cannon-alone",
+      "dryRegistration": 0.9999999351933256,
+      "minimumDry100msCorrelation": 0.999999927353539,
+      "dryPeak": 0.08688430488109589,
+      "wetPeak": 0.08688429743051529,
+      "overallMixGainDb": -5.891326806652901e-05,
+      "maxAbsWetMinusDry": 8.115777745842934e-06,
+      "active": {
+        "ms": 510.0,
+        "mixtureChangeDb": -5.8913344398387355e-05,
+        "waveDifferenceVsDryDb": -89.76226775466087,
+        "condition": 1.0,
+        "dryGainByStem": {
+          "explosion": 0.9997925934871255
+        },
+        "dryReferenceResidualDb": -62.30977124402319,
+        "signedGainByStem": {
+          "explosion": 0.999993217889512
+        },
+        "projectedChangeDb": {
+          "explosion": -5.8908862975284276e-05
+        },
+        "unexplainedWetVsDryDb": -62.317464554513776,
+        "selectedProjectedDb": -5.8908862975284276e-05,
+        "idealErrorVsUntreatedErrorDb": -6.929851333124384e-05,
+        "idealErrorVsOriginalTargetDb": -1.411690784227476
+      },
+      "firstEvent": {
+        "sourceClass": "explosion",
+        "startMs": 720.0,
+        "windows": {
+          "10": {
+            "ms": 10.0,
+            "mixtureChangeDb": -1.2921093722175966e-05,
+            "waveDifferenceVsDryDb": -88.14449113948962,
+            "condition": 1.0,
+            "dryGainByStem": {
+              "explosion": 0.9998144263015346
+            },
+            "dryReferenceResidualDb": -67.921117281864,
+            "signedGainByStem": {
+              "explosion": 0.999998512114521
+            },
+            "projectedChangeDb": {
+              "explosion": -1.292361867950479e-05
+            },
+            "unexplainedWetVsDryDb": -67.9055136785103,
+            "selectedProjectedDb": -1.2923618678540459e-05,
+            "idealErrorVsUntreatedErrorDb": -1.5195057495029451e-05,
+            "idealErrorVsOriginalTargetDb": -1.4116366807716398
+          },
+          "20": {
+            "ms": 20.0,
+            "mixtureChangeDb": -1.1919133221253592e-05,
+            "waveDifferenceVsDryDb": -89.28292722336396,
+            "condition": 1.0,
+            "dryGainByStem": {
+              "explosion": 0.9998088006123758
+            },
+            "dryReferenceResidualDb": -66.98365619037594,
+            "signedGainByStem": {
+              "explosion": 0.9999986275496001
+            },
+            "projectedChangeDb": {
+              "explosion": -1.1920960887572299e-05
+            },
+            "unexplainedWetVsDryDb": -66.97455204948545,
+            "selectedProjectedDb": -1.1920960888536627e-05,
+            "idealErrorVsUntreatedErrorDb": -1.401758274366501e-05,
+            "idealErrorVsOriginalTargetDb": -1.4116355032968888
+          },
+          "50": {
+            "ms": 50.0,
+            "mixtureChangeDb": -2.544829475975898e-05,
+            "waveDifferenceVsDryDb": -89.41870305126898,
+            "condition": 1.0,
+            "dryGainByStem": {
+              "explosion": 0.9998045114583611
+            },
+            "dryReferenceResidualDb": -64.72820314229804,
+            "signedGainByStem": {
+              "explosion": 0.9999970701188474
+            },
+            "projectedChangeDb": {
+              "explosion": -2.544866162475358e-05
+            },
+            "unexplainedWetVsDryDb": -64.72713897616845,
+            "selectedProjectedDb": -2.544866162571791e-05,
+            "idealErrorVsUntreatedErrorDb": -2.99327893136481e-05,
+            "idealErrorVsOriginalTargetDb": -1.4116514185034588
+          }
+        }
+      }
+    },
+    {
+      "mode": "mute",
+      "scene": "quiet-rifle",
+      "dryRegistration": 0.9998590167820807,
+      "minimumDry100msCorrelation": 0.998828450142842,
+      "dryPeak": 0.23955388367176056,
+      "wetPeak": 0.23955370485782623,
+      "overallMixGainDb": -0.23886854670945898,
+      "maxAbsWetMinusDry": 0.08365914737805724,
+      "active": {
+        "ms": 2016.0,
+        "mixtureChangeDb": -0.4559699003032483,
+        "waveDifferenceVsDryDb": -14.819632203385233,
+        "condition": 1.042696365910605,
+        "dryGainByStem": {
+          "speech": 1.0000548959714664,
+          "music": 0.999351919435803,
+          "gunshot": 0.9998805316991318,
+          "fragment": 0.9997891692564064,
+          "explosion": 0.9999736782563274
+        },
+        "dryReferenceResidualDb": -36.31166754752285,
+        "signedGainByStem": {
+          "speech": 0.9834937327720629,
+          "music": 0.9922015691388185,
+          "gunshot": 0.8169478842234925,
+          "fragment": 0.9161166359467019,
+          "explosion": 0.9391740857863812
+        },
+        "projectedChangeDb": {
+          "speech": -0.14456806478983292,
+          "music": -0.06800180949613321,
+          "gunshot": -1.756112952976597,
+          "fragment": -0.7609846069189142,
+          "explosion": -0.5450779845196092
+        },
+        "unexplainedWetVsDryDb": -16.350057597423437,
+        "selectedProjectedDb": -1.2013809443943773,
+        "idealErrorVsUntreatedErrorDb": -0.9350091691641639,
+        "idealErrorVsOriginalTargetDb": -0.9350091691641639
+      },
+      "fragmentAbove8k": {
+        "ms": 870.0,
+        "mixtureChangeDb": -1.0395859299906978,
+        "waveDifferenceVsDryDb": -12.169891111204167,
+        "condition": 1.0267857641332179,
+        "dryGainByStem": {
+          "speech": 0.9954248019893416,
+          "music": 0.9052516680466418,
+          "gunshot": 0.999767521497768,
+          "fragment": 0.999765366593539,
+          "explosion": 1.0000851337719068
+        },
+        "dryReferenceResidualDb": -23.290928273502463,
+        "signedGainByStem": {
+          "speech": 1.0183757073300321,
+          "music": 0.9059696374099718,
+          "gunshot": 0.8547407733682012,
+          "fragment": 0.9026921971797113,
+          "explosion": 0.9373404005984652
+        },
+        "projectedChangeDb": {
+          "speech": 0.15816061930729797,
+          "music": -0.857727139758781,
+          "gunshot": -1.363311571303674,
+          "fragment": -0.8892062308193329,
+          "explosion": -0.5620532781911874
+        },
+        "unexplainedWetVsDryDb": -13.408058600189179,
+        "selectedProjectedDb": -1.3067041808370825,
+        "idealErrorVsUntreatedErrorDb": -1.050392873698773,
+        "idealErrorVsOriginalTargetDb": -1.050392873698773
+      },
+      "firstEvent": {
+        "sourceClass": "gunshot",
+        "startMs": 920.0,
+        "windows": {
+          "10": {
+            "ms": 10.0,
+            "mixtureChangeDb": -2.5831600701405244,
+            "waveDifferenceVsDryDb": -6.287980399721201,
+            "condition": 2.0634142957242463,
+            "dryGainByStem": {
+              "speech": 0.9998399608417936,
+              "music": 0.9999268186183692,
+              "gunshot": 0.9999676961686741
+            },
+            "dryReferenceResidualDb": -72.7977114843225,
+            "signedGainByStem": {
+              "speech": 0.6931282969460794,
+              "music": 1.2367472934862094,
+              "gunshot": 0.56200911860416
+            },
+            "projectedChangeDb": {
+              "speech": -3.183727414583726,
+              "music": 1.8456193724318257,
+              "gunshot": -5.0051327588201175
+            },
+            "unexplainedWetVsDryDb": -10.458520073439963,
+            "selectedProjectedDb": -5.0051327588201175,
+            "idealErrorVsUntreatedErrorDb": -3.478145240918061,
+            "idealErrorVsOriginalTargetDb": -3.478145240918061
+          },
+          "20": {
+            "ms": 20.0,
+            "mixtureChangeDb": -1.8245698997873734,
+            "waveDifferenceVsDryDb": -7.863483947243049,
+            "condition": 2.0333526828507744,
+            "dryGainByStem": {
+              "speech": 0.9998009328984939,
+              "music": 0.9999268008648055,
+              "gunshot": 0.9999333015023167
+            },
+            "dryReferenceResidualDb": -71.77710176039037,
+            "signedGainByStem": {
+              "speech": 0.7892263684253416,
+              "music": 1.0154440520917247,
+              "gunshot": 0.6985545647001938
+            },
+            "projectedChangeDb": {
+              "speech": -2.0559682638779857,
+              "music": 0.1331200016467357,
+              "gunshot": -3.1159933021577775
+            },
+            "unexplainedWetVsDryDb": -10.584989968274671,
+            "selectedProjectedDb": -3.1159933021577757,
+            "idealErrorVsUntreatedErrorDb": -2.192530894078101,
+            "idealErrorVsOriginalTargetDb": -2.192530894078101
+          },
+          "50": {
+            "ms": 50.0,
+            "mixtureChangeDb": -0.9210878775640943,
+            "waveDifferenceVsDryDb": -10.873237466788158,
+            "condition": 1.863062763280648,
+            "dryGainByStem": {
+              "speech": 0.9998097946450117,
+              "music": 0.9999699873480993,
+              "gunshot": 0.9999083902380713
+            },
+            "dryReferenceResidualDb": -71.20422288057709,
+            "signedGainByStem": {
+              "speech": 0.92287206360253,
+              "music": 0.9930712193607306,
+              "gunshot": 0.835273719378504
+            },
+            "projectedChangeDb": {
+              "speech": -0.6971700081387897,
+              "music": -0.06039208817404593,
+              "gunshot": -1.5634236559352654
+            },
+            "unexplainedWetVsDryDb": -12.262989590178071,
+            "selectedProjectedDb": -1.5634236559352666,
+            "idealErrorVsUntreatedErrorDb": -1.1127662031414172,
+            "idealErrorVsOriginalTargetDb": -1.1127662031414172
+          }
+        }
+      }
+    },
+    {
+      "mode": "mute",
+      "scene": "clean-bed",
+      "dryRegistration": 0.9998916365317198,
+      "minimumDry100msCorrelation": 0.9992031487174368,
+      "dryPeak": 0.2390526980161667,
+      "wetPeak": 0.2390526831150055,
+      "overallMixGainDb": -0.01634307007964251,
+      "maxAbsWetMinusDry": 0.024639041163027287,
+      "active": {
+        "ms": 5000.0,
+        "mixtureChangeDb": -0.01634307007964251,
+        "waveDifferenceVsDryDb": -30.798193435803533,
+        "condition": 1.0039397416918259,
+        "dryGainByStem": {
+          "speech": 0.9993978547921091,
+          "music": 0.9994671854119819
+        },
+        "dryReferenceResidualDb": -36.63926079435967,
+        "signedGainByStem": {
+          "speech": 0.9994498336930526,
+          "music": 0.997302392025545
+        },
+        "projectedChangeDb": {
+          "speech": -0.004779998842483767,
+          "music": -0.023462786099945253
+        },
+        "unexplainedWetVsDryDb": -29.54356524120979
+      }
+    },
+    {
+      "mode": "mute",
+      "scene": "quiet-gunshot-alone",
+      "dryRegistration": 0.9999998598995478,
+      "minimumDry100msCorrelation": 0.9999998556933826,
+      "dryPeak": 0.08757521212100983,
+      "wetPeak": 0.06592817604541779,
+      "overallMixGainDb": -4.068274708970519,
+      "maxAbsWetMinusDry": 0.09507136978209019,
+      "active": {
+        "ms": 220.0,
+        "mixtureChangeDb": -4.079538484620889,
+        "waveDifferenceVsDryDb": -4.34023898680716,
+        "condition": 1.0,
+        "dryGainByStem": {
+          "gunshot": 0.9996375246309503
+        },
+        "dryReferenceResidualDb": -64.1153795315575,
+        "signedGainByStem": {
+          "gunshot": 0.5113698623891002
+        },
+        "projectedChangeDb": {
+          "gunshot": -5.825297414492164
+        },
+        "unexplainedWetVsDryDb": -8.881214503999518,
+        "selectedProjectedDb": -5.825297414492162,
+        "idealErrorVsUntreatedErrorDb": -4.079914570957398,
+        "idealErrorVsOriginalTargetDb": -4.079914570957398
+      },
+      "firstEvent": {
+        "sourceClass": "gunshot",
+        "startMs": 720.0,
+        "windows": {
+          "10": {
+            "ms": 10.0,
+            "mixtureChangeDb": -5.487710407953013,
+            "waveDifferenceVsDryDb": -4.638231073747386,
+            "condition": 1.0,
+            "dryGainByStem": {
+              "gunshot": 0.999853079513601
+            },
+            "dryReferenceResidualDb": -68.13338881749542,
+            "signedGainByStem": {
+              "gunshot": 0.46944346080008403
+            },
+            "projectedChangeDb": {
+              "gunshot": -6.56833412295814
+            },
+            "unexplainedWetVsDryDb": -12.057920355857767,
+            "selectedProjectedDb": -6.568334122958137,
+            "idealErrorVsUntreatedErrorDb": -5.488510707549647,
+            "idealErrorVsOriginalTargetDb": -5.488510707549647
+          },
+          "20": {
+            "ms": 20.0,
+            "mixtureChangeDb": -6.227007239908811,
+            "waveDifferenceVsDryDb": -3.4164049970543897,
+            "condition": 1.0,
+            "dryGainByStem": {
+              "gunshot": 0.9997688539413233
+            },
+            "dryReferenceResidualDb": -66.34078777026957,
+            "signedGainByStem": {
+              "gunshot": 0.39147593300357414
+            },
+            "projectedChangeDb": {
+              "gunshot": -8.145898643258638
+            },
+            "unexplainedWetVsDryDb": -10.698520684978465,
+            "selectedProjectedDb": -8.14589864325864,
+            "idealErrorVsUntreatedErrorDb": -6.228453087001573,
+            "idealErrorVsOriginalTargetDb": -6.228453087001573
+          },
+          "50": {
+            "ms": 50.0,
+            "mixtureChangeDb": -5.8661669578232045,
+            "waveDifferenceVsDryDb": -3.1975185504453068,
+            "condition": 1.0,
+            "dryGainByStem": {
+              "gunshot": 0.9996893637570163
+            },
+            "dryReferenceResidualDb": -65.38995156345963,
+            "signedGainByStem": {
+              "gunshot": 0.3900294280006439
+            },
+            "projectedChangeDb": {
+              "gunshot": -8.178052478129755
+            },
+            "unexplainedWetVsDryDb": -9.70912963634197,
+            "selectedProjectedDb": -8.178052478129754,
+            "idealErrorVsUntreatedErrorDb": -5.867628826127596,
+            "idealErrorVsOriginalTargetDb": -5.867628826127596
+          }
+        }
+      }
+    },
+    {
+      "mode": "mute",
+      "scene": "barrage",
+      "dryRegistration": 0.9999633631317024,
+      "minimumDry100msCorrelation": 0.9994870631901883,
+      "dryPeak": 0.26484188437461853,
+      "wetPeak": 0.26483747363090515,
+      "overallMixGainDb": -0.01409693366703813,
+      "maxAbsWetMinusDry": 0.035266291350126266,
+      "active": {
+        "ms": 2310.0,
+        "mixtureChangeDb": -0.028440593271040274,
+        "waveDifferenceVsDryDb": -29.288899144764056,
+        "condition": 1.023181590491521,
+        "dryGainByStem": {
+          "speech": 0.9997227964732522,
+          "music": 0.9993063825846809,
+          "gunshot": 0.9998853884093896,
+          "fragment": 0.999425641713933,
+          "explosion": 0.9997069921859709
+        },
+        "dryReferenceResidualDb": -38.88432026643334,
+        "signedGainByStem": {
+          "speech": 0.9970814182819613,
+          "music": 0.9971015201965794,
+          "gunshot": 0.9994023536035673,
+          "fragment": 0.9789425092746389,
+          "explosion": 0.9851034152268379
+        },
+        "projectedChangeDb": {
+          "speech": -0.025387544561795015,
+          "music": -0.02521243223029976,
+          "gunshot": -0.005192642478639846,
+          "fragment": -0.18485624847085674,
+          "explosion": -0.13036350568566374
+        },
+        "unexplainedWetVsDryDb": -28.832006033337368,
+        "selectedProjectedDb": -0.06587574851208246,
+        "idealErrorVsUntreatedErrorDb": -0.04109017505066351,
+        "idealErrorVsOriginalTargetDb": -0.04109017505066351
+      },
+      "fragmentAbove8k": {
+        "ms": 730.0,
+        "mixtureChangeDb": -0.13803794409098122,
+        "waveDifferenceVsDryDb": -26.629000933797002,
+        "condition": 1.0344337824754462,
+        "dryGainByStem": {
+          "speech": 0.9992006635046263,
+          "music": 0.9897918663119938,
+          "gunshot": 0.9995769619780205,
+          "fragment": 0.9995979412495904,
+          "explosion": 1.0012442498259293
+        },
+        "dryReferenceResidualDb": -31.055497585528556,
+        "signedGainByStem": {
+          "speech": 0.9980939977038624,
+          "music": 0.9840537545175821,
+          "gunshot": 0.9909865231773003,
+          "fragment": 0.9798621591802151,
+          "explosion": 0.9702459363760568
+        },
+        "projectedChangeDb": {
+          "speech": -0.0165711229147919,
+          "music": -0.1396235465616544,
+          "gunshot": -0.07864503238389652,
+          "fragment": -0.17670027630982177,
+          "explosion": -0.26236335028305713
+        },
+        "unexplainedWetVsDryDb": -25.838196926316815,
+        "selectedProjectedDb": -0.17410392856425122,
+        "idealErrorVsUntreatedErrorDb": -0.1625263649839123,
+        "idealErrorVsOriginalTargetDb": -0.1625263649839123
+      },
+      "firstEvent": {
+        "sourceClass": "explosion",
+        "startMs": 870.0,
+        "windows": {
+          "10": {
+            "ms": 10.0,
+            "mixtureChangeDb": -2.564193226524144e-05,
+            "waveDifferenceVsDryDb": -95.06959331379895,
+            "condition": 1.3669403413225685,
+            "dryGainByStem": {
+              "speech": 0.9998750217166867,
+              "music": 0.9997171971012516,
+              "explosion": 0.9997455455081896
+            },
+            "dryReferenceResidualDb": -67.73218961816117,
+            "signedGainByStem": {
+              "speech": 0.9999980207533391,
+              "music": 0.9999950976776899,
+              "explosion": 0.9999953634897871
+            },
+            "projectedChangeDb": {
+              "speech": -1.719153507622912e-05,
+              "music": -4.258113492903011e-05,
+              "explosion": -4.027230937634623e-05
+            },
+            "unexplainedWetVsDryDb": -67.71037194946267,
+            "selectedProjectedDb": -4.027230937634623e-05,
+            "idealErrorVsUntreatedErrorDb": -3.670990749894359e-05,
+            "idealErrorVsOriginalTargetDb": -3.670990749894359e-05
+          },
+          "20": {
+            "ms": 20.0,
+            "mixtureChangeDb": -2.9447351934816458e-05,
+            "waveDifferenceVsDryDb": -94.3624351800279,
+            "condition": 1.208028599625741,
+            "dryGainByStem": {
+              "speech": 0.9998622650111705,
+              "music": 0.999745922365375,
+              "explosion": 0.9997941960608981
+            },
+            "dryReferenceResidualDb": -67.63398878529864,
+            "signedGainByStem": {
+              "speech": 0.9999978453365479,
+              "music": 0.9999948289700121,
+              "explosion": 0.9999943189868291
+            },
+            "projectedChangeDb": {
+              "speech": -1.871518911461332e-05,
+              "music": -4.491511191857252e-05,
+              "explosion": -4.9344793599074674e-05
+            },
+            "unexplainedWetVsDryDb": -67.61260773279348,
+            "selectedProjectedDb": -4.9344793599074674e-05,
+            "idealErrorVsUntreatedErrorDb": -4.814548117760333e-05,
+            "idealErrorVsOriginalTargetDb": -4.814548117760333e-05
+          },
+          "50": {
+            "ms": 50.0,
+            "mixtureChangeDb": -0.007254318287150827,
+            "waveDifferenceVsDryDb": -34.646078196859136,
+            "condition": 1.118198483833318,
+            "dryGainByStem": {
+              "speech": 0.9998657966364118,
+              "music": 0.9997677138095319,
+              "explosion": 0.9997839350210087
+            },
+            "dryReferenceResidualDb": -67.37775015635245,
+            "signedGainByStem": {
+              "speech": 0.9999714208443351,
+              "music": 0.998087454550185,
+              "explosion": 0.9972494171810917
+            },
+            "projectedChangeDb": {
+              "speech": -0.0002482389393009296,
+              "music": -0.016628064743064157,
+              "explosion": -0.023924176624372347
+            },
+            "unexplainedWetVsDryDb": -34.661706481340104,
+            "selectedProjectedDb": -0.023924176624374283,
+            "idealErrorVsUntreatedErrorDb": -0.013255745405229752,
+            "idealErrorVsOriginalTargetDb": -0.013255745405229752
+          }
+        }
+      }
+    },
+    {
+      "mode": "mute",
+      "scene": "quiet-cannon-alone",
+      "dryRegistration": 0.9999998934666131,
+      "minimumDry100msCorrelation": 0.9999998822607704,
+      "dryPeak": 0.08706124871969223,
+      "wetPeak": 0.08706123381853104,
+      "overallMixGainDb": -6.994517491364582e-05,
+      "maxAbsWetMinusDry": 9.989598765969276e-06,
+      "active": {
+        "ms": 510.0,
+        "mixtureChangeDb": -6.994532193426663e-05,
+        "waveDifferenceVsDryDb": -88.24318843376305,
+        "condition": 1.0,
+        "dryGainByStem": {
+          "explosion": 0.9996853882215119
+        },
+        "dryReferenceResidualDb": -61.7012592299502,
+        "signedGainByStem": {
+          "explosion": 0.9999919481318656
+        },
+        "projectedChangeDb": {
+          "explosion": -6.99379195610571e-05
+        },
+        "unexplainedWetVsDryDb": -61.71229510087956,
+        "selectedProjectedDb": -6.993791956009278e-05,
+        "idealErrorVsUntreatedErrorDb": -6.993169274914461e-05,
+        "idealErrorVsOriginalTargetDb": -6.993169274914461e-05
+      },
+      "firstEvent": {
+        "sourceClass": "explosion",
+        "startMs": 720.0,
+        "windows": {
+          "10": {
+            "ms": 10.0,
+            "mixtureChangeDb": -1.5434896827200812e-05,
+            "waveDifferenceVsDryDb": -86.35145687315747,
+            "condition": 1.0,
+            "dryGainByStem": {
+              "explosion": 0.9997130559895517
+            },
+            "dryReferenceResidualDb": -66.2734970924289,
+            "signedGainByStem": {
+              "explosion": 0.9999982223049646
+            },
+            "projectedChangeDb": {
+              "explosion": -1.5440876612198207e-05
+            },
+            "unexplainedWetVsDryDb": -66.24823291165228,
+            "selectedProjectedDb": -1.5440876611233877e-05,
+            "idealErrorVsUntreatedErrorDb": -1.5430829356151497e-05,
+            "idealErrorVsOriginalTargetDb": -1.5430829356151497e-05
+          },
+          "20": {
+            "ms": 20.0,
+            "mixtureChangeDb": -1.4284348704470749e-05,
+            "waveDifferenceVsDryDb": -87.4907276882619,
+            "condition": 1.0,
+            "dryGainByStem": {
+              "explosion": 0.9997076693093279
+            },
+            "dryReferenceResidualDb": -65.53878414424663,
+            "signedGainByStem": {
+              "explosion": 0.9999983549340924
+            },
+            "projectedChangeDb": {
+              "explosion": -1.4288872673891894e-05
+            },
+            "unexplainedWetVsDryDb": -65.52263293480655,
+            "selectedProjectedDb": -1.4288872673891894e-05,
+            "idealErrorVsUntreatedErrorDb": -1.4281144918882075e-05,
+            "idealErrorVsOriginalTargetDb": -1.4281144918882075e-05
+          },
+          "50": {
+            "ms": 50.0,
+            "mixtureChangeDb": -3.0311070960633855e-05,
+            "waveDifferenceVsDryDb": -87.6434828206992,
+            "condition": 1.0,
+            "dryGainByStem": {
+              "explosion": 0.9997007538639823
+            },
+            "dryReferenceResidualDb": -63.801275834414966,
+            "signedGainByStem": {
+              "explosion": 0.9999965099348784
+            },
+            "projectedChangeDb": {
+              "explosion": -3.0314373375213693e-05
+            },
+            "unexplainedWetVsDryDb": -63.793389109961005,
+            "selectedProjectedDb": -3.0314373376178023e-05,
+            "idealErrorVsUntreatedErrorDb": -3.0306954231349696e-05,
+            "idealErrorVsOriginalTargetDb": -3.0306954231349696e-05
+          }
+        }
+      }
+    },
+    {
+      "mode": "gun-only",
+      "scene": "quiet-rifle",
+      "dryRegistration": 0.9986834428675067,
+      "minimumDry100msCorrelation": 0.9696085695747271,
+      "dryPeak": 0.24027758836746216,
+      "wetPeak": 0.24027758836746216,
+      "overallMixGainDb": -0.18205332402064095,
+      "maxAbsWetMinusDry": 0.08700251206755638,
+      "active": {
+        "ms": 960.0,
+        "mixtureChangeDb": -0.5995862281462612,
+        "waveDifferenceVsDryDb": -14.616840552090656,
+        "condition": 1.0710799569117233,
+        "dryGainByStem": {
+          "speech": 0.9997138770147069,
+          "music": 0.999548791095297,
+          "gunshot": 0.9997219837471055,
+          "fragment": 0.9985291947286902,
+          "explosion": 0.999898837238989
+        },
+        "dryReferenceResidualDb": -39.56061607126658,
+        "signedGainByStem": {
+          "speech": 0.9729595148673749,
+          "music": 0.9891574301212195,
+          "gunshot": 0.8406834566215202,
+          "fragment": 0.9335058489875746,
+          "explosion": 0.9816019303439575
+        },
+        "projectedChangeDb": {
+          "speech": -0.238104609545583,
+          "music": -0.09469164850494954,
+          "gunshot": -1.5073499751413941,
+          "fragment": -0.5976591316934419,
+          "explosion": -0.1612919245920173
+        },
+        "unexplainedWetVsDryDb": -16.485202929566146,
+        "selectedProjectedDb": -1.5073499751413952,
+        "idealErrorVsUntreatedErrorDb": -1.224123386172111,
+        "idealErrorVsOriginalTargetDb": -1.224123386172111
+      },
+      "fragmentAbove8k": {
+        "ms": 870.0,
+        "mixtureChangeDb": -1.2353770933343695,
+        "waveDifferenceVsDryDb": -10.945514899534972,
+        "condition": 1.02678921561335,
+        "dryGainByStem": {
+          "speech": 0.9989300261666268,
+          "music": 0.9292363972016026,
+          "gunshot": 0.9996954400466056,
+          "fragment": 0.9982977414653614,
+          "explosion": 0.9996757791672146
+        },
+        "dryReferenceResidualDb": -24.80851442961205,
+        "signedGainByStem": {
+          "speech": 0.987628274880333,
+          "music": 0.9354617744860083,
+          "gunshot": 0.8199201074281187,
+          "fragment": 0.9017007679955112,
+          "explosion": 0.95990952849425
+        },
+        "projectedChangeDb": {
+          "speech": -0.10812970228841089,
+          "music": -0.5794790851174492,
+          "gunshot": -1.7245692594837623,
+          "fragment": -0.8987512085605609,
+          "explosion": -0.35539394602655994
+        },
+        "unexplainedWetVsDryDb": -12.596348313980673,
+        "selectedProjectedDb": -1.7245692594837692,
+        "idealErrorVsUntreatedErrorDb": -1.3307175277432968,
+        "idealErrorVsOriginalTargetDb": -1.3307175277432968
+      },
+      "firstEvent": {
+        "sourceClass": "gunshot",
+        "startMs": 920.0,
+        "windows": {
+          "10": {
+            "ms": 10.0,
+            "mixtureChangeDb": -2.072122661818823,
+            "waveDifferenceVsDryDb": -9.258140516907696,
+            "condition": 2.0638106699516854,
+            "dryGainByStem": {
+              "speech": 0.9989351849823467,
+              "music": 1.0002435957213296,
+              "gunshot": 0.9998912670075883
+            },
+            "dryReferenceResidualDb": -53.532160147990766,
+            "signedGainByStem": {
+              "speech": 0.7966947024958576,
+              "music": 1.1528293343738276,
+              "gunshot": 0.6827008486131523
+            },
+            "projectedChangeDb": {
+              "speech": -1.974161412041132,
+              "music": 1.235300376149834,
+              "gunshot": -3.315391146195389
+            },
+            "unexplainedWetVsDryDb": -13.754926670942623,
+            "selectedProjectedDb": -3.315391146195389,
+            "idealErrorVsUntreatedErrorDb": -2.7328615258741396,
+            "idealErrorVsOriginalTargetDb": -2.7328615258741396
+          },
+          "20": {
+            "ms": 20.0,
+            "mixtureChangeDb": -1.6999599726434411,
+            "waveDifferenceVsDryDb": -10.229382957369648,
+            "condition": 2.0328333755352634,
+            "dryGainByStem": {
+              "speech": 0.9987378323208543,
+              "music": 1.000279554557929,
+              "gunshot": 0.9998075265716542
+            },
+            "dryReferenceResidualDb": -47.77673126966108,
+            "signedGainByStem": {
+              "speech": 0.8054354402186484,
+              "music": 1.0051068969960393,
+              "gunshot": 0.7536201342853608
+            },
+            "projectedChangeDb": {
+              "speech": -1.8793852955956194,
+              "music": 0.044245062129106366,
+              "gunshot": -2.456950142408152
+            },
+            "unexplainedWetVsDryDb": -13.571354543152413,
+            "selectedProjectedDb": -2.456950142408152,
+            "idealErrorVsUntreatedErrorDb": -1.9826790947517425,
+            "idealErrorVsOriginalTargetDb": -1.9826790947517425
+          },
+          "50": {
+            "ms": 50.0,
+            "mixtureChangeDb": -1.1081198906920753,
+            "waveDifferenceVsDryDb": -12.593308610204744,
+            "condition": 1.863172001421721,
+            "dryGainByStem": {
+              "speech": 0.9987717450497877,
+              "music": 1.000341539240293,
+              "gunshot": 0.9997564511172619
+            },
+            "dryReferenceResidualDb": -46.189913733968396,
+            "signedGainByStem": {
+              "speech": 0.9060905429382781,
+              "music": 0.9912301902017684,
+              "gunshot": 0.8325514741453621
+            },
+            "projectedChangeDb": {
+              "speech": -0.8565680479267906,
+              "music": -0.07650957980765599,
+              "gunshot": -1.591778117484909
+            },
+            "unexplainedWetVsDryDb": -14.9640057880947,
+            "selectedProjectedDb": -1.591778117484908,
+            "idealErrorVsUntreatedErrorDb": -1.3190846678870594,
+            "idealErrorVsOriginalTargetDb": -1.3190846678870594
+          }
+        }
+      }
+    },
+    {
+      "mode": "gun-only",
+      "scene": "barrage",
+      "dryRegistration": 0.999471334465312,
+      "minimumDry100msCorrelation": 0.9953530232451736,
+      "dryPeak": 0.2642606496810913,
+      "wetPeak": 0.26425760984420776,
+      "overallMixGainDb": -0.009538386274409009,
+      "maxAbsWetMinusDry": 0.03013581782579422,
+      "active": {
+        "ms": 930.0,
+        "mixtureChangeDb": -0.002406104694846524,
+        "waveDifferenceVsDryDb": -48.50090879044819,
+        "condition": 1.0419362039718836,
+        "dryGainByStem": {
+          "speech": 1.0004605261245765,
+          "music": 0.9985538827932793,
+          "gunshot": 0.9999677524595567,
+          "fragment": 0.9761039216092158,
+          "explosion": 0.9975062360390645
+        },
+        "dryReferenceResidualDb": -30.713345386475265,
+        "signedGainByStem": {
+          "speech": 0.9999003410717235,
+          "music": 0.9997208761707274,
+          "gunshot": 0.9997978264365835,
+          "fragment": 0.9846435677222561,
+          "explosion": 0.9995748895102347
+        },
+        "projectedChangeDb": {
+          "speech": -0.000865669589025411,
+          "music": -0.002424777198709787,
+          "gunshot": -0.001756234797675924,
+          "fragment": -0.13441903645410702,
+          "explosion": -0.003693247872923419
+        },
+        "unexplainedWetVsDryDb": -30.70870313362462,
+        "selectedProjectedDb": -0.001756234797675924,
+        "idealErrorVsUntreatedErrorDb": -0.0013707146175297722,
+        "idealErrorVsOriginalTargetDb": -0.0013707146175297722
+      },
+      "fragmentAbove8k": {
+        "ms": 730.0,
+        "mixtureChangeDb": -0.1011407004057596,
+        "waveDifferenceVsDryDb": -29.70871532643114,
+        "condition": 1.0344289078869495,
+        "dryGainByStem": {
+          "speech": 0.9867666353790965,
+          "music": 0.9427903840086995,
+          "gunshot": 0.9573424006975201,
+          "fragment": 0.964220976461564,
+          "explosion": 1.1349401290197556
+        },
+        "dryReferenceResidualDb": -11.768299607225373,
+        "projectionRejected": "Dry-reference gain outside tolerance or dry reconstruction residual above −16 dB."
+      },
+      "firstEvent": {
+        "sourceClass": "explosion",
+        "startMs": 870.0,
+        "windows": {
+          "10": {
+            "ms": 10.0,
+            "mixtureChangeDb": -1.669890635654441e-05,
+            "waveDifferenceVsDryDb": -96.98810774086868,
+            "condition": 1.3655343431743994,
+            "dryGainByStem": {
+              "speech": 0.9991595618645407,
+              "music": 0.9983879059363469,
+              "explosion": 0.9979506503968056
+            },
+            "dryReferenceResidualDb": -26.637505833975396,
+            "signedGainByStem": {
+              "speech": 0.9999985011833057,
+              "music": 0.9999966520160821,
+              "explosion": 0.9999978180959134
+            },
+            "projectedChangeDb": {
+              "speech": -1.3018566150707681e-05,
+              "music": -2.908026750087032e-05,
+              "explosion": -1.8951798772812686e-05
+            },
+            "unexplainedWetVsDryDb": -26.637578302461996
+          },
+          "20": {
+            "ms": 20.0,
+            "mixtureChangeDb": -1.7270683878732827e-05,
+            "waveDifferenceVsDryDb": -97.49690709876191,
+            "condition": 1.2084179361812946,
+            "dryGainByStem": {
+              "speech": 0.9996095777204471,
+              "music": 0.9996035185632907,
+              "explosion": 0.9967409921351303
+            },
+            "dryReferenceResidualDb": -27.203250821257047,
+            "signedGainByStem": {
+              "speech": 0.9999985497129812,
+              "music": 0.9999968733420469,
+              "explosion": 0.9999973973950962
+            },
+            "projectedChangeDb": {
+              "speech": -1.2597042123581087e-05,
+              "music": -2.7157848373285767e-05,
+              "explosion": -2.2605968383212074e-05
+            },
+            "unexplainedWetVsDryDb": -27.203335545844965
+          },
+          "50": {
+            "ms": 50.0,
+            "mixtureChangeDb": -0.006550359255718137,
+            "waveDifferenceVsDryDb": -36.08700675795472,
+            "condition": 1.1182794965021043,
+            "dryGainByStem": {
+              "speech": 0.9993933686191422,
+              "music": 0.9992784445069286,
+              "explosion": 0.9974373179764585
+            },
+            "dryReferenceResidualDb": -27.478801389803337,
+            "signedGainByStem": {
+              "speech": 0.9999908181303288,
+              "music": 0.9983441239154198,
+              "explosion": 0.99760167455597
+            },
+            "projectedChangeDb": {
+              "speech": -7.975307277728289e-05,
+              "music": -0.014394678118416156,
+              "explosion": -0.020856610602163497
+            },
+            "unexplainedWetVsDryDb": -26.97970784675876
+          }
+        }
+      }
+    },
+    {
+      "mode": "unselected",
+      "scene": "quiet-rifle",
+      "dryRegistration": 0.9998514063499149,
+      "minimumDry100msCorrelation": 0.9987596415751786,
+      "dryPeak": 0.23969143629074097,
+      "wetPeak": 0.23969143629074097,
+      "overallMixGainDb": 0.0,
+      "maxAbsWetMinusDry": 0.0,
+      "active": {
+        "ms": 2016.0,
+        "mixtureChangeDb": 0.0,
+        "waveDifferenceVsDryDb": -320.9644943578684,
+        "condition": 1.04269612190034,
+        "dryGainByStem": {
+          "speech": 1.000077909479634,
+          "music": 0.9993383888476548,
+          "gunshot": 0.9999036488567157,
+          "fragment": 0.9998277599196626,
+          "explosion": 0.9999782150470247
+        },
+        "dryReferenceResidualDb": -36.08870414441124,
+        "signedGainByStem": {
+          "speech": 1.0,
+          "music": 1.0,
+          "gunshot": 1.0,
+          "fragment": 1.0,
+          "explosion": 1.0
+        },
+        "projectedChangeDb": {
+          "speech": 0.0,
+          "music": 0.0,
+          "gunshot": 0.0,
+          "fragment": 0.0,
+          "explosion": 0.0
+        },
+        "unexplainedWetVsDryDb": -36.08870414441124
+      },
+      "fragmentAbove8k": {
+        "ms": 870.0,
+        "mixtureChangeDb": 0.0,
+        "waveDifferenceVsDryDb": -303.6299345298029,
+        "condition": 1.0267855918628996,
+        "dryGainByStem": {
+          "speech": 0.9952460053044165,
+          "music": 0.9014529114577194,
+          "gunshot": 0.9997888016393794,
+          "fragment": 0.9997794909934045,
+          "explosion": 1.0001408154125455
+        },
+        "dryReferenceResidualDb": -23.068572557693116,
+        "signedGainByStem": {
+          "speech": 1.0,
+          "music": 1.0,
+          "gunshot": 1.0,
+          "fragment": 1.0,
+          "explosion": 1.0
+        },
+        "projectedChangeDb": {
+          "speech": 0.0,
+          "music": 0.0,
+          "gunshot": 0.0,
+          "fragment": 0.0,
+          "explosion": 0.0
+        },
+        "unexplainedWetVsDryDb": -23.068572557693116
+      },
+      "firstEvent": {
+        "sourceClass": "gunshot",
+        "startMs": 920.0,
+        "windows": {
+          "10": {
+            "ms": 10.0,
+            "mixtureChangeDb": 0.0,
+            "waveDifferenceVsDryDb": -302.5414470234744,
+            "condition": 2.063453827757127,
+            "dryGainByStem": {
+              "speech": 0.9998865443690559,
+              "music": 0.9999306843844528,
+              "gunshot": 0.9999766960030338
+            },
+            "dryReferenceResidualDb": -73.39251503643547,
+            "signedGainByStem": {
+              "speech": 1.0,
+              "music": 1.0,
+              "gunshot": 1.0
+            },
+            "projectedChangeDb": {
+              "speech": 0.0,
+              "music": 0.0,
+              "gunshot": 0.0
+            },
+            "unexplainedWetVsDryDb": -73.39251503643547
+          },
+          "20": {
+            "ms": 20.0,
+            "mixtureChangeDb": 0.0,
+            "waveDifferenceVsDryDb": -304.299751891597,
+            "condition": 2.0333391203955182,
+            "dryGainByStem": {
+              "speech": 0.9998487796867036,
+              "music": 0.9999352240623365,
+              "gunshot": 0.9999476916627855
+            },
+            "dryReferenceResidualDb": -72.5381719380859,
+            "signedGainByStem": {
+              "speech": 1.0,
+              "music": 1.0,
+              "gunshot": 1.0
+            },
+            "projectedChangeDb": {
+              "speech": 0.0,
+              "music": 0.0,
+              "gunshot": 0.0
+            },
+            "unexplainedWetVsDryDb": -72.5381719380859
+          },
+          "50": {
+            "ms": 50.0,
+            "mixtureChangeDb": 0.0,
+            "waveDifferenceVsDryDb": -307.4884636946019,
+            "condition": 1.8630824133778767,
+            "dryGainByStem": {
+              "speech": 0.9998532378519929,
+              "music": 0.9999754196118648,
+              "gunshot": 0.9999280535505608
+            },
+            "dryReferenceResidualDb": -72.10016926077813,
+            "signedGainByStem": {
+              "speech": 1.0,
+              "music": 1.0,
+              "gunshot": 1.0
+            },
+            "projectedChangeDb": {
+              "speech": 0.0,
+              "music": 0.0,
+              "gunshot": 0.0
+            },
+            "unexplainedWetVsDryDb": -72.10016926077813
+          }
+        }
+      }
+    },
+    {
+      "mode": "unselected",
+      "scene": "barrage",
+      "dryRegistration": 0.9999342327189407,
+      "minimumDry100msCorrelation": 0.9990255419039131,
+      "dryPeak": 0.2642606496810913,
+      "wetPeak": 0.2642606496810913,
+      "overallMixGainDb": 0.0,
+      "maxAbsWetMinusDry": 0.0,
+      "active": {
+        "ms": 2310.0,
+        "mixtureChangeDb": 0.0,
+        "waveDifferenceVsDryDb": -322.3064755152256,
+        "condition": 1.0231813250885917,
+        "dryGainByStem": {
+          "speech": 0.999958003871418,
+          "music": 0.9991859891670357,
+          "gunshot": 0.9999704260310184,
+          "fragment": 0.9998473913115182,
+          "explosion": 0.9999448879822721
+        },
+        "dryReferenceResidualDb": -36.367555309118714,
+        "signedGainByStem": {
+          "speech": 1.0,
+          "music": 1.0,
+          "gunshot": 1.0,
+          "fragment": 1.0,
+          "explosion": 1.0
+        },
+        "projectedChangeDb": {
+          "speech": 0.0,
+          "music": 0.0,
+          "gunshot": 0.0,
+          "fragment": 0.0,
+          "explosion": 0.0
+        },
+        "unexplainedWetVsDryDb": -36.367555309118714
+      },
+      "fragmentAbove8k": {
+        "ms": 730.0,
+        "mixtureChangeDb": 0.0,
+        "waveDifferenceVsDryDb": -294.4444823664702,
+        "condition": 1.0344282011990873,
+        "dryGainByStem": {
+          "speech": 0.9997581230808537,
+          "music": 0.985007016299428,
+          "gunshot": 0.9999303351123863,
+          "fragment": 0.999853333580206,
+          "explosion": 1.0026795305197957
+        },
+        "dryReferenceResidualDb": -28.582829775765575,
+        "signedGainByStem": {
+          "speech": 1.0,
+          "music": 1.0,
+          "gunshot": 1.0,
+          "fragment": 1.0,
+          "explosion": 1.0
+        },
+        "projectedChangeDb": {
+          "speech": 0.0,
+          "music": 0.0,
+          "gunshot": 0.0,
+          "fragment": 0.0,
+          "explosion": 0.0
+        },
+        "unexplainedWetVsDryDb": -28.582829775765575
+      },
+      "firstEvent": {
+        "sourceClass": "explosion",
+        "startMs": 870.0,
+        "windows": {
+          "10": {
+            "ms": 10.0,
+            "mixtureChangeDb": 0.0,
+            "waveDifferenceVsDryDb": -305.7019259134127,
+            "condition": 1.366123664394075,
+            "dryGainByStem": {
+              "speech": 0.999974224245094,
+              "music": 0.9999141381993755,
+              "explosion": 0.9999331478324703
+            },
+            "dryReferenceResidualDb": -74.33304722058314,
+            "signedGainByStem": {
+              "speech": 1.0,
+              "music": 1.0,
+              "explosion": 1.0
+            },
+            "projectedChangeDb": {
+              "speech": 0.0,
+              "music": 0.0,
+              "explosion": 0.0
+            },
+            "unexplainedWetVsDryDb": -74.33304722058314
+          },
+          "20": {
+            "ms": 20.0,
+            "mixtureChangeDb": 0.0,
+            "waveDifferenceVsDryDb": -307.1625144390539,
+            "condition": 1.2082626319797638,
+            "dryGainByStem": {
+              "speech": 0.9999663625419268,
+              "music": 0.9999240917034997,
+              "explosion": 0.9999545639041565
+            },
+            "dryReferenceResidualDb": -73.83848463548455,
+            "signedGainByStem": {
+              "speech": 1.0,
+              "music": 1.0,
+              "explosion": 1.0
+            },
+            "projectedChangeDb": {
+              "speech": 0.0,
+              "music": 0.0,
+              "explosion": 0.0
+            },
+            "unexplainedWetVsDryDb": -73.83848463548455
+          },
+          "50": {
+            "ms": 50.0,
+            "mixtureChangeDb": 0.0,
+            "waveDifferenceVsDryDb": -308.28135681500254,
+            "condition": 1.1182575330170432,
+            "dryGainByStem": {
+              "speech": 0.9999637557016298,
+              "music": 0.9999358715966158,
+              "explosion": 0.9999561666509343
+            },
+            "dryReferenceResidualDb": -72.78418510994253,
+            "signedGainByStem": {
+              "speech": 1.0,
+              "music": 1.0,
+              "explosion": 1.0
+            },
+            "projectedChangeDb": {
+              "speech": 0.0,
+              "music": 0.0,
+              "explosion": 0.0
+            },
+            "unexplainedWetVsDryDb": -72.78418510994253
+          }
+        }
+      }
+    },
+    {
+      "mode": "dog-mute",
+      "scene": "dog-over-bed",
+      "dryRegistration": 0.999898723300316,
+      "minimumDry100msCorrelation": 0.9987596690453667,
+      "dryPeak": 0.23969143629074097,
+      "wetPeak": 0.23965135216712952,
+      "overallMixGainDb": -0.14963025733038915,
+      "maxAbsWetMinusDry": 0.022921502590179443,
+      "active": {
+        "ms": 1140.0,
+        "mixtureChangeDb": -0.22617994666985067,
+        "waveDifferenceVsDryDb": -27.37716279441124,
+        "condition": 1.020597471618275,
+        "dryGainByStem": {
+          "dog_bark": 0.9999391121957155,
+          "speech": 1.0000417388894043,
+          "music": 0.9989179371598808
+        },
+        "dryReferenceResidualDb": -38.54077720726262,
+        "signedGainByStem": {
+          "dog_bark": 0.9698756692093399,
+          "speech": 0.9829810486925901,
+          "music": 0.9918390347831674
+        },
+        "projectedChangeDb": {
+          "dog_bark": -0.2656787092548763,
+          "speech": -0.14909710068326157,
+          "music": -0.07117607259540068
+        },
+        "unexplainedWetVsDryDb": -29.183421193711546,
+        "selectedProjectedDb": -0.2656787092548753,
+        "idealErrorVsUntreatedErrorDb": -0.2594421422268207,
+        "idealErrorVsOriginalTargetDb": -0.2594421422268207
+      },
+      "firstEvent": {
+        "sourceClass": "dog_bark",
+        "startMs": 980.0,
+        "windows": {
+          "10": {
+            "ms": 10.0,
+            "mixtureChangeDb": -0.03104877625201948,
+            "waveDifferenceVsDryDb": -48.3167580137485,
+            "condition": 1.7974195213559963,
+            "dryGainByStem": {
+              "dog_bark": 0.9999339883659198,
+              "speech": 0.9997508918845533,
+              "music": 1.000099766633519
+            },
+            "dryReferenceResidualDb": -72.89935091575154,
+            "signedGainByStem": {
+              "dog_bark": 0.9963370812529948,
+              "speech": 0.9981535220779246,
+              "music": 0.9982538487284357
+            },
+            "projectedChangeDb": {
+              "dog_bark": -0.03187411984852885,
+              "speech": -0.016053128889593114,
+              "music": -0.015180134502202626
+            },
+            "unexplainedWetVsDryDb": -57.640926875019424,
+            "selectedProjectedDb": -0.03187411984852788,
+            "idealErrorVsUntreatedErrorDb": -0.031404294616454276,
+            "idealErrorVsOriginalTargetDb": -0.031404294616454276
+          },
+          "20": {
+            "ms": 20.0,
+            "mixtureChangeDb": -0.024158637290359407,
+            "waveDifferenceVsDryDb": -50.02087257200326,
+            "condition": 1.5184777866907704,
+            "dryGainByStem": {
+              "dog_bark": 0.9999407225584694,
+              "speech": 0.9998816472323319,
+              "music": 1.000086053484947
+            },
+            "dryReferenceResidualDb": -73.13292003224083,
+            "signedGainByStem": {
+              "dog_bark": 0.9971399767776425,
+              "speech": 1.0005570725406294,
+              "music": 0.9975797577889896
+            },
+            "projectedChangeDb": {
+              "dog_bark": -0.024877438078869107,
+              "speech": 0.0048373233633580304,
+              "music": -0.02104743697628391
+            },
+            "unexplainedWetVsDryDb": -56.915522347904414,
+            "selectedProjectedDb": -0.024877438078869107,
+            "idealErrorVsUntreatedErrorDb": -0.024641799820069143,
+            "idealErrorVsOriginalTargetDb": -0.024641799820069143
+          },
+          "50": {
+            "ms": 50.0,
+            "mixtureChangeDb": -0.033990805386714625,
+            "waveDifferenceVsDryDb": -46.19896683149784,
+            "condition": 1.2739236836902212,
+            "dryGainByStem": {
+              "dog_bark": 0.9999419394432764,
+              "speech": 0.9998643158888626,
+              "music": 1.0000941164349422
+            },
+            "dryReferenceResidualDb": -73.11440614081457,
+            "signedGainByStem": {
+              "dog_bark": 0.9959836936409463,
+              "speech": 1.0018892087241267,
+              "music": 0.9983009672412562
+            },
+            "projectedChangeDb": {
+              "dog_bark": -0.034955436741454,
+              "speech": 0.016393977529739333,
+              "music": -0.014770162084645412
+            },
+            "unexplainedWetVsDryDb": -50.95369629686119,
+            "selectedProjectedDb": -0.03495543674145304,
+            "idealErrorVsUntreatedErrorDb": -0.03497973219574017,
+            "idealErrorVsOriginalTargetDb": -0.03497973219574017
+          }
+        }
+      }
+    }
+  ]
+}

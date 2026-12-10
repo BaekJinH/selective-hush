@@ -1,0 +1,173 @@
+{
+  "method": "Development-only optimistic screen for adding a second guard to the incumbent. Candidate commands take 20 ms to reach 0.20. Merge extra negative opportunities within 1100 ms, ignoring opportunities within 80 ms of existing down commands. This is a screening proxy; full production A3 is reported separately. No extra branch shipped.",
+  "acoustic": {
+    "grid": {
+      "bandFloor": [
+        -28,
+        -24,
+        -20,
+        -16
+      ],
+      "contrast": [
+        6,
+        9,
+        12,
+        15,
+        18
+      ],
+      "crest": [
+        0,
+        4,
+        6,
+        8
+      ],
+      "minHighShare": [
+        0,
+        0.3,
+        0.6
+      ],
+      "peakFloor": [
+        -18,
+        -12,
+        -8
+      ],
+      "familyVeto": [
+        false,
+        true
+      ]
+    },
+    "candidateCount": 1440,
+    "bestByIncidentBudget": {
+      "0": {
+        "eligible": 681,
+        "fastestMixedMedian": {
+          "parameters": {
+            "bandFloor": -28,
+            "contrast": 6,
+            "crest": 0,
+            "minHighShare": 0.6,
+            "peakFloor": -18,
+            "familyVeto": false
+          },
+          "addedNegativeIncidents": 0,
+          "dev": {
+            "within150": 24,
+            "medianMs": 111.0
+          },
+          "mix": {
+            "within150": 7,
+            "medianMs": 706.5
+          }
+        },
+        "maxMixedWithin150": 7
+      },
+      "1": {
+        "eligible": 807,
+        "fastestMixedMedian": {
+          "parameters": {
+            "bandFloor": -28,
+            "contrast": 6,
+            "crest": 0,
+            "minHighShare": 0.6,
+            "peakFloor": -18,
+            "familyVeto": false
+          },
+          "addedNegativeIncidents": 0,
+          "dev": {
+            "within150": 24,
+            "medianMs": 111.0
+          },
+          "mix": {
+            "within150": 7,
+            "medianMs": 706.5
+          }
+        },
+        "maxMixedWithin150": 7
+      }
+    }
+  },
+  "assisted": {
+    "grid": {
+      "broadbandFloor": [
+        -36,
+        -30,
+        -24,
+        -18
+      ],
+      "contrast": [
+        3,
+        6,
+        9,
+        12
+      ],
+      "crest": [
+        0,
+        3,
+        6
+      ],
+      "scoreFraction": [
+        0.0625,
+        0.125,
+        0.25,
+        0.5
+      ],
+      "maxAgeMs": [
+        80,
+        160
+      ],
+      "familyVeto": [
+        false,
+        true
+      ]
+    },
+    "candidateCount": 768,
+    "bestByIncidentBudget": {
+      "0": {
+        "eligible": 72,
+        "fastestMixedMedian": {
+          "parameters": {
+            "broadbandFloor": -24,
+            "contrast": 3,
+            "crest": 0,
+            "scoreFraction": 0.5,
+            "maxAgeMs": 80,
+            "familyVeto": false
+          },
+          "addedNegativeIncidents": 0,
+          "dev": {
+            "within150": 25,
+            "medianMs": 111.0
+          },
+          "mix": {
+            "within150": 8,
+            "medianMs": 640.0
+          }
+        },
+        "maxMixedWithin150": 8
+      },
+      "1": {
+        "eligible": 146,
+        "fastestMixedMedian": {
+          "parameters": {
+            "broadbandFloor": -18,
+            "contrast": 3,
+            "crest": 0,
+            "scoreFraction": 0.25,
+            "maxAgeMs": 80,
+            "familyVeto": false
+          },
+          "addedNegativeIncidents": 1,
+          "dev": {
+            "within150": 27,
+            "medianMs": 110.5
+          },
+          "mix": {
+            "within150": 7,
+            "medianMs": 597.5
+          }
+        },
+        "maxMixedWithin150": 8
+      }
+    }
+  }
+}

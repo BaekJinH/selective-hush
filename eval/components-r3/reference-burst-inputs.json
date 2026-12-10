@@ -1,0 +1,125 @@
+{
+  "inputManifestSha256": "6510e9cce3aa065b2ff2eff158fa4b4ed370bc54ab4a5bbf1deec06551770909",
+  "isolatedId": "383796",
+  "knownClass": "gunshot",
+  "referenceFrames": 26400,
+  "referenceSha256": "c680aaecf0e33a543926d0fd722cde26cd3fe66baa434bd2af87afe2b949ba42",
+  "cases": [
+    {
+      "name": "burst",
+      "durationSec": 4.0,
+      "inputSha256": "618e3239aa3aeaeecc5162f982fdd1f35428ec14fa1ef27d52aa6621c0a08814",
+      "events": [
+        {
+          "sourceId": "383796",
+          "class": "gunshot",
+          "start": 0.65,
+          "end": 1.2000000000000002
+        },
+        {
+          "sourceId": "125348",
+          "class": "explosion",
+          "start": 0.87,
+          "end": 1.71
+        },
+        {
+          "sourceId": "340534",
+          "class": "fragment",
+          "start": 0.735,
+          "end": 1.0456875
+        },
+        {
+          "sourceId": "383796",
+          "class": "gunshot",
+          "start": 1.512,
+          "end": 2.0620000000000003
+        },
+        {
+          "sourceId": "125348",
+          "class": "explosion",
+          "start": 1.732,
+          "end": 2.572
+        },
+        {
+          "sourceId": "340534",
+          "class": "fragment",
+          "start": 1.597,
+          "end": 1.9076875
+        },
+        {
+          "sourceId": "383796",
+          "class": "gunshot",
+          "start": 2.524,
+          "end": 3.074
+        },
+        {
+          "sourceId": "125348",
+          "class": "explosion",
+          "start": 2.744,
+          "end": 3.584
+        },
+        {
+          "sourceId": "340534",
+          "class": "fragment",
+          "start": 2.609,
+          "end": 2.9196875
+        }
+      ],
+      "modes": [
+        "unselected"
+      ],
+      "stemPeaks": {
+        "speech": 0.21,
+        "music": 0.15,
+        "gunshot": 0.09,
+        "explosion": 0.11,
+        "fragment": 0.065
+      }
+    },
+    {
+      "name": "isolated-burst",
+      "durationSec": 4.0,
+      "inputSha256": "144214aec7f202c0483b8c10230ef4975bb3acdcbfba1ffb05eaef92c1e77071",
+      "events": [
+        {
+          "sourceId": "383796",
+          "class": "gunshot",
+          "start": 0.65,
+          "end": 1.2000000000000002
+        },
+        {
+          "sourceId": "383796",
+          "class": "gunshot",
+          "start": 1.512,
+          "end": 2.0620000000000003
+        },
+        {
+          "sourceId": "383796",
+          "class": "gunshot",
+          "start": 2.524,
+          "end": 3.074
+        }
+      ],
+      "modes": [
+        "unselected"
+      ],
+      "stemPeaks": {
+        "gunshot": 0.09
+      }
+    },
+    {
+      "name": "clean-bed",
+      "durationSec": 4.0,
+      "inputSha256": "51b91db78e0a0b2cb5419dd383f07ed68f90f9cdb46ccd2140f6f0995d6d1887",
+      "events": [],
+      "modes": [
+        "unselected"
+      ],
+      "stemPeaks": {
+        "speech": 0.21,
+        "music": 0.15
+      }
+    }
+  ],
+  "meaning": "unselected disables all built-in classes; one exact reference is registered, enabled and set to 0%."
+}

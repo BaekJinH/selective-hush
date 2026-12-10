@@ -1,0 +1,35 @@
+{
+  "method": "Generated development fixture only. Apply a common band-limited fractional delay to both stereo channels, keeping the registered waveforms fixed. Four exact mutes, ordinary controls at unity. Measure signed residual relative to the ideal background and repeat over each first 20 ms. This controlled change cannot identify all the differences between native capture sessions.",
+  "rows": [
+    {
+      "shiftSamples": 0,
+      "wholeActiveResidualDb": -5.251010788735506,
+      "first20MsResidualDb": -1.0589073989838622,
+      "changeOnUnselectedSamplesPeak": 0.0020351260900497437
+    },
+    {
+      "shiftSamples": 0.125,
+      "wholeActiveResidualDb": -4.558261857517549,
+      "first20MsResidualDb": -0.9913868418501115,
+      "changeOnUnselectedSamplesPeak": 0.0034512728452682495
+    },
+    {
+      "shiftSamples": 0.25,
+      "wholeActiveResidualDb": -4.633995112673351,
+      "first20MsResidualDb": -0.9554465595944766,
+      "changeOnUnselectedSamplesPeak": 0.005027091130614281
+    },
+    {
+      "shiftSamples": 0.375,
+      "wholeActiveResidualDb": 1.288431340955013,
+      "first20MsResidualDb": 0.353998857002405,
+      "changeOnUnselectedSamplesPeak": 0.009937638824339956
+    },
+    {
+      "shiftSamples": 0.5,
+      "wholeActiveResidualDb": 0.0,
+      "first20MsResidualDb": 0.0,
+      "changeOnUnselectedSamplesPeak": 0.0
+    }
+  ]
+}

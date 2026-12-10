@@ -1,0 +1,1807 @@
+{
+  "sourceCommit": "0d1df257c791ad99b99abd49cb926cb29dcff9a5",
+  "archiveSha256": "68edf0f60560b7ef3d83784d898abe2e03501dbeacaf3b4c6f6a8d56296cf0ad",
+  "inputManifestSha256": "965bcd8ea90e76eec67f6c3cf12463670e14a07d768d8aaadf0943d7ec3e98e7",
+  "modelSha256": "4d8b4a53282dc83ef04e3e7dbc4fbc98082e34e44ed798e16c3a0cdd4c584faf",
+  "classifier": "Single-thread native LiteRT 2.3.0 through tools/eval/infer.py; the original production resampler receives aligned dry Chrome PCM. 15,600 samples at 16 kHz; 1,600 sample hop. These scores were not recorded from the Chrome worker.",
+  "clock": "Aligned source/Chrome tap clip time. At phase 0 the first complete window ends at 975 ms and each following window ends 100 ms later. Phase checks additionally start the grid 25, 50 or 75 ms later. The Chrome recorder did not store the absolute worker packet or hop start. Window end excludes inference, UI, and audio transport time.",
+  "peakOnly": "Stereo duplicate of the same captured mono dry signal, production reducer in limit mode only. Output aligned by 96 samples with the dry input, 48 kHz. Ceiling levels are the five frozen UI presets. Whole-mix energy ratios are restricted to the registered event interval.",
+  "streamRate": 48000,
+  "med": {
+    "scream": 0.05,
+    "gunshot": 0.26171875000000006,
+    "explosion": 0.19921875000000003,
+    "chewing": 0.14843750000000003,
+    "dog_bark": 0.14843750000000003,
+    "siren": 0.10937500000000001,
+    "baby_cry": 0.05,
+    "glass_break": 0.14843750000000003
+  },
+  "windowColumns": [
+    "endMs",
+    "topLabelIndex",
+    "topFamily",
+    "scream",
+    "gunshot",
+    "explosion",
+    "chewing",
+    "dog_bark",
+    "siren",
+    "baby_cry",
+    "glass_break"
+  ],
+  "scenes": [
+    {
+      "scene": "quiet-gunshot",
+      "eventMs": [
+        1000,
+        1750
+      ],
+      "sourceSha256": "e5aee8f6aee5c50ce556b5e5141d0683982028fe96bf04ed5f228f8b8982f6bc",
+      "captureSha256": "93aaecb5e5d223e6a2a2b9736c96927832df324791f57b3d4661d4f3bac55d73",
+      "actualChrome": {
+        "events": {
+          "gunshot": 1,
+          "explosion": 2
+        },
+        "eventGainDb": -0.00047494075437213803,
+        "first20pct10msFrameFromEventMs": null,
+        "dryPeak": 0.12034112960100174
+      },
+      "peakOnly": [
+        {
+          "ceiling": 0.0625,
+          "displayDbfs": -24,
+          "aboveCeilingInputSamples": 575,
+          "eventOutputPeak": 0.0625,
+          "eventGainDb": -4.547037555197152
+        },
+        {
+          "ceiling": 0.125,
+          "displayDbfs": -18,
+          "aboveCeilingInputSamples": 0,
+          "eventOutputPeak": 0.12034112960100174,
+          "eventGainDb": 0
+        },
+        {
+          "ceiling": 0.25,
+          "displayDbfs": -12,
+          "aboveCeilingInputSamples": 0,
+          "eventOutputPeak": 0.12034112960100174,
+          "eventGainDb": 0
+        },
+        {
+          "ceiling": 0.5,
+          "displayDbfs": -6,
+          "aboveCeilingInputSamples": 0,
+          "eventOutputPeak": 0.12034112960100174,
+          "eventGainDb": 0
+        },
+        {
+          "ceiling": 0.7079457843841379,
+          "displayDbfs": -3,
+          "aboveCeilingInputSamples": 0,
+          "eventOutputPeak": 0.12034112960100174,
+          "eventGainDb": 0
+        }
+      ],
+      "thresholdChecks": [
+        {
+          "phaseMs": 0,
+          "classes": {
+            "gunshot": {
+              "firstWindowEndMs": 1675,
+              "firstFromOnsetMs": 675,
+              "firstScore": 0.33203125,
+              "maxAtWindowEndInsideEvent": 0.33203125,
+              "insidePeakWindowEndMs": 1675,
+              "maxAcrossClip": 0.5,
+              "eventEnergyAlreadyPlayedPct": 99.98760027726195
+            },
+            "explosion": {
+              "firstWindowEndMs": 1275,
+              "firstFromOnsetMs": 275,
+              "firstScore": 0.26171875,
+              "maxAtWindowEndInsideEvent": 0.33203125,
+              "insidePeakWindowEndMs": 1675,
+              "maxAcrossClip": 0.5,
+              "eventEnergyAlreadyPlayedPct": 96.95659862320065
+            }
+          }
+        },
+        {
+          "phaseMs": 25,
+          "classes": {
+            "gunshot": {
+              "firstWindowEndMs": 1700,
+              "firstFromOnsetMs": 700,
+              "firstScore": 0.33203125,
+              "maxAtWindowEndInsideEvent": 0.33203125,
+              "insidePeakWindowEndMs": 1700,
+              "maxAcrossClip": 0.33203125,
+              "eventEnergyAlreadyPlayedPct": 99.99299048670258
+            },
+            "explosion": {
+              "firstWindowEndMs": 1600,
+              "firstFromOnsetMs": 600,
+              "firstScore": 0.26171875,
+              "maxAtWindowEndInsideEvent": 0.26171875,
+              "insidePeakWindowEndMs": 1600,
+              "maxAcrossClip": 0.33203125,
+              "eventEnergyAlreadyPlayedPct": 99.95750324165901
+            }
+          }
+        },
+        {
+          "phaseMs": 50,
+          "classes": {
+            "gunshot": {
+              "firstWindowEndMs": 1725,
+              "firstFromOnsetMs": 725,
+              "firstScore": 0.4140625,
+              "maxAtWindowEndInsideEvent": 0.4140625,
+              "insidePeakWindowEndMs": 1725,
+              "maxAcrossClip": 0.4140625,
+              "eventEnergyAlreadyPlayedPct": 99.99716727149618
+            },
+            "explosion": {
+              "firstWindowEndMs": 1325,
+              "firstFromOnsetMs": 325,
+              "firstScore": 0.26171875,
+              "maxAtWindowEndInsideEvent": 0.33203125,
+              "insidePeakWindowEndMs": 1725,
+              "maxAcrossClip": 0.4140625,
+              "eventEnergyAlreadyPlayedPct": 98.36294401515173
+            }
+          }
+        },
+        {
+          "phaseMs": 75,
+          "classes": {
+            "gunshot": {
+              "firstWindowEndMs": 1850,
+              "firstFromOnsetMs": 850,
+              "firstScore": 0.33203125,
+              "maxAtWindowEndInsideEvent": 0.26171875,
+              "insidePeakWindowEndMs": 1750,
+              "maxAcrossClip": 0.33203125,
+              "eventEnergyAlreadyPlayedPct": 100.0
+            },
+            "explosion": {
+              "firstWindowEndMs": 1350,
+              "firstFromOnsetMs": 350,
+              "firstScore": 0.26171875,
+              "maxAtWindowEndInsideEvent": 0.33203125,
+              "insidePeakWindowEndMs": 1750,
+              "maxAcrossClip": 0.33203125,
+              "eventEnergyAlreadyPlayedPct": 98.82670917004447
+            }
+          }
+        }
+      ],
+      "phase0Windows": [
+        [
+          975,
+          494,
+          "other",
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1075,
+          462,
+          "other",
+          0,
+          0.03125,
+          0.04296875,
+          0,
+          0,
+          0,
+          0,
+          0.04296875
+        ],
+        [
+          1175,
+          494,
+          "other",
+          0,
+          0.05859375,
+          0.08203125,
+          0,
+          0.00390625,
+          0,
+          0,
+          0.03125
+        ],
+        [
+          1275,
+          420,
+          "other",
+          0,
+          0.19921875,
+          0.26171875,
+          0,
+          0.00390625,
+          0,
+          0,
+          0.04296875
+        ],
+        [
+          1375,
+          462,
+          "other",
+          0.00390625,
+          0.19921875,
+          0.19921875,
+          0,
+          0.0078125,
+          0.00390625,
+          0,
+          0.04296875
+        ],
+        [
+          1475,
+          462,
+          "other",
+          0.00390625,
+          0.19921875,
+          0.19921875,
+          0,
+          0.0078125,
+          0.00390625,
+          0,
+          0.04296875
+        ],
+        [
+          1575,
+          420,
+          "other",
+          0,
+          0.26171875,
+          0.26171875,
+          0,
+          0.00390625,
+          0,
+          0,
+          0.03125
+        ],
+        [
+          1675,
+          420,
+          "other",
+          0.00390625,
+          0.33203125,
+          0.33203125,
+          0,
+          0.00390625,
+          0.00390625,
+          0,
+          0.05859375
+        ],
+        [
+          1775,
+          420,
+          "other",
+          0.00390625,
+          0.26171875,
+          0.33203125,
+          0,
+          0,
+          0.00390625,
+          0,
+          0.01171875
+        ],
+        [
+          1875,
+          421,
+          "other",
+          0.00390625,
+          0.33203125,
+          0.26171875,
+          0,
+          0.00390625,
+          0.00390625,
+          0,
+          0.04296875
+        ],
+        [
+          1975,
+          420,
+          "other",
+          0.00390625,
+          0.5,
+          0.5,
+          0,
+          0.00390625,
+          0.00390625,
+          0,
+          0.03125
+        ],
+        [
+          2075,
+          420,
+          "other",
+          0.0078125,
+          0.26171875,
+          0.33203125,
+          0,
+          0.00390625,
+          0.0078125,
+          0,
+          0.03125
+        ],
+        [
+          2175,
+          466,
+          "other",
+          0.01171875,
+          0.19921875,
+          0.33203125,
+          0,
+          0.00390625,
+          0.00390625,
+          0,
+          0.015625
+        ],
+        [
+          2275,
+          420,
+          "other",
+          0.00390625,
+          0.19921875,
+          0.26171875,
+          0,
+          0.00390625,
+          0.00390625,
+          0,
+          0.0078125
+        ],
+        [
+          2375,
+          420,
+          "other",
+          0.00390625,
+          0.1484375,
+          0.19921875,
+          0,
+          0.00390625,
+          0.00390625,
+          0,
+          0.01171875
+        ],
+        [
+          2475,
+          494,
+          "other",
+          0,
+          0.03125,
+          0.03125,
+          0,
+          0.00390625,
+          0,
+          0,
+          0.00390625
+        ],
+        [
+          2575,
+          494,
+          "other",
+          0,
+          0.00390625,
+          0.00390625,
+          0,
+          0.00390625,
+          0,
+          0,
+          0.00390625
+        ],
+        [
+          2675,
+          494,
+          "other",
+          0.00390625,
+          0.00390625,
+          0.00390625,
+          0,
+          0.00390625,
+          0,
+          0,
+          0.00390625
+        ]
+      ],
+      "phase0TopLabels": {
+        "420": "Explosion",
+        "421": "Gunshot, gunfire",
+        "462": "Whack, thwack",
+        "466": "Whip",
+        "494": "Silence"
+      }
+    },
+    {
+      "scene": "quiet-cannon",
+      "eventMs": [
+        1000,
+        4650
+      ],
+      "sourceSha256": "d26b6625595580516fba3755c1517400389a76254a483a0f0db33acdaca76e4f",
+      "captureSha256": "29edcca765871f88436a2ff7d6ff74247ff03923ee311c27f7c1e989e2fb75e4",
+      "actualChrome": {
+        "events": {
+          "gunshot": 1,
+          "explosion": 1
+        },
+        "eventGainDb": -7.315680464655796,
+        "first20pct10msFrameFromEventMs": 420,
+        "dryPeak": 0.12273174524307251
+      },
+      "peakOnly": [
+        {
+          "ceiling": 0.0625,
+          "displayDbfs": -24,
+          "aboveCeilingInputSamples": 540,
+          "eventOutputPeak": 0.0625,
+          "eventGainDb": -1.7446699661946425
+        },
+        {
+          "ceiling": 0.125,
+          "displayDbfs": -18,
+          "aboveCeilingInputSamples": 0,
+          "eventOutputPeak": 0.12273174524307251,
+          "eventGainDb": 0
+        },
+        {
+          "ceiling": 0.25,
+          "displayDbfs": -12,
+          "aboveCeilingInputSamples": 0,
+          "eventOutputPeak": 0.12273174524307251,
+          "eventGainDb": 0
+        },
+        {
+          "ceiling": 0.5,
+          "displayDbfs": -6,
+          "aboveCeilingInputSamples": 0,
+          "eventOutputPeak": 0.12273174524307251,
+          "eventGainDb": 0
+        },
+        {
+          "ceiling": 0.7079457843841379,
+          "displayDbfs": -3,
+          "aboveCeilingInputSamples": 0,
+          "eventOutputPeak": 0.12273174524307251,
+          "eventGainDb": 0
+        }
+      ],
+      "thresholdChecks": [
+        {
+          "phaseMs": 0,
+          "classes": {
+            "explosion": {
+              "firstWindowEndMs": 1475,
+              "firstFromOnsetMs": 475,
+              "firstScore": 0.26171875,
+              "maxAtWindowEndInsideEvent": 0.890625,
+              "insidePeakWindowEndMs": 2175,
+              "maxAcrossClip": 0.890625,
+              "eventEnergyAlreadyPlayedPct": 18.92042800048376
+            },
+            "gunshot": {
+              "firstWindowEndMs": 1375,
+              "firstFromOnsetMs": 375,
+              "firstScore": 0.33203125,
+              "maxAtWindowEndInsideEvent": 0.73828125,
+              "insidePeakWindowEndMs": 2075,
+              "maxAcrossClip": 0.73828125,
+              "eventEnergyAlreadyPlayedPct": 15.012003738860317
+            }
+          }
+        },
+        {
+          "phaseMs": 25,
+          "classes": {
+            "explosion": {
+              "firstWindowEndMs": 1500,
+              "firstFromOnsetMs": 500,
+              "firstScore": 0.33203125,
+              "maxAtWindowEndInsideEvent": 0.890625,
+              "insidePeakWindowEndMs": 4600,
+              "maxAcrossClip": 0.890625,
+              "eventEnergyAlreadyPlayedPct": 20.49645697843669
+            },
+            "gunshot": {
+              "firstWindowEndMs": 1400,
+              "firstFromOnsetMs": 400,
+              "firstScore": 0.33203125,
+              "maxAtWindowEndInsideEvent": 0.80078125,
+              "insidePeakWindowEndMs": 4200,
+              "maxAcrossClip": 0.80078125,
+              "eventEnergyAlreadyPlayedPct": 16.061159198759213
+            }
+          }
+        },
+        {
+          "phaseMs": 50,
+          "classes": {
+            "explosion": {
+              "firstWindowEndMs": 1425,
+              "firstFromOnsetMs": 425,
+              "firstScore": 0.26171875,
+              "maxAtWindowEndInsideEvent": 0.8515625,
+              "insidePeakWindowEndMs": 2025,
+              "maxAcrossClip": 0.890625,
+              "eventEnergyAlreadyPlayedPct": 17.415514584721116
+            },
+            "gunshot": {
+              "firstWindowEndMs": 1425,
+              "firstFromOnsetMs": 425,
+              "firstScore": 0.4140625,
+              "maxAtWindowEndInsideEvent": 0.73828125,
+              "insidePeakWindowEndMs": 1925,
+              "maxAcrossClip": 0.73828125,
+              "eventEnergyAlreadyPlayedPct": 17.415514584721116
+            }
+          }
+        },
+        {
+          "phaseMs": 75,
+          "classes": {
+            "explosion": {
+              "firstWindowEndMs": 1450,
+              "firstFromOnsetMs": 450,
+              "firstScore": 0.26171875,
+              "maxAtWindowEndInsideEvent": 0.890625,
+              "insidePeakWindowEndMs": 2050,
+              "maxAcrossClip": 0.890625,
+              "eventEnergyAlreadyPlayedPct": 18.016628386104465
+            },
+            "gunshot": {
+              "firstWindowEndMs": 1450,
+              "firstFromOnsetMs": 450,
+              "firstScore": 0.5,
+              "maxAtWindowEndInsideEvent": 0.80078125,
+              "insidePeakWindowEndMs": 2750,
+              "maxAcrossClip": 0.80078125,
+              "eventEnergyAlreadyPlayedPct": 18.016628386104465
+            }
+          }
+        }
+      ],
+      "phase0Windows": [
+        [
+          975,
+          494,
+          "other",
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1075,
+          410,
+          "other",
+          0,
+          0.01953125,
+          0.01953125,
+          0,
+          0,
+          0,
+          0,
+          0.01171875
+        ],
+        [
+          1175,
+          498,
+          "other",
+          0,
+          0.08203125,
+          0.05859375,
+          0.01171875,
+          0.00390625,
+          0,
+          0,
+          0.05859375
+        ],
+        [
+          1275,
+          421,
+          "other",
+          0,
+          0.109375,
+          0.05859375,
+          0,
+          0,
+          0,
+          0,
+          0.01953125
+        ],
+        [
+          1375,
+          421,
+          "other",
+          0,
+          0.33203125,
+          0.1484375,
+          0,
+          0,
+          0,
+          0,
+          0.01953125
+        ],
+        [
+          1475,
+          421,
+          "other",
+          0,
+          0.5,
+          0.26171875,
+          0,
+          0,
+          0,
+          0,
+          0.01171875
+        ],
+        [
+          1575,
+          421,
+          "other",
+          0,
+          0.5859375,
+          0.33203125,
+          0,
+          0,
+          0,
+          0,
+          0.01953125
+        ],
+        [
+          1675,
+          421,
+          "other",
+          0,
+          0.5,
+          0.33203125,
+          0,
+          0,
+          0,
+          0,
+          0.01953125
+        ],
+        [
+          1775,
+          421,
+          "other",
+          0,
+          0.5,
+          0.33203125,
+          0,
+          0,
+          0,
+          0,
+          0.00390625
+        ],
+        [
+          1875,
+          421,
+          "other",
+          0,
+          0.5859375,
+          0.5,
+          0,
+          0,
+          0,
+          0,
+          0.00390625
+        ],
+        [
+          1975,
+          420,
+          "other",
+          0,
+          0.5,
+          0.8515625,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2075,
+          420,
+          "other",
+          0,
+          0.73828125,
+          0.8515625,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2175,
+          420,
+          "other",
+          0,
+          0.5,
+          0.890625,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2275,
+          420,
+          "other",
+          0,
+          0.4140625,
+          0.73828125,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2375,
+          420,
+          "other",
+          0,
+          0.4140625,
+          0.5859375,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2475,
+          420,
+          "other",
+          0,
+          0.33203125,
+          0.66796875,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2575,
+          420,
+          "other",
+          0,
+          0.33203125,
+          0.66796875,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2675,
+          420,
+          "other",
+          0,
+          0.4140625,
+          0.66796875,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2775,
+          420,
+          "other",
+          0,
+          0.66796875,
+          0.66796875,
+          0,
+          0,
+          0,
+          0,
+          0.00390625
+        ],
+        [
+          2875,
+          421,
+          "other",
+          0,
+          0.66796875,
+          0.5,
+          0,
+          0,
+          0,
+          0,
+          0.00390625
+        ],
+        [
+          2975,
+          421,
+          "other",
+          0,
+          0.5859375,
+          0.5,
+          0,
+          0,
+          0,
+          0,
+          0.0078125
+        ],
+        [
+          3075,
+          421,
+          "other",
+          0,
+          0.5,
+          0.33203125,
+          0,
+          0,
+          0,
+          0,
+          0.0078125
+        ],
+        [
+          3175,
+          421,
+          "other",
+          0,
+          0.5859375,
+          0.5,
+          0,
+          0,
+          0,
+          0,
+          0.00390625
+        ],
+        [
+          3275,
+          420,
+          "other",
+          0,
+          0.5,
+          0.8515625,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3375,
+          420,
+          "other",
+          0,
+          0.73828125,
+          0.8515625,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3475,
+          420,
+          "other",
+          0,
+          0.5,
+          0.890625,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3575,
+          420,
+          "other",
+          0,
+          0.4140625,
+          0.73828125,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3675,
+          420,
+          "other",
+          0,
+          0.5,
+          0.66796875,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3775,
+          420,
+          "other",
+          0,
+          0.33203125,
+          0.66796875,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3875,
+          420,
+          "other",
+          0,
+          0.26171875,
+          0.66796875,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3975,
+          420,
+          "other",
+          0,
+          0.5859375,
+          0.80078125,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          4075,
+          421,
+          "other",
+          0,
+          0.66796875,
+          0.5859375,
+          0,
+          0,
+          0,
+          0,
+          0.00390625
+        ],
+        [
+          4175,
+          421,
+          "other",
+          0,
+          0.5859375,
+          0.5,
+          0,
+          0,
+          0,
+          0,
+          0.00390625
+        ],
+        [
+          4275,
+          421,
+          "other",
+          0,
+          0.73828125,
+          0.5,
+          0,
+          0,
+          0,
+          0,
+          0.00390625
+        ],
+        [
+          4375,
+          421,
+          "other",
+          0,
+          0.5,
+          0.4140625,
+          0,
+          0,
+          0,
+          0,
+          0.0078125
+        ],
+        [
+          4475,
+          421,
+          "other",
+          0,
+          0.73828125,
+          0.66796875,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          4575,
+          420,
+          "other",
+          0,
+          0.5,
+          0.8515625,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          4675,
+          420,
+          "other",
+          0,
+          0.66796875,
+          0.8515625,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          4775,
+          420,
+          "other",
+          0,
+          0.26171875,
+          0.8515625,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          4875,
+          420,
+          "other",
+          0,
+          0.33203125,
+          0.73828125,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          4975,
+          420,
+          "other",
+          0,
+          0.19921875,
+          0.73828125,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          5075,
+          420,
+          "other",
+          0,
+          0.19921875,
+          0.66796875,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          5175,
+          420,
+          "other",
+          0,
+          0.1484375,
+          0.5859375,
+          0,
+          0,
+          0.00390625,
+          0,
+          0
+        ],
+        [
+          5275,
+          420,
+          "other",
+          0,
+          0.08203125,
+          0.19921875,
+          0,
+          0,
+          0.00390625,
+          0,
+          0.00390625
+        ],
+        [
+          5375,
+          494,
+          "other",
+          0,
+          0.01953125,
+          0.04296875,
+          0,
+          0.00390625,
+          0.01171875,
+          0,
+          0.00390625
+        ],
+        [
+          5475,
+          494,
+          "other",
+          0,
+          0.00390625,
+          0.01171875,
+          0,
+          0.00390625,
+          0.00390625,
+          0,
+          0.00390625
+        ],
+        [
+          5575,
+          494,
+          "other",
+          0.00390625,
+          0.00390625,
+          0.00390625,
+          0,
+          0.00390625,
+          0,
+          0,
+          0.00390625
+        ],
+        [
+          5675,
+          494,
+          "other",
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          5775,
+          494,
+          "other",
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          5875,
+          494,
+          "other",
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          5975,
+          494,
+          "other",
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "phase0TopLabels": {
+        "410": "Camera",
+        "420": "Explosion",
+        "421": "Gunshot, gunfire",
+        "494": "Silence",
+        "498": "Sound effect"
+      }
+    },
+    {
+      "scene": "quiet-dog_bark",
+      "eventMs": [
+        1000,
+        3000
+      ],
+      "sourceSha256": "bf495f9137f45af8b74e75bbac5833881fe804c9bd03aa2784f552d631508ac3",
+      "captureSha256": "4128b1b094739f6d8f11063c8e23d0e91f848d45340ba27b8a73eb87659b6f50",
+      "actualChrome": {
+        "events": {
+          "glass_break": 1
+        },
+        "eventGainDb": -6.513048474664142e-05,
+        "first20pct10msFrameFromEventMs": null,
+        "dryPeak": 0.11992213129997253
+      },
+      "peakOnly": [
+        {
+          "ceiling": 0.0625,
+          "displayDbfs": -24,
+          "aboveCeilingInputSamples": 525,
+          "eventOutputPeak": 0.0625,
+          "eventGainDb": -1.2164129959057672
+        },
+        {
+          "ceiling": 0.125,
+          "displayDbfs": -18,
+          "aboveCeilingInputSamples": 0,
+          "eventOutputPeak": 0.11992213129997253,
+          "eventGainDb": 0
+        },
+        {
+          "ceiling": 0.25,
+          "displayDbfs": -12,
+          "aboveCeilingInputSamples": 0,
+          "eventOutputPeak": 0.11992213129997253,
+          "eventGainDb": 0
+        },
+        {
+          "ceiling": 0.5,
+          "displayDbfs": -6,
+          "aboveCeilingInputSamples": 0,
+          "eventOutputPeak": 0.11992213129997253,
+          "eventGainDb": 0
+        },
+        {
+          "ceiling": 0.7079457843841379,
+          "displayDbfs": -3,
+          "aboveCeilingInputSamples": 0,
+          "eventOutputPeak": 0.11992213129997253,
+          "eventGainDb": 0
+        }
+      ],
+      "thresholdChecks": [
+        {
+          "phaseMs": 0,
+          "classes": {
+            "dog_bark": {
+              "firstWindowEndMs": null,
+              "firstFromOnsetMs": null,
+              "firstScore": null,
+              "maxAtWindowEndInsideEvent": 0,
+              "insidePeakWindowEndMs": 1075,
+              "maxAcrossClip": 0,
+              "eventEnergyAlreadyPlayedPct": null
+            },
+            "glass_break": {
+              "firstWindowEndMs": 3375,
+              "firstFromOnsetMs": 2375,
+              "firstScore": 0.19921875,
+              "maxAtWindowEndInsideEvent": 0.109375,
+              "insidePeakWindowEndMs": 1775,
+              "maxAcrossClip": 0.33203125,
+              "eventEnergyAlreadyPlayedPct": 100.0
+            }
+          }
+        },
+        {
+          "phaseMs": 25,
+          "classes": {
+            "dog_bark": {
+              "firstWindowEndMs": null,
+              "firstFromOnsetMs": null,
+              "firstScore": null,
+              "maxAtWindowEndInsideEvent": 0,
+              "insidePeakWindowEndMs": 1000,
+              "maxAcrossClip": 0,
+              "eventEnergyAlreadyPlayedPct": null
+            },
+            "glass_break": {
+              "firstWindowEndMs": 3400,
+              "firstFromOnsetMs": 2400,
+              "firstScore": 0.33203125,
+              "maxAtWindowEndInsideEvent": 0.1484375,
+              "insidePeakWindowEndMs": 1600,
+              "maxAcrossClip": 0.33203125,
+              "eventEnergyAlreadyPlayedPct": 100.0
+            }
+          }
+        },
+        {
+          "phaseMs": 50,
+          "classes": {
+            "dog_bark": {
+              "firstWindowEndMs": null,
+              "firstFromOnsetMs": null,
+              "firstScore": null,
+              "maxAtWindowEndInsideEvent": 0.00390625,
+              "insidePeakWindowEndMs": 1025,
+              "maxAcrossClip": 0.00390625,
+              "eventEnergyAlreadyPlayedPct": null
+            },
+            "glass_break": {
+              "firstWindowEndMs": 3425,
+              "firstFromOnsetMs": 2425,
+              "firstScore": 0.26171875,
+              "maxAtWindowEndInsideEvent": 0.109375,
+              "insidePeakWindowEndMs": 1625,
+              "maxAcrossClip": 0.5,
+              "eventEnergyAlreadyPlayedPct": 100.0
+            }
+          }
+        },
+        {
+          "phaseMs": 75,
+          "classes": {
+            "dog_bark": {
+              "firstWindowEndMs": null,
+              "firstFromOnsetMs": null,
+              "firstScore": null,
+              "maxAtWindowEndInsideEvent": 0.00390625,
+              "insidePeakWindowEndMs": 1050,
+              "maxAcrossClip": 0.00390625,
+              "eventEnergyAlreadyPlayedPct": null
+            },
+            "glass_break": {
+              "firstWindowEndMs": 3550,
+              "firstFromOnsetMs": 2550,
+              "firstScore": 0.4140625,
+              "maxAtWindowEndInsideEvent": 0.109375,
+              "insidePeakWindowEndMs": 1850,
+              "maxAcrossClip": 0.4140625,
+              "eventEnergyAlreadyPlayedPct": 100.0
+            }
+          }
+        }
+      ],
+      "phase0Windows": [
+        [
+          975,
+          494,
+          "other",
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1075,
+          132,
+          "music",
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.00390625,
+          0,
+          0
+        ],
+        [
+          1175,
+          132,
+          "music",
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.00390625
+        ],
+        [
+          1275,
+          132,
+          "music",
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.00390625
+        ],
+        [
+          1375,
+          132,
+          "music",
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.01171875
+        ],
+        [
+          1475,
+          132,
+          "music",
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.05859375
+        ],
+        [
+          1575,
+          200,
+          "music",
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.08203125
+        ],
+        [
+          1675,
+          200,
+          "music",
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.04296875
+        ],
+        [
+          1775,
+          200,
+          "music",
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.109375
+        ],
+        [
+          1875,
+          200,
+          "music",
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.08203125
+        ],
+        [
+          1975,
+          200,
+          "music",
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.05859375
+        ],
+        [
+          2075,
+          132,
+          "music",
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.05859375
+        ],
+        [
+          2175,
+          200,
+          "music",
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.0078125
+        ],
+        [
+          2275,
+          200,
+          "music",
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.00390625
+        ],
+        [
+          2375,
+          200,
+          "music",
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.109375
+        ],
+        [
+          2475,
+          200,
+          "music",
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.015625
+        ],
+        [
+          2575,
+          200,
+          "music",
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2675,
+          200,
+          "music",
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2775,
+          200,
+          "music",
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2875,
+          200,
+          "music",
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2975,
+          200,
+          "music",
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3075,
+          200,
+          "music",
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.04296875
+        ],
+        [
+          3175,
+          200,
+          "music",
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.08203125
+        ],
+        [
+          3275,
+          200,
+          "music",
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.04296875
+        ],
+        [
+          3375,
+          132,
+          "music",
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.19921875
+        ],
+        [
+          3475,
+          132,
+          "music",
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.26171875
+        ],
+        [
+          3575,
+          132,
+          "music",
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.33203125
+        ],
+        [
+          3675,
+          477,
+          "other",
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.08203125
+        ],
+        [
+          3775,
+          132,
+          "music",
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.00390625,
+          0,
+          0.0078125
+        ],
+        [
+          3875,
+          132,
+          "music",
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.00390625
+        ],
+        [
+          3975,
+          494,
+          "other",
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "phase0TopLabels": {
+        "132": "Music",
+        "200": "Chime",
+        "477": "Ding",
+        "494": "Silence"
+      }
+    }
+  ]
+}

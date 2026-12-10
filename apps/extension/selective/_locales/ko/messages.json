@@ -1,0 +1,15 @@
+{
+  "selectiveName":{"message":"Selective Hush · 총성 성분"},
+  "description":{"message":"기기에서 총성으로 추정한 성분의 음량을 조절합니다."},
+  "selectiveTitle":{"message":"총성 성분 조절"},
+  "componentGain":{"message":"추정한 총성 성분의 음량"},
+  "componentHelp":{"message":"발사음과 뒤따르는 파편·폭음을 함께 추정합니다. 0%는 추정한 소리의 음소거, 100%는 원본입니다. 겹치는 대사·음악도 달라질 수 있습니다."},
+  "reduce15":{"message":"줄임 15%"},
+  "original100":{"message":"원본 100%"},
+  "boost150":{"message":"증폭 150%"},
+  "waiting":{"message":"오디오 준비 중"},
+  "listening":{"message":"듣는 중"},
+  "changing":{"message":"성분 음량 조절 중"},
+  "editedRuns":{"message":"조절한 구간 {n}회"},
+  "fault":{"message":"처리 오류 · 원본 재생"}
+}

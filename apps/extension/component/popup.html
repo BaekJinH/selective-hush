@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Selective Hush</title><link rel="stylesheet" href="popup.css"><script defer src="popup.js"></script></head>
+<body><main>
+<header><div class="brand"><img src="icons/48.png" width="29" height="29" alt=""><h1>Selective Hush</h1></div><select id="lang" aria-label="언어 / Language"><option value="ko">한국어</option><option value="en">English</option></select></header>
+<section class="master"><div><h2 data-t="componentTitle"></h2><p id="state" role="status"></p></div><button id="toggle" type="button" role="switch" aria-checked="false" disabled><span></span></button></section>
+<div class="session-head"><h2 data-t="chooseSound"></h2><button id="compare" type="button" aria-pressed="false" disabled data-t="compare"></button></div>
+<p class="help" data-t="componentHelp"></p>
+<div id="components"></div>
+<section id="component-references"></section>
+<label class="advancedRow"><span data-t="overlay"></span><input type="checkbox" id="overlay" checked></label>
+<p id="error" role="alert" hidden></p>
+</main></body></html>

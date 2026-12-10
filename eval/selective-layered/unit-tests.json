@@ -1,0 +1,53 @@
+{
+  "sourceCommit": "e5955aac24d5c9957ad50b53090590fd5e707763",
+  "typeChecks": [
+    "tsc --noEmit",
+    "tsc --noEmit -p packages/engine/tsconfig.json"
+  ],
+  "typeCheckExitCode": 0,
+  "total": 97,
+  "passed": 97,
+  "failed": 0,
+  "suites": [
+    {
+      "file": "tools/eval/r5-freeze-checks.test.mjs",
+      "passed": 8
+    },
+    {
+      "file": "tools/eval/r5-truth.test.mjs",
+      "passed": 3
+    },
+    {
+      "file": "apps/extension/test/compare-port.test.ts",
+      "passed": 1
+    },
+    {
+      "file": "apps/extension/test/feedback-events.test.ts",
+      "passed": 8
+    },
+    {
+      "file": "apps/extension/test/settings.test.ts",
+      "passed": 4
+    },
+    {
+      "file": "packages/detector-yamnet/test/window.test.ts",
+      "passed": 6
+    },
+    {
+      "file": "packages/detector-yamnet/test/worker-packets.test.ts",
+      "passed": 2
+    },
+    {
+      "file": "packages/engine/test/component-mixer.test.ts",
+      "passed": 3
+    },
+    {
+      "file": "packages/engine/test/engine.test.ts",
+      "passed": 54
+    },
+    {
+      "file": "packages/engine/test/selective-gunshot.test.ts",
+      "passed": 8
+    }
+  ]
+}

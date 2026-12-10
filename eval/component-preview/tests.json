@@ -1,0 +1,29 @@
+{
+  "sourceCommit": "70be5e6c7492b172bf045535ae8f0569038c4828",
+  "suites": 36,
+  "files": 17,
+  "passed": 133,
+  "failed": 0,
+  "skipped": 0,
+  "success": true,
+  "typecheckExit": 0,
+  "byFile": {
+    "tools/eval/r5-freeze-checks.test.mjs": 8,
+    "tools/eval/r5-truth.test.mjs": 3,
+    "apps/extension/test/compare-port.test.ts": 1,
+    "apps/extension/test/component-preview.test.ts": 2,
+    "apps/extension/test/component-reference.test.ts": 4,
+    "apps/extension/test/extra-sound-catalog.test.ts": 11,
+    "apps/extension/test/extra-sounds.test.ts": 3,
+    "apps/extension/test/fast-peak-path.test.ts": 2,
+    "apps/extension/test/feedback-events.test.ts": 8,
+    "apps/extension/test/settings.test.ts": 4,
+    "packages/detector-yamnet/test/window.test.ts": 6,
+    "packages/detector-yamnet/test/worker-packets.test.ts": 2,
+    "packages/engine/test/component-mixer.test.ts": 3,
+    "packages/engine/test/component-separator.test.ts": 4,
+    "packages/engine/test/engine.test.ts": 54,
+    "packages/engine/test/fast-peak.test.ts": 9,
+    "packages/engine/test/selective-gunshot.test.ts": 9
+  }
+}

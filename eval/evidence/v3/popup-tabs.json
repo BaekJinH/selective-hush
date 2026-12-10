@@ -1,0 +1,230 @@
+{
+  "method": "Local HTML tone page, isolated profile, CDP toolbar action, actual popup target and chrome.tabCapture.getCapturedTabs()",
+  "chromium": "156.0.8078.4",
+  "firstCapture": [
+    {
+      "tabId": 676564908,
+      "status": "active"
+    }
+  ],
+  "ko": {
+    "lang": "ko",
+    "rows": 8,
+    "preset": "startle",
+    "advancedInitiallyCollapsed": true,
+    "toggle": "true"
+  },
+  "feedback": {
+    "first": {
+      "active": true,
+      "reason": "transient",
+      "last": {
+        "reason": "transient",
+        "level": 0.15,
+        "at": 1793938135442
+      },
+      "bypassed": false,
+      "counts": {},
+      "guardCount": 1,
+      "events": [
+        {
+          "id": 1,
+          "reason": "transient",
+          "level": 0.15,
+          "at": 1793938135442
+        }
+      ],
+      "currentEvent": {
+        "id": 1,
+        "reason": "transient",
+        "level": 0.15,
+        "at": 1793938135442
+      },
+      "recoveryUntil": 0,
+      "sessionId": "1791824e-b902-428a-a91b-41f5288c6c46"
+    },
+    "badgeDuring": {
+      "text": "▼",
+      "color": [
+        154,
+        92,
+        0,
+        255
+      ]
+    },
+    "overlayAttributes": {
+      "inert": true,
+      "pointer": "none"
+    },
+    "heldGain": 0.9997143149375916,
+    "restoredGain": 0.15048672258853912,
+    "afterRelease": {
+      "active": true,
+      "reason": "pass",
+      "last": {
+        "reason": "transient",
+        "level": 0.15,
+        "at": 1793938135442
+      },
+      "bypassed": false,
+      "counts": {},
+      "guardCount": 1,
+      "events": [
+        {
+          "id": 1,
+          "reason": "transient",
+          "level": 0.15,
+          "at": 1793938135442
+        }
+      ],
+      "currentEvent": null,
+      "recoveryUntil": 1793938137393,
+      "sessionId": "1791824e-b902-428a-a91b-41f5288c6c46"
+    },
+    "withOverlayOff": {
+      "active": true,
+      "reason": "transient",
+      "last": {
+        "reason": "transient",
+        "level": 0.15,
+        "at": 1793938138362
+      },
+      "bypassed": false,
+      "counts": {},
+      "guardCount": 2,
+      "events": [
+        {
+          "id": 2,
+          "reason": "transient",
+          "level": 0.15,
+          "at": 1793938138362
+        },
+        {
+          "id": 1,
+          "reason": "transient",
+          "level": 0.15,
+          "at": 1793938135442
+        }
+      ],
+      "currentEvent": {
+        "id": 2,
+        "reason": "transient",
+        "level": 0.15,
+        "at": 1793938138362
+      },
+      "recoveryUntil": 0,
+      "sessionId": "1791824e-b902-428a-a91b-41f5288c6c46"
+    }
+  },
+  "chewingPreset": "one enabled class, mute",
+  "englishSettings": {
+    "lang": "en",
+    "settings": {
+      "guard": false,
+      "overlay": true,
+      "preDelayMs": 120,
+      "preset": "custom",
+      "rules": {
+        "baby_cry": {
+          "action": "reduce",
+          "enabled": false,
+          "level": 0.15,
+          "sensitivity": "med",
+          "threshold": 0.05
+        },
+        "chewing": {
+          "action": "reduce",
+          "enabled": false,
+          "level": 0.15,
+          "sensitivity": "med",
+          "threshold": 0.14843750000000003
+        },
+        "dog_bark": {
+          "action": "reduce",
+          "enabled": true,
+          "level": 0.35,
+          "sensitivity": "low",
+          "threshold": 0.2484375
+        },
+        "explosion": {
+          "action": "reduce",
+          "enabled": false,
+          "level": 0.15,
+          "sensitivity": "med",
+          "threshold": 0.19921875000000003
+        },
+        "glass_break": {
+          "action": "reduce",
+          "enabled": false,
+          "level": 0.15,
+          "sensitivity": "med",
+          "threshold": 0.14843750000000003
+        },
+        "gunshot": {
+          "action": "reduce",
+          "enabled": false,
+          "level": 0.15,
+          "sensitivity": "med",
+          "threshold": 0.26171875000000006
+        },
+        "scream": {
+          "action": "reduce",
+          "enabled": false,
+          "level": 0.15,
+          "sensitivity": "med",
+          "threshold": 0.05
+        },
+        "siren": {
+          "action": "reduce",
+          "enabled": true,
+          "level": 0.3,
+          "sensitivity": "med",
+          "threshold": 0.10937500000000001
+        }
+      }
+    }
+  },
+  "masterStop": {
+    "capturedTabs": [
+      {
+        "tabId": 676564908,
+        "status": "stopped"
+      }
+    ],
+    "sourceContextAdvancedMs": 480.0
+  },
+  "additionalToolbarClicks": 1,
+  "reopened": {
+    "lang": "en",
+    "delay": "120",
+    "guard": false,
+    "dogSensitivity": "low",
+    "preset": "custom"
+  },
+  "threeActive": [
+    {
+      "tabId": 676564908,
+      "status": "active"
+    },
+    {
+      "tabId": 676564909,
+      "status": "active"
+    },
+    {
+      "tabId": 676564910,
+      "status": "active"
+    }
+  ],
+  "fourthTabMessage": "Limit reached. You can process three tabs at once.",
+  "afterClose": [
+    {
+      "tabId": 676564908,
+      "status": "active"
+    },
+    {
+      "tabId": 676564910,
+      "status": "active"
+    }
+  ],
+  "passed": true
+}

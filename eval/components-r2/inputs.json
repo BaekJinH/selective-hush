@@ -1,0 +1,409 @@
+{
+  "sampleRate": 48000,
+  "baseline": "0.8.0.1",
+  "sourceRevision": "ccf1acaff12f3f4a4c10052dddafbb6d22152c9b",
+  "sources": {
+    "160773": {
+      "title": "Maxim Russian machinegun",
+      "author": "poissonmort",
+      "role": "gunshot",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "source": "https://freesound.org/s/160773/",
+      "download": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/160773.wav",
+      "sha256": "72f505a48bfcf0b15fc6c9dbe0194d4e9d5ef712ef816b718d06a09460038776",
+      "original": "work/components-r2-qa/originals/160773.wav",
+      "cropStart48k": 35793,
+      "cropFrames": 26400
+    },
+    "257963": {
+      "title": "Shotgun 001 - Single shot",
+      "author": "pgi",
+      "role": "gunshot",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://freesound.org/s/257963/",
+      "download": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/257963.wav",
+      "sha256": "3540c70455e1d345be6cdd491cd36ffcc51bbdde57a811d87cbc6c12783af496",
+      "original": "work/components-r2-qa/originals/257963.wav",
+      "cropStart48k": 1429,
+      "cropFrames": 26400
+    },
+    "171475": {
+      "title": "Artillery (distance)",
+      "author": "2887679652",
+      "role": "explosion",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "source": "https://freesound.org/s/171475/",
+      "download": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/171475.wav",
+      "sha256": "38cab32080f64b205a3aab60d842152e42a58fd6ffaa666e42b7141aa84ee845",
+      "original": "work/components-r2-qa/originals/171475.wav",
+      "cropStart48k": 4639,
+      "cropFrames": 40320
+    },
+    "337233": {
+      "title": "bullet shells - single - consolidated.wav",
+      "author": "Anthousai",
+      "role": "fragment",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://freesound.org/s/337233/",
+      "download": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/337233.wav",
+      "sha256": "3453f1f25af8befbf2268a87b04ddde9f91bdefa1414cf969c15372574b9a93c",
+      "original": "work/components-r2-qa/originals/337233.wav",
+      "cropStart48k": 255,
+      "cropFrames": 21600
+    },
+    "428165": {
+      "title": "Bullet shell dropping.wav",
+      "author": "pschneib",
+      "role": "fragment",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "source": "https://freesound.org/s/428165/",
+      "download": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/428165.wav",
+      "sha256": "3a4bc477a0d53653e56c69efe2e87e98f161f4802cf366021242d5f9ef9f88d1",
+      "original": "work/components-r2-qa/originals/428165.wav",
+      "cropStart48k": 72992,
+      "cropFrames": 21600
+    },
+    "401907": {
+      "title": "China - Mandarin language - Workers speaking",
+      "author": "Lenguaverde",
+      "role": "speech",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://freesound.org/s/401907/",
+      "download": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/401907.wav",
+      "sha256": "8f868aee3d784e9444f8e22108ce8cb1db890f8397cb125c52502ab735380d0d",
+      "original": "work/components-r2-qa/originals/401907.wav"
+    },
+    "349331": {
+      "title": "calebtalking1.wav",
+      "author": "soundsofawesome",
+      "role": "speech",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://freesound.org/s/349331/",
+      "download": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/349331.wav",
+      "sha256": "70db1aeaccaf16562c2fa1e50798d0d4c35e2b7b978458f3a73e0167b75ea5ef",
+      "original": "work/components-r2-qa/originals/349331.wav"
+    },
+    "70214": {
+      "title": "65bpm piano melody 0589.wav",
+      "author": "QLC",
+      "role": "music",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "source": "https://freesound.org/s/70214/",
+      "download": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/70214.wav",
+      "sha256": "978ab0fbd65de9286b77c0aa903991104a07eeb31d9c2cfb17258298335d4cfc",
+      "original": "work/components-r2-qa/originals/70214.wav"
+    },
+    "361924": {
+      "title": "cameron990 - camerons piano melody.mp3",
+      "author": "cameron991",
+      "role": "music",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://freesound.org/s/361924/",
+      "download": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/361924.wav",
+      "sha256": "9af88d93d9f0d0f93794f443cfc2a7197834bc1641eb0c4584163401f4295d4a",
+      "original": "work/components-r2-qa/originals/361924.wav"
+    }
+  },
+  "cases": [
+    {
+      "name": "burst",
+      "durationSec": 4.0,
+      "inputSha256": "61d5cc0d9221f6ab60c43f99b2f702790bbcb70eb598fe46647d704c98604412",
+      "events": [
+        {
+          "sourceId": "160773",
+          "class": "gunshot",
+          "start": 0.65,
+          "end": 1.2000000000000002
+        },
+        {
+          "sourceId": "171475",
+          "class": "explosion",
+          "start": 0.87,
+          "end": 1.71
+        },
+        {
+          "sourceId": "337233",
+          "class": "fragment",
+          "start": 0.735,
+          "end": 1.185
+        },
+        {
+          "sourceId": "160773",
+          "class": "gunshot",
+          "start": 1.512,
+          "end": 2.0620000000000003
+        },
+        {
+          "sourceId": "171475",
+          "class": "explosion",
+          "start": 1.732,
+          "end": 2.572
+        },
+        {
+          "sourceId": "337233",
+          "class": "fragment",
+          "start": 1.597,
+          "end": 2.047
+        },
+        {
+          "sourceId": "160773",
+          "class": "gunshot",
+          "start": 2.524,
+          "end": 3.074
+        },
+        {
+          "sourceId": "171475",
+          "class": "explosion",
+          "start": 2.744,
+          "end": 3.584
+        },
+        {
+          "sourceId": "337233",
+          "class": "fragment",
+          "start": 2.609,
+          "end": 3.059
+        }
+      ],
+      "modes": [
+        "reduce",
+        "mute",
+        "gun-only",
+        "unselected"
+      ],
+      "stemPeaks": {
+        "speech": 0.21,
+        "music": 0.15,
+        "gunshot": 0.09,
+        "explosion": 0.11000000000000001,
+        "fragment": 0.065
+      }
+    },
+    {
+      "name": "clean-bed",
+      "durationSec": 4.0,
+      "inputSha256": "d0614eb681908cd6a632f36f693cbe0a25421f5d175c166b82cf6e7bfc5fd4c0",
+      "events": [],
+      "modes": [
+        "reduce",
+        "mute",
+        "unselected"
+      ],
+      "stemPeaks": {
+        "speech": 0.21,
+        "music": 0.15
+      }
+    },
+    {
+      "name": "isolated-burst",
+      "durationSec": 4.0,
+      "inputSha256": "8a00813d14cf719fca42901a02657a813dd0c6e8e4ed0b5f9f7e057dfd48b259",
+      "events": [
+        {
+          "sourceId": "160773",
+          "class": "gunshot",
+          "start": 0.65,
+          "end": 1.2000000000000002
+        },
+        {
+          "sourceId": "160773",
+          "class": "gunshot",
+          "start": 1.512,
+          "end": 2.0620000000000003
+        },
+        {
+          "sourceId": "160773",
+          "class": "gunshot",
+          "start": 2.524,
+          "end": 3.074
+        }
+      ],
+      "modes": [
+        "reduce",
+        "mute"
+      ],
+      "stemPeaks": {
+        "gunshot": 0.09
+      }
+    },
+    {
+      "name": "artillery",
+      "durationSec": 4.0,
+      "inputSha256": "d7cf68098d69029b993c6f0fb632ad6ae5115b11ac98beb8a7271f9459560e48",
+      "events": [
+        {
+          "sourceId": "257963",
+          "class": "gunshot",
+          "start": 0.79,
+          "end": 1.34
+        },
+        {
+          "sourceId": "171475",
+          "class": "explosion",
+          "start": 0.65,
+          "end": 1.49
+        },
+        {
+          "sourceId": "428165",
+          "class": "fragment",
+          "start": 0.735,
+          "end": 1.185
+        },
+        {
+          "sourceId": "257963",
+          "class": "gunshot",
+          "start": 1.6520000000000001,
+          "end": 2.202
+        },
+        {
+          "sourceId": "171475",
+          "class": "explosion",
+          "start": 1.512,
+          "end": 2.352
+        },
+        {
+          "sourceId": "428165",
+          "class": "fragment",
+          "start": 1.597,
+          "end": 2.047
+        },
+        {
+          "sourceId": "257963",
+          "class": "gunshot",
+          "start": 2.664,
+          "end": 3.2140000000000004
+        },
+        {
+          "sourceId": "171475",
+          "class": "explosion",
+          "start": 2.524,
+          "end": 3.364
+        },
+        {
+          "sourceId": "428165",
+          "class": "fragment",
+          "start": 2.609,
+          "end": 3.059
+        }
+      ],
+      "modes": [
+        "reduce",
+        "mute"
+      ],
+      "stemPeaks": {
+        "speech": 0.21,
+        "music": 0.15,
+        "gunshot": 0.09,
+        "explosion": 0.11000000000000001,
+        "fragment": 0.065
+      }
+    },
+    {
+      "name": "isolated-cannon",
+      "durationSec": 4.0,
+      "inputSha256": "60188efcf7f7bb4ed97031b530cf2fc0ce962f59a002de2597b41b37ca5aa7cd",
+      "events": [
+        {
+          "sourceId": "171475",
+          "class": "explosion",
+          "start": 0.65,
+          "end": 1.49
+        },
+        {
+          "sourceId": "171475",
+          "class": "explosion",
+          "start": 1.512,
+          "end": 2.352
+        },
+        {
+          "sourceId": "171475",
+          "class": "explosion",
+          "start": 2.524,
+          "end": 3.364
+        }
+      ],
+      "modes": [
+        "reduce",
+        "mute"
+      ],
+      "stemPeaks": {
+        "explosion": 0.11000000000000001
+      }
+    },
+    {
+      "name": "casings",
+      "durationSec": 4.0,
+      "inputSha256": "d98b90333336d36904a90d32acfbeaa0c56c74a11b74689832d07dc4656101c2",
+      "events": [
+        {
+          "sourceId": "257963",
+          "class": "gunshot",
+          "start": 0.79,
+          "end": 1.34
+        },
+        {
+          "sourceId": "171475",
+          "class": "explosion",
+          "start": 0.87,
+          "end": 1.71
+        },
+        {
+          "sourceId": "428165",
+          "class": "fragment",
+          "start": 0.65,
+          "end": 1.1
+        },
+        {
+          "sourceId": "257963",
+          "class": "gunshot",
+          "start": 1.6520000000000001,
+          "end": 2.202
+        },
+        {
+          "sourceId": "171475",
+          "class": "explosion",
+          "start": 1.732,
+          "end": 2.572
+        },
+        {
+          "sourceId": "428165",
+          "class": "fragment",
+          "start": 1.512,
+          "end": 1.962
+        },
+        {
+          "sourceId": "257963",
+          "class": "gunshot",
+          "start": 2.664,
+          "end": 3.2140000000000004
+        },
+        {
+          "sourceId": "171475",
+          "class": "explosion",
+          "start": 2.744,
+          "end": 3.584
+        },
+        {
+          "sourceId": "428165",
+          "class": "fragment",
+          "start": 2.524,
+          "end": 2.974
+        }
+      ],
+      "modes": [
+        "reduce",
+        "mute"
+      ],
+      "stemPeaks": {
+        "speech": 0.21,
+        "music": 0.15,
+        "gunshot": 0.09,
+        "explosion": 0.11000000000000001,
+        "fragment": 0.065
+      }
+    }
+  ],
+  "protectedAudioOpened": 0,
+  "sourceAudit": "Prior fixture JSON IDs and uploader/author spellings, original MVP credits, 0.8 model roster and 0.8 Chrome sources excluded. Metadata-only veto. Both partitions of the component training roster excluded. This reservation is independent of published performance.",
+  "edits": "First distinct dry attack from 5 ms RMS exceeding -12 dB relative to its recording maximum, tracing back at most 40 ms to -25 dB and scanning the preceding 5 ms for a 1.5%-local-peak sample. 0.15 ms edge fade, common comparison scale. Source speech/music center 4 s or deterministic 15 ms crossfade loop. Input mono 48 kHz. All three requested effects present in every complex scene."
+}

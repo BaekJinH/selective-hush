@@ -1,0 +1,6736 @@
+{
+  "labelsHash": "6c747a4918be6f85b5e5b9abfaaab60d3452df80417af63a5f02db7ca2a1bb57",
+  "guards": [
+    null,
+    {
+      "floor": -18,
+      "band": 12,
+      "local": 24,
+      "high": 90,
+      "family": 6
+    },
+    {
+      "floor": -18,
+      "band": 12,
+      "local": 27,
+      "high": 90,
+      "family": 6
+    },
+    {
+      "floor": -18,
+      "band": 15,
+      "local": 27,
+      "high": 18,
+      "family": 6
+    },
+    {
+      "floor": -18,
+      "band": 15,
+      "local": 24,
+      "high": 18,
+      "family": 6
+    },
+    {
+      "floor": -18,
+      "band": 15,
+      "local": 24,
+      "high": 15,
+      "family": 6
+    },
+    {
+      "floor": -16,
+      "band": 15,
+      "local": 27,
+      "high": 18,
+      "family": 6
+    }
+  ],
+  "confirmations": [
+    null,
+    {
+      "windows": 2,
+      "margin": 0.1,
+      "all": false
+    },
+    {
+      "windows": 2,
+      "margin": 0.2,
+      "all": false
+    },
+    {
+      "windows": 3,
+      "margin": 0.1,
+      "all": false
+    },
+    {
+      "windows": 3,
+      "margin": 0.2,
+      "all": false
+    },
+    {
+      "windows": 5,
+      "margin": 0.1,
+      "all": false
+    },
+    {
+      "windows": 5,
+      "margin": 0.2,
+      "all": false
+    },
+    {
+      "windows": 3,
+      "margin": 0.1,
+      "all": true
+    },
+    {
+      "windows": 3,
+      "margin": 0.2,
+      "all": true
+    },
+    {
+      "windows": 5,
+      "margin": 0.1,
+      "all": true
+    },
+    {
+      "windows": 5,
+      "margin": 0.2,
+      "all": true
+    },
+    {
+      "windows": 5,
+      "margin": 0.2,
+      "all": false,
+      "otherWindows": 2
+    }
+  ],
+  "trials": [
+    {
+      "guard": null,
+      "confirm": null,
+      "A3": 31,
+      "A4": {
+        "clips": 80,
+        "reached": 78,
+        "within150": 42,
+        "medianReachedMs": 136,
+        "medianAllMs": 143.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 183.5,
+          "medianAllMs": 183.5
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 12,
+          "medianReachedMs": 62.5,
+          "medianAllMs": 62.5
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 18,
+          "within150": 11,
+          "medianReachedMs": 107,
+          "medianAllMs": 130.5
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 848
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 572.5,
+          "medianAllMs": 572.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": null,
+      "confirm": {
+        "windows": 2,
+        "margin": 0.1,
+        "all": false
+      },
+      "A3": 30,
+      "A4": {
+        "clips": 80,
+        "reached": 78,
+        "within150": 42,
+        "medianReachedMs": 136,
+        "medianAllMs": 143.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 12,
+          "medianReachedMs": 62.5,
+          "medianAllMs": 62.5
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 18,
+          "within150": 11,
+          "medianReachedMs": 107,
+          "medianAllMs": 130.5
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 613.5,
+          "medianAllMs": 613.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": null,
+      "confirm": {
+        "windows": 2,
+        "margin": 0.2,
+        "all": false
+      },
+      "A3": 30,
+      "A4": {
+        "clips": 80,
+        "reached": 78,
+        "within150": 42,
+        "medianReachedMs": 136,
+        "medianAllMs": 143.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 12,
+          "medianReachedMs": 62.5,
+          "medianAllMs": 62.5
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 18,
+          "within150": 11,
+          "medianReachedMs": 107,
+          "medianAllMs": 130.5
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 613.5,
+          "medianAllMs": 613.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": null,
+      "confirm": {
+        "windows": 3,
+        "margin": 0.1,
+        "all": false
+      },
+      "A3": 29,
+      "A4": {
+        "clips": 80,
+        "reached": 78,
+        "within150": 42,
+        "medianReachedMs": 136,
+        "medianAllMs": 143.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 12,
+          "medianReachedMs": 62.5,
+          "medianAllMs": 62.5
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 18,
+          "within150": 11,
+          "medianReachedMs": 107,
+          "medianAllMs": 130.5
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 613.5,
+          "medianAllMs": 613.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": null,
+      "confirm": {
+        "windows": 3,
+        "margin": 0.2,
+        "all": false
+      },
+      "A3": 28,
+      "A4": {
+        "clips": 80,
+        "reached": 78,
+        "within150": 42,
+        "medianReachedMs": 136,
+        "medianAllMs": 143.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 12,
+          "medianReachedMs": 62.5,
+          "medianAllMs": 62.5
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 18,
+          "within150": 11,
+          "medianReachedMs": 107,
+          "medianAllMs": 130.5
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 613.5,
+          "medianAllMs": 613.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": null,
+      "confirm": {
+        "windows": 5,
+        "margin": 0.1,
+        "all": false
+      },
+      "A3": 28,
+      "A4": {
+        "clips": 80,
+        "reached": 78,
+        "within150": 42,
+        "medianReachedMs": 136,
+        "medianAllMs": 143.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 12,
+          "medianReachedMs": 62.5,
+          "medianAllMs": 62.5
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 18,
+          "within150": 11,
+          "medianReachedMs": 107,
+          "medianAllMs": 130.5
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 613.5,
+          "medianAllMs": 613.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": null,
+      "confirm": {
+        "windows": 5,
+        "margin": 0.2,
+        "all": false
+      },
+      "A3": 27,
+      "A4": {
+        "clips": 80,
+        "reached": 78,
+        "within150": 42,
+        "medianReachedMs": 136,
+        "medianAllMs": 143.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 12,
+          "medianReachedMs": 62.5,
+          "medianAllMs": 62.5
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 18,
+          "within150": 11,
+          "medianReachedMs": 107,
+          "medianAllMs": 130.5
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 613.5,
+          "medianAllMs": 613.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": null,
+      "confirm": {
+        "windows": 3,
+        "margin": 0.1,
+        "all": true
+      },
+      "A3": 28,
+      "A4": {
+        "clips": 80,
+        "reached": 78,
+        "within150": 37,
+        "medianReachedMs": 169,
+        "medianAllMs": 174.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 3,
+          "medianReachedMs": 290.5,
+          "medianAllMs": 290.5
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 11,
+          "medianReachedMs": 62.5,
+          "medianAllMs": 62.5
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 18,
+          "within150": 11,
+          "medianReachedMs": 107,
+          "medianAllMs": 130.5
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 16,
+          "within150": 0,
+          "medianReachedMs": 1072,
+          "medianAllMs": 1247
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 3,
+          "medianReachedMs": 449.5,
+          "medianAllMs": 449.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 646,
+          "medianAllMs": 1419.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 0,
+          "medianReachedMs": 609,
+          "medianAllMs": 722.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 12,
+          "medianReachedMs": 99.5,
+          "medianAllMs": 99.5
+        }
+      }
+    },
+    {
+      "guard": null,
+      "confirm": {
+        "windows": 3,
+        "margin": 0.2,
+        "all": true
+      },
+      "A3": 27,
+      "A4": {
+        "clips": 80,
+        "reached": 75,
+        "within150": 34,
+        "medianReachedMs": 216,
+        "medianAllMs": 250
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 1,
+          "medianReachedMs": 371,
+          "medianAllMs": 371
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 11,
+          "medianReachedMs": 51,
+          "medianAllMs": 62.5
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 11,
+          "medianReachedMs": 98,
+          "medianAllMs": 130.5
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 15,
+          "within150": 0,
+          "medianReachedMs": 1342,
+          "medianAllMs": 1418.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 1,
+          "medianReachedMs": 449.5,
+          "medianAllMs": 449.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 646,
+          "medianAllMs": 1419.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 0,
+          "medianReachedMs": 609,
+          "medianAllMs": 749.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 11,
+          "medianReachedMs": 101,
+          "medianAllMs": 115.5
+        }
+      }
+    },
+    {
+      "guard": null,
+      "confirm": {
+        "windows": 5,
+        "margin": 0.1,
+        "all": true
+      },
+      "A3": 26,
+      "A4": {
+        "clips": 80,
+        "reached": 78,
+        "within150": 37,
+        "medianReachedMs": 169,
+        "medianAllMs": 174.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 3,
+          "medianReachedMs": 290.5,
+          "medianAllMs": 290.5
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 11,
+          "medianReachedMs": 62.5,
+          "medianAllMs": 62.5
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 18,
+          "within150": 11,
+          "medianReachedMs": 107,
+          "medianAllMs": 130.5
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 16,
+          "within150": 0,
+          "medianReachedMs": 1072,
+          "medianAllMs": 1247
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 3,
+          "medianReachedMs": 449.5,
+          "medianAllMs": 449.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 646,
+          "medianAllMs": 1419.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 0,
+          "medianReachedMs": 784,
+          "medianAllMs": 810
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 12,
+          "medianReachedMs": 99.5,
+          "medianAllMs": 99.5
+        }
+      }
+    },
+    {
+      "guard": null,
+      "confirm": {
+        "windows": 5,
+        "margin": 0.2,
+        "all": true
+      },
+      "A3": 25,
+      "A4": {
+        "clips": 80,
+        "reached": 75,
+        "within150": 34,
+        "medianReachedMs": 216,
+        "medianAllMs": 250
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 1,
+          "medianReachedMs": 399,
+          "medianAllMs": 399
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 11,
+          "medianReachedMs": 51,
+          "medianAllMs": 62.5
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 11,
+          "medianReachedMs": 98,
+          "medianAllMs": 130.5
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 15,
+          "within150": 0,
+          "medianReachedMs": 1342,
+          "medianAllMs": 1418.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 1,
+          "medianReachedMs": 449.5,
+          "medianAllMs": 449.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 666,
+          "medianAllMs": 1419.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 0,
+          "medianReachedMs": 784,
+          "medianAllMs": 837
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 11,
+          "medianReachedMs": 101,
+          "medianAllMs": 115.5
+        }
+      }
+    },
+    {
+      "guard": null,
+      "confirm": {
+        "windows": 5,
+        "margin": 0.2,
+        "all": false,
+        "otherWindows": 2
+      },
+      "A3": 26,
+      "A4": {
+        "clips": 80,
+        "reached": 77,
+        "within150": 34,
+        "medianReachedMs": 195,
+        "medianAllMs": 208.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 1,
+          "medianReachedMs": 286,
+          "medianAllMs": 286
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 11,
+          "medianReachedMs": 51,
+          "medianAllMs": 62.5
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 18,
+          "within150": 11,
+          "medianReachedMs": 107,
+          "medianAllMs": 130.5
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 16,
+          "within150": 0,
+          "medianReachedMs": 1182.5,
+          "medianAllMs": 1248.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 1,
+          "medianReachedMs": 449.5,
+          "medianAllMs": 449.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 602,
+          "medianAllMs": 1419.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 0,
+          "medianReachedMs": 645,
+          "medianAllMs": 681.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 11,
+          "medianReachedMs": 115.5,
+          "medianAllMs": 115.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 12,
+        "local": 24,
+        "high": 90,
+        "family": 6
+      },
+      "confirm": null,
+      "A3": 10,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 46,
+        "medianReachedMs": 98,
+        "medianAllMs": 99.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 183.5,
+          "medianAllMs": 183.5
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 16,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 11,
+          "medianReachedMs": 84,
+          "medianAllMs": 91
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 848
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 572.5,
+          "medianAllMs": 572.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 12,
+        "local": 24,
+        "high": 90,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 2,
+        "margin": 0.1,
+        "all": false
+      },
+      "A3": 9,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 46,
+        "medianReachedMs": 98,
+        "medianAllMs": 99.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 16,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 11,
+          "medianReachedMs": 84,
+          "medianAllMs": 91
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 613.5,
+          "medianAllMs": 613.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 12,
+        "local": 24,
+        "high": 90,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 2,
+        "margin": 0.2,
+        "all": false
+      },
+      "A3": 9,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 46,
+        "medianReachedMs": 98,
+        "medianAllMs": 99.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 16,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 11,
+          "medianReachedMs": 84,
+          "medianAllMs": 91
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 613.5,
+          "medianAllMs": 613.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 12,
+        "local": 24,
+        "high": 90,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 3,
+        "margin": 0.1,
+        "all": false
+      },
+      "A3": 8,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 46,
+        "medianReachedMs": 98,
+        "medianAllMs": 99.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 16,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 11,
+          "medianReachedMs": 84,
+          "medianAllMs": 91
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 613.5,
+          "medianAllMs": 613.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 12,
+        "local": 24,
+        "high": 90,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 3,
+        "margin": 0.2,
+        "all": false
+      },
+      "A3": 7,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 46,
+        "medianReachedMs": 98,
+        "medianAllMs": 99.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 16,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 11,
+          "medianReachedMs": 84,
+          "medianAllMs": 91
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 613.5,
+          "medianAllMs": 613.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 12,
+        "local": 24,
+        "high": 90,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 5,
+        "margin": 0.1,
+        "all": false
+      },
+      "A3": 7,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 46,
+        "medianReachedMs": 98,
+        "medianAllMs": 99.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 16,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 11,
+          "medianReachedMs": 84,
+          "medianAllMs": 91
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 613.5,
+          "medianAllMs": 613.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 12,
+        "local": 24,
+        "high": 90,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 5,
+        "margin": 0.2,
+        "all": false
+      },
+      "A3": 6,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 46,
+        "medianReachedMs": 98,
+        "medianAllMs": 99.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 16,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 11,
+          "medianReachedMs": 84,
+          "medianAllMs": 91
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 613.5,
+          "medianAllMs": 613.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 12,
+        "local": 24,
+        "high": 90,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 3,
+        "margin": 0.1,
+        "all": true
+      },
+      "A3": 7,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 41,
+        "medianReachedMs": 116,
+        "medianAllMs": 123
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 3,
+          "medianReachedMs": 290.5,
+          "medianAllMs": 290.5
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 15,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 11,
+          "medianReachedMs": 84,
+          "medianAllMs": 91
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 16,
+          "within150": 0,
+          "medianReachedMs": 1072,
+          "medianAllMs": 1247
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 3,
+          "medianReachedMs": 449.5,
+          "medianAllMs": 449.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 646,
+          "medianAllMs": 1419.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 0,
+          "medianReachedMs": 609,
+          "medianAllMs": 722.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 12,
+          "medianReachedMs": 99.5,
+          "medianAllMs": 99.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 12,
+        "local": 24,
+        "high": 90,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 3,
+        "margin": 0.2,
+        "all": true
+      },
+      "A3": 6,
+      "A4": {
+        "clips": 80,
+        "reached": 76,
+        "within150": 38,
+        "medianReachedMs": 147,
+        "medianAllMs": 190
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 1,
+          "medianReachedMs": 371,
+          "medianAllMs": 371
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 15,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 11,
+          "medianReachedMs": 46,
+          "medianAllMs": 91
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 15,
+          "within150": 0,
+          "medianReachedMs": 1342,
+          "medianAllMs": 1418.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 1,
+          "medianReachedMs": 449.5,
+          "medianAllMs": 449.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 646,
+          "medianAllMs": 1419.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 0,
+          "medianReachedMs": 609,
+          "medianAllMs": 749.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 11,
+          "medianReachedMs": 101,
+          "medianAllMs": 115.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 12,
+        "local": 24,
+        "high": 90,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 5,
+        "margin": 0.1,
+        "all": true
+      },
+      "A3": 5,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 41,
+        "medianReachedMs": 116,
+        "medianAllMs": 123
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 3,
+          "medianReachedMs": 290.5,
+          "medianAllMs": 290.5
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 15,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 11,
+          "medianReachedMs": 84,
+          "medianAllMs": 91
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 16,
+          "within150": 0,
+          "medianReachedMs": 1072,
+          "medianAllMs": 1247
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 3,
+          "medianReachedMs": 449.5,
+          "medianAllMs": 449.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 646,
+          "medianAllMs": 1419.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 0,
+          "medianReachedMs": 784,
+          "medianAllMs": 810
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 12,
+          "medianReachedMs": 99.5,
+          "medianAllMs": 99.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 12,
+        "local": 24,
+        "high": 90,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 5,
+        "margin": 0.2,
+        "all": true
+      },
+      "A3": 4,
+      "A4": {
+        "clips": 80,
+        "reached": 76,
+        "within150": 38,
+        "medianReachedMs": 147,
+        "medianAllMs": 190
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 1,
+          "medianReachedMs": 399,
+          "medianAllMs": 399
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 15,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 11,
+          "medianReachedMs": 46,
+          "medianAllMs": 91
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 15,
+          "within150": 0,
+          "medianReachedMs": 1342,
+          "medianAllMs": 1418.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 1,
+          "medianReachedMs": 449.5,
+          "medianAllMs": 449.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 666,
+          "medianAllMs": 1419.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 0,
+          "medianReachedMs": 784,
+          "medianAllMs": 837
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 11,
+          "medianReachedMs": 101,
+          "medianAllMs": 115.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 12,
+        "local": 24,
+        "high": 90,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 5,
+        "margin": 0.2,
+        "all": false,
+        "otherWindows": 2
+      },
+      "A3": 5,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 38,
+        "medianReachedMs": 174,
+        "medianAllMs": 174.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 1,
+          "medianReachedMs": 286,
+          "medianAllMs": 286
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 15,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 11,
+          "medianReachedMs": 84,
+          "medianAllMs": 91
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 16,
+          "within150": 0,
+          "medianReachedMs": 1182.5,
+          "medianAllMs": 1248.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 1,
+          "medianReachedMs": 449.5,
+          "medianAllMs": 449.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 602,
+          "medianAllMs": 1419.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 0,
+          "medianReachedMs": 645,
+          "medianAllMs": 681.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 11,
+          "medianReachedMs": 115.5,
+          "medianAllMs": 115.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 12,
+        "local": 27,
+        "high": 90,
+        "family": 6
+      },
+      "confirm": null,
+      "A3": 9,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 46,
+        "medianReachedMs": 98,
+        "medianAllMs": 99.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 183.5,
+          "medianAllMs": 183.5
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 16,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 11,
+          "medianReachedMs": 84,
+          "medianAllMs": 91
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 848
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 572.5,
+          "medianAllMs": 572.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 12,
+        "local": 27,
+        "high": 90,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 2,
+        "margin": 0.1,
+        "all": false
+      },
+      "A3": 8,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 46,
+        "medianReachedMs": 98,
+        "medianAllMs": 99.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 16,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 11,
+          "medianReachedMs": 84,
+          "medianAllMs": 91
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 613.5,
+          "medianAllMs": 613.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 12,
+        "local": 27,
+        "high": 90,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 2,
+        "margin": 0.2,
+        "all": false
+      },
+      "A3": 8,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 46,
+        "medianReachedMs": 98,
+        "medianAllMs": 99.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 16,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 11,
+          "medianReachedMs": 84,
+          "medianAllMs": 91
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 613.5,
+          "medianAllMs": 613.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 12,
+        "local": 27,
+        "high": 90,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 3,
+        "margin": 0.1,
+        "all": false
+      },
+      "A3": 7,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 46,
+        "medianReachedMs": 98,
+        "medianAllMs": 99.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 16,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 11,
+          "medianReachedMs": 84,
+          "medianAllMs": 91
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 613.5,
+          "medianAllMs": 613.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 12,
+        "local": 27,
+        "high": 90,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 3,
+        "margin": 0.2,
+        "all": false
+      },
+      "A3": 6,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 46,
+        "medianReachedMs": 98,
+        "medianAllMs": 99.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 16,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 11,
+          "medianReachedMs": 84,
+          "medianAllMs": 91
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 613.5,
+          "medianAllMs": 613.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 12,
+        "local": 27,
+        "high": 90,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 5,
+        "margin": 0.1,
+        "all": false
+      },
+      "A3": 6,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 46,
+        "medianReachedMs": 98,
+        "medianAllMs": 99.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 16,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 11,
+          "medianReachedMs": 84,
+          "medianAllMs": 91
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 613.5,
+          "medianAllMs": 613.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 12,
+        "local": 27,
+        "high": 90,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 5,
+        "margin": 0.2,
+        "all": false
+      },
+      "A3": 5,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 46,
+        "medianReachedMs": 98,
+        "medianAllMs": 99.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 16,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 11,
+          "medianReachedMs": 84,
+          "medianAllMs": 91
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 613.5,
+          "medianAllMs": 613.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 12,
+        "local": 27,
+        "high": 90,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 3,
+        "margin": 0.1,
+        "all": true
+      },
+      "A3": 6,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 41,
+        "medianReachedMs": 116,
+        "medianAllMs": 123
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 3,
+          "medianReachedMs": 290.5,
+          "medianAllMs": 290.5
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 15,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 11,
+          "medianReachedMs": 84,
+          "medianAllMs": 91
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 16,
+          "within150": 0,
+          "medianReachedMs": 1072,
+          "medianAllMs": 1247
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 3,
+          "medianReachedMs": 449.5,
+          "medianAllMs": 449.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 646,
+          "medianAllMs": 1419.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 0,
+          "medianReachedMs": 609,
+          "medianAllMs": 722.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 12,
+          "medianReachedMs": 99.5,
+          "medianAllMs": 99.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 12,
+        "local": 27,
+        "high": 90,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 3,
+        "margin": 0.2,
+        "all": true
+      },
+      "A3": 5,
+      "A4": {
+        "clips": 80,
+        "reached": 76,
+        "within150": 38,
+        "medianReachedMs": 147,
+        "medianAllMs": 190
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 1,
+          "medianReachedMs": 371,
+          "medianAllMs": 371
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 15,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 11,
+          "medianReachedMs": 46,
+          "medianAllMs": 91
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 15,
+          "within150": 0,
+          "medianReachedMs": 1342,
+          "medianAllMs": 1418.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 1,
+          "medianReachedMs": 449.5,
+          "medianAllMs": 449.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 646,
+          "medianAllMs": 1419.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 0,
+          "medianReachedMs": 609,
+          "medianAllMs": 749.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 11,
+          "medianReachedMs": 101,
+          "medianAllMs": 115.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 12,
+        "local": 27,
+        "high": 90,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 5,
+        "margin": 0.1,
+        "all": true
+      },
+      "A3": 4,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 41,
+        "medianReachedMs": 116,
+        "medianAllMs": 123
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 3,
+          "medianReachedMs": 290.5,
+          "medianAllMs": 290.5
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 15,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 11,
+          "medianReachedMs": 84,
+          "medianAllMs": 91
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 16,
+          "within150": 0,
+          "medianReachedMs": 1072,
+          "medianAllMs": 1247
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 3,
+          "medianReachedMs": 449.5,
+          "medianAllMs": 449.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 646,
+          "medianAllMs": 1419.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 0,
+          "medianReachedMs": 784,
+          "medianAllMs": 810
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 12,
+          "medianReachedMs": 99.5,
+          "medianAllMs": 99.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 12,
+        "local": 27,
+        "high": 90,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 5,
+        "margin": 0.2,
+        "all": true
+      },
+      "A3": 3,
+      "A4": {
+        "clips": 80,
+        "reached": 76,
+        "within150": 38,
+        "medianReachedMs": 147,
+        "medianAllMs": 190
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 1,
+          "medianReachedMs": 399,
+          "medianAllMs": 399
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 15,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 11,
+          "medianReachedMs": 46,
+          "medianAllMs": 91
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 15,
+          "within150": 0,
+          "medianReachedMs": 1342,
+          "medianAllMs": 1418.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 1,
+          "medianReachedMs": 449.5,
+          "medianAllMs": 449.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 666,
+          "medianAllMs": 1419.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 0,
+          "medianReachedMs": 784,
+          "medianAllMs": 837
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 11,
+          "medianReachedMs": 101,
+          "medianAllMs": 115.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 12,
+        "local": 27,
+        "high": 90,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 5,
+        "margin": 0.2,
+        "all": false,
+        "otherWindows": 2
+      },
+      "A3": 4,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 38,
+        "medianReachedMs": 174,
+        "medianAllMs": 174.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 1,
+          "medianReachedMs": 286,
+          "medianAllMs": 286
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 15,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 11,
+          "medianReachedMs": 84,
+          "medianAllMs": 91
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 16,
+          "within150": 0,
+          "medianReachedMs": 1182.5,
+          "medianAllMs": 1248.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 1,
+          "medianReachedMs": 449.5,
+          "medianAllMs": 449.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 602,
+          "medianAllMs": 1419.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 0,
+          "medianReachedMs": 645,
+          "medianAllMs": 681.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 11,
+          "medianReachedMs": 115.5,
+          "medianAllMs": 115.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 15,
+        "local": 27,
+        "high": 18,
+        "family": 6
+      },
+      "confirm": null,
+      "A3": 9,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 49,
+        "medianReachedMs": 95,
+        "medianAllMs": 96.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 183.5,
+          "medianAllMs": 183.5
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 17,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 13,
+          "medianReachedMs": 68,
+          "medianAllMs": 76
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 848
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 572.5,
+          "medianAllMs": 572.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 15,
+        "local": 27,
+        "high": 18,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 2,
+        "margin": 0.1,
+        "all": false
+      },
+      "A3": 8,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 49,
+        "medianReachedMs": 95,
+        "medianAllMs": 96.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 17,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 13,
+          "medianReachedMs": 68,
+          "medianAllMs": 76
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 613.5,
+          "medianAllMs": 613.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 15,
+        "local": 27,
+        "high": 18,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 2,
+        "margin": 0.2,
+        "all": false
+      },
+      "A3": 8,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 49,
+        "medianReachedMs": 95,
+        "medianAllMs": 96.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 17,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 13,
+          "medianReachedMs": 68,
+          "medianAllMs": 76
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 613.5,
+          "medianAllMs": 613.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 15,
+        "local": 27,
+        "high": 18,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 3,
+        "margin": 0.1,
+        "all": false
+      },
+      "A3": 7,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 49,
+        "medianReachedMs": 95,
+        "medianAllMs": 96.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 17,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 13,
+          "medianReachedMs": 68,
+          "medianAllMs": 76
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 613.5,
+          "medianAllMs": 613.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 15,
+        "local": 27,
+        "high": 18,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 3,
+        "margin": 0.2,
+        "all": false
+      },
+      "A3": 6,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 49,
+        "medianReachedMs": 95,
+        "medianAllMs": 96.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 17,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 13,
+          "medianReachedMs": 68,
+          "medianAllMs": 76
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 613.5,
+          "medianAllMs": 613.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 15,
+        "local": 27,
+        "high": 18,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 5,
+        "margin": 0.1,
+        "all": false
+      },
+      "A3": 6,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 49,
+        "medianReachedMs": 95,
+        "medianAllMs": 96.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 17,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 13,
+          "medianReachedMs": 68,
+          "medianAllMs": 76
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 613.5,
+          "medianAllMs": 613.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 15,
+        "local": 27,
+        "high": 18,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 5,
+        "margin": 0.2,
+        "all": false
+      },
+      "A3": 5,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 49,
+        "medianReachedMs": 95,
+        "medianAllMs": 96.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 17,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 13,
+          "medianReachedMs": 68,
+          "medianAllMs": 76
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 613.5,
+          "medianAllMs": 613.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 15,
+        "local": 27,
+        "high": 18,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 3,
+        "margin": 0.1,
+        "all": true
+      },
+      "A3": 6,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 44,
+        "medianReachedMs": 98,
+        "medianAllMs": 99.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 3,
+          "medianReachedMs": 290.5,
+          "medianAllMs": 290.5
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 16,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 13,
+          "medianReachedMs": 68,
+          "medianAllMs": 76
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 16,
+          "within150": 0,
+          "medianReachedMs": 1072,
+          "medianAllMs": 1247
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 3,
+          "medianReachedMs": 449.5,
+          "medianAllMs": 449.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 646,
+          "medianAllMs": 1419.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 0,
+          "medianReachedMs": 609,
+          "medianAllMs": 722.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 12,
+          "medianReachedMs": 99.5,
+          "medianAllMs": 99.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 15,
+        "local": 27,
+        "high": 18,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 3,
+        "margin": 0.2,
+        "all": true
+      },
+      "A3": 5,
+      "A4": {
+        "clips": 80,
+        "reached": 76,
+        "within150": 41,
+        "medianReachedMs": 99.5,
+        "medianAllMs": 123
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 1,
+          "medianReachedMs": 371,
+          "medianAllMs": 371
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 16,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 13,
+          "medianReachedMs": 46,
+          "medianAllMs": 76
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 15,
+          "within150": 0,
+          "medianReachedMs": 1342,
+          "medianAllMs": 1418.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 1,
+          "medianReachedMs": 449.5,
+          "medianAllMs": 449.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 646,
+          "medianAllMs": 1419.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 0,
+          "medianReachedMs": 609,
+          "medianAllMs": 749.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 11,
+          "medianReachedMs": 101,
+          "medianAllMs": 115.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 15,
+        "local": 27,
+        "high": 18,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 5,
+        "margin": 0.1,
+        "all": true
+      },
+      "A3": 4,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 44,
+        "medianReachedMs": 98,
+        "medianAllMs": 99.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 3,
+          "medianReachedMs": 290.5,
+          "medianAllMs": 290.5
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 16,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 13,
+          "medianReachedMs": 68,
+          "medianAllMs": 76
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 16,
+          "within150": 0,
+          "medianReachedMs": 1072,
+          "medianAllMs": 1247
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 3,
+          "medianReachedMs": 449.5,
+          "medianAllMs": 449.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 646,
+          "medianAllMs": 1419.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 0,
+          "medianReachedMs": 784,
+          "medianAllMs": 810
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 12,
+          "medianReachedMs": 99.5,
+          "medianAllMs": 99.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 15,
+        "local": 27,
+        "high": 18,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 5,
+        "margin": 0.2,
+        "all": true
+      },
+      "A3": 3,
+      "A4": {
+        "clips": 80,
+        "reached": 76,
+        "within150": 41,
+        "medianReachedMs": 99.5,
+        "medianAllMs": 123
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 1,
+          "medianReachedMs": 399,
+          "medianAllMs": 399
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 16,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 13,
+          "medianReachedMs": 46,
+          "medianAllMs": 76
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 15,
+          "within150": 0,
+          "medianReachedMs": 1342,
+          "medianAllMs": 1418.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 1,
+          "medianReachedMs": 449.5,
+          "medianAllMs": 449.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 666,
+          "medianAllMs": 1419.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 0,
+          "medianReachedMs": 784,
+          "medianAllMs": 837
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 11,
+          "medianReachedMs": 101,
+          "medianAllMs": 115.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 15,
+        "local": 27,
+        "high": 18,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 5,
+        "margin": 0.2,
+        "all": false,
+        "otherWindows": 2
+      },
+      "A3": 4,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 41,
+        "medianReachedMs": 116,
+        "medianAllMs": 123
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 1,
+          "medianReachedMs": 286,
+          "medianAllMs": 286
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 16,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 13,
+          "medianReachedMs": 68,
+          "medianAllMs": 76
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 16,
+          "within150": 0,
+          "medianReachedMs": 1182.5,
+          "medianAllMs": 1248.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 1,
+          "medianReachedMs": 449.5,
+          "medianAllMs": 449.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 602,
+          "medianAllMs": 1419.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 0,
+          "medianReachedMs": 645,
+          "medianAllMs": 681.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 11,
+          "medianReachedMs": 115.5,
+          "medianAllMs": 115.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 15,
+        "local": 24,
+        "high": 18,
+        "family": 6
+      },
+      "confirm": null,
+      "A3": 10,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 49,
+        "medianReachedMs": 95,
+        "medianAllMs": 96.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 183.5,
+          "medianAllMs": 183.5
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 17,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 13,
+          "medianReachedMs": 68,
+          "medianAllMs": 76
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 848
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 572.5,
+          "medianAllMs": 572.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 15,
+        "local": 24,
+        "high": 18,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 2,
+        "margin": 0.1,
+        "all": false
+      },
+      "A3": 9,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 49,
+        "medianReachedMs": 95,
+        "medianAllMs": 96.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 17,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 13,
+          "medianReachedMs": 68,
+          "medianAllMs": 76
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 613.5,
+          "medianAllMs": 613.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 15,
+        "local": 24,
+        "high": 18,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 2,
+        "margin": 0.2,
+        "all": false
+      },
+      "A3": 9,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 49,
+        "medianReachedMs": 95,
+        "medianAllMs": 96.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 17,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 13,
+          "medianReachedMs": 68,
+          "medianAllMs": 76
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 613.5,
+          "medianAllMs": 613.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 15,
+        "local": 24,
+        "high": 18,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 3,
+        "margin": 0.1,
+        "all": false
+      },
+      "A3": 8,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 49,
+        "medianReachedMs": 95,
+        "medianAllMs": 96.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 17,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 13,
+          "medianReachedMs": 68,
+          "medianAllMs": 76
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 613.5,
+          "medianAllMs": 613.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 15,
+        "local": 24,
+        "high": 18,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 3,
+        "margin": 0.2,
+        "all": false
+      },
+      "A3": 7,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 49,
+        "medianReachedMs": 95,
+        "medianAllMs": 96.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 17,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 13,
+          "medianReachedMs": 68,
+          "medianAllMs": 76
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 613.5,
+          "medianAllMs": 613.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 15,
+        "local": 24,
+        "high": 18,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 5,
+        "margin": 0.1,
+        "all": false
+      },
+      "A3": 7,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 49,
+        "medianReachedMs": 95,
+        "medianAllMs": 96.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 17,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 13,
+          "medianReachedMs": 68,
+          "medianAllMs": 76
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 613.5,
+          "medianAllMs": 613.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 15,
+        "local": 24,
+        "high": 18,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 5,
+        "margin": 0.2,
+        "all": false
+      },
+      "A3": 6,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 49,
+        "medianReachedMs": 95,
+        "medianAllMs": 96.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 17,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 13,
+          "medianReachedMs": 68,
+          "medianAllMs": 76
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 613.5,
+          "medianAllMs": 613.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 15,
+        "local": 24,
+        "high": 18,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 3,
+        "margin": 0.1,
+        "all": true
+      },
+      "A3": 7,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 44,
+        "medianReachedMs": 98,
+        "medianAllMs": 99.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 3,
+          "medianReachedMs": 290.5,
+          "medianAllMs": 290.5
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 16,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 13,
+          "medianReachedMs": 68,
+          "medianAllMs": 76
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 16,
+          "within150": 0,
+          "medianReachedMs": 1072,
+          "medianAllMs": 1247
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 3,
+          "medianReachedMs": 449.5,
+          "medianAllMs": 449.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 646,
+          "medianAllMs": 1419.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 0,
+          "medianReachedMs": 609,
+          "medianAllMs": 722.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 12,
+          "medianReachedMs": 99.5,
+          "medianAllMs": 99.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 15,
+        "local": 24,
+        "high": 18,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 3,
+        "margin": 0.2,
+        "all": true
+      },
+      "A3": 6,
+      "A4": {
+        "clips": 80,
+        "reached": 76,
+        "within150": 41,
+        "medianReachedMs": 99.5,
+        "medianAllMs": 123
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 1,
+          "medianReachedMs": 371,
+          "medianAllMs": 371
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 16,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 13,
+          "medianReachedMs": 46,
+          "medianAllMs": 76
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 15,
+          "within150": 0,
+          "medianReachedMs": 1342,
+          "medianAllMs": 1418.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 1,
+          "medianReachedMs": 449.5,
+          "medianAllMs": 449.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 646,
+          "medianAllMs": 1419.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 0,
+          "medianReachedMs": 609,
+          "medianAllMs": 749.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 11,
+          "medianReachedMs": 101,
+          "medianAllMs": 115.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 15,
+        "local": 24,
+        "high": 18,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 5,
+        "margin": 0.1,
+        "all": true
+      },
+      "A3": 5,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 44,
+        "medianReachedMs": 98,
+        "medianAllMs": 99.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 3,
+          "medianReachedMs": 290.5,
+          "medianAllMs": 290.5
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 16,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 13,
+          "medianReachedMs": 68,
+          "medianAllMs": 76
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 16,
+          "within150": 0,
+          "medianReachedMs": 1072,
+          "medianAllMs": 1247
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 3,
+          "medianReachedMs": 449.5,
+          "medianAllMs": 449.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 646,
+          "medianAllMs": 1419.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 0,
+          "medianReachedMs": 784,
+          "medianAllMs": 810
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 12,
+          "medianReachedMs": 99.5,
+          "medianAllMs": 99.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 15,
+        "local": 24,
+        "high": 18,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 5,
+        "margin": 0.2,
+        "all": true
+      },
+      "A3": 4,
+      "A4": {
+        "clips": 80,
+        "reached": 76,
+        "within150": 41,
+        "medianReachedMs": 99.5,
+        "medianAllMs": 123
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 1,
+          "medianReachedMs": 399,
+          "medianAllMs": 399
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 16,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 13,
+          "medianReachedMs": 46,
+          "medianAllMs": 76
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 15,
+          "within150": 0,
+          "medianReachedMs": 1342,
+          "medianAllMs": 1418.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 1,
+          "medianReachedMs": 449.5,
+          "medianAllMs": 449.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 666,
+          "medianAllMs": 1419.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 0,
+          "medianReachedMs": 784,
+          "medianAllMs": 837
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 11,
+          "medianReachedMs": 101,
+          "medianAllMs": 115.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 15,
+        "local": 24,
+        "high": 18,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 5,
+        "margin": 0.2,
+        "all": false,
+        "otherWindows": 2
+      },
+      "A3": 5,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 41,
+        "medianReachedMs": 116,
+        "medianAllMs": 123
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 1,
+          "medianReachedMs": 286,
+          "medianAllMs": 286
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 16,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 13,
+          "medianReachedMs": 68,
+          "medianAllMs": 76
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 16,
+          "within150": 0,
+          "medianReachedMs": 1182.5,
+          "medianAllMs": 1248.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 1,
+          "medianReachedMs": 449.5,
+          "medianAllMs": 449.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 602,
+          "medianAllMs": 1419.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 0,
+          "medianReachedMs": 645,
+          "medianAllMs": 681.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 11,
+          "medianReachedMs": 115.5,
+          "medianAllMs": 115.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 15,
+        "local": 24,
+        "high": 15,
+        "family": 6
+      },
+      "confirm": null,
+      "A3": 11,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 49,
+        "medianReachedMs": 95,
+        "medianAllMs": 96.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 183.5,
+          "medianAllMs": 183.5
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 17,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 13,
+          "medianReachedMs": 68,
+          "medianAllMs": 76
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 848
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 572.5,
+          "medianAllMs": 572.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 15,
+        "local": 24,
+        "high": 15,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 2,
+        "margin": 0.1,
+        "all": false
+      },
+      "A3": 10,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 49,
+        "medianReachedMs": 95,
+        "medianAllMs": 96.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 17,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 13,
+          "medianReachedMs": 68,
+          "medianAllMs": 76
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 613.5,
+          "medianAllMs": 613.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 15,
+        "local": 24,
+        "high": 15,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 2,
+        "margin": 0.2,
+        "all": false
+      },
+      "A3": 10,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 49,
+        "medianReachedMs": 95,
+        "medianAllMs": 96.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 17,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 13,
+          "medianReachedMs": 68,
+          "medianAllMs": 76
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 613.5,
+          "medianAllMs": 613.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 15,
+        "local": 24,
+        "high": 15,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 3,
+        "margin": 0.1,
+        "all": false
+      },
+      "A3": 9,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 49,
+        "medianReachedMs": 95,
+        "medianAllMs": 96.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 17,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 13,
+          "medianReachedMs": 68,
+          "medianAllMs": 76
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 613.5,
+          "medianAllMs": 613.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 15,
+        "local": 24,
+        "high": 15,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 3,
+        "margin": 0.2,
+        "all": false
+      },
+      "A3": 8,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 49,
+        "medianReachedMs": 95,
+        "medianAllMs": 96.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 17,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 13,
+          "medianReachedMs": 68,
+          "medianAllMs": 76
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 613.5,
+          "medianAllMs": 613.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 15,
+        "local": 24,
+        "high": 15,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 5,
+        "margin": 0.1,
+        "all": false
+      },
+      "A3": 8,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 49,
+        "medianReachedMs": 95,
+        "medianAllMs": 96.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 17,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 13,
+          "medianReachedMs": 68,
+          "medianAllMs": 76
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 613.5,
+          "medianAllMs": 613.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 15,
+        "local": 24,
+        "high": 15,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 5,
+        "margin": 0.2,
+        "all": false
+      },
+      "A3": 7,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 49,
+        "medianReachedMs": 95,
+        "medianAllMs": 96.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 17,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 13,
+          "medianReachedMs": 68,
+          "medianAllMs": 76
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 613.5,
+          "medianAllMs": 613.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 15,
+        "local": 24,
+        "high": 15,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 3,
+        "margin": 0.1,
+        "all": true
+      },
+      "A3": 8,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 44,
+        "medianReachedMs": 98,
+        "medianAllMs": 99.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 3,
+          "medianReachedMs": 290.5,
+          "medianAllMs": 290.5
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 16,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 13,
+          "medianReachedMs": 68,
+          "medianAllMs": 76
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 16,
+          "within150": 0,
+          "medianReachedMs": 1072,
+          "medianAllMs": 1247
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 3,
+          "medianReachedMs": 449.5,
+          "medianAllMs": 449.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 646,
+          "medianAllMs": 1419.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 0,
+          "medianReachedMs": 609,
+          "medianAllMs": 722.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 12,
+          "medianReachedMs": 99.5,
+          "medianAllMs": 99.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 15,
+        "local": 24,
+        "high": 15,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 3,
+        "margin": 0.2,
+        "all": true
+      },
+      "A3": 7,
+      "A4": {
+        "clips": 80,
+        "reached": 76,
+        "within150": 41,
+        "medianReachedMs": 99.5,
+        "medianAllMs": 123
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 1,
+          "medianReachedMs": 371,
+          "medianAllMs": 371
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 16,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 13,
+          "medianReachedMs": 46,
+          "medianAllMs": 76
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 15,
+          "within150": 0,
+          "medianReachedMs": 1342,
+          "medianAllMs": 1418.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 1,
+          "medianReachedMs": 449.5,
+          "medianAllMs": 449.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 646,
+          "medianAllMs": 1419.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 0,
+          "medianReachedMs": 609,
+          "medianAllMs": 749.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 11,
+          "medianReachedMs": 101,
+          "medianAllMs": 115.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 15,
+        "local": 24,
+        "high": 15,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 5,
+        "margin": 0.1,
+        "all": true
+      },
+      "A3": 6,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 44,
+        "medianReachedMs": 98,
+        "medianAllMs": 99.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 3,
+          "medianReachedMs": 290.5,
+          "medianAllMs": 290.5
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 16,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 13,
+          "medianReachedMs": 68,
+          "medianAllMs": 76
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 16,
+          "within150": 0,
+          "medianReachedMs": 1072,
+          "medianAllMs": 1247
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 3,
+          "medianReachedMs": 449.5,
+          "medianAllMs": 449.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 646,
+          "medianAllMs": 1419.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 0,
+          "medianReachedMs": 784,
+          "medianAllMs": 810
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 12,
+          "medianReachedMs": 99.5,
+          "medianAllMs": 99.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 15,
+        "local": 24,
+        "high": 15,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 5,
+        "margin": 0.2,
+        "all": true
+      },
+      "A3": 5,
+      "A4": {
+        "clips": 80,
+        "reached": 76,
+        "within150": 41,
+        "medianReachedMs": 99.5,
+        "medianAllMs": 123
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 1,
+          "medianReachedMs": 399,
+          "medianAllMs": 399
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 16,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 13,
+          "medianReachedMs": 46,
+          "medianAllMs": 76
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 15,
+          "within150": 0,
+          "medianReachedMs": 1342,
+          "medianAllMs": 1418.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 1,
+          "medianReachedMs": 449.5,
+          "medianAllMs": 449.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 666,
+          "medianAllMs": 1419.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 0,
+          "medianReachedMs": 784,
+          "medianAllMs": 837
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 11,
+          "medianReachedMs": 101,
+          "medianAllMs": 115.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -18,
+        "band": 15,
+        "local": 24,
+        "high": 15,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 5,
+        "margin": 0.2,
+        "all": false,
+        "otherWindows": 2
+      },
+      "A3": 6,
+      "A4": {
+        "clips": 80,
+        "reached": 79,
+        "within150": 41,
+        "medianReachedMs": 116,
+        "medianAllMs": 123
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 1,
+          "medianReachedMs": 286,
+          "medianAllMs": 286
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 16,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 13,
+          "medianReachedMs": 68,
+          "medianAllMs": 76
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 16,
+          "within150": 0,
+          "medianReachedMs": 1182.5,
+          "medianAllMs": 1248.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 1,
+          "medianReachedMs": 449.5,
+          "medianAllMs": 449.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 602,
+          "medianAllMs": 1419.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 0,
+          "medianReachedMs": 645,
+          "medianAllMs": 681.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 11,
+          "medianReachedMs": 115.5,
+          "medianAllMs": 115.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -16,
+        "band": 15,
+        "local": 27,
+        "high": 18,
+        "family": 6
+      },
+      "confirm": null,
+      "A3": 9,
+      "A4": {
+        "clips": 80,
+        "reached": 78,
+        "within150": 46,
+        "medianReachedMs": 99.5,
+        "medianAllMs": 106
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 183.5,
+          "medianAllMs": 183.5
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 16,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 18,
+          "within150": 11,
+          "medianReachedMs": 91,
+          "medianAllMs": 107
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 848
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 572.5,
+          "medianAllMs": 572.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -16,
+        "band": 15,
+        "local": 27,
+        "high": 18,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 2,
+        "margin": 0.1,
+        "all": false
+      },
+      "A3": 8,
+      "A4": {
+        "clips": 80,
+        "reached": 78,
+        "within150": 46,
+        "medianReachedMs": 99.5,
+        "medianAllMs": 106
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 16,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 18,
+          "within150": 11,
+          "medianReachedMs": 91,
+          "medianAllMs": 107
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 613.5,
+          "medianAllMs": 613.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -16,
+        "band": 15,
+        "local": 27,
+        "high": 18,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 2,
+        "margin": 0.2,
+        "all": false
+      },
+      "A3": 8,
+      "A4": {
+        "clips": 80,
+        "reached": 78,
+        "within150": 46,
+        "medianReachedMs": 99.5,
+        "medianAllMs": 106
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 16,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 18,
+          "within150": 11,
+          "medianReachedMs": 91,
+          "medianAllMs": 107
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 613.5,
+          "medianAllMs": 613.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -16,
+        "band": 15,
+        "local": 27,
+        "high": 18,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 3,
+        "margin": 0.1,
+        "all": false
+      },
+      "A3": 7,
+      "A4": {
+        "clips": 80,
+        "reached": 78,
+        "within150": 46,
+        "medianReachedMs": 99.5,
+        "medianAllMs": 106
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 16,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 18,
+          "within150": 11,
+          "medianReachedMs": 91,
+          "medianAllMs": 107
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 613.5,
+          "medianAllMs": 613.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -16,
+        "band": 15,
+        "local": 27,
+        "high": 18,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 3,
+        "margin": 0.2,
+        "all": false
+      },
+      "A3": 6,
+      "A4": {
+        "clips": 80,
+        "reached": 78,
+        "within150": 46,
+        "medianReachedMs": 99.5,
+        "medianAllMs": 106
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 16,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 18,
+          "within150": 11,
+          "medianReachedMs": 91,
+          "medianAllMs": 107
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 613.5,
+          "medianAllMs": 613.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -16,
+        "band": 15,
+        "local": 27,
+        "high": 18,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 5,
+        "margin": 0.1,
+        "all": false
+      },
+      "A3": 6,
+      "A4": {
+        "clips": 80,
+        "reached": 78,
+        "within150": 46,
+        "medianReachedMs": 99.5,
+        "medianAllMs": 106
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 16,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 18,
+          "within150": 11,
+          "medianReachedMs": 91,
+          "medianAllMs": 107
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 613.5,
+          "medianAllMs": 613.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -16,
+        "band": 15,
+        "local": 27,
+        "high": 18,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 5,
+        "margin": 0.2,
+        "all": false
+      },
+      "A3": 5,
+      "A4": {
+        "clips": 80,
+        "reached": 78,
+        "within150": 46,
+        "medianReachedMs": 99.5,
+        "medianAllMs": 106
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 16,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 18,
+          "within150": 11,
+          "medianReachedMs": 91,
+          "medianAllMs": 107
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 613.5,
+          "medianAllMs": 613.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -16,
+        "band": 15,
+        "local": 27,
+        "high": 18,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 3,
+        "margin": 0.1,
+        "all": true
+      },
+      "A3": 6,
+      "A4": {
+        "clips": 80,
+        "reached": 78,
+        "within150": 41,
+        "medianReachedMs": 116,
+        "medianAllMs": 123
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 3,
+          "medianReachedMs": 290.5,
+          "medianAllMs": 290.5
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 15,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 18,
+          "within150": 11,
+          "medianReachedMs": 91,
+          "medianAllMs": 107
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 16,
+          "within150": 0,
+          "medianReachedMs": 1072,
+          "medianAllMs": 1247
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 3,
+          "medianReachedMs": 449.5,
+          "medianAllMs": 449.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 646,
+          "medianAllMs": 1419.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 0,
+          "medianReachedMs": 609,
+          "medianAllMs": 722.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 12,
+          "medianReachedMs": 99.5,
+          "medianAllMs": 99.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -16,
+        "band": 15,
+        "local": 27,
+        "high": 18,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 3,
+        "margin": 0.2,
+        "all": true
+      },
+      "A3": 5,
+      "A4": {
+        "clips": 80,
+        "reached": 75,
+        "within150": 38,
+        "medianReachedMs": 130,
+        "medianAllMs": 190
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 1,
+          "medianReachedMs": 371,
+          "medianAllMs": 371
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 15,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 16,
+          "within150": 11,
+          "medianReachedMs": 81,
+          "medianAllMs": 107
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 15,
+          "within150": 0,
+          "medianReachedMs": 1342,
+          "medianAllMs": 1418.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 1,
+          "medianReachedMs": 449.5,
+          "medianAllMs": 449.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 646,
+          "medianAllMs": 1419.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 0,
+          "medianReachedMs": 609,
+          "medianAllMs": 749.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 11,
+          "medianReachedMs": 101,
+          "medianAllMs": 115.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -16,
+        "band": 15,
+        "local": 27,
+        "high": 18,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 5,
+        "margin": 0.1,
+        "all": true
+      },
+      "A3": 4,
+      "A4": {
+        "clips": 80,
+        "reached": 78,
+        "within150": 41,
+        "medianReachedMs": 116,
+        "medianAllMs": 123
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 3,
+          "medianReachedMs": 290.5,
+          "medianAllMs": 290.5
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 15,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 18,
+          "within150": 11,
+          "medianReachedMs": 91,
+          "medianAllMs": 107
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 16,
+          "within150": 0,
+          "medianReachedMs": 1072,
+          "medianAllMs": 1247
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 3,
+          "medianReachedMs": 449.5,
+          "medianAllMs": 449.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 646,
+          "medianAllMs": 1419.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 0,
+          "medianReachedMs": 784,
+          "medianAllMs": 810
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 12,
+          "medianReachedMs": 99.5,
+          "medianAllMs": 99.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -16,
+        "band": 15,
+        "local": 27,
+        "high": 18,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 5,
+        "margin": 0.2,
+        "all": true
+      },
+      "A3": 3,
+      "A4": {
+        "clips": 80,
+        "reached": 75,
+        "within150": 38,
+        "medianReachedMs": 130,
+        "medianAllMs": 190
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 1,
+          "medianReachedMs": 399,
+          "medianAllMs": 399
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 15,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 16,
+          "within150": 11,
+          "medianReachedMs": 81,
+          "medianAllMs": 107
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 15,
+          "within150": 0,
+          "medianReachedMs": 1342,
+          "medianAllMs": 1418.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 1,
+          "medianReachedMs": 449.5,
+          "medianAllMs": 449.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 666,
+          "medianAllMs": 1419.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 0,
+          "medianReachedMs": 784,
+          "medianAllMs": 837
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 11,
+          "medianReachedMs": 101,
+          "medianAllMs": 115.5
+        }
+      }
+    },
+    {
+      "guard": {
+        "floor": -16,
+        "band": 15,
+        "local": 27,
+        "high": 18,
+        "family": 6
+      },
+      "confirm": {
+        "windows": 5,
+        "margin": 0.2,
+        "all": false,
+        "otherWindows": 2
+      },
+      "A3": 4,
+      "A4": {
+        "clips": 80,
+        "reached": 78,
+        "within150": 38,
+        "medianReachedMs": 169,
+        "medianAllMs": 174.5
+      },
+      "perClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 1,
+          "medianReachedMs": 286,
+          "medianAllMs": 286
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 15,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 18,
+          "within150": 11,
+          "medianReachedMs": 91,
+          "medianAllMs": 107
+        },
+        "chewing": {
+          "clips": 20,
+          "reached": 16,
+          "within150": 0,
+          "medianReachedMs": 1182.5,
+          "medianAllMs": 1248.5
+        },
+        "dog_bark": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 1,
+          "medianReachedMs": 449.5,
+          "medianAllMs": 449.5
+        },
+        "siren": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 602,
+          "medianAllMs": 1419.5
+        },
+        "baby_cry": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 0,
+          "medianReachedMs": 645,
+          "medianAllMs": 681.5
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 11,
+          "medianReachedMs": 115.5,
+          "medianAllMs": 115.5
+        }
+      }
+    }
+  ]
+}

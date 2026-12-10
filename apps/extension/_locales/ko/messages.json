@@ -1,0 +1,152 @@
+{
+  "description": {
+    "message": "선택한 소리가 들리는 동안 탭 음량을 줄입니다."
+  },
+  "activate": {
+    "message": "이 탭에서 시작"
+  },
+  "thisTab": {
+    "message": "이 탭의 소리 조절"
+  },
+  "settings": {
+    "message": "소리 설정"
+  },
+  "fault": {
+    "message": "감지기 오류 · 안전 음량"
+  },
+  "duck": {
+    "message": "음량 조절 중"
+  },
+  "active": {
+    "message": "듣는 중"
+  },
+  "inactive": {
+    "message": "꺼짐"
+  },
+  "stop": {
+    "message": "이 탭에서 끄기"
+  },
+  "preset": {
+    "message": "프리셋"
+  },
+  "startle": {
+    "message": "갑작스러운 소리"
+  },
+  "chewingOnly": {
+    "message": "씹는 소리"
+  },
+  "pets": {
+    "message": "반려견과 사이렌"
+  },
+  "custom": {
+    "message": "직접 설정"
+  },
+  "sound": {
+    "message": "소리 종류"
+  },
+  "action": {
+    "message": "동작"
+  },
+  "sensitivity": {
+    "message": "민감도"
+  },
+  "mute": {
+    "message": "음소거"
+  },
+  "reduce": {
+    "message": "음량 줄이기"
+  },
+  "level": {
+    "message": "남길 음량"
+  },
+  "low": {
+    "message": "낮음"
+  },
+  "med": {
+    "message": "중간"
+  },
+  "high": {
+    "message": "높음"
+  },
+  "scream": {
+    "message": "비명"
+  },
+  "gunshot": {
+    "message": "총성"
+  },
+  "explosion": {
+    "message": "폭발음"
+  },
+  "chewing": {
+    "message": "씹는 소리"
+  },
+  "dog_bark": {
+    "message": "개 짖는 소리"
+  },
+  "siren": {
+    "message": "사이렌"
+  },
+  "baby_cry": {
+    "message": "아기 울음"
+  },
+  "glass_break": {
+    "message": "유리 깨지는 소리"
+  },
+  "advanced": {
+    "message": "고급 설정"
+  },
+  "guard": {
+    "message": "갑자기 커지는 소리 먼저 줄이기"
+  },
+  "delay": {
+    "message": "소리 지연"
+  },
+  "delayHelp": {
+    "message": "지연을 늘리면 감지가 시작될 시간을 벌지만, 화면보다 소리가 늦게 들립니다."
+  },
+  "noAction": {
+    "message": "아직 조절한 소리가 없습니다."
+  },
+  "lastMute": {
+    "message": "{time} · {name} 음소거"
+  },
+  "lastReduce": {
+    "message": "{time} · {name} 음량을 {level}%로 줄임"
+  },
+  "transient": {
+    "message": "갑작스러운 소리"
+  },
+  "captureError": {
+    "message": "이 탭의 소리 조절 상태를 확인해 주세요"
+  },
+  "limit": {
+    "message": "동시에 3개 탭까지 사용할 수 있습니다."
+  },
+  "noTab": {
+    "message": "열려 있는 탭을 확인해 주세요."
+  },
+  "sessionTitle": {
+    "message": "이 탭에서 줄인 소리"
+  },
+  "recentEvents": {
+    "message": "최근 5건"
+  },
+  "compare": {
+    "message": "원본 듣기"
+  },
+  "compareHelp": {
+    "message": "버튼을 누르는 동안 원래 음량으로 듣습니다."
+  },
+  "comparing": {
+    "message": "원래 음량으로 재생 중"
+  },
+  "videoTime": {
+    "message": "영상"
+  },
+  "localTime": {
+    "message": "시각"
+  },
+  "overlay": {
+    "message": "영상 위에 소리와 음량 표시"
+  }
+}

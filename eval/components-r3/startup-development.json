@@ -1,0 +1,118 @@
+{
+  "stimulus": "Local continuous 800 Hz point with uncaptured 2200 Hz control, actual toolbar activation. All target gains unity. Fresh isolated installed Chrome profile each time.",
+  "candidate": "Identical archived source and frozen 0.8.1 model, with the first full interactive AudioContext pre-created when its offscreen document loads and a zero source starting the renderer until the graph claims it.",
+  "adoptionRule": "Require a consistent >=3 ms reduction within all three paired developmental profiles; no source audio, model or holdout metrics used.",
+  "chronologicalProfiles": [
+    {
+      "archive": "selective-hush-components-0.8.1.0.zip",
+      "sha256": "faa90548d5aff0c18fe668082e5cab2b8c871e7666c16dccf9fa27a6d7d66b1f",
+      "browser": "157.0.8103.79",
+      "active": true,
+      "ready": true,
+      "metrics": {
+        "sampleRate": 48000,
+        "totalFrames": 146880,
+        "hopMs": 1.0,
+        "controlCoverage": 1.0,
+        "longestTestBelowMinus30dBMs": 94.0,
+        "longestTestBelowMinus6dBMs": 104.0,
+        "settledChangeDb": -7.307509226547293e-06,
+        "method": "10 ms integral-cycle projections at 1 ms hops; require simultaneous uncaptured 2200 Hz control."
+      },
+      "variant": "old"
+    },
+    {
+      "archive": "components-r3-prewarm.zip",
+      "sha256": "6040f1ebc0d8d03495cfa8146e10ac06fdc288fcb7c59c3d75ebba7e15e1c05b",
+      "browser": "157.0.8103.79",
+      "active": true,
+      "ready": true,
+      "metrics": {
+        "sampleRate": 48000,
+        "totalFrames": 146880,
+        "hopMs": 1.0,
+        "controlCoverage": 1.0,
+        "longestTestBelowMinus30dBMs": 97.0,
+        "longestTestBelowMinus6dBMs": 107.0,
+        "settledChangeDb": 1.6351569131133765e-05,
+        "method": "10 ms integral-cycle projections at 1 ms hops; require simultaneous uncaptured 2200 Hz control."
+      },
+      "variant": "warm"
+    },
+    {
+      "archive": "components-r3-prewarm.zip",
+      "sha256": "6040f1ebc0d8d03495cfa8146e10ac06fdc288fcb7c59c3d75ebba7e15e1c05b",
+      "browser": "157.0.8103.79",
+      "active": true,
+      "ready": true,
+      "metrics": {
+        "sampleRate": 48000,
+        "totalFrames": 146880,
+        "hopMs": 1.0,
+        "controlCoverage": 1.0,
+        "longestTestBelowMinus30dBMs": 105.0,
+        "longestTestBelowMinus6dBMs": 115.0,
+        "settledChangeDb": 7.466958212934291e-06,
+        "method": "10 ms integral-cycle projections at 1 ms hops; require simultaneous uncaptured 2200 Hz control."
+      },
+      "variant": "warm"
+    },
+    {
+      "archive": "selective-hush-components-0.8.1.0.zip",
+      "sha256": "faa90548d5aff0c18fe668082e5cab2b8c871e7666c16dccf9fa27a6d7d66b1f",
+      "browser": "157.0.8103.79",
+      "active": true,
+      "ready": true,
+      "metrics": {
+        "sampleRate": 48000,
+        "totalFrames": 147360,
+        "hopMs": 1.0,
+        "controlCoverage": 1.0,
+        "longestTestBelowMinus30dBMs": 104.0,
+        "longestTestBelowMinus6dBMs": 114.0,
+        "settledChangeDb": -5.819453011401992e-06,
+        "method": "10 ms integral-cycle projections at 1 ms hops; require simultaneous uncaptured 2200 Hz control."
+      },
+      "variant": "old"
+    },
+    {
+      "archive": "selective-hush-components-0.8.1.0.zip",
+      "sha256": "faa90548d5aff0c18fe668082e5cab2b8c871e7666c16dccf9fa27a6d7d66b1f",
+      "browser": "157.0.8103.79",
+      "active": true,
+      "ready": true,
+      "metrics": {
+        "sampleRate": 48000,
+        "totalFrames": 146880,
+        "hopMs": 1.0,
+        "controlCoverage": 1.0,
+        "longestTestBelowMinus30dBMs": 104.0,
+        "longestTestBelowMinus6dBMs": 114.0,
+        "settledChangeDb": -8.940379390968993e-06,
+        "method": "10 ms integral-cycle projections at 1 ms hops; require simultaneous uncaptured 2200 Hz control."
+      },
+      "variant": "old"
+    },
+    {
+      "archive": "components-r3-prewarm.zip",
+      "sha256": "6040f1ebc0d8d03495cfa8146e10ac06fdc288fcb7c59c3d75ebba7e15e1c05b",
+      "browser": "157.0.8103.79",
+      "active": true,
+      "ready": true,
+      "metrics": {
+        "sampleRate": 48000,
+        "totalFrames": 147360,
+        "hopMs": 1.0,
+        "controlCoverage": 1.0,
+        "longestTestBelowMinus30dBMs": 96.0,
+        "longestTestBelowMinus6dBMs": 106.0,
+        "settledChangeDb": 8.988479689917575e-06,
+        "method": "10 ms integral-cycle projections at 1 ms hops; require simultaneous uncaptured 2200 Hz control."
+      },
+      "variant": "warm"
+    }
+  ],
+  "medianOldMs": 104.0,
+  "medianPreparedMs": 97.0,
+  "decision": "Retain current graph initialization. Two of the three pairs were slightly slower despite a lower median in the prewarm control."
+}

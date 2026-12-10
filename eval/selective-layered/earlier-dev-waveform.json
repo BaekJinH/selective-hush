@@ -1,0 +1,2070 @@
+{
+  "seed": 988169,
+  "modelSha256": "dc7f8a2d556dc7a3b57fa79d41ec52fbb41b0bac7edefe99cca3451919b84620",
+  "sampleRate": 48000,
+  "setting": 0.15,
+  "summary": {
+    "v2": {
+      "residualVsBedDb": -11.065498092626797,
+      "idealErrorVsUnprocessedDb": -0.4131259620189667,
+      "actualShotDb": -0.49035773018152556,
+      "actualBedDb": -0.1466899280951438
+    },
+    "v3": {
+      "residualVsBedDb": -9.745761791459682,
+      "idealErrorVsUnprocessedDb": -2.69210147857666,
+      "actualShotDb": -2.5134355869679315,
+      "actualBedDb": -0.725931050636249
+    }
+  },
+  "rows": [
+    {
+      "index": 0,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -31.11983279659714,
+        "idealErrorVsUnprocessedDb": -0.04086942970752716,
+        "actualShotDb": -0.03724009563492715,
+        "actualBedDb": -0.02346606429428218
+      },
+      "v3": {
+        "residualVsBedDb": -16.128071487546315,
+        "idealErrorVsUnprocessedDb": -1.6441593170166016,
+        "actualShotDb": -1.542364752241872,
+        "actualBedDb": -1.0194567498792682
+      }
+    },
+    {
+      "index": 1,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -0.2714666047702048,
+        "idealErrorVsUnprocessedDb": -3.690154552459717,
+        "actualShotDb": -4.997659826502334,
+        "actualBedDb": -0.055576513961623705
+      },
+      "v3": {
+        "residualVsBedDb": -4.014248359033871,
+        "idealErrorVsUnprocessedDb": -7.170238018035889,
+        "actualShotDb": -7.613961775458095,
+        "actualBedDb": -2.4741757784133163
+      }
+    },
+    {
+      "index": 2,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": 0.9996803639132159,
+        "idealErrorVsUnprocessedDb": -1.2593348026275635,
+        "actualShotDb": -1.5706650084399556,
+        "actualBedDb": -0.5279671014093088
+      },
+      "v3": {
+        "residualVsBedDb": -3.5819668225224217,
+        "idealErrorVsUnprocessedDb": -5.761976718902588,
+        "actualShotDb": -5.107881061581264,
+        "actualBedDb": -3.167256718233686
+      }
+    },
+    {
+      "index": 3,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -37.05178868040593,
+        "idealErrorVsUnprocessedDb": -0.02500234916806221,
+        "actualShotDb": -0.022399479745364367,
+        "actualBedDb": -0.012442905023516661
+      },
+      "v3": {
+        "residualVsBedDb": -17.32114417893098,
+        "idealErrorVsUnprocessedDb": -2.1021292209625244,
+        "actualShotDb": -2.001110179098229,
+        "actualBedDb": -0.7516333309475767
+      }
+    },
+    {
+      "index": 4,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -3.4558046605551733,
+        "idealErrorVsUnprocessedDb": -2.3601083755493164,
+        "actualShotDb": -2.731007773134369,
+        "actualBedDb": -1.0198456911169536
+      },
+      "v3": {
+        "residualVsBedDb": -4.8897821887480655,
+        "idealErrorVsUnprocessedDb": -6.622400283813477,
+        "actualShotDb": -6.755584488043869,
+        "actualBedDb": -1.2996523297716358
+      }
+    },
+    {
+      "index": 5,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -147.51064522250164,
+        "idealErrorVsUnprocessedDb": -5.17719399795169e-07,
+        "actualShotDb": 2.8529126643011143e-09,
+        "actualBedDb": 8.921340550514259e-10
+      },
+      "v3": {
+        "residualVsBedDb": -10.657442534387842,
+        "idealErrorVsUnprocessedDb": -5.012560844421387,
+        "actualShotDb": -5.044375047903708,
+        "actualBedDb": -0.389366793330318
+      }
+    },
+    {
+      "index": 6,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -1.3103707988293762,
+        "idealErrorVsUnprocessedDb": -0.48257386684417725,
+        "actualShotDb": -0.5666679609653149,
+        "actualBedDb": -1.9082688322976318
+      },
+      "v3": {
+        "residualVsBedDb": -0.34620965475371235,
+        "idealErrorVsUnprocessedDb": -1.6841329336166382,
+        "actualShotDb": -1.6658616199306238,
+        "actualBedDb": -1.684831252832372
+      }
+    },
+    {
+      "index": 7,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -150.56206012883206,
+        "idealErrorVsUnprocessedDb": 0.0,
+        "actualShotDb": 1.4956969730095003e-09,
+        "actualBedDb": 8.149550706008845e-10
+      },
+      "v3": {
+        "residualVsBedDb": -30.0441453353228,
+        "idealErrorVsUnprocessedDb": -0.5633311867713928,
+        "actualShotDb": -0.5046109933504548,
+        "actualBedDb": -0.11251105783495072
+      }
+    },
+    {
+      "index": 8,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -11.400725583674937,
+        "idealErrorVsUnprocessedDb": -0.03070889413356781,
+        "actualShotDb": -0.03755129322811495,
+        "actualBedDb": -0.18552734624543485
+      },
+      "v3": {
+        "residualVsBedDb": -1.8101972064143168,
+        "idealErrorVsUnprocessedDb": -3.2519712448120117,
+        "actualShotDb": -2.9184359136462823,
+        "actualBedDb": -2.9838369780272602
+      }
+    },
+    {
+      "index": 9,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -9.023499698284237,
+        "idealErrorVsUnprocessedDb": -0.1386270821094513,
+        "actualShotDb": -0.15960636505461478,
+        "actualBedDb": -0.3618457005680203
+      },
+      "v3": {
+        "residualVsBedDb": -0.49570987227041535,
+        "idealErrorVsUnprocessedDb": -4.336460590362549,
+        "actualShotDb": -4.517532005600909,
+        "actualBedDb": -3.8104082268531743
+      }
+    },
+    {
+      "index": 10,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -16.215241777718894,
+        "idealErrorVsUnprocessedDb": -0.0655740350484848,
+        "actualShotDb": -0.07711447718928985,
+        "actualBedDb": -0.03284098442661368
+      },
+      "v3": {
+        "residualVsBedDb": -5.62620510414892,
+        "idealErrorVsUnprocessedDb": -2.879045009613037,
+        "actualShotDb": -2.8624992962533256,
+        "actualBedDb": -0.7361343700814321
+      }
+    },
+    {
+      "index": 11,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -0.9695514534986781,
+        "idealErrorVsUnprocessedDb": -0.45104745030403137,
+        "actualShotDb": -0.5559673990622352,
+        "actualBedDb": -0.4190360274639296
+      },
+      "v3": {
+        "residualVsBedDb": -3.749842124164979,
+        "idealErrorVsUnprocessedDb": -2.852957010269165,
+        "actualShotDb": -2.5223767901062444,
+        "actualBedDb": -2.0944347835245662
+      }
+    },
+    {
+      "index": 12,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -12.661132170822501,
+        "idealErrorVsUnprocessedDb": -0.5424020886421204,
+        "actualShotDb": -0.6538813865121833,
+        "actualBedDb": -0.06754537561704126
+      },
+      "v3": {
+        "residualVsBedDb": -12.391613084926703,
+        "idealErrorVsUnprocessedDb": -2.576871395111084,
+        "actualShotDb": -2.46451385046115,
+        "actualBedDb": -0.23717442981125703
+      }
+    },
+    {
+      "index": 13,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -4.882933655710065,
+        "idealErrorVsUnprocessedDb": -4.040068626403809,
+        "actualShotDb": -5.287928098753874,
+        "actualBedDb": -3.0965977976417296
+      },
+      "v3": {
+        "residualVsBedDb": -10.047648272823068,
+        "idealErrorVsUnprocessedDb": -4.732643127441406,
+        "actualShotDb": -4.74505047695806,
+        "actualBedDb": -3.047426958099994
+      }
+    },
+    {
+      "index": 14,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -142.83367733046217,
+        "idealErrorVsUnprocessedDb": 0.0,
+        "actualShotDb": 5.9972470165161896e-09,
+        "actualBedDb": 1.6248223480449634e-08
+      },
+      "v3": {
+        "residualVsBedDb": -8.643483051330556,
+        "idealErrorVsUnprocessedDb": -2.743067502975464,
+        "actualShotDb": -2.4783847505865646,
+        "actualBedDb": -0.4580399016464049
+      }
+    },
+    {
+      "index": 15,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": 2.3699240981080876,
+        "idealErrorVsUnprocessedDb": -6.046915531158447,
+        "actualShotDb": -7.658282536149739,
+        "actualBedDb": -3.815735084714148
+      },
+      "v3": {
+        "residualVsBedDb": -1.624799601201321,
+        "idealErrorVsUnprocessedDb": -7.324895858764648,
+        "actualShotDb": -6.996557411976289,
+        "actualBedDb": -2.8982190097688814
+      }
+    },
+    {
+      "index": 16,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -16.6433630956928,
+        "idealErrorVsUnprocessedDb": -0.2511381506919861,
+        "actualShotDb": -0.28486150472714084,
+        "actualBedDb": -0.012921587116975507
+      },
+      "v3": {
+        "residualVsBedDb": -14.317363176593359,
+        "idealErrorVsUnprocessedDb": -1.7437622547149658,
+        "actualShotDb": -1.629944349303967,
+        "actualBedDb": -0.0918381459319629
+      }
+    },
+    {
+      "index": 17,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -12.478153350352786,
+        "idealErrorVsUnprocessedDb": -0.6395703554153442,
+        "actualShotDb": -0.7663291732951867,
+        "actualBedDb": -0.5421523370419393
+      },
+      "v3": {
+        "residualVsBedDb": -14.865799609912386,
+        "idealErrorVsUnprocessedDb": -2.441225290298462,
+        "actualShotDb": -2.4517391394038,
+        "actualBedDb": -1.9749417733711294
+      }
+    },
+    {
+      "index": 18,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -6.829492833940924,
+        "idealErrorVsUnprocessedDb": -2.2959518432617188,
+        "actualShotDb": -3.433636656574899,
+        "actualBedDb": -1.6235782254155087
+      },
+      "v3": {
+        "residualVsBedDb": -8.903432015312735,
+        "idealErrorVsUnprocessedDb": -4.779258728027344,
+        "actualShotDb": -6.1550808284894165,
+        "actualBedDb": -2.59310889302579
+      }
+    },
+    {
+      "index": 19,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -29.607311044706883,
+        "idealErrorVsUnprocessedDb": 0.004849874414503574,
+        "actualShotDb": -0.007839522890974662,
+        "actualBedDb": -0.20403356879247503
+      },
+      "v3": {
+        "residualVsBedDb": -25.873120305510465,
+        "idealErrorVsUnprocessedDb": -0.17088033258914948,
+        "actualShotDb": -0.16431712832301587,
+        "actualBedDb": -0.1537955536912048
+      }
+    },
+    {
+      "index": 20,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -150.36580069255226,
+        "idealErrorVsUnprocessedDb": -5.17719399795169e-07,
+        "actualShotDb": -5.219624921644474e-10,
+        "actualBedDb": 1.4669735152071345e-10
+      },
+      "v3": {
+        "residualVsBedDb": -26.86677685992437,
+        "idealErrorVsUnprocessedDb": -0.48244571685791016,
+        "actualShotDb": -0.4508359556681215,
+        "actualBedDb": -0.04004549614149931
+      }
+    },
+    {
+      "index": 21,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -146.67177832657822,
+        "idealErrorVsUnprocessedDb": 0.0,
+        "actualShotDb": -2.594496047980047e-09,
+        "actualBedDb": 1.428573029999113e-08
+      },
+      "v3": {
+        "residualVsBedDb": -11.940600132876833,
+        "idealErrorVsUnprocessedDb": -3.1040170192718506,
+        "actualShotDb": -2.940375027536607,
+        "actualBedDb": -0.020092396379541168
+      }
+    },
+    {
+      "index": 22,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -13.771155058266316,
+        "idealErrorVsUnprocessedDb": -0.37812694907188416,
+        "actualShotDb": -0.45463633112144697,
+        "actualBedDb": -0.1445078047603694
+      },
+      "v3": {
+        "residualVsBedDb": -20.797746753070637,
+        "idealErrorVsUnprocessedDb": -0.7183670401573181,
+        "actualShotDb": -0.6384787933956794,
+        "actualBedDb": -0.3168748018902912
+      }
+    },
+    {
+      "index": 23,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -8.024321741629105,
+        "idealErrorVsUnprocessedDb": -0.9352132678031921,
+        "actualShotDb": -1.2698048188121542,
+        "actualBedDb": -0.40677758692738925
+      },
+      "v3": {
+        "residualVsBedDb": -43.1878073563928,
+        "idealErrorVsUnprocessedDb": -0.03137502446770668,
+        "actualShotDb": -0.02670707627380718,
+        "actualBedDb": -0.016507694915582426
+      }
+    },
+    {
+      "index": 24,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -149.54755212521238,
+        "idealErrorVsUnprocessedDb": -5.17719399795169e-07,
+        "actualShotDb": 6.456018095939678e-10,
+        "actualBedDb": 1.2195367304910004e-09
+      },
+      "v3": {
+        "residualVsBedDb": -22.89614163545479,
+        "idealErrorVsUnprocessedDb": -0.6293262243270874,
+        "actualShotDb": -0.5987413796810506,
+        "actualBedDb": -0.2328496952201733
+      }
+    },
+    {
+      "index": 25,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": 0.4828858568332435,
+        "idealErrorVsUnprocessedDb": -3.1261749267578125,
+        "actualShotDb": -4.191578645196825,
+        "actualBedDb": -0.40699579105460576
+      },
+      "v3": {
+        "residualVsBedDb": -3.29710803339953,
+        "idealErrorVsUnprocessedDb": -5.7955780029296875,
+        "actualShotDb": -5.808043366128587,
+        "actualBedDb": -1.2558544777403589
+      }
+    },
+    {
+      "index": 26,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -7.5689841128687565,
+        "idealErrorVsUnprocessedDb": -3.522949695587158,
+        "actualShotDb": -7.635397668097733,
+        "actualBedDb": -6.918162689634183
+      },
+      "v3": {
+        "residualVsBedDb": -10.589265304524545,
+        "idealErrorVsUnprocessedDb": -3.8270554542541504,
+        "actualShotDb": -4.124987962514032,
+        "actualBedDb": -2.3852897330765304
+      }
+    },
+    {
+      "index": 27,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": 3.801616824625767,
+        "idealErrorVsUnprocessedDb": -3.2676215171813965,
+        "actualShotDb": -3.9900298444911257,
+        "actualBedDb": -0.14887205142991825
+      },
+      "v3": {
+        "residualVsBedDb": 0.372553776955168,
+        "idealErrorVsUnprocessedDb": -7.836032390594482,
+        "actualShotDb": -7.707228810391589,
+        "actualBedDb": -1.3583206676496902
+      }
+    },
+    {
+      "index": 28,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -7.441006034269687,
+        "idealErrorVsUnprocessedDb": -0.35870128870010376,
+        "actualShotDb": -0.38442535194666055,
+        "actualBedDb": -0.16054801029537627
+      },
+      "v3": {
+        "residualVsBedDb": -1.482326932753256,
+        "idealErrorVsUnprocessedDb": -3.4862077236175537,
+        "actualShotDb": -3.5451232947649647,
+        "actualBedDb": -1.5577311514526353
+      }
+    },
+    {
+      "index": 29,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -6.9138220219927335,
+        "idealErrorVsUnprocessedDb": -0.3492282032966614,
+        "actualShotDb": -0.48719139506387266,
+        "actualBedDb": -0.045392791210012017
+      },
+      "v3": {
+        "residualVsBedDb": -9.673476633714234,
+        "idealErrorVsUnprocessedDb": -0.8691210150718689,
+        "actualShotDb": -0.845390942863209,
+        "actualBedDb": -0.10641950835162645
+      }
+    },
+    {
+      "index": 30,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -0.9074210940338914,
+        "idealErrorVsUnprocessedDb": -0.7447128295898438,
+        "actualShotDb": -0.9174835081321442,
+        "actualBedDb": -0.10620331661850121
+      },
+      "v3": {
+        "residualVsBedDb": -3.345959738001196,
+        "idealErrorVsUnprocessedDb": -3.4435057640075684,
+        "actualShotDb": -3.123872815263609,
+        "actualBedDb": -1.2935934089930923
+      }
+    },
+    {
+      "index": 31,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -0.6453960932466501,
+        "idealErrorVsUnprocessedDb": -2.9961953163146973,
+        "actualShotDb": -3.6531346208094346,
+        "actualBedDb": -2.47588217330916
+      },
+      "v3": {
+        "residualVsBedDb": -3.0097651361277316,
+        "idealErrorVsUnprocessedDb": -7.103159427642822,
+        "actualShotDb": -7.433835166717805,
+        "actualBedDb": -2.6430072031449505
+      }
+    },
+    {
+      "index": 32,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -0.6994364679127574,
+        "idealErrorVsUnprocessedDb": -3.128788709640503,
+        "actualShotDb": -3.281842214367367,
+        "actualBedDb": -1.094610895999229
+      },
+      "v3": {
+        "residualVsBedDb": -2.9072555676226615,
+        "idealErrorVsUnprocessedDb": -6.137880325317383,
+        "actualShotDb": -5.704160347792947,
+        "actualBedDb": -1.3707540176480166
+      }
+    },
+    {
+      "index": 33,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -150.2960968017578,
+        "idealErrorVsUnprocessedDb": -2.588596998975845e-07,
+        "actualShotDb": -2.112282169313335e-10,
+        "actualBedDb": 4.758687963101213e-09
+      },
+      "v3": {
+        "residualVsBedDb": -22.206480920514892,
+        "idealErrorVsUnprocessedDb": -0.55577552318573,
+        "actualShotDb": -0.6336607616727958,
+        "actualBedDb": -0.09804942773446644
+      }
+    },
+    {
+      "index": 34,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -13.352070276634224,
+        "idealErrorVsUnprocessedDb": -0.47701510787010193,
+        "actualShotDb": -0.4779497397978954,
+        "actualBedDb": -0.11064090416721478
+      },
+      "v3": {
+        "residualVsBedDb": -10.219523805387835,
+        "idealErrorVsUnprocessedDb": -1.8694673776626587,
+        "actualShotDb": -1.7760536789506611,
+        "actualBedDb": -0.4308263992867071
+      }
+    },
+    {
+      "index": 35,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -8.641430432791417,
+        "idealErrorVsUnprocessedDb": -0.7061788439750671,
+        "actualShotDb": -0.9844047661101585,
+        "actualBedDb": -0.1396731210135966
+      },
+      "v3": {
+        "residualVsBedDb": -6.507351716193114,
+        "idealErrorVsUnprocessedDb": -2.802583694458008,
+        "actualShotDb": -3.4009897085274647,
+        "actualBedDb": -0.3743816714962591
+      }
+    },
+    {
+      "index": 36,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -29.726180375718595,
+        "idealErrorVsUnprocessedDb": -0.06517854332923889,
+        "actualShotDb": -0.06469904629998446,
+        "actualBedDb": -0.005686416365420222
+      },
+      "v3": {
+        "residualVsBedDb": -18.525354416727456,
+        "idealErrorVsUnprocessedDb": -1.7539098262786865,
+        "actualShotDb": -1.6527604885736844,
+        "actualBedDb": -0.22738946762941134
+      }
+    },
+    {
+      "index": 37,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -15.950127175605376,
+        "idealErrorVsUnprocessedDb": 0.03948759287595749,
+        "actualShotDb": -0.2729199269041909,
+        "actualBedDb": -0.3598310919150138
+      },
+      "v3": {
+        "residualVsBedDb": -20.360976572533296,
+        "idealErrorVsUnprocessedDb": -1.2907063961029053,
+        "actualShotDb": -1.2284691566581603,
+        "actualBedDb": -0.23656534029320792
+      }
+    },
+    {
+      "index": 38,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -10.311581119879747,
+        "idealErrorVsUnprocessedDb": -0.8007901310920715,
+        "actualShotDb": -0.9555742265091132,
+        "actualBedDb": -0.0031854382232174598
+      },
+      "v3": {
+        "residualVsBedDb": -8.61240594197213,
+        "idealErrorVsUnprocessedDb": -7.21189022064209,
+        "actualShotDb": -7.595245036669961,
+        "actualBedDb": -0.036781825122582316
+      }
+    },
+    {
+      "index": 39,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -7.576756658871805,
+        "idealErrorVsUnprocessedDb": -1.7515109777450562,
+        "actualShotDb": -2.5016124983067134,
+        "actualBedDb": -1.300817915275931
+      },
+      "v3": {
+        "residualVsBedDb": -12.04760828116945,
+        "idealErrorVsUnprocessedDb": -2.2432408332824707,
+        "actualShotDb": -2.251563436750978,
+        "actualBedDb": -0.7883414149243775
+      }
+    },
+    {
+      "index": 40,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -21.729942374579228,
+        "idealErrorVsUnprocessedDb": -0.024662598967552185,
+        "actualShotDb": -0.17944337299141677,
+        "actualBedDb": -0.09087580615951457
+      },
+      "v3": {
+        "residualVsBedDb": -21.37817910475517,
+        "idealErrorVsUnprocessedDb": -0.33602529764175415,
+        "actualShotDb": -0.6610308053950587,
+        "actualBedDb": -0.8053390576216856
+      }
+    },
+    {
+      "index": 41,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": 3.716035062147937,
+        "idealErrorVsUnprocessedDb": -4.070831298828125,
+        "actualShotDb": -4.3495883362570344,
+        "actualBedDb": -0.31894133076813486
+      },
+      "v3": {
+        "residualVsBedDb": -0.7859094115262931,
+        "idealErrorVsUnprocessedDb": -9.823631286621094,
+        "actualShotDb": -8.611589899172321,
+        "actualBedDb": -0.949060799605772
+      }
+    },
+    {
+      "index": 42,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -13.696948558597796,
+        "idealErrorVsUnprocessedDb": -0.31058940291404724,
+        "actualShotDb": -0.39085955451662185,
+        "actualBedDb": -0.2192223348787694
+      },
+      "v3": {
+        "residualVsBedDb": -14.328371093203348,
+        "idealErrorVsUnprocessedDb": -2.279048204421997,
+        "actualShotDb": -2.0662380873700856,
+        "actualBedDb": -0.2659546070461654
+      }
+    },
+    {
+      "index": 43,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -13.031829019154078,
+        "idealErrorVsUnprocessedDb": -0.606194794178009,
+        "actualShotDb": -0.6390543056302199,
+        "actualBedDb": -0.028806675439433722
+      },
+      "v3": {
+        "residualVsBedDb": -9.54316005525583,
+        "idealErrorVsUnprocessedDb": -6.195290565490723,
+        "actualShotDb": -5.9445374589509425,
+        "actualBedDb": -0.11567589304402603
+      }
+    },
+    {
+      "index": 44,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -4.652486423228226,
+        "idealErrorVsUnprocessedDb": -1.6996692419052124,
+        "actualShotDb": -2.017894258041543,
+        "actualBedDb": -0.8631576332907334
+      },
+      "v3": {
+        "residualVsBedDb": -6.439043575298534,
+        "idealErrorVsUnprocessedDb": -2.3461735248565674,
+        "actualShotDb": -2.399436668487536,
+        "actualBedDb": -0.7904134788452011
+      }
+    },
+    {
+      "index": 45,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -12.848735101427046,
+        "idealErrorVsUnprocessedDb": -0.1288021206855774,
+        "actualShotDb": -0.1496687329507338,
+        "actualBedDb": -0.14164189133565108
+      },
+      "v3": {
+        "residualVsBedDb": -6.856657098393254,
+        "idealErrorVsUnprocessedDb": -12.203248977661133,
+        "actualShotDb": -11.729396443047076,
+        "actualBedDb": -0.8847333542134532
+      }
+    },
+    {
+      "index": 46,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -11.806288868199683,
+        "idealErrorVsUnprocessedDb": -1.047546625137329,
+        "actualShotDb": -1.1687186542683143,
+        "actualBedDb": -0.06505350363054213
+      },
+      "v3": {
+        "residualVsBedDb": -14.089771456156539,
+        "idealErrorVsUnprocessedDb": -2.1638669967651367,
+        "actualShotDb": -2.040834200454549,
+        "actualBedDb": -0.5587342847190366
+      }
+    },
+    {
+      "index": 47,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -14.352626413157772,
+        "idealErrorVsUnprocessedDb": -0.3879803419113159,
+        "actualShotDb": -0.41355091273902156,
+        "actualBedDb": -0.3399354105706124
+      },
+      "v3": {
+        "residualVsBedDb": -16.28496380643525,
+        "idealErrorVsUnprocessedDb": -1.3679426908493042,
+        "actualShotDb": -1.2200968730476796,
+        "actualBedDb": -0.47788681213346235
+      }
+    },
+    {
+      "index": 48,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -18.66993122819596,
+        "idealErrorVsUnprocessedDb": -0.23402589559555054,
+        "actualShotDb": -0.25550286173601866,
+        "actualBedDb": -0.1326188350507061
+      },
+      "v3": {
+        "residualVsBedDb": -14.548311236573744,
+        "idealErrorVsUnprocessedDb": -1.6351467370986938,
+        "actualShotDb": -1.574377764711366,
+        "actualBedDb": -0.01931681812001138
+      }
+    },
+    {
+      "index": 49,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -145.39746333763586,
+        "idealErrorVsUnprocessedDb": -2.588596998975845e-07,
+        "actualShotDb": 1.5131975878694782e-09,
+        "actualBedDb": 4.450579551735975e-09
+      },
+      "v3": {
+        "residualVsBedDb": -9.818046949205128,
+        "idealErrorVsUnprocessedDb": -2.0835118293762207,
+        "actualShotDb": -2.0393589843368054,
+        "actualBedDb": -0.309142513351334
+      }
+    },
+    {
+      "index": 50,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": 0.47503369784978927,
+        "idealErrorVsUnprocessedDb": -1.1740845441818237,
+        "actualShotDb": -1.3981492211784814,
+        "actualBedDb": -0.5380899704945118
+      },
+      "v3": {
+        "residualVsBedDb": -3.2506228544153295,
+        "idealErrorVsUnprocessedDb": -3.7403037548065186,
+        "actualShotDb": -3.380505298636789,
+        "actualBedDb": -2.122835466509569
+      }
+    },
+    {
+      "index": 51,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -4.946783175998596,
+        "idealErrorVsUnprocessedDb": -1.576851725578308,
+        "actualShotDb": -1.9628802164107313,
+        "actualBedDb": -0.33224336812006805
+      },
+      "v3": {
+        "residualVsBedDb": -8.147224607756264,
+        "idealErrorVsUnprocessedDb": -2.7683651447296143,
+        "actualShotDb": -2.697197310276922,
+        "actualBedDb": -0.9112736090551421
+      }
+    },
+    {
+      "index": 52,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -20.04677484668396,
+        "idealErrorVsUnprocessedDb": -0.42332664132118225,
+        "actualShotDb": -0.49352406529917847,
+        "actualBedDb": -0.06890789367858485
+      },
+      "v3": {
+        "residualVsBedDb": -22.924270197440734,
+        "idealErrorVsUnprocessedDb": -0.8835851550102234,
+        "actualShotDb": -0.8300247279798194,
+        "actualBedDb": -0.2552312793444485
+      }
+    },
+    {
+      "index": 53,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -1.511689415199882,
+        "idealErrorVsUnprocessedDb": -2.5576624870300293,
+        "actualShotDb": -3.7488466156718636,
+        "actualBedDb": -1.0154008939213832
+      },
+      "v3": {
+        "residualVsBedDb": -8.904440661317505,
+        "idealErrorVsUnprocessedDb": -3.8819165229797363,
+        "actualShotDb": -3.5167383610870413,
+        "actualBedDb": -0.6775648667524798
+      }
+    },
+    {
+      "index": 54,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -17.07449058761648,
+        "idealErrorVsUnprocessedDb": -0.24354559183120728,
+        "actualShotDb": -0.25503985919538974,
+        "actualBedDb": -0.05096953745110881
+      },
+      "v3": {
+        "residualVsBedDb": -10.078874149601628,
+        "idealErrorVsUnprocessedDb": -4.52274227142334,
+        "actualShotDb": -4.322192286193806,
+        "actualBedDb": -0.3049554739932751
+      }
+    },
+    {
+      "index": 55,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -144.4200487134555,
+        "idealErrorVsUnprocessedDb": 0.0,
+        "actualShotDb": -9.410328834827454e-09,
+        "actualBedDb": -7.432753567425242e-09
+      },
+      "v3": {
+        "residualVsBedDb": -15.155289958524019,
+        "idealErrorVsUnprocessedDb": -0.8236960172653198,
+        "actualShotDb": -0.73787291331603,
+        "actualBedDb": -0.10352424396771145
+      }
+    },
+    {
+      "index": 56,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -135.846435546875,
+        "idealErrorVsUnprocessedDb": -2.588596998975845e-07,
+        "actualShotDb": 1.0944538148830924e-10,
+        "actualBedDb": -3.5631899889874814e-10
+      },
+      "v3": {
+        "residualVsBedDb": -31.577804071491727,
+        "idealErrorVsUnprocessedDb": -0.4860174059867859,
+        "actualShotDb": -0.42066891247216714,
+        "actualBedDb": -0.043719368234076794
+      }
+    },
+    {
+      "index": 57,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -8.332831532143867,
+        "idealErrorVsUnprocessedDb": -0.4029252827167511,
+        "actualShotDb": -0.46296825280656567,
+        "actualBedDb": -0.10217085315238367
+      },
+      "v3": {
+        "residualVsBedDb": -5.8704396872625235,
+        "idealErrorVsUnprocessedDb": -5.5754241943359375,
+        "actualShotDb": -5.156805349344874,
+        "actualBedDb": -0.4849232641755136
+      }
+    },
+    {
+      "index": 58,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -0.9856004749560068,
+        "idealErrorVsUnprocessedDb": -3.1863749027252197,
+        "actualShotDb": -3.8810810565895877,
+        "actualBedDb": -2.250059779572104
+      },
+      "v3": {
+        "residualVsBedDb": -4.077928293020602,
+        "idealErrorVsUnprocessedDb": -4.2995171546936035,
+        "actualShotDb": -4.1919524378566635,
+        "actualBedDb": -0.7793025352692993
+      }
+    },
+    {
+      "index": 59,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": 1.7962466318794563,
+        "idealErrorVsUnprocessedDb": -3.158029556274414,
+        "actualShotDb": -3.697229273188976,
+        "actualBedDb": -2.6956269807032545
+      },
+      "v3": {
+        "residualVsBedDb": -1.1027683041997485,
+        "idealErrorVsUnprocessedDb": -5.926734924316406,
+        "actualShotDb": -5.841764335665191,
+        "actualBedDb": -3.7160672536022843
+      }
+    },
+    {
+      "index": 60,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -11.449866279372273,
+        "idealErrorVsUnprocessedDb": -0.42604702711105347,
+        "actualShotDb": -0.514049511925478,
+        "actualBedDb": -0.09250383240829388
+      },
+      "v3": {
+        "residualVsBedDb": -12.46702089653031,
+        "idealErrorVsUnprocessedDb": -2.4803619384765625,
+        "actualShotDb": -2.2581793365613763,
+        "actualBedDb": -0.33532145155642756
+      }
+    },
+    {
+      "index": 61,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -10.632760696981938,
+        "idealErrorVsUnprocessedDb": -1.069872260093689,
+        "actualShotDb": -1.7642298591973629,
+        "actualBedDb": -0.6206228381847565
+      },
+      "v3": {
+        "residualVsBedDb": -18.19288508818936,
+        "idealErrorVsUnprocessedDb": -1.0029510259628296,
+        "actualShotDb": -1.0165867997271696,
+        "actualBedDb": -0.7169250469769193
+      }
+    },
+    {
+      "index": 62,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -145.62108125415685,
+        "idealErrorVsUnprocessedDb": 0.0,
+        "actualShotDb": -2.644719186780755e-09,
+        "actualBedDb": 2.67334524681135e-09
+      },
+      "v3": {
+        "residualVsBedDb": -13.432375581218043,
+        "idealErrorVsUnprocessedDb": -3.627681255340576,
+        "actualShotDb": -3.1688988752344134,
+        "actualBedDb": -0.05763527680342287
+      }
+    },
+    {
+      "index": 63,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -3.6107768412492085,
+        "idealErrorVsUnprocessedDb": -4.395350933074951,
+        "actualShotDb": -4.648401468387729,
+        "actualBedDb": -0.3792303822968551
+      },
+      "v3": {
+        "residualVsBedDb": -9.40992936367488,
+        "idealErrorVsUnprocessedDb": -4.097413539886475,
+        "actualShotDb": -3.5829872340633413,
+        "actualBedDb": -0.11656214775716159
+      }
+    },
+    {
+      "index": 64,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -65.7670072517244,
+        "idealErrorVsUnprocessedDb": -0.001121007138863206,
+        "actualShotDb": -0.0009601673269691657,
+        "actualBedDb": -0.000301816423773337
+      },
+      "v3": {
+        "residualVsBedDb": -21.454617039745244,
+        "idealErrorVsUnprocessedDb": -1.108339786529541,
+        "actualShotDb": -1.1675611290478483,
+        "actualBedDb": -0.21919478092528244
+      }
+    },
+    {
+      "index": 65,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -0.9140210048293612,
+        "idealErrorVsUnprocessedDb": -8.5344877243042,
+        "actualShotDb": -8.85852081729299,
+        "actualBedDb": -5.4493141498584
+      },
+      "v3": {
+        "residualVsBedDb": -1.0631716265605498,
+        "idealErrorVsUnprocessedDb": -4.504739761352539,
+        "actualShotDb": -4.33328252760216,
+        "actualBedDb": -2.4387799579874763
+      }
+    },
+    {
+      "index": 66,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -126.72949981689453,
+        "idealErrorVsUnprocessedDb": -7.765790996927535e-07,
+        "actualShotDb": 4.799237933047468e-09,
+        "actualBedDb": 3.797315196378944e-09
+      },
+      "v3": {
+        "residualVsBedDb": 0.045547805955124525,
+        "idealErrorVsUnprocessedDb": -5.2227020263671875,
+        "actualShotDb": -5.6021950798320415,
+        "actualBedDb": -0.7841992854385189
+      }
+    },
+    {
+      "index": 67,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -4.08208443691279,
+        "idealErrorVsUnprocessedDb": -2.327909231185913,
+        "actualShotDb": -2.6557659899635637,
+        "actualBedDb": -1.768373162324959
+      },
+      "v3": {
+        "residualVsBedDb": -10.11160244252667,
+        "idealErrorVsUnprocessedDb": -2.4892890453338623,
+        "actualShotDb": -2.2520025358810454,
+        "actualBedDb": -1.2135127597572273
+      }
+    },
+    {
+      "index": 68,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -7.2652272005685505,
+        "idealErrorVsUnprocessedDb": -0.20916303992271423,
+        "actualShotDb": -0.21258853383363524,
+        "actualBedDb": -0.17000775455608524
+      },
+      "v3": {
+        "residualVsBedDb": 3.605069326974342,
+        "idealErrorVsUnprocessedDb": -3.306244373321533,
+        "actualShotDb": -3.646429902254252,
+        "actualBedDb": -1.1242280913322586
+      }
+    },
+    {
+      "index": 69,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": 2.0561675038330893,
+        "idealErrorVsUnprocessedDb": -2.272139072418213,
+        "actualShotDb": -2.8846983739106067,
+        "actualBedDb": -0.6471485292343527
+      },
+      "v3": {
+        "residualVsBedDb": -1.6418009197025376,
+        "idealErrorVsUnprocessedDb": -6.755852222442627,
+        "actualShotDb": -6.574645574207063,
+        "actualBedDb": -2.8110482711459954
+      }
+    },
+    {
+      "index": 70,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -1.059056278775656,
+        "idealErrorVsUnprocessedDb": -2.495436906814575,
+        "actualShotDb": -2.9403940066782406,
+        "actualBedDb": -1.0130407196641364
+      },
+      "v3": {
+        "residualVsBedDb": -3.359481193461507,
+        "idealErrorVsUnprocessedDb": -4.798275947570801,
+        "actualShotDb": -4.8001427696678896,
+        "actualBedDb": -2.240996953301125
+      }
+    },
+    {
+      "index": 71,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -34.23030281194588,
+        "idealErrorVsUnprocessedDb": -0.013505755923688412,
+        "actualShotDb": -0.015691618522088176,
+        "actualBedDb": -0.015405324953370913
+      },
+      "v3": {
+        "residualVsBedDb": -15.32473001953102,
+        "idealErrorVsUnprocessedDb": -1.7761726379394531,
+        "actualShotDb": -2.3094255587769834,
+        "actualBedDb": -1.1634054399784253
+      }
+    },
+    {
+      "index": 72,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -9.653673706482863,
+        "idealErrorVsUnprocessedDb": -0.5076240301132202,
+        "actualShotDb": -0.6549984236857099,
+        "actualBedDb": -0.11664205607632268
+      },
+      "v3": {
+        "residualVsBedDb": -10.492094560414962,
+        "idealErrorVsUnprocessedDb": -3.807617425918579,
+        "actualShotDb": -3.500798396817732,
+        "actualBedDb": -0.29786361214356927
+      }
+    },
+    {
+      "index": 73,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -18.331648638034494,
+        "idealErrorVsUnprocessedDb": -0.27310970425605774,
+        "actualShotDb": -0.716633761271527,
+        "actualBedDb": -0.45218393461450945
+      },
+      "v3": {
+        "residualVsBedDb": -20.44102641010758,
+        "idealErrorVsUnprocessedDb": -0.3333419859409332,
+        "actualShotDb": -0.7999781420332701,
+        "actualBedDb": -0.8332295062094635
+      }
+    },
+    {
+      "index": 74,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -140.63059997558594,
+        "idealErrorVsUnprocessedDb": -1.035438799590338e-06,
+        "actualShotDb": 4.887250172215777e-09,
+        "actualBedDb": 1.7479939680367275e-09
+      },
+      "v3": {
+        "residualVsBedDb": -9.368408722692612,
+        "idealErrorVsUnprocessedDb": -1.9123626947402954,
+        "actualShotDb": -2.557776018830777,
+        "actualBedDb": -1.7636753569312278
+      }
+    },
+    {
+      "index": 75,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": 0.6636000676683153,
+        "idealErrorVsUnprocessedDb": -4.821966648101807,
+        "actualShotDb": -5.946102918678679,
+        "actualBedDb": -0.7481213592418774
+      },
+      "v3": {
+        "residualVsBedDb": -4.54523956228193,
+        "idealErrorVsUnprocessedDb": -3.596754550933838,
+        "actualShotDb": -3.417804561472813,
+        "actualBedDb": -2.943675768183308
+      }
+    },
+    {
+      "index": 76,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -25.14493445979995,
+        "idealErrorVsUnprocessedDb": -0.1343095749616623,
+        "actualShotDb": -0.12486427250525761,
+        "actualBedDb": -0.01651011127944952
+      },
+      "v3": {
+        "residualVsBedDb": -15.265042499281945,
+        "idealErrorVsUnprocessedDb": -2.4749789237976074,
+        "actualShotDb": -2.236429522104085,
+        "actualBedDb": -0.25067980996706163
+      }
+    },
+    {
+      "index": 77,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -2.4283882154518737,
+        "idealErrorVsUnprocessedDb": -3.5677530765533447,
+        "actualShotDb": -4.373487771212528,
+        "actualBedDb": -2.2469265702797774
+      },
+      "v3": {
+        "residualVsBedDb": -7.675551665348406,
+        "idealErrorVsUnprocessedDb": -10.773883819580078,
+        "actualShotDb": -9.938347394956473,
+        "actualBedDb": -0.8672072932927346
+      }
+    },
+    {
+      "index": 78,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -21.848671841040257,
+        "idealErrorVsUnprocessedDb": -0.205356165766716,
+        "actualShotDb": -0.24886352574121,
+        "actualBedDb": -0.05407154341673971
+      },
+      "v3": {
+        "residualVsBedDb": -23.394871578096183,
+        "idealErrorVsUnprocessedDb": -0.5718100666999817,
+        "actualShotDb": -0.5447653682546831,
+        "actualBedDb": -0.1979652160773969
+      }
+    },
+    {
+      "index": 79,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -8.948573677917404,
+        "idealErrorVsUnprocessedDb": -2.462010145187378,
+        "actualShotDb": -3.41982976274503,
+        "actualBedDb": -0.033961067210469695
+      },
+      "v3": {
+        "residualVsBedDb": -14.416942476108389,
+        "idealErrorVsUnprocessedDb": -2.8087549209594727,
+        "actualShotDb": -2.6950735018217276,
+        "actualBedDb": -0.036923671299090376
+      }
+    },
+    {
+      "index": 80,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": 4.998086699489305,
+        "idealErrorVsUnprocessedDb": -2.5424466133117676,
+        "actualShotDb": -3.1304963549387175,
+        "actualBedDb": -1.1643791675752448
+      },
+      "v3": {
+        "residualVsBedDb": -1.7604605346418039,
+        "idealErrorVsUnprocessedDb": -11.992549896240234,
+        "actualShotDb": -10.364429569212755,
+        "actualBedDb": -1.2950151913840393
+      }
+    },
+    {
+      "index": 81,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -8.811570732715538,
+        "idealErrorVsUnprocessedDb": -0.645639181137085,
+        "actualShotDb": -0.700713663321141,
+        "actualBedDb": -0.2332801739391058
+      },
+      "v3": {
+        "residualVsBedDb": -8.815506018332295,
+        "idealErrorVsUnprocessedDb": -1.3830678462982178,
+        "actualShotDb": -1.3526323815853032,
+        "actualBedDb": -0.6086408657123337
+      }
+    },
+    {
+      "index": 82,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -3.761479818768316,
+        "idealErrorVsUnprocessedDb": -1.641988754272461,
+        "actualShotDb": -2.049237324272829,
+        "actualBedDb": -0.9988937193758176
+      },
+      "v3": {
+        "residualVsBedDb": -9.06644921300547,
+        "idealErrorVsUnprocessedDb": -2.707970142364502,
+        "actualShotDb": -2.504494383829619,
+        "actualBedDb": -1.21365435327518
+      }
+    },
+    {
+      "index": 83,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -3.678520498338158,
+        "idealErrorVsUnprocessedDb": -0.5964275598526001,
+        "actualShotDb": -0.7304599109010413,
+        "actualBedDb": -0.015561831338463714
+      },
+      "v3": {
+        "residualVsBedDb": -2.2718332870130213,
+        "idealErrorVsUnprocessedDb": -9.936910629272461,
+        "actualShotDb": -10.890503613236103,
+        "actualBedDb": -1.5654511817205987
+      }
+    },
+    {
+      "index": 84,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -5.7630625777352975,
+        "idealErrorVsUnprocessedDb": -0.6062644124031067,
+        "actualShotDb": -0.6247337031826924,
+        "actualBedDb": -0.3412937662715667
+      },
+      "v3": {
+        "residualVsBedDb": -2.0865811913212253,
+        "idealErrorVsUnprocessedDb": -9.941839218139648,
+        "actualShotDb": -10.288320398656495,
+        "actualBedDb": -2.5634338966162256
+      }
+    },
+    {
+      "index": 85,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -7.95243824729606,
+        "idealErrorVsUnprocessedDb": -0.14207445085048676,
+        "actualShotDb": -0.14910763059524673,
+        "actualBedDb": -0.025931981252372067
+      },
+      "v3": {
+        "residualVsBedDb": 0.7499938032924012,
+        "idealErrorVsUnprocessedDb": -9.741085052490234,
+        "actualShotDb": -9.54589022780831,
+        "actualBedDb": -2.9750820198026515
+      }
+    },
+    {
+      "index": 86,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -30.163706735587787,
+        "idealErrorVsUnprocessedDb": -0.08076585084199905,
+        "actualShotDb": -0.07891923695440681,
+        "actualBedDb": -0.0008958025833051487
+      },
+      "v3": {
+        "residualVsBedDb": -22.443049189697323,
+        "idealErrorVsUnprocessedDb": -1.5752341747283936,
+        "actualShotDb": -1.40678857449742,
+        "actualBedDb": -0.08590070390935017
+      }
+    },
+    {
+      "index": 87,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -18.484449262875778,
+        "idealErrorVsUnprocessedDb": -0.7103079557418823,
+        "actualShotDb": -0.9268922882141073,
+        "actualBedDb": -0.001402353114750628
+      },
+      "v3": {
+        "residualVsBedDb": -28.99344462878855,
+        "idealErrorVsUnprocessedDb": -0.49189239740371704,
+        "actualShotDb": -0.4433107961683979,
+        "actualBedDb": -0.04367945371498723
+      }
+    },
+    {
+      "index": 88,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -59.28918076257608,
+        "idealErrorVsUnprocessedDb": -0.0008613115642219782,
+        "actualShotDb": -0.0007344284166124003,
+        "actualBedDb": -0.0001754424523996211
+      },
+      "v3": {
+        "residualVsBedDb": -18.113301513033825,
+        "idealErrorVsUnprocessedDb": -0.7209941148757935,
+        "actualShotDb": -0.6861512616179382,
+        "actualBedDb": -0.2642770593283717
+      }
+    },
+    {
+      "index": 89,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": 0.4885319418601992,
+        "idealErrorVsUnprocessedDb": -2.3455252647399902,
+        "actualShotDb": -2.730854559772919,
+        "actualBedDb": -1.0666113168287665
+      },
+      "v3": {
+        "residualVsBedDb": -4.566581385322591,
+        "idealErrorVsUnprocessedDb": -2.623453378677368,
+        "actualShotDb": -2.418748772306806,
+        "actualBedDb": -1.132081929738296
+      }
+    },
+    {
+      "index": 90,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -147.3154296875,
+        "idealErrorVsUnprocessedDb": -2.588596998975845e-07,
+        "actualShotDb": -3.3278400853747672e-09,
+        "actualBedDb": 2.815506401885718e-09
+      },
+      "v3": {
+        "residualVsBedDb": -11.349207013412745,
+        "idealErrorVsUnprocessedDb": -2.6236624717712402,
+        "actualShotDb": -2.8056998329410208,
+        "actualBedDb": -0.34283754544487094
+      }
+    },
+    {
+      "index": 91,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -14.75257363369587,
+        "idealErrorVsUnprocessedDb": -0.8703016042709351,
+        "actualShotDb": -1.1101758182080923,
+        "actualBedDb": -0.05884167711091729
+      },
+      "v3": {
+        "residualVsBedDb": -25.34337233305244,
+        "idealErrorVsUnprocessedDb": -0.585158109664917,
+        "actualShotDb": -0.524770127253339,
+        "actualBedDb": -0.04838541384895569
+      }
+    },
+    {
+      "index": 92,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -12.294763091567344,
+        "idealErrorVsUnprocessedDb": -0.28948336839675903,
+        "actualShotDb": -0.36731372104562227,
+        "actualBedDb": -0.3021280237602816
+      },
+      "v3": {
+        "residualVsBedDb": -14.969419174200082,
+        "idealErrorVsUnprocessedDb": -1.4718916416168213,
+        "actualShotDb": -1.3249476358718875,
+        "actualBedDb": -0.4338561768309993
+      }
+    },
+    {
+      "index": 93,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -2.2362653377214015,
+        "idealErrorVsUnprocessedDb": -3.1269102096557617,
+        "actualShotDb": -3.4147768079530842,
+        "actualBedDb": -2.9077219213088714
+      },
+      "v3": {
+        "residualVsBedDb": -7.05888996195082,
+        "idealErrorVsUnprocessedDb": -2.6762328147888184,
+        "actualShotDb": -2.4753516870301127,
+        "actualBedDb": -1.9894220969858247
+      }
+    },
+    {
+      "index": 94,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -10.083500340696745,
+        "idealErrorVsUnprocessedDb": -0.946519672870636,
+        "actualShotDb": -1.111614099625697,
+        "actualBedDb": -0.42876682019304413
+      },
+      "v3": {
+        "residualVsBedDb": -14.302101621350328,
+        "idealErrorVsUnprocessedDb": -1.8930792808532715,
+        "actualShotDb": -1.7341700939447087,
+        "actualBedDb": -0.6628058454267749
+      }
+    },
+    {
+      "index": 95,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -148.90692165950742,
+        "idealErrorVsUnprocessedDb": 0.0,
+        "actualShotDb": 4.0498089149921044e-10,
+        "actualBedDb": -1.1813136828651735e-09
+      },
+      "v3": {
+        "residualVsBedDb": -30.126614292941532,
+        "idealErrorVsUnprocessedDb": -0.22109726071357727,
+        "actualShotDb": -0.20146181985903036,
+        "actualBedDb": -0.08842376507175861
+      }
+    },
+    {
+      "index": 96,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -22.474355401160018,
+        "idealErrorVsUnprocessedDb": -0.0838545709848404,
+        "actualShotDb": -0.0822084032797976,
+        "actualBedDb": -0.058927065572006665
+      },
+      "v3": {
+        "residualVsBedDb": -15.313878718202538,
+        "idealErrorVsUnprocessedDb": -1.5382342338562012,
+        "actualShotDb": -1.4109589879614581,
+        "actualBedDb": -1.0672197545575088
+      }
+    },
+    {
+      "index": 97,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -150.79138728840337,
+        "idealErrorVsUnprocessedDb": -2.588596998975845e-07,
+        "actualShotDb": -1.8974097590700233e-09,
+        "actualBedDb": 3.9476673497394826e-10
+      },
+      "v3": {
+        "residualVsBedDb": -42.9743427925062,
+        "idealErrorVsUnprocessedDb": -0.06405874341726303,
+        "actualShotDb": -0.05551366401799062,
+        "actualBedDb": -0.003604127625036941
+      }
+    },
+    {
+      "index": 98,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -7.366210716863359,
+        "idealErrorVsUnprocessedDb": -0.16496574878692627,
+        "actualShotDb": -0.1712597850269373,
+        "actualBedDb": -0.10340487890418833
+      },
+      "v3": {
+        "residualVsBedDb": 0.6099254880072347,
+        "idealErrorVsUnprocessedDb": -4.525290012359619,
+        "actualShotDb": -4.212867953402779,
+        "actualBedDb": -1.9710849177051517
+      }
+    },
+    {
+      "index": 99,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -9.960563432163998,
+        "idealErrorVsUnprocessedDb": -0.23769067227840424,
+        "actualShotDb": -0.2830391760987787,
+        "actualBedDb": -0.25544062699435854
+      },
+      "v3": {
+        "residualVsBedDb": -7.659839999413968,
+        "idealErrorVsUnprocessedDb": -3.545358180999756,
+        "actualShotDb": -3.212803606783836,
+        "actualBedDb": -0.9415833757423446
+      }
+    },
+    {
+      "index": 100,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -48.97304919093983,
+        "idealErrorVsUnprocessedDb": -0.005575013812631369,
+        "actualShotDb": -0.004803124295303469,
+        "actualBedDb": -0.0007419721404856832
+      },
+      "v3": {
+        "residualVsBedDb": -27.686941530164603,
+        "idealErrorVsUnprocessedDb": -0.37177857756614685,
+        "actualShotDb": -0.3251406524661207,
+        "actualBedDb": -0.08141228238559622
+      }
+    },
+    {
+      "index": 101,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -10.730270601578658,
+        "idealErrorVsUnprocessedDb": -0.2951963245868683,
+        "actualShotDb": -0.3648258034766972,
+        "actualBedDb": -0.4672340776575604
+      },
+      "v3": {
+        "residualVsBedDb": -6.897917666520584,
+        "idealErrorVsUnprocessedDb": -2.847808837890625,
+        "actualShotDb": -2.8907717315002217,
+        "actualBedDb": -1.3421049940259235
+      }
+    },
+    {
+      "index": 102,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -24.352157485981124,
+        "idealErrorVsUnprocessedDb": -0.06689795106649399,
+        "actualShotDb": -0.09990129827044256,
+        "actualBedDb": -0.057635022907936956
+      },
+      "v3": {
+        "residualVsBedDb": -23.187541958208726,
+        "idealErrorVsUnprocessedDb": -0.8307493329048157,
+        "actualShotDb": -0.7810893324086222,
+        "actualBedDb": -0.28406207313559245
+      }
+    },
+    {
+      "index": 103,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -16.806710323866255,
+        "idealErrorVsUnprocessedDb": -0.26053354144096375,
+        "actualShotDb": -0.34209553618412747,
+        "actualBedDb": -0.3300236394982381
+      },
+      "v3": {
+        "residualVsBedDb": -20.542514491312495,
+        "idealErrorVsUnprocessedDb": -0.770243763923645,
+        "actualShotDb": -0.7143807814634351,
+        "actualBedDb": -0.48873080703447597
+      }
+    },
+    {
+      "index": 104,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -147.26702568229499,
+        "idealErrorVsUnprocessedDb": 0.0,
+        "actualShotDb": 6.911759256597692e-10,
+        "actualBedDb": -3.0752653638969664e-09
+      },
+      "v3": {
+        "residualVsBedDb": -19.356089310601632,
+        "idealErrorVsUnprocessedDb": -0.6676667928695679,
+        "actualShotDb": -0.6134000207289294,
+        "actualBedDb": -0.2960812462669885
+      }
+    },
+    {
+      "index": 105,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -134.8446044921875,
+        "idealErrorVsUnprocessedDb": -5.17719399795169e-07,
+        "actualShotDb": -9.942439909827015e-09,
+        "actualBedDb": 1.1018424918688323e-09
+      },
+      "v3": {
+        "residualVsBedDb": -12.074161095628419,
+        "idealErrorVsUnprocessedDb": -4.04616641998291,
+        "actualShotDb": -3.442991532355701,
+        "actualBedDb": -0.28371356227768185
+      }
+    },
+    {
+      "index": 106,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -13.787997844712105,
+        "idealErrorVsUnprocessedDb": 0.1569160521030426,
+        "actualShotDb": -0.4745698856060867,
+        "actualBedDb": -0.6714693509575004
+      },
+      "v3": {
+        "residualVsBedDb": -13.58653322843962,
+        "idealErrorVsUnprocessedDb": -0.32504621148109436,
+        "actualShotDb": -1.5897161709952736,
+        "actualBedDb": -2.000335859070153
+      }
+    },
+    {
+      "index": 107,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -29.74355609412762,
+        "idealErrorVsUnprocessedDb": -0.0319632887840271,
+        "actualShotDb": -0.03328078206151871,
+        "actualBedDb": -0.014929205254613194
+      },
+      "v3": {
+        "residualVsBedDb": -21.274417082350006,
+        "idealErrorVsUnprocessedDb": -0.4659944176673889,
+        "actualShotDb": -0.45319745798281863,
+        "actualBedDb": -0.29486634614395585
+      }
+    },
+    {
+      "index": 108,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -1.0729992047856338,
+        "idealErrorVsUnprocessedDb": -1.2970119714736938,
+        "actualShotDb": -1.6530392460565269,
+        "actualBedDb": -0.44238996206448417
+      },
+      "v3": {
+        "residualVsBedDb": -6.113433956455484,
+        "idealErrorVsUnprocessedDb": -9.965264320373535,
+        "actualShotDb": -9.348490640786082,
+        "actualBedDb": -3.7470056009675083
+      }
+    },
+    {
+      "index": 109,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -9.971580690787263,
+        "idealErrorVsUnprocessedDb": -0.2954149544239044,
+        "actualShotDb": -0.3399155751983599,
+        "actualBedDb": -0.21018556505221164
+      },
+      "v3": {
+        "residualVsBedDb": -8.913202922818561,
+        "idealErrorVsUnprocessedDb": -3.5908074378967285,
+        "actualShotDb": -3.1832315560949294,
+        "actualBedDb": -0.44595123658805974
+      }
+    },
+    {
+      "index": 110,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": 1.9567963715016858,
+        "idealErrorVsUnprocessedDb": -1.7513598203659058,
+        "actualShotDb": -2.313733291644392,
+        "actualBedDb": -2.698337255205949
+      },
+      "v3": {
+        "residualVsBedDb": -4.279899454319043,
+        "idealErrorVsUnprocessedDb": -4.035853862762451,
+        "actualShotDb": -3.6161458619457028,
+        "actualBedDb": -2.6227197681655707
+      }
+    },
+    {
+      "index": 111,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -4.1294711239447315,
+        "idealErrorVsUnprocessedDb": -2.061666965484619,
+        "actualShotDb": -2.2754025697817286,
+        "actualBedDb": -0.7591125676177533
+      },
+      "v3": {
+        "residualVsBedDb": -8.69788225969575,
+        "idealErrorVsUnprocessedDb": -4.178750991821289,
+        "actualShotDb": -3.8005984409886215,
+        "actualBedDb": -1.9093379564179496
+      }
+    },
+    {
+      "index": 112,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -1.3408908263495432,
+        "idealErrorVsUnprocessedDb": -0.6634341478347778,
+        "actualShotDb": -0.8084646447211036,
+        "actualBedDb": -0.7939028101858334
+      },
+      "v3": {
+        "residualVsBedDb": -2.520589050093652,
+        "idealErrorVsUnprocessedDb": -2.523711919784546,
+        "actualShotDb": -2.4034772005419964,
+        "actualBedDb": -1.624030391274024
+      }
+    },
+    {
+      "index": 113,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -26.98119994063529,
+        "idealErrorVsUnprocessedDb": -0.16119256615638733,
+        "actualShotDb": -0.15443676883097843,
+        "actualBedDb": -0.019858585037462143
+      },
+      "v3": {
+        "residualVsBedDb": -14.264757179778613,
+        "idealErrorVsUnprocessedDb": -3.6094248294830322,
+        "actualShotDb": -3.7623912366407115,
+        "actualBedDb": -0.47107957614369594
+      }
+    },
+    {
+      "index": 114,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -28.301364259803275,
+        "idealErrorVsUnprocessedDb": -0.13540704548358917,
+        "actualShotDb": -0.16714025216219494,
+        "actualBedDb": -0.0018985265017669925
+      },
+      "v3": {
+        "residualVsBedDb": -31.238097726557392,
+        "idealErrorVsUnprocessedDb": -0.4925829768180847,
+        "actualShotDb": -0.4548832109007658,
+        "actualBedDb": -0.08518235828242211
+      }
+    },
+    {
+      "index": 115,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -14.84215719465878,
+        "idealErrorVsUnprocessedDb": -0.14986127614974976,
+        "actualShotDb": -0.15795446262940405,
+        "actualBedDb": -0.1253151542546829
+      },
+      "v3": {
+        "residualVsBedDb": -12.116099046467287,
+        "idealErrorVsUnprocessedDb": -1.128401279449463,
+        "actualShotDb": -1.0324336495790016,
+        "actualBedDb": -0.7349370542955787
+      }
+    },
+    {
+      "index": 116,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -39.6167153934873,
+        "idealErrorVsUnprocessedDb": -0.015024028718471527,
+        "actualShotDb": -0.013135712075444497,
+        "actualBedDb": -0.012994216800776042
+      },
+      "v3": {
+        "residualVsBedDb": -12.70439616031541,
+        "idealErrorVsUnprocessedDb": -3.3863461017608643,
+        "actualShotDb": -3.130565354559858,
+        "actualBedDb": -0.6033463357177357
+      }
+    },
+    {
+      "index": 117,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -4.593192250651244,
+        "idealErrorVsUnprocessedDb": -3.3356447219848633,
+        "actualShotDb": -4.40712569119966,
+        "actualBedDb": -0.3639227542084083
+      },
+      "v3": {
+        "residualVsBedDb": -7.756708774938577,
+        "idealErrorVsUnprocessedDb": -5.828485488891602,
+        "actualShotDb": -5.941022878489232,
+        "actualBedDb": -0.2099306767872292
+      }
+    },
+    {
+      "index": 118,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -4.541761416289319,
+        "idealErrorVsUnprocessedDb": -1.9610586166381836,
+        "actualShotDb": -2.6756004933594446,
+        "actualBedDb": -1.1276980385271849
+      },
+      "v3": {
+        "residualVsBedDb": -8.250245001828711,
+        "idealErrorVsUnprocessedDb": -5.334271430969238,
+        "actualShotDb": -5.170071016999799,
+        "actualBedDb": -0.7760119782356368
+      }
+    },
+    {
+      "index": 119,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -16.32361414958782,
+        "idealErrorVsUnprocessedDb": -0.5262060165405273,
+        "actualShotDb": -0.6771553548999267,
+        "actualBedDb": -0.18106815420634642
+      },
+      "v3": {
+        "residualVsBedDb": -17.063805939025155,
+        "idealErrorVsUnprocessedDb": -0.9802443385124207,
+        "actualShotDb": -1.0400729512120928,
+        "actualBedDb": -0.15173326633900083
+      }
+    },
+    {
+      "index": 120,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -145.99094753322672,
+        "idealErrorVsUnprocessedDb": -5.17719399795169e-07,
+        "actualShotDb": 1.771064538341875e-09,
+        "actualBedDb": -3.5828400904392943e-09
+      },
+      "v3": {
+        "residualVsBedDb": -19.411868411917833,
+        "idealErrorVsUnprocessedDb": -0.8373351097106934,
+        "actualShotDb": -0.7344751112461521,
+        "actualBedDb": -0.07978408175108725
+      }
+    },
+    {
+      "index": 121,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -0.9514932770124926,
+        "idealErrorVsUnprocessedDb": -2.196011781692505,
+        "actualShotDb": -2.7484526623074794,
+        "actualBedDb": -0.18569224927396083
+      },
+      "v3": {
+        "residualVsBedDb": -6.34449057496179,
+        "idealErrorVsUnprocessedDb": -5.022568702697754,
+        "actualShotDb": -4.510574348587639,
+        "actualBedDb": -0.41442641932373064
+      }
+    },
+    {
+      "index": 122,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -1.5355424315142587,
+        "idealErrorVsUnprocessedDb": -0.6830971837043762,
+        "actualShotDb": -0.8268101741736289,
+        "actualBedDb": -0.25212461157482574
+      },
+      "v3": {
+        "residualVsBedDb": -5.389928017358722,
+        "idealErrorVsUnprocessedDb": -2.372736930847168,
+        "actualShotDb": -2.118071304240698,
+        "actualBedDb": -0.45266143893363553
+      }
+    },
+    {
+      "index": 123,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -9.55619177021499,
+        "idealErrorVsUnprocessedDb": -0.6158246994018555,
+        "actualShotDb": -0.6522707140713018,
+        "actualBedDb": -0.37043515227899065
+      },
+      "v3": {
+        "residualVsBedDb": -9.084149210056916,
+        "idealErrorVsUnprocessedDb": -2.388017416000366,
+        "actualShotDb": -2.214377228595076,
+        "actualBedDb": -0.9416992173835184
+      }
+    },
+    {
+      "index": 124,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": 1.5180006874219005,
+        "idealErrorVsUnprocessedDb": -1.2979322671890259,
+        "actualShotDb": -1.5492523814812944,
+        "actualBedDb": -1.131207142241109
+      },
+      "v3": {
+        "residualVsBedDb": -1.1667835252233236,
+        "idealErrorVsUnprocessedDb": -5.034299850463867,
+        "actualShotDb": -4.6358133356498445,
+        "actualBedDb": -2.2062198662439543
+      }
+    },
+    {
+      "index": 125,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -138.5282002135217,
+        "idealErrorVsUnprocessedDb": 0.0,
+        "actualShotDb": 5.710859117037279e-09,
+        "actualBedDb": -9.680140905118613e-10
+      },
+      "v3": {
+        "residualVsBedDb": 2.0456661106285225,
+        "idealErrorVsUnprocessedDb": -6.556461334228516,
+        "actualShotDb": -7.313883396925929,
+        "actualBedDb": -1.5830234956610523
+      }
+    },
+    {
+      "index": 126,
+      "compound": true,
+      "v2": {
+        "residualVsBedDb": -16.176035350162866,
+        "idealErrorVsUnprocessedDb": -0.10053827613592148,
+        "actualShotDb": -0.10303535777099707,
+        "actualBedDb": -0.05299879866468325
+      },
+      "v3": {
+        "residualVsBedDb": -3.590232572442635,
+        "idealErrorVsUnprocessedDb": -1.6782536506652832,
+        "actualShotDb": -1.8887220268040137,
+        "actualBedDb": -1.013959059562229
+      }
+    },
+    {
+      "index": 127,
+      "compound": false,
+      "v2": {
+        "residualVsBedDb": -0.18746016131751017,
+        "idealErrorVsUnprocessedDb": -1.7908015251159668,
+        "actualShotDb": -2.0212389943356968,
+        "actualBedDb": -1.4578326024231167
+      },
+      "v3": {
+        "residualVsBedDb": -3.709228690750665,
+        "idealErrorVsUnprocessedDb": -9.293281555175781,
+        "actualShotDb": -8.670813451889876,
+        "actualBedDb": -3.847243573829689
+      }
+    }
+  ]
+}

@@ -1,0 +1,1722 @@
+{
+  "method": "16 previously assigned r5 development pairs. Native YAMNet on the r5 comparison. Continuous portable worklet DSP on the selective preview, from sample zero. Fixed delay removed for alignment. Joint least squares on active source-label intervals. Negative errorVsUnprocessedDb is closer to the ideal than the unprocessed mix.",
+  "summary": {
+    "r5": {
+      "clips": 16,
+      "medianShotDb": -0.0003012478201064313,
+      "medianBedDb": -0.00026706352370111844,
+      "medianAbsBedDb": 0.00026706352370111844,
+      "bedWithin1Db": 10,
+      "shotAtLeast6DbQuieter": 4,
+      "shotAtLeast3DbLouder": 0,
+      "changedClips": 7,
+      "medianResidualVsBedDb": -71.84744372079939,
+      "medianErrorVsUnprocessedDb": 0.0
+    },
+    "mute": {
+      "clips": 16,
+      "medianShotDb": -1.0945347810829738,
+      "medianBedDb": -0.11212223206463892,
+      "medianAbsBedDb": 0.14631693072929564,
+      "bedWithin1Db": 13,
+      "shotAtLeast6DbQuieter": 2,
+      "shotAtLeast3DbLouder": 0,
+      "changedClips": 13,
+      "medianResidualVsBedDb": -12.865310541920259,
+      "medianErrorVsUnprocessedDb": -0.5890819504292917
+    },
+    "reduce": {
+      "clips": 16,
+      "medianShotDb": -0.9213030753338584,
+      "medianBedDb": -0.09525082968900239,
+      "medianAbsBedDb": 0.12424723091048173,
+      "bedWithin1Db": 15,
+      "shotAtLeast6DbQuieter": 1,
+      "shotAtLeast3DbLouder": 0,
+      "changedClips": 13,
+      "medianResidualVsBedDb": -14.276927107032003,
+      "medianErrorVsUnprocessedDb": -0.5890799668792054
+    },
+    "original": {
+      "clips": 16,
+      "medianShotDb": -0.00026454674279876526,
+      "medianBedDb": -0.00026450249467026006,
+      "medianAbsBedDb": 0.00026450249467026006,
+      "bedWithin1Db": 16,
+      "shotAtLeast6DbQuieter": 0,
+      "shotAtLeast3DbLouder": 0,
+      "changedClips": 0,
+      "medianResidualVsBedDb": -77.04459027357362
+    },
+    "boost": {
+      "clips": 16,
+      "medianShotDb": 0.6884475088771287,
+      "medianBedDb": 0.10999471156399243,
+      "medianAbsBedDb": 0.14331119237177764,
+      "bedWithin1Db": 15,
+      "shotAtLeast6DbQuieter": 0,
+      "shotAtLeast3DbLouder": 1,
+      "changedClips": 13,
+      "medianResidualVsBedDb": -13.801629270510807,
+      "medianErrorVsUnprocessedDb": -0.4572228228705607
+    }
+  },
+  "cases": [
+    {
+      "id": "gunshot-329716",
+      "maxGunshotScore": 0.66796875,
+      "r5ClassifierWindows": 39,
+      "latencySamples": 256,
+      "rate": 16000,
+      "samples": 76736,
+      "group": "paired",
+      "modes": {
+        "r5": {
+          "peak": 0.9544677734375,
+          "changedSamples": 50695,
+          "shotDb": -15.590413996350751,
+          "bedDb": -14.992328205744068,
+          "residualVsBedDb": 17.747884808436904,
+          "errorVsUnprocessedDb": -17.567105750496154
+        },
+        "mute": {
+          "peak": 0.99896240234375,
+          "changedSamples": 1152,
+          "shotDb": -1.023537418179228,
+          "bedDb": 1.0611482031864037,
+          "residualVsBedDb": 24.438904903184707,
+          "errorVsUnprocessedDb": -0.7199328776268923
+        },
+        "reduce": {
+          "peak": 0.99896240234375,
+          "changedSamples": 1152,
+          "shotDb": -0.8621481341390136,
+          "bedDb": 0.9099694120026703,
+          "residualVsBedDb": 23.027280628056598,
+          "errorVsUnprocessedDb": -0.7199353586621002
+        },
+        "original": {
+          "peak": 0.99896240234375,
+          "changedSamples": 0,
+          "shotDb": -0.00026454380654724637,
+          "bedDb": -0.0002817808009472833,
+          "residualVsBedDb": -49.098607524717586,
+          "errorVsUnprocessedDb": null
+        },
+        "boost": {
+          "peak": 1.0,
+          "changedSamples": 1152,
+          "shotDb": 0.5549832075604113,
+          "bedDb": -0.858248186990176,
+          "residualVsBedDb": 21.334494152545314,
+          "errorVsUnprocessedDb": -0.4561417665399109
+        }
+      }
+    },
+    {
+      "id": "gunshot-343680",
+      "maxGunshotScore": 0.08203125,
+      "r5ClassifierWindows": 74,
+      "latencySamples": 256,
+      "rate": 16000,
+      "samples": 132800,
+      "group": "paired",
+      "modes": {
+        "r5": {
+          "peak": 0.867462158203125,
+          "changedSamples": 0,
+          "shotDb": -0.00026026949497548533,
+          "bedDb": -0.00025865394739296564,
+          "residualVsBedDb": -75.49862488650373,
+          "errorVsUnprocessedDb": 0.0
+        },
+        "mute": {
+          "peak": 0.867462158203125,
+          "changedSamples": 15185,
+          "shotDb": -0.25532364983773453,
+          "bedDb": -0.17064253085422987,
+          "residualVsBedDb": -14.855206606313649,
+          "errorVsUnprocessedDb": -0.14577298295091617
+        },
+        "reduce": {
+          "peak": 0.867462158203125,
+          "changedSamples": 15165,
+          "shotDb": -0.216583376529622,
+          "bedDb": -0.14487090113795256,
+          "residualVsBedDb": -16.266826877947533,
+          "errorVsUnprocessedDb": -0.1457725212803183
+        },
+        "original": {
+          "peak": 0.867462158203125,
+          "changedSamples": 0,
+          "shotDb": -0.00026026949497548533,
+          "bedDb": -0.00025865394739296564,
+          "residualVsBedDb": -75.49862488650373,
+          "errorVsUnprocessedDb": null
+        },
+        "boost": {
+          "peak": 0.867462158203125,
+          "changedSamples": 15185,
+          "shotDb": 0.24752628823387796,
+          "bedDb": 0.16684714414261337,
+          "residualVsBedDb": -14.855204088581079,
+          "errorVsUnprocessedDb": -0.14577821600106633
+        }
+      }
+    },
+    {
+      "id": "gunshot-149177",
+      "maxGunshotScore": 0.26171875,
+      "r5ClassifierWindows": 39,
+      "latencySamples": 256,
+      "rate": 16000,
+      "samples": 77712,
+      "group": "paired",
+      "modes": {
+        "r5": {
+          "peak": 0.99896240234375,
+          "changedSamples": 0,
+          "shotDb": -0.00026286426583156035,
+          "bedDb": -0.00026326404055285874,
+          "residualVsBedDb": -78.59055566064349,
+          "errorVsUnprocessedDb": 0.0
+        },
+        "mute": {
+          "peak": 0.99896240234375,
+          "changedSamples": 6711,
+          "shotDb": -4.620981801841902,
+          "bedDb": -0.10225313352491645,
+          "residualVsBedDb": -8.178324805448865,
+          "errorVsUnprocessedDb": -3.2422099323380627
+        },
+        "reduce": {
+          "peak": 0.99896240234375,
+          "changedSamples": 6708,
+          "shotDb": -3.751025479791525,
+          "bedDb": -0.08687809869499387,
+          "residualVsBedDb": -9.589952996015457,
+          "errorVsUnprocessedDb": -3.242221895020717
+        },
+        "original": {
+          "peak": 0.99896240234375,
+          "changedSamples": 0,
+          "shotDb": -0.00026286426583156035,
+          "bedDb": -0.00026326404055285874,
+          "residualVsBedDb": -78.59055566064349,
+          "errorVsUnprocessedDb": null
+        },
+        "boost": {
+          "peak": 1.0,
+          "changedSamples": 6711,
+          "shotDb": 2.9983950006553943,
+          "bedDb": 0.10021418252704299,
+          "residualVsBedDb": -8.184494774214642,
+          "errorVsUnprocessedDb": -3.2411937194597455
+        }
+      }
+    },
+    {
+      "id": "gunshot-404816",
+      "maxGunshotScore": 0.5,
+      "r5ClassifierWindows": 52,
+      "latencySamples": 256,
+      "rate": 16000,
+      "samples": 97742,
+      "group": "paired",
+      "modes": {
+        "r5": {
+          "peak": 0.31781005859375,
+          "changedSamples": 39230,
+          "shotDb": -0.11398888756727321,
+          "bedDb": -1.3238462965085263,
+          "residualVsBedDb": -3.7156191595273222,
+          "errorVsUnprocessedDb": -0.06980486040387314
+        },
+        "mute": {
+          "peak": 0.31723257899284363,
+          "changedSamples": 20365,
+          "shotDb": -2.464507123487088,
+          "bedDb": -2.1800922525694846,
+          "residualVsBedDb": 5.4899084452775195,
+          "errorVsUnprocessedDb": -1.8758135721329192
+        },
+        "reduce": {
+          "peak": 0.31731921434402466,
+          "changedSamples": 20291,
+          "shotDb": -2.0472908520603452,
+          "bedDb": -1.8161362514175479,
+          "residualVsBedDb": 4.078285682315074,
+          "errorVsUnprocessedDb": -1.8758220518756619
+        },
+        "original": {
+          "peak": 0.31781005859375,
+          "changedSamples": 0,
+          "shotDb": -0.0002789969612982549,
+          "bedDb": -0.0001255699918958433,
+          "residualVsBedDb": -47.85048587316791,
+          "errorVsUnprocessedDb": null
+        },
+        "boost": {
+          "peak": 0.4309777021408081,
+          "changedSamples": 20365,
+          "shotDb": 1.917127152346584,
+          "bedDb": 1.7410175219051593,
+          "residualVsBedDb": 5.490010569827932,
+          "errorVsUnprocessedDb": -1.875713510190752
+        }
+      }
+    },
+    {
+      "id": "gunshot-386758",
+      "maxGunshotScore": 0.04296875,
+      "r5ClassifierWindows": 34,
+      "latencySamples": 256,
+      "rate": 16000,
+      "samples": 68608,
+      "group": "paired",
+      "modes": {
+        "r5": {
+          "peak": 0.00897216796875,
+          "changedSamples": 0,
+          "shotDb": 0.00023529759521991088,
+          "bedDb": -4.6547347330713256e-05,
+          "residualVsBedDb": -39.49894788745536,
+          "errorVsUnprocessedDb": 0.0
+        },
+        "mute": {
+          "peak": 0.00897216796875,
+          "changedSamples": 0,
+          "shotDb": 0.00023529759521991088,
+          "bedDb": -4.6547347330713256e-05,
+          "residualVsBedDb": -39.49894788745536,
+          "errorVsUnprocessedDb": 0.0
+        },
+        "reduce": {
+          "peak": 0.00897216796875,
+          "changedSamples": 0,
+          "shotDb": 0.00023529759521991088,
+          "bedDb": -4.6547347330713256e-05,
+          "residualVsBedDb": -39.49894788745536,
+          "errorVsUnprocessedDb": 0.0
+        },
+        "original": {
+          "peak": 0.00897216796875,
+          "changedSamples": 0,
+          "shotDb": 0.00023529759521991088,
+          "bedDb": -4.6547347330713256e-05,
+          "residualVsBedDb": -39.49894788745536,
+          "errorVsUnprocessedDb": null
+        },
+        "boost": {
+          "peak": 0.00897216796875,
+          "changedSamples": 0,
+          "shotDb": 0.00023529759521991088,
+          "bedDb": -4.6547347330713256e-05,
+          "residualVsBedDb": -39.49894788745536,
+          "errorVsUnprocessedDb": 0.0
+        }
+      }
+    },
+    {
+      "id": "gunshot-204010",
+      "maxGunshotScore": 0.03125,
+      "r5ClassifierWindows": 29,
+      "latencySamples": 256,
+      "rate": 16000,
+      "samples": 61920,
+      "group": "paired",
+      "modes": {
+        "r5": {
+          "peak": 0.87835693359375,
+          "changedSamples": 41912,
+          "shotDb": -4.88191238125545,
+          "bedDb": -15.475581054606169,
+          "residualVsBedDb": -8.564509160765795,
+          "errorVsUnprocessedDb": 2.0118524890218046
+        },
+        "mute": {
+          "peak": 0.676177978515625,
+          "changedSamples": 1785,
+          "shotDb": -7.743852064400212,
+          "bedDb": -0.987646248197932,
+          "residualVsBedDb": -7.4799914283954285,
+          "errorVsUnprocessedDb": -4.112196620345042
+        },
+        "reduce": {
+          "peak": 0.676177978515625,
+          "changedSamples": 1785,
+          "shotDb": -6.046448026851786,
+          "bedDb": -0.8321934847603719,
+          "residualVsBedDb": -8.891616150924154,
+          "errorVsUnprocessedDb": -4.112186176133383
+        },
+        "original": {
+          "peak": 0.99896240234375,
+          "changedSamples": 0,
+          "shotDb": -0.0002672296890039054,
+          "bedDb": -0.0002734085741523802,
+          "residualVsBedDb": -84.4535245472465,
+          "errorVsUnprocessedDb": null
+        },
+        "boost": {
+          "peak": 1.0,
+          "changedSamples": 1785,
+          "shotDb": 2.9268043794916574,
+          "bedDb": 0.6701350955204406,
+          "residualVsBedDb": -9.171498413677506,
+          "errorVsUnprocessedDb": -2.9430034576865967
+        }
+      }
+    },
+    {
+      "id": "gunshot-52357",
+      "maxGunshotScore": 0.109375,
+      "r5ClassifierWindows": 42,
+      "latencySamples": 256,
+      "rate": 16000,
+      "samples": 82032,
+      "group": "paired",
+      "modes": {
+        "r5": {
+          "peak": 0.99896240234375,
+          "changedSamples": 0,
+          "shotDb": -0.00033910939583458075,
+          "bedDb": -0.0002509111187918762,
+          "residualVsBedDb": -71.75284682445847,
+          "errorVsUnprocessedDb": 0.0
+        },
+        "mute": {
+          "peak": 0.99896240234375,
+          "changedSamples": 12441,
+          "shotDb": -0.0038901983081831275,
+          "bedDb": -0.01393641978412387,
+          "residualVsBedDb": -32.937508848497515,
+          "errorVsUnprocessedDb": 0.011024099802844424
+        },
+        "reduce": {
+          "peak": 0.99896240234375,
+          "changedSamples": 12435,
+          "shotDb": -0.0033574422654392365,
+          "bedDb": -0.011882218341571108,
+          "residualVsBedDb": -34.34886511927398,
+          "errorVsUnprocessedDb": 0.011024797040853549
+        },
+        "original": {
+          "peak": 0.99896240234375,
+          "changedSamples": 0,
+          "shotDb": -0.00033910939583458075,
+          "bedDb": -0.0002509111187918762,
+          "residualVsBedDb": -71.75284682445847,
+          "errorVsUnprocessedDb": null
+        },
+        "boost": {
+          "peak": 1.0,
+          "changedSamples": 12441,
+          "shotDb": 0.0032105283039726698,
+          "bedDb": 0.013413068711358757,
+          "residualVsBedDb": -32.938031099451884,
+          "errorVsUnprocessedDb": 0.011016182727443225
+        }
+      }
+    },
+    {
+      "id": "gunshot-132551",
+      "maxGunshotScore": 0.109375,
+      "r5ClassifierWindows": 30,
+      "latencySamples": 256,
+      "rate": 16000,
+      "samples": 62736,
+      "group": "paired",
+      "modes": {
+        "r5": {
+          "peak": 0.99896240234375,
+          "changedSamples": 0,
+          "shotDb": -0.00026035889517351634,
+          "bedDb": -0.0002656431715693775,
+          "residualVsBedDb": -84.63873501800819,
+          "errorVsUnprocessedDb": 0.0
+        },
+        "mute": {
+          "peak": 0.943695068359375,
+          "changedSamples": 1021,
+          "shotDb": -1.2408881904018558,
+          "bedDb": -0.07758918934791888,
+          "residualVsBedDb": -12.982686232347326,
+          "errorVsUnprocessedDb": -0.9161583473552971
+        },
+        "reduce": {
+          "peak": 0.943695068359375,
+          "changedSamples": 1020,
+          "shotDb": -1.0431166010697035,
+          "bedDb": -0.06594668302763332,
+          "residualVsBedDb": -14.394309516196724,
+          "errorVsUnprocessedDb": -0.9161610663993645
+        },
+        "original": {
+          "peak": 0.99896240234375,
+          "changedSamples": 0,
+          "shotDb": -0.00026035889517351634,
+          "bedDb": -0.0002656431715693775,
+          "residualVsBedDb": -84.63873501800819,
+          "errorVsUnprocessedDb": null
+        },
+        "boost": {
+          "peak": 1.0,
+          "changedSamples": 1021,
+          "shotDb": 0.8219118101938461,
+          "bedDb": 0.05493352718438177,
+          "residualVsBedDb": -15.101473688045107,
+          "errorVsUnprocessedDb": -0.7204823073337623
+        }
+      }
+    },
+    {
+      "id": "gunshot-221640",
+      "maxGunshotScore": 0.26171875,
+      "r5ClassifierWindows": 47,
+      "latencySamples": 256,
+      "rate": 16000,
+      "samples": 90080,
+      "group": "paired",
+      "modes": {
+        "r5": {
+          "peak": 0.8970947265625,
+          "changedSamples": 54790,
+          "shotDb": -8.369271068618481,
+          "bedDb": -10.617298920251068,
+          "residualVsBedDb": 7.117580454675021,
+          "errorVsUnprocessedDb": -5.59368286340054
+        },
+        "mute": {
+          "peak": 0.5926265120506287,
+          "changedSamples": 12680,
+          "shotDb": -1.379759524346169,
+          "bedDb": -1.090439156236273,
+          "residualVsBedDb": 3.8322398664802777,
+          "errorVsUnprocessedDb": -1.0207429049042636
+        },
+        "reduce": {
+          "peak": 0.6089678406715393,
+          "changedSamples": 12652,
+          "shotDb": -1.1583454181119903,
+          "bedDb": -0.9179465307588188,
+          "residualVsBedDb": 2.42061586237398,
+          "errorVsUnprocessedDb": -1.020746732601541
+        },
+        "original": {
+          "peak": 0.8970947265625,
+          "changedSamples": 0,
+          "shotDb": -0.00027248095210074527,
+          "bedDb": -0.0003511764982890585,
+          "residualVsBedDb": -58.68128706852059,
+          "errorVsUnprocessedDb": null
+        },
+        "boost": {
+          "peak": 1.0,
+          "changedSamples": 12680,
+          "shotDb": 1.1044795317844316,
+          "bedDb": 0.9654186017665844,
+          "residualVsBedDb": 3.4471568941738284,
+          "errorVsUnprocessedDb": -0.9446295597070833
+        }
+      }
+    },
+    {
+      "id": "gunshot-234305",
+      "maxGunshotScore": 0.109375,
+      "r5ClassifierWindows": 31,
+      "latencySamples": 256,
+      "rate": 16000,
+      "samples": 64080,
+      "group": "paired",
+      "modes": {
+        "r5": {
+          "peak": 0.910308837890625,
+          "changedSamples": 43734,
+          "shotDb": -9.805183643162326,
+          "bedDb": -15.77838743448501,
+          "residualVsBedDb": -5.635693378315505,
+          "errorVsUnprocessedDb": -2.5197079741925688
+        },
+        "mute": {
+          "peak": 0.910308837890625,
+          "changedSamples": 0,
+          "shotDb": -0.00026076210706883345,
+          "bedDb": -0.0002642416589232008,
+          "residualVsBedDb": -79.40881568608508,
+          "errorVsUnprocessedDb": 0.0
+        },
+        "reduce": {
+          "peak": 0.910308837890625,
+          "changedSamples": 0,
+          "shotDb": -0.00026076210706883345,
+          "bedDb": -0.0002642416589232008,
+          "residualVsBedDb": -79.40881568608508,
+          "errorVsUnprocessedDb": 0.0
+        },
+        "original": {
+          "peak": 0.910308837890625,
+          "changedSamples": 0,
+          "shotDb": -0.00026076210706883345,
+          "bedDb": -0.0002642416589232008,
+          "residualVsBedDb": -79.40881568608508,
+          "errorVsUnprocessedDb": null
+        },
+        "boost": {
+          "peak": 0.910308837890625,
+          "changedSamples": 0,
+          "shotDb": -0.00026076210706883345,
+          "bedDb": -0.0002642416589232008,
+          "residualVsBedDb": -79.40881568608508,
+          "errorVsUnprocessedDb": 0.0
+        }
+      }
+    },
+    {
+      "id": "gunshot-155654",
+      "maxGunshotScore": 0.08203125,
+      "r5ClassifierWindows": 47,
+      "latencySamples": 256,
+      "rate": 16000,
+      "samples": 90304,
+      "group": "paired",
+      "modes": {
+        "r5": {
+          "peak": 0.74163818359375,
+          "changedSamples": 0,
+          "shotDb": -0.00024818176037325713,
+          "bedDb": -0.00025645777284943443,
+          "residualVsBedDb": -74.59464807737393,
+          "errorVsUnprocessedDb": 0.0
+        },
+        "mute": {
+          "peak": 0.74163818359375,
+          "changedSamples": 3269,
+          "shotDb": -1.1655321439867192,
+          "bedDb": -0.2529379757121916,
+          "residualVsBedDb": -12.74793485149319,
+          "errorVsUnprocessedDb": -0.4582310232316912
+        },
+        "reduce": {
+          "peak": 0.74163818359375,
+          "changedSamples": 3268,
+          "shotDb": -0.9804580165287031,
+          "bedDb": -0.2145639476018863,
+          "residualVsBedDb": -14.159544697867283,
+          "errorVsUnprocessedDb": -0.4582245750963105
+        },
+        "original": {
+          "peak": 0.74163818359375,
+          "changedSamples": 0,
+          "shotDb": -0.00024818176037325713,
+          "bedDb": -0.00025645777284943443,
+          "residualVsBedDb": -74.59464807737393,
+          "errorVsUnprocessedDb": null
+        },
+        "boost": {
+          "peak": 0.7930994033813477,
+          "changedSamples": 3269,
+          "shotDb": 1.0270349329606407,
+          "bedDb": 0.2452816154227237,
+          "residualVsBedDb": -12.748054452440535,
+          "errorVsUnprocessedDb": -0.4583038792012106
+        }
+      }
+    },
+    {
+      "id": "gunshot-238675",
+      "maxGunshotScore": 0.04296875,
+      "r5ClassifierWindows": 40,
+      "latencySamples": 256,
+      "rate": 16000,
+      "samples": 79440,
+      "group": "paired",
+      "modes": {
+        "r5": {
+          "peak": 0.99896240234375,
+          "changedSamples": 0,
+          "shotDb": -0.0003328145367115324,
+          "bedDb": -0.00026476333041731937,
+          "residualVsBedDb": -87.82491693026303,
+          "errorVsUnprocessedDb": 0.0
+        },
+        "mute": {
+          "peak": 0.99896240234375,
+          "changedSamples": 0,
+          "shotDb": -0.0003328145367115324,
+          "bedDb": -0.00026476333041731937,
+          "residualVsBedDb": -87.82491693026303,
+          "errorVsUnprocessedDb": 0.0
+        },
+        "reduce": {
+          "peak": 0.99896240234375,
+          "changedSamples": 0,
+          "shotDb": -0.0003328145367115324,
+          "bedDb": -0.00026476333041731937,
+          "residualVsBedDb": -87.82491693026303,
+          "errorVsUnprocessedDb": 0.0
+        },
+        "original": {
+          "peak": 0.99896240234375,
+          "changedSamples": 0,
+          "shotDb": -0.0003328145367115324,
+          "bedDb": -0.00026476333041731937,
+          "residualVsBedDb": -87.82491693026303,
+          "errorVsUnprocessedDb": null
+        },
+        "boost": {
+          "peak": 0.99896240234375,
+          "changedSamples": 0,
+          "shotDb": -0.0003328145367115324,
+          "bedDb": -0.00026476333041731937,
+          "residualVsBedDb": -87.82491693026303,
+          "errorVsUnprocessedDb": 0.0
+        }
+      }
+    },
+    {
+      "id": "gunshot-382735",
+      "maxGunshotScore": 0.26171875,
+      "r5ClassifierWindows": 34,
+      "latencySamples": 256,
+      "rate": 16000,
+      "samples": 68720,
+      "group": "paired",
+      "modes": {
+        "r5": {
+          "peak": 0.636810302734375,
+          "changedSamples": 45503,
+          "shotDb": -14.483997231019396,
+          "bedDb": -15.637452595945176,
+          "residualVsBedDb": -14.517967227328363,
+          "errorVsUnprocessedDb": -0.014240638870144196
+        },
+        "mute": {
+          "peak": 0.65838623046875,
+          "changedSamples": 7251,
+          "shotDb": -6.169134071706513,
+          "bedDb": -0.9240307819458426,
+          "residualVsBedDb": -7.262871462312818,
+          "errorVsUnprocessedDb": -3.6099320450680743
+        },
+        "reduce": {
+          "peak": 0.65838623046875,
+          "changedSamples": 7244,
+          "shotDb": -4.916254698099101,
+          "bedDb": -0.7790457601020742,
+          "residualVsBedDb": -8.674492130873869,
+          "errorVsUnprocessedDb": -3.609927212795867
+        },
+        "original": {
+          "peak": 0.99896240234375,
+          "changedSamples": 0,
+          "shotDb": -0.0002688471848119465,
+          "bedDb": -0.00026323376939239244,
+          "residualVsBedDb": -82.96516701630091,
+          "errorVsUnprocessedDb": null
+        },
+        "boost": {
+          "peak": 1.0,
+          "changedSamples": 7251,
+          "shotDb": 3.250607660785883,
+          "bedDb": 0.6732237965498371,
+          "residualVsBedDb": -8.157980459658742,
+          "errorVsUnprocessedDb": -3.4275590836849363
+        }
+      }
+    },
+    {
+      "id": "gunshot-204009",
+      "maxGunshotScore": 0.01171875,
+      "r5ClassifierWindows": 29,
+      "latencySamples": 256,
+      "rate": 16000,
+      "samples": 60944,
+      "group": "paired",
+      "modes": {
+        "r5": {
+          "peak": 0.99896240234375,
+          "changedSamples": 0,
+          "shotDb": -0.00026968110350133025,
+          "bedDb": -0.0002668928911161222,
+          "residualVsBedDb": -82.72242142170519,
+          "errorVsUnprocessedDb": 0.0
+        },
+        "mute": {
+          "peak": 0.99896240234375,
+          "changedSamples": 1788,
+          "shotDb": -0.2440786078679566,
+          "bedDb": -0.1219913306043614,
+          "residualVsBedDb": -16.555490999562387,
+          "errorVsUnprocessedDb": -0.18504374019975273
+        },
+        "reduce": {
+          "peak": 0.99896240234375,
+          "changedSamples": 1786,
+          "shotDb": -0.20706812551513637,
+          "bedDb": -0.1036235606830109,
+          "residualVsBedDb": -17.96710877517739,
+          "errorVsUnprocessedDb": -0.18504397894845567
+        },
+        "original": {
+          "peak": 0.99896240234375,
+          "changedSamples": 0,
+          "shotDb": -0.00026968110350133025,
+          "bedDb": -0.0002668928911161222,
+          "residualVsBedDb": -82.72242142170519,
+          "errorVsUnprocessedDb": null
+        },
+        "boost": {
+          "peak": 0.99896240234375,
+          "changedSamples": 1788,
+          "shotDb": 0.23688207946532797,
+          "bedDb": 0.11977524060094188,
+          "residualVsBedDb": -16.55552837370132,
+          "errorVsUnprocessedDb": -0.18504103642518982
+        }
+      }
+    },
+    {
+      "id": "gunshot-161195",
+      "maxGunshotScore": 0.1484375,
+      "r5ClassifierWindows": 30,
+      "latencySamples": 256,
+      "rate": 16000,
+      "samples": 62800,
+      "group": "paired",
+      "modes": {
+        "r5": {
+          "peak": 0.99896240234375,
+          "changedSamples": 0,
+          "shotDb": -0.0002645496790502841,
+          "bedDb": -0.0002672341562861147,
+          "residualVsBedDb": -87.15195808145351,
+          "errorVsUnprocessedDb": 0.0
+        },
+        "mute": {
+          "peak": 0.99896240234375,
+          "changedSamples": 2304,
+          "shotDb": -2.504117234315051,
+          "bedDb": -0.20277023544048983,
+          "residualVsBedDb": -9.468765423794798,
+          "errorVsUnprocessedDb": -1.6569499127438305
+        },
+        "reduce": {
+          "peak": 0.99896240234375,
+          "changedSamples": 2304,
+          "shotDb": -2.079363797569038,
+          "bedDb": -0.1720921708827149,
+          "residualVsBedDb": -10.88038490999528,
+          "errorVsUnprocessedDb": -1.656952454256233
+        },
+        "original": {
+          "peak": 0.99896240234375,
+          "changedSamples": 0,
+          "shotDb": -0.0002645496790502841,
+          "bedDb": -0.0002672341562861147,
+          "residualVsBedDb": -87.15195808145351,
+          "errorVsUnprocessedDb": null
+        },
+        "boost": {
+          "peak": 1.0,
+          "changedSamples": 2304,
+          "shotDb": 1.8967367694831203,
+          "bedDb": 0.17999714189442892,
+          "residualVsBedDb": -9.745183879015432,
+          "errorVsUnprocessedDb": -1.6439029650117924
+        }
+      }
+    },
+    {
+      "id": "gunshot-369124",
+      "maxGunshotScore": 0.80078125,
+      "r5ClassifierWindows": 29,
+      "latencySamples": 256,
+      "rate": 16000,
+      "samples": 61184,
+      "group": "paired",
+      "modes": {
+        "r5": {
+          "peak": 0.99896240234375,
+          "changedSamples": 29242,
+          "shotDb": -0.00025768925470385584,
+          "bedDb": -0.00027027903162386515,
+          "residualVsBedDb": -71.9420406171403,
+          "errorVsUnprocessedDb": 0.0
+        },
+        "mute": {
+          "peak": 0.99896240234375,
+          "changedSamples": 331,
+          "shotDb": -0.00025768925470385584,
+          "bedDb": -0.00027027903162386515,
+          "residualVsBedDb": -71.9420406171403,
+          "errorVsUnprocessedDb": 0.0
+        },
+        "reduce": {
+          "peak": 0.99896240234375,
+          "changedSamples": 322,
+          "shotDb": -0.00025768925470385584,
+          "bedDb": -0.00027027903162386515,
+          "residualVsBedDb": -71.9420406171403,
+          "errorVsUnprocessedDb": 0.0
+        },
+        "original": {
+          "peak": 0.99896240234375,
+          "changedSamples": 0,
+          "shotDb": -0.00025768925470385584,
+          "bedDb": -0.00027027903162386515,
+          "residualVsBedDb": -71.9420406171403,
+          "errorVsUnprocessedDb": null
+        },
+        "boost": {
+          "peak": 0.99896240234375,
+          "changedSamples": 331,
+          "shotDb": -0.00025768925470385584,
+          "bedDb": -0.00027027903162386515,
+          "residualVsBedDb": -71.9420406171403,
+          "errorVsUnprocessedDb": 0.0
+        }
+      }
+    },
+    {
+      "id": "rapid-fire",
+      "maxGunshotScore": 0.8515625,
+      "r5ClassifierWindows": 124,
+      "latencySamples": 256,
+      "rate": 16000,
+      "samples": 213396,
+      "group": "constructed rapid-fire",
+      "modes": {
+        "r5": {
+          "peak": 0.427520751953125,
+          "changedSamples": 162613,
+          "shotDb": -16.143979437590453,
+          "bedDb": -12.644895826330671,
+          "residualVsBedDb": -3.049819558151277,
+          "errorVsUnprocessedDb": -19.163182848722506
+        },
+        "mute": {
+          "peak": 0.834747314453125,
+          "changedSamples": 13222,
+          "shotDb": -0.277736243195767,
+          "bedDb": -0.05095908671813615,
+          "residualVsBedDb": 1.7208625631649235,
+          "errorVsUnprocessedDb": -0.22241237898534746
+        },
+        "reduce": {
+          "peak": 0.834747314453125,
+          "changedSamples": 13209,
+          "shotDb": -0.2355463268676517,
+          "bedDb": -0.043339264533039865,
+          "residualVsBedDb": 0.3092406516677721,
+          "errorVsUnprocessedDb": -0.222413293041418
+        },
+        "original": {
+          "peak": 0.834747314453125,
+          "changedSamples": 0,
+          "shotDb": -0.00026541260658479967,
+          "bedDb": -0.0002860835878925654,
+          "residualVsBedDb": -68.97804944238456,
+          "errorVsUnprocessedDb": null
+        },
+        "boost": {
+          "peak": 1.0,
+          "changedSamples": 13222,
+          "shotDb": 0.2657793218328711,
+          "bedDb": 0.048906032256662256,
+          "residualVsBedDb": 1.5836477104443012,
+          "errorVsUnprocessedDb": -0.22112132221553268
+        }
+      }
+    },
+    {
+      "id": "speech-only",
+      "maxGunshotScore": 0,
+      "r5ClassifierWindows": 124,
+      "latencySamples": 256,
+      "rate": 16000,
+      "samples": 213396,
+      "group": "control",
+      "modes": {
+        "r5": {
+          "peak": 0.16998291015625,
+          "changedSamples": 0,
+          "active10ms": 1088,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        },
+        "mute": {
+          "peak": 0.16998291015625,
+          "changedSamples": 2019,
+          "active10ms": 1088,
+          "movedOver3Db": 6,
+          "errorVsDryDb": -34.596797943115234
+        },
+        "reduce": {
+          "peak": 0.16998291015625,
+          "changedSamples": 2012,
+          "active10ms": 1088,
+          "movedOver3Db": 6,
+          "errorVsDryDb": -36.008419036865234
+        },
+        "original": {
+          "peak": 0.16998291015625,
+          "changedSamples": 0,
+          "active10ms": 1088,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        },
+        "boost": {
+          "peak": 0.16998291015625,
+          "changedSamples": 2019,
+          "active10ms": 1088,
+          "movedOver3Db": 5,
+          "errorVsDryDb": -34.596797943115234
+        }
+      }
+    },
+    {
+      "id": "clean-conversation-62333",
+      "maxGunshotScore": 0.0078125,
+      "r5ClassifierWindows": 283,
+      "latencySamples": 256,
+      "rate": 16000,
+      "samples": 467325,
+      "group": "clean conversation",
+      "modes": {
+        "r5": {
+          "peak": 0.68536376953125,
+          "changedSamples": 0,
+          "active10ms": 2920,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        },
+        "mute": {
+          "peak": 0.68536376953125,
+          "changedSamples": 89020,
+          "active10ms": 2920,
+          "movedOver3Db": 179,
+          "errorVsDryDb": -13.692355155944824
+        },
+        "reduce": {
+          "peak": 0.68536376953125,
+          "changedSamples": 88800,
+          "active10ms": 2920,
+          "movedOver3Db": 156,
+          "errorVsDryDb": -15.103973388671875
+        },
+        "original": {
+          "peak": 0.68536376953125,
+          "changedSamples": 0,
+          "active10ms": 2920,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        },
+        "boost": {
+          "peak": 0.7149582505226135,
+          "changedSamples": 89020,
+          "active10ms": 2920,
+          "movedOver3Db": 138,
+          "errorVsDryDb": -13.692355155944824
+        }
+      }
+    },
+    {
+      "id": "clean-conversation-62478",
+      "maxGunshotScore": 0.00390625,
+      "r5ClassifierWindows": 153,
+      "latencySamples": 256,
+      "rate": 16000,
+      "samples": 260017,
+      "group": "clean conversation",
+      "modes": {
+        "r5": {
+          "peak": 0.080902099609375,
+          "changedSamples": 0,
+          "active10ms": 1625,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        },
+        "mute": {
+          "peak": 0.080902099609375,
+          "changedSamples": 2615,
+          "active10ms": 1625,
+          "movedOver3Db": 1,
+          "errorVsDryDb": -35.18567657470703
+        },
+        "reduce": {
+          "peak": 0.080902099609375,
+          "changedSamples": 2584,
+          "active10ms": 1625,
+          "movedOver3Db": 1,
+          "errorVsDryDb": -36.59729766845703
+        },
+        "original": {
+          "peak": 0.080902099609375,
+          "changedSamples": 0,
+          "active10ms": 1625,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        },
+        "boost": {
+          "peak": 0.080902099609375,
+          "changedSamples": 2615,
+          "active10ms": 1625,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -35.18567657470703
+        }
+      }
+    },
+    {
+      "id": "clean-conversation-62479",
+      "maxGunshotScore": 0,
+      "r5ClassifierWindows": 157,
+      "latencySamples": 256,
+      "rate": 16000,
+      "samples": 265544,
+      "group": "clean conversation",
+      "modes": {
+        "r5": {
+          "peak": 0.18267822265625,
+          "changedSamples": 0,
+          "active10ms": 1659,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        },
+        "mute": {
+          "peak": 0.18267822265625,
+          "changedSamples": 8335,
+          "active10ms": 1659,
+          "movedOver3Db": 16,
+          "errorVsDryDb": -29.50087547302246
+        },
+        "reduce": {
+          "peak": 0.18267822265625,
+          "changedSamples": 8307,
+          "active10ms": 1659,
+          "movedOver3Db": 15,
+          "errorVsDryDb": -30.91249656677246
+        },
+        "original": {
+          "peak": 0.18267822265625,
+          "changedSamples": 0,
+          "active10ms": 1659,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        },
+        "boost": {
+          "peak": 0.18267822265625,
+          "changedSamples": 8335,
+          "active10ms": 1659,
+          "movedOver3Db": 13,
+          "errorVsDryDb": -29.50087547302246
+        }
+      }
+    },
+    {
+      "id": "clean-conversation-67307",
+      "maxGunshotScore": 0.015625,
+      "r5ClassifierWindows": 192,
+      "latencySamples": 256,
+      "rate": 16000,
+      "samples": 321732,
+      "group": "clean conversation",
+      "modes": {
+        "r5": {
+          "peak": 0.708892822265625,
+          "changedSamples": 0,
+          "active10ms": 1367,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        },
+        "mute": {
+          "peak": 0.708892822265625,
+          "changedSamples": 251,
+          "active10ms": 1367,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -60.11703109741211
+        },
+        "reduce": {
+          "peak": 0.708892822265625,
+          "changedSamples": 251,
+          "active10ms": 1367,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -61.528656005859375
+        },
+        "original": {
+          "peak": 0.708892822265625,
+          "changedSamples": 0,
+          "active10ms": 1367,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        },
+        "boost": {
+          "peak": 0.708892822265625,
+          "changedSamples": 251,
+          "active10ms": 1367,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -60.11703109741211
+        }
+      }
+    },
+    {
+      "id": "clean-conversation-67308",
+      "maxGunshotScore": 0,
+      "r5ClassifierWindows": 66,
+      "latencySamples": 256,
+      "rate": 16000,
+      "samples": 121151,
+      "group": "clean conversation",
+      "modes": {
+        "r5": {
+          "peak": 0.296417236328125,
+          "changedSamples": 0,
+          "active10ms": 702,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        },
+        "mute": {
+          "peak": 0.296417236328125,
+          "changedSamples": 0,
+          "active10ms": 702,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        },
+        "reduce": {
+          "peak": 0.296417236328125,
+          "changedSamples": 0,
+          "active10ms": 702,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        },
+        "original": {
+          "peak": 0.296417236328125,
+          "changedSamples": 0,
+          "active10ms": 702,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        },
+        "boost": {
+          "peak": 0.296417236328125,
+          "changedSamples": 0,
+          "active10ms": 702,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        }
+      }
+    },
+    {
+      "id": "clean-conversation-83521",
+      "maxGunshotScore": 0,
+      "r5ClassifierWindows": 13,
+      "latencySamples": 256,
+      "rate": 16000,
+      "samples": 35959,
+      "group": "clean conversation",
+      "modes": {
+        "r5": {
+          "peak": 0.137481689453125,
+          "changedSamples": 0,
+          "active10ms": 176,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        },
+        "mute": {
+          "peak": 0.137481689453125,
+          "changedSamples": 374,
+          "active10ms": 176,
+          "movedOver3Db": 2,
+          "errorVsDryDb": -36.35761642456055
+        },
+        "reduce": {
+          "peak": 0.137481689453125,
+          "changedSamples": 373,
+          "active10ms": 176,
+          "movedOver3Db": 2,
+          "errorVsDryDb": -37.76923751831055
+        },
+        "original": {
+          "peak": 0.137481689453125,
+          "changedSamples": 0,
+          "active10ms": 176,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        },
+        "boost": {
+          "peak": 0.137481689453125,
+          "changedSamples": 374,
+          "active10ms": 176,
+          "movedOver3Db": 2,
+          "errorVsDryDb": -36.35761642456055
+        }
+      }
+    },
+    {
+      "id": "clean-conversation-90421",
+      "maxGunshotScore": 0,
+      "r5ClassifierWindows": 192,
+      "latencySamples": 256,
+      "rate": 16000,
+      "samples": 322665,
+      "group": "clean conversation",
+      "modes": {
+        "r5": {
+          "peak": 0.874755859375,
+          "changedSamples": 0,
+          "active10ms": 2016,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        },
+        "mute": {
+          "peak": 0.874755859375,
+          "changedSamples": 0,
+          "active10ms": 2016,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        },
+        "reduce": {
+          "peak": 0.874755859375,
+          "changedSamples": 0,
+          "active10ms": 2016,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        },
+        "original": {
+          "peak": 0.874755859375,
+          "changedSamples": 0,
+          "active10ms": 2016,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        },
+        "boost": {
+          "peak": 0.874755859375,
+          "changedSamples": 0,
+          "active10ms": 2016,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        }
+      }
+    },
+    {
+      "id": "clean-conversation-188058",
+      "maxGunshotScore": 0,
+      "r5ClassifierWindows": 291,
+      "latencySamples": 256,
+      "rate": 16000,
+      "samples": 479695,
+      "group": "clean conversation",
+      "modes": {
+        "r5": {
+          "peak": 0.804168701171875,
+          "changedSamples": 0,
+          "active10ms": 2998,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        },
+        "mute": {
+          "peak": 0.804168701171875,
+          "changedSamples": 256,
+          "active10ms": 2998,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -57.097808837890625
+        },
+        "reduce": {
+          "peak": 0.804168701171875,
+          "changedSamples": 256,
+          "active10ms": 2998,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -58.509429931640625
+        },
+        "original": {
+          "peak": 0.804168701171875,
+          "changedSamples": 0,
+          "active10ms": 2998,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        },
+        "boost": {
+          "peak": 0.804168701171875,
+          "changedSamples": 256,
+          "active10ms": 2998,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -57.097808837890625
+        }
+      }
+    },
+    {
+      "id": "clean-conversation-220458",
+      "maxGunshotScore": 0,
+      "r5ClassifierWindows": 242,
+      "latencySamples": 256,
+      "rate": 16000,
+      "samples": 401659,
+      "group": "clean conversation",
+      "modes": {
+        "r5": {
+          "peak": 0.073486328125,
+          "changedSamples": 0,
+          "active10ms": 268,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        },
+        "mute": {
+          "peak": 0.073486328125,
+          "changedSamples": 1884,
+          "active10ms": 268,
+          "movedOver3Db": 6,
+          "errorVsDryDb": -21.32782745361328
+        },
+        "reduce": {
+          "peak": 0.073486328125,
+          "changedSamples": 1874,
+          "active10ms": 268,
+          "movedOver3Db": 6,
+          "errorVsDryDb": -22.73944854736328
+        },
+        "original": {
+          "peak": 0.073486328125,
+          "changedSamples": 0,
+          "active10ms": 268,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        },
+        "boost": {
+          "peak": 0.073486328125,
+          "changedSamples": 1884,
+          "active10ms": 268,
+          "movedOver3Db": 6,
+          "errorVsDryDb": -21.32782745361328
+        }
+      }
+    },
+    {
+      "id": "clean-conversation-233261",
+      "maxGunshotScore": 0.0078125,
+      "r5ClassifierWindows": 91,
+      "latencySamples": 256,
+      "rate": 16000,
+      "samples": 160125,
+      "group": "clean conversation",
+      "modes": {
+        "r5": {
+          "peak": 0.20172119140625,
+          "changedSamples": 0,
+          "active10ms": 1000,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        },
+        "mute": {
+          "peak": 0.20172119140625,
+          "changedSamples": 9060,
+          "active10ms": 1000,
+          "movedOver3Db": 11,
+          "errorVsDryDb": -18.787105560302734
+        },
+        "reduce": {
+          "peak": 0.20172119140625,
+          "changedSamples": 9037,
+          "active10ms": 1000,
+          "movedOver3Db": 10,
+          "errorVsDryDb": -20.198726654052734
+        },
+        "original": {
+          "peak": 0.20172119140625,
+          "changedSamples": 0,
+          "active10ms": 1000,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        },
+        "boost": {
+          "peak": 0.24232600629329681,
+          "changedSamples": 9060,
+          "active10ms": 1000,
+          "movedOver3Db": 9,
+          "errorVsDryDb": -18.787105560302734
+        }
+      }
+    },
+    {
+      "id": "clean-conversation-233514",
+      "maxGunshotScore": 0.015625,
+      "r5ClassifierWindows": 115,
+      "latencySamples": 256,
+      "rate": 16000,
+      "samples": 198891,
+      "group": "clean conversation",
+      "modes": {
+        "r5": {
+          "peak": 0.305419921875,
+          "changedSamples": 0,
+          "active10ms": 1227,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        },
+        "mute": {
+          "peak": 0.305419921875,
+          "changedSamples": 21334,
+          "active10ms": 1227,
+          "movedOver3Db": 27,
+          "errorVsDryDb": -20.37042999267578
+        },
+        "reduce": {
+          "peak": 0.305419921875,
+          "changedSamples": 21249,
+          "active10ms": 1227,
+          "movedOver3Db": 21,
+          "errorVsDryDb": -21.782054901123047
+        },
+        "original": {
+          "peak": 0.305419921875,
+          "changedSamples": 0,
+          "active10ms": 1227,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        },
+        "boost": {
+          "peak": 0.305419921875,
+          "changedSamples": 21334,
+          "active10ms": 1227,
+          "movedOver3Db": 17,
+          "errorVsDryDb": -20.37042999267578
+        }
+      }
+    },
+    {
+      "id": "clean-conversation-238211",
+      "maxGunshotScore": 0,
+      "r5ClassifierWindows": 220,
+      "latencySamples": 256,
+      "rate": 16000,
+      "samples": 367064,
+      "group": "clean conversation",
+      "modes": {
+        "r5": {
+          "peak": 1.0,
+          "changedSamples": 0,
+          "active10ms": 2294,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        },
+        "mute": {
+          "peak": 1.0,
+          "changedSamples": 2362,
+          "active10ms": 2294,
+          "movedOver3Db": 3,
+          "errorVsDryDb": -46.64912796020508
+        },
+        "reduce": {
+          "peak": 1.0,
+          "changedSamples": 2358,
+          "active10ms": 2294,
+          "movedOver3Db": 2,
+          "errorVsDryDb": -48.060752868652344
+        },
+        "original": {
+          "peak": 1.0,
+          "changedSamples": 0,
+          "active10ms": 2294,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        },
+        "boost": {
+          "peak": 1.0,
+          "changedSamples": 2362,
+          "active10ms": 2294,
+          "movedOver3Db": 2,
+          "errorVsDryDb": -46.64912796020508
+        }
+      }
+    },
+    {
+      "id": "clean-conversation-330846",
+      "maxGunshotScore": 0,
+      "r5ClassifierWindows": 26,
+      "latencySamples": 256,
+      "rate": 16000,
+      "samples": 56000,
+      "group": "clean conversation",
+      "modes": {
+        "r5": {
+          "peak": 0.406982421875,
+          "changedSamples": 0,
+          "active10ms": 288,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        },
+        "mute": {
+          "peak": 0.406982421875,
+          "changedSamples": 0,
+          "active10ms": 288,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        },
+        "reduce": {
+          "peak": 0.406982421875,
+          "changedSamples": 0,
+          "active10ms": 288,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        },
+        "original": {
+          "peak": 0.406982421875,
+          "changedSamples": 0,
+          "active10ms": 288,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        },
+        "boost": {
+          "peak": 0.406982421875,
+          "changedSamples": 0,
+          "active10ms": 288,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        }
+      }
+    },
+    {
+      "id": "clean-conversation-330847",
+      "maxGunshotScore": 0,
+      "r5ClassifierWindows": 132,
+      "latencySamples": 256,
+      "rate": 16000,
+      "samples": 226000,
+      "group": "clean conversation",
+      "modes": {
+        "r5": {
+          "peak": 0.299407958984375,
+          "changedSamples": 0,
+          "active10ms": 1105,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        },
+        "mute": {
+          "peak": 0.299407958984375,
+          "changedSamples": 0,
+          "active10ms": 1105,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        },
+        "reduce": {
+          "peak": 0.299407958984375,
+          "changedSamples": 0,
+          "active10ms": 1105,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        },
+        "original": {
+          "peak": 0.299407958984375,
+          "changedSamples": 0,
+          "active10ms": 1105,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        },
+        "boost": {
+          "peak": 0.299407958984375,
+          "changedSamples": 0,
+          "active10ms": 1105,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        }
+      }
+    },
+    {
+      "id": "clean-conversation-389993",
+      "maxGunshotScore": 0.0078125,
+      "r5ClassifierWindows": 272,
+      "latencySamples": 256,
+      "rate": 16000,
+      "samples": 450008,
+      "group": "clean conversation",
+      "modes": {
+        "r5": {
+          "peak": 0.984771728515625,
+          "changedSamples": 0,
+          "active10ms": 2730,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        },
+        "mute": {
+          "peak": 0.984771728515625,
+          "changedSamples": 248,
+          "active10ms": 2730,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -68.31715393066406
+        },
+        "reduce": {
+          "peak": 0.984771728515625,
+          "changedSamples": 247,
+          "active10ms": 2730,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -69.72876739501953
+        },
+        "original": {
+          "peak": 0.984771728515625,
+          "changedSamples": 0,
+          "active10ms": 2730,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        },
+        "boost": {
+          "peak": 0.984771728515625,
+          "changedSamples": 248,
+          "active10ms": 2730,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -68.31715393066406
+        }
+      }
+    },
+    {
+      "id": "drum-control",
+      "maxGunshotScore": 0,
+      "r5ClassifierWindows": 51,
+      "latencySamples": 256,
+      "rate": 16000,
+      "samples": 96000,
+      "group": "control",
+      "modes": {
+        "r5": {
+          "peak": 0.269287109375,
+          "changedSamples": 87791,
+          "active10ms": 600,
+          "movedOver3Db": 490,
+          "errorVsDryDb": -2.711658000946045
+        },
+        "mute": {
+          "peak": 0.30108642578125,
+          "changedSamples": 1662,
+          "active10ms": 600,
+          "movedOver3Db": 3,
+          "errorVsDryDb": -19.233835220336914
+        },
+        "reduce": {
+          "peak": 0.30108642578125,
+          "changedSamples": 1662,
+          "active10ms": 600,
+          "movedOver3Db": 2,
+          "errorVsDryDb": -20.645458221435547
+        },
+        "original": {
+          "peak": 0.30108642578125,
+          "changedSamples": 0,
+          "active10ms": 600,
+          "movedOver3Db": 0,
+          "errorVsDryDb": -240.0
+        },
+        "boost": {
+          "peak": 0.3366229236125946,
+          "changedSamples": 1662,
+          "active10ms": 600,
+          "movedOver3Db": 2,
+          "errorVsDryDb": -19.233835220336914
+        }
+      }
+    }
+  ],
+  "cleanConversationAt15Percent": {
+    "clips": 15,
+    "seconds": 258.3646875,
+    "activeFrames": 22375,
+    "changedFramesOver3Db": 213,
+    "medianErrorVsDryDb": -48.060752868652344
+  }
+}

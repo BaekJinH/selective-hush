@@ -1,0 +1,877 @@
+{
+  "rate": 16000,
+  "addedShotAttenuationMedianDb": 0.0,
+  "medianAbsBedDb": 0.26984839978854097,
+  "extraControlPercentagePoints": 0.020254759868569113,
+  "decision": "NO-GO",
+  "cases": [
+    {
+      "id": "fixed-0-0",
+      "kind": "fixed",
+      "samples": 64000,
+      "matches": 3,
+      "maximum": 0.9999999999999984,
+      "weightedSamples": 6145,
+      "base": {
+        "shotDb": -0.575965649732892,
+        "bedDb": -0.04204413973187607
+      },
+      "repeat": {
+        "shotDb": -1.4418538957334621,
+        "bedDb": -0.02906738979223229
+      },
+      "changedSamples": 6922
+    },
+    {
+      "id": "fixed-0-9",
+      "kind": "fixed",
+      "samples": 64000,
+      "matches": 4,
+      "maximum": 0.9999999999999984,
+      "weightedSamples": 9415,
+      "base": {
+        "shotDb": -2.322381295425873,
+        "bedDb": -1.0003971456077267
+      },
+      "repeat": {
+        "shotDb": -3.7445557227784705,
+        "bedDb": -0.8585468345239335
+      },
+      "changedSamples": 10193
+    },
+    {
+      "id": "jitter-0-0",
+      "kind": "jitter",
+      "samples": 64000,
+      "matches": 0,
+      "maximum": 0,
+      "weightedSamples": 0,
+      "base": {
+        "shotDb": -1.3464305244776291,
+        "bedDb": -0.15668361064177255
+      },
+      "repeat": {
+        "shotDb": -1.3464305244776291,
+        "bedDb": -0.15668361064177255
+      },
+      "changedSamples": 0
+    },
+    {
+      "id": "jitter-0-9",
+      "kind": "jitter",
+      "samples": 64000,
+      "matches": 0,
+      "maximum": 0,
+      "weightedSamples": 0,
+      "base": {
+        "shotDb": -3.7394231634453003,
+        "bedDb": -1.0171139140894474
+      },
+      "repeat": {
+        "shotDb": -3.7394231634453003,
+        "bedDb": -1.0171139140894474
+      },
+      "changedSamples": 0
+    },
+    {
+      "id": "single-0-0",
+      "kind": "single",
+      "samples": 64000,
+      "matches": 0,
+      "maximum": 0,
+      "weightedSamples": 0,
+      "base": {
+        "shotDb": -4.33552672018095,
+        "bedDb": -0.3686816859838318
+      },
+      "repeat": {
+        "shotDb": -4.33552672018095,
+        "bedDb": -0.3686816859838318
+      },
+      "changedSamples": 0
+    },
+    {
+      "id": "single-0-9",
+      "kind": "single",
+      "samples": 64000,
+      "matches": 0,
+      "maximum": 0,
+      "weightedSamples": 0,
+      "base": {
+        "shotDb": -5.106882836196994,
+        "bedDb": -1.8461721090075824
+      },
+      "repeat": {
+        "shotDb": -5.106882836196994,
+        "bedDb": -1.8461721090075824
+      },
+      "changedSamples": 0
+    },
+    {
+      "id": "fixed-1-0",
+      "kind": "fixed",
+      "samples": 64000,
+      "matches": 0,
+      "maximum": 0,
+      "weightedSamples": 0,
+      "base": {
+        "shotDb": -0.4803871232677839,
+        "bedDb": -0.29797023631307273
+      },
+      "repeat": {
+        "shotDb": -0.4803871232677839,
+        "bedDb": -0.29797023631307273
+      },
+      "changedSamples": 0
+    },
+    {
+      "id": "fixed-1-9",
+      "kind": "fixed",
+      "samples": 64000,
+      "matches": 6,
+      "maximum": 0.9999999999999984,
+      "weightedSamples": 15726,
+      "base": {
+        "shotDb": -1.2883225889018664,
+        "bedDb": -0.8603987455416552
+      },
+      "repeat": {
+        "shotDb": -5.23508317356577,
+        "bedDb": -0.37716042492162705
+      },
+      "changedSamples": 15744
+    },
+    {
+      "id": "jitter-1-0",
+      "kind": "jitter",
+      "samples": 64000,
+      "matches": 0,
+      "maximum": 0,
+      "weightedSamples": 0,
+      "base": {
+        "shotDb": -0.6194424360148445,
+        "bedDb": -0.5190496463985022
+      },
+      "repeat": {
+        "shotDb": -0.6194424360148445,
+        "bedDb": -0.5190496463985022
+      },
+      "changedSamples": 0
+    },
+    {
+      "id": "jitter-1-9",
+      "kind": "jitter",
+      "samples": 64000,
+      "matches": 0,
+      "maximum": 0,
+      "weightedSamples": 0,
+      "base": {
+        "shotDb": -1.2126305613632131,
+        "bedDb": -1.117473484827928
+      },
+      "repeat": {
+        "shotDb": -1.2126305613632131,
+        "bedDb": -1.117473484827928
+      },
+      "changedSamples": 0
+    },
+    {
+      "id": "single-1-0",
+      "kind": "single",
+      "samples": 64000,
+      "matches": 0,
+      "maximum": 0,
+      "weightedSamples": 0,
+      "base": {
+        "shotDb": -0.7864367861160048,
+        "bedDb": -0.23015415496242408
+      },
+      "repeat": {
+        "shotDb": -0.7864367861160048,
+        "bedDb": -0.23015415496242408
+      },
+      "changedSamples": 0
+    },
+    {
+      "id": "single-1-9",
+      "kind": "single",
+      "samples": 64000,
+      "matches": 0,
+      "maximum": 0,
+      "weightedSamples": 0,
+      "base": {
+        "shotDb": -1.962993235278866,
+        "bedDb": -1.0132131296542715
+      },
+      "repeat": {
+        "shotDb": -1.962993235278866,
+        "bedDb": -1.0132131296542715
+      },
+      "changedSamples": 0
+    },
+    {
+      "id": "fixed-2-0",
+      "kind": "fixed",
+      "samples": 64000,
+      "matches": 0,
+      "maximum": 0,
+      "weightedSamples": 0,
+      "base": {
+        "shotDb": -0.4564001623384567,
+        "bedDb": -0.2417265632640092
+      },
+      "repeat": {
+        "shotDb": -0.4564001623384567,
+        "bedDb": -0.2417265632640092
+      },
+      "changedSamples": 0
+    },
+    {
+      "id": "fixed-2-9",
+      "kind": "fixed",
+      "samples": 64000,
+      "matches": 17,
+      "maximum": 0.9999999999999984,
+      "weightedSamples": 29903,
+      "base": {
+        "shotDb": -1.010846419683611,
+        "bedDb": -0.7299231225766709
+      },
+      "repeat": {
+        "shotDb": -8.439363813753943,
+        "bedDb": -0.36315287612281144
+      },
+      "changedSamples": 30801
+    },
+    {
+      "id": "jitter-2-0",
+      "kind": "jitter",
+      "samples": 64000,
+      "matches": 0,
+      "maximum": 0,
+      "weightedSamples": 0,
+      "base": {
+        "shotDb": -0.9018625555157858,
+        "bedDb": -0.1480736976740013
+      },
+      "repeat": {
+        "shotDb": -0.9018625555157858,
+        "bedDb": -0.1480736976740013
+      },
+      "changedSamples": 0
+    },
+    {
+      "id": "jitter-2-9",
+      "kind": "jitter",
+      "samples": 64000,
+      "matches": 0,
+      "maximum": 0,
+      "weightedSamples": 0,
+      "base": {
+        "shotDb": -1.6818778226278528,
+        "bedDb": -1.1674245128752285
+      },
+      "repeat": {
+        "shotDb": -1.6818778226278528,
+        "bedDb": -1.1674245128752285
+      },
+      "changedSamples": 0
+    },
+    {
+      "id": "single-2-0",
+      "kind": "single",
+      "samples": 64000,
+      "matches": 0,
+      "maximum": 0,
+      "weightedSamples": 0,
+      "base": {
+        "shotDb": -4.999204529048903,
+        "bedDb": -1.1593799025771592
+      },
+      "repeat": {
+        "shotDb": -4.999204529048903,
+        "bedDb": -1.1593799025771592
+      },
+      "changedSamples": 0
+    },
+    {
+      "id": "single-2-9",
+      "kind": "single",
+      "samples": 64000,
+      "matches": 0,
+      "maximum": 0,
+      "weightedSamples": 0,
+      "base": {
+        "shotDb": -5.771239175310657,
+        "bedDb": -0.7576482223580404
+      },
+      "repeat": {
+        "shotDb": -5.771239175310657,
+        "bedDb": -0.7576482223580404
+      },
+      "changedSamples": 0
+    },
+    {
+      "id": "fixed-3-0",
+      "kind": "fixed",
+      "samples": 64000,
+      "matches": 2,
+      "maximum": 0.9965978194189319,
+      "weightedSamples": 4667,
+      "base": {
+        "shotDb": -0.07372085743365153,
+        "bedDb": -0.053360439692972536
+      },
+      "repeat": {
+        "shotDb": -0.5226684734248868,
+        "bedDb": -0.12687591202884513
+      },
+      "changedSamples": 5260
+    },
+    {
+      "id": "fixed-3-9",
+      "kind": "fixed",
+      "samples": 64000,
+      "matches": 19,
+      "maximum": 0.9999999999999984,
+      "weightedSamples": 33107,
+      "base": {
+        "shotDb": -0.1190567671113587,
+        "bedDb": -0.10051765817573348
+      },
+      "repeat": {
+        "shotDb": -8.979070046315957,
+        "bedDb": 0.0406296763324772
+      },
+      "changedSamples": 34092
+    },
+    {
+      "id": "jitter-3-0",
+      "kind": "jitter",
+      "samples": 64000,
+      "matches": 1,
+      "maximum": 0.9987273661986601,
+      "weightedSamples": 1732,
+      "base": {
+        "shotDb": -0.07380374294906568,
+        "bedDb": -0.07727045130934257
+      },
+      "repeat": {
+        "shotDb": -0.19021502807784962,
+        "bedDb": -0.09758091413704204
+      },
+      "changedSamples": 2389
+    },
+    {
+      "id": "jitter-3-9",
+      "kind": "jitter",
+      "samples": 64000,
+      "matches": 14,
+      "maximum": 0.9999999980459153,
+      "weightedSamples": 24595,
+      "base": {
+        "shotDb": -0.22641747222721498,
+        "bedDb": -0.21030265126969566
+      },
+      "repeat": {
+        "shotDb": -3.502488007076092,
+        "bedDb": -0.1105888878550601
+      },
+      "changedSamples": 26677
+    },
+    {
+      "id": "single-3-0",
+      "kind": "single",
+      "samples": 64000,
+      "matches": 0,
+      "maximum": 0,
+      "weightedSamples": 0,
+      "base": {
+        "shotDb": -0.38955810896587034,
+        "bedDb": 0.028964852823813753
+      },
+      "repeat": {
+        "shotDb": -0.38955810896587034,
+        "bedDb": 0.028964852823813753
+      },
+      "changedSamples": 0
+    },
+    {
+      "id": "single-3-9",
+      "kind": "single",
+      "samples": 64000,
+      "matches": 0,
+      "maximum": 0,
+      "weightedSamples": 0,
+      "base": {
+        "shotDb": -0.7571079118642099,
+        "bedDb": 0.27237836626117645
+      },
+      "repeat": {
+        "shotDb": -0.7571079118642099,
+        "bedDb": 0.27237836626117645
+      },
+      "changedSamples": 0
+    },
+    {
+      "id": "fixed-4-0",
+      "kind": "fixed",
+      "samples": 64000,
+      "matches": 0,
+      "maximum": 0,
+      "weightedSamples": 0,
+      "base": {
+        "shotDb": -0.05626953964755169,
+        "bedDb": -0.023457690552215735
+      },
+      "repeat": {
+        "shotDb": -0.05626953964755169,
+        "bedDb": -0.023457690552215735
+      },
+      "changedSamples": 0
+    },
+    {
+      "id": "fixed-4-9",
+      "kind": "fixed",
+      "samples": 64000,
+      "matches": 13,
+      "maximum": 0.9999999999999984,
+      "weightedSamples": 31651,
+      "base": {
+        "shotDb": -0.16407780178532666,
+        "bedDb": -0.06146113150793101
+      },
+      "repeat": {
+        "shotDb": -5.396687602528274,
+        "bedDb": -0.01704052100853931
+      },
+      "changedSamples": 32374
+    },
+    {
+      "id": "jitter-4-0",
+      "kind": "jitter",
+      "samples": 64000,
+      "matches": 0,
+      "maximum": 0,
+      "weightedSamples": 0,
+      "base": {
+        "shotDb": -1.2205367989992935,
+        "bedDb": -1.876634857085315
+      },
+      "repeat": {
+        "shotDb": -1.2205367989992935,
+        "bedDb": -1.876634857085315
+      },
+      "changedSamples": 0
+    },
+    {
+      "id": "jitter-4-9",
+      "kind": "jitter",
+      "samples": 64000,
+      "matches": 0,
+      "maximum": 0,
+      "weightedSamples": 0,
+      "base": {
+        "shotDb": -1.101617803920901,
+        "bedDb": -1.0342673766678998
+      },
+      "repeat": {
+        "shotDb": -1.101617803920901,
+        "bedDb": -1.0342673766678998
+      },
+      "changedSamples": 0
+    },
+    {
+      "id": "single-4-0",
+      "kind": "single",
+      "samples": 64000,
+      "matches": 0,
+      "maximum": 0,
+      "weightedSamples": 0,
+      "base": {
+        "shotDb": -1.4759027133537628,
+        "bedDb": -0.2891350049472852
+      },
+      "repeat": {
+        "shotDb": -1.4759027133537628,
+        "bedDb": -0.2891350049472852
+      },
+      "changedSamples": 0
+    },
+    {
+      "id": "single-4-9",
+      "kind": "single",
+      "samples": 64000,
+      "matches": 0,
+      "maximum": 0,
+      "weightedSamples": 0,
+      "base": {
+        "shotDb": -2.2538379752653843,
+        "bedDb": -0.7989307315011605
+      },
+      "repeat": {
+        "shotDb": -2.2538379752653843,
+        "bedDb": -0.7989307315011605
+      },
+      "changedSamples": 0
+    },
+    {
+      "id": "fixed-5-0",
+      "kind": "fixed",
+      "samples": 64000,
+      "matches": 9,
+      "maximum": 0.9999999999999984,
+      "weightedSamples": 12677,
+      "base": {
+        "shotDb": -0.22336491391896612,
+        "bedDb": -0.016888072344244404
+      },
+      "repeat": {
+        "shotDb": -1.9043543867216652,
+        "bedDb": -0.03188268346550228
+      },
+      "changedSamples": 18051
+    },
+    {
+      "id": "fixed-5-9",
+      "kind": "fixed",
+      "samples": 64000,
+      "matches": 24,
+      "maximum": 0.9999999999999984,
+      "weightedSamples": 35732,
+      "base": {
+        "shotDb": -1.8035984471296849,
+        "bedDb": -1.4883543640526973
+      },
+      "repeat": {
+        "shotDb": -6.895830440654034,
+        "bedDb": -0.7818946433506196
+      },
+      "changedSamples": 37309
+    },
+    {
+      "id": "jitter-5-0",
+      "kind": "jitter",
+      "samples": 64000,
+      "matches": 0,
+      "maximum": 0,
+      "weightedSamples": 0,
+      "base": {
+        "shotDb": -0.13979968238496976,
+        "bedDb": -0.002052929738560979
+      },
+      "repeat": {
+        "shotDb": -0.13979968238496976,
+        "bedDb": -0.002052929738560979
+      },
+      "changedSamples": 0
+    },
+    {
+      "id": "jitter-5-9",
+      "kind": "jitter",
+      "samples": 64000,
+      "matches": 2,
+      "maximum": 0.9861280506432519,
+      "weightedSamples": 1463,
+      "base": {
+        "shotDb": -1.339185880397725,
+        "bedDb": -0.374039816984098
+      },
+      "repeat": {
+        "shotDb": -1.3343129899480368,
+        "bedDb": -0.37380300246935827
+      },
+      "changedSamples": 3686
+    },
+    {
+      "id": "single-5-0",
+      "kind": "single",
+      "samples": 64000,
+      "matches": 0,
+      "maximum": 0,
+      "weightedSamples": 0,
+      "base": {
+        "shotDb": -4.389928697868164,
+        "bedDb": -0.34165467673865346
+      },
+      "repeat": {
+        "shotDb": -4.389928697868164,
+        "bedDb": -0.34165467673865346
+      },
+      "changedSamples": 0
+    },
+    {
+      "id": "single-5-9",
+      "kind": "single",
+      "samples": 64000,
+      "matches": 0,
+      "maximum": 0,
+      "weightedSamples": 0,
+      "base": {
+        "shotDb": -8.39832361284898,
+        "bedDb": -0.8821748348667756
+      },
+      "repeat": {
+        "shotDb": -8.39832361284898,
+        "bedDb": -0.8821748348667756
+      },
+      "changedSamples": 0
+    },
+    {
+      "id": "natural-0",
+      "kind": "natural",
+      "samples": 1600000,
+      "matches": 2,
+      "maximum": 0.9810895982217497,
+      "weightedSamples": 2333,
+      "active": 9886,
+      "base": {
+        "change": 53
+      },
+      "repeat": {
+        "change": 58
+      },
+      "changedSamples": 3031
+    },
+    {
+      "id": "voice-0",
+      "kind": "voice",
+      "samples": 64000,
+      "matches": 0,
+      "maximum": 0,
+      "weightedSamples": 0,
+      "active": 400,
+      "base": {
+        "change": 0
+      },
+      "repeat": {
+        "change": 0
+      },
+      "changedSamples": 0
+    },
+    {
+      "id": "drums-0",
+      "kind": "drums",
+      "samples": 64000,
+      "matches": 0,
+      "maximum": 0,
+      "weightedSamples": 0,
+      "active": 349,
+      "base": {
+        "change": 0
+      },
+      "repeat": {
+        "change": 0
+      },
+      "changedSamples": 0
+    },
+    {
+      "id": "notes-0",
+      "kind": "notes",
+      "samples": 64000,
+      "matches": 0,
+      "maximum": 0,
+      "weightedSamples": 0,
+      "active": 385,
+      "base": {
+        "change": 1
+      },
+      "repeat": {
+        "change": 1
+      },
+      "changedSamples": 0
+    },
+    {
+      "id": "natural-1",
+      "kind": "natural",
+      "samples": 1600000,
+      "matches": 0,
+      "maximum": 0,
+      "weightedSamples": 0,
+      "active": 9882,
+      "base": {
+        "change": 1
+      },
+      "repeat": {
+        "change": 1
+      },
+      "changedSamples": 0
+    },
+    {
+      "id": "voice-1",
+      "kind": "voice",
+      "samples": 64000,
+      "matches": 0,
+      "maximum": 0,
+      "weightedSamples": 0,
+      "active": 400,
+      "base": {
+        "change": 0
+      },
+      "repeat": {
+        "change": 0
+      },
+      "changedSamples": 0
+    },
+    {
+      "id": "drums-1",
+      "kind": "drums",
+      "samples": 64000,
+      "matches": 0,
+      "maximum": 0,
+      "weightedSamples": 0,
+      "active": 372,
+      "base": {
+        "change": 0
+      },
+      "repeat": {
+        "change": 0
+      },
+      "changedSamples": 0
+    },
+    {
+      "id": "notes-1",
+      "kind": "notes",
+      "samples": 64000,
+      "matches": 0,
+      "maximum": 0,
+      "weightedSamples": 0,
+      "active": 378,
+      "base": {
+        "change": 1
+      },
+      "repeat": {
+        "change": 1
+      },
+      "changedSamples": 0
+    },
+    {
+      "id": "natural-2",
+      "kind": "natural",
+      "samples": 1600000,
+      "matches": 2,
+      "maximum": 0.9916222035788761,
+      "weightedSamples": 1926,
+      "active": 10000,
+      "base": {
+        "change": 31
+      },
+      "repeat": {
+        "change": 32
+      },
+      "changedSamples": 3182
+    },
+    {
+      "id": "voice-2",
+      "kind": "voice",
+      "samples": 64000,
+      "matches": 0,
+      "maximum": 0,
+      "weightedSamples": 0,
+      "active": 391,
+      "base": {
+        "change": 2
+      },
+      "repeat": {
+        "change": 2
+      },
+      "changedSamples": 0
+    },
+    {
+      "id": "drums-2",
+      "kind": "drums",
+      "samples": 64000,
+      "matches": 0,
+      "maximum": 0,
+      "weightedSamples": 0,
+      "active": 400,
+      "base": {
+        "change": 0
+      },
+      "repeat": {
+        "change": 0
+      },
+      "changedSamples": 0
+    },
+    {
+      "id": "notes-2",
+      "kind": "notes",
+      "samples": 64000,
+      "matches": 0,
+      "maximum": 0,
+      "weightedSamples": 0,
+      "active": 400,
+      "base": {
+        "change": 1
+      },
+      "repeat": {
+        "change": 1
+      },
+      "changedSamples": 0
+    },
+    {
+      "id": "natural-3",
+      "kind": "natural",
+      "samples": 1600000,
+      "matches": 5,
+      "maximum": 0.9981097745391653,
+      "weightedSamples": 4277,
+      "active": 10000,
+      "base": {
+        "change": 32
+      },
+      "repeat": {
+        "change": 35
+      },
+      "changedSamples": 8042
+    },
+    {
+      "id": "voice-3",
+      "kind": "voice",
+      "samples": 64000,
+      "matches": 0,
+      "maximum": 0,
+      "weightedSamples": 0,
+      "active": 400,
+      "base": {
+        "change": 0
+      },
+      "repeat": {
+        "change": 0
+      },
+      "changedSamples": 0
+    },
+    {
+      "id": "drums-3",
+      "kind": "drums",
+      "samples": 64000,
+      "matches": 0,
+      "maximum": 0,
+      "weightedSamples": 0,
+      "active": 391,
+      "base": {
+        "change": 0
+      },
+      "repeat": {
+        "change": 0
+      },
+      "changedSamples": 0
+    },
+    {
+      "id": "notes-3",
+      "kind": "notes",
+      "samples": 64000,
+      "matches": 0,
+      "maximum": 0,
+      "weightedSamples": 0,
+      "active": 400,
+      "base": {
+        "change": 1
+      },
+      "repeat": {
+        "change": 1
+      },
+      "changedSamples": 0
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "kind": "Synthetic evaluator verification, not Chrome playback",
+  "inputManifestSha256": "0c61b5bbadde737f83adc7c8454897922ca1d17ebe13c79f007e219b0518f101",
+  "knownOracleTargetDb": -16.478174818886377,
+  "oracleProjectionDb": {
+    "body": -16.47817481888638,
+    "debris": -16.478174818886366,
+    "blast": -16.478174818886373,
+    "independentBlast": null,
+    "speech": 0.0,
+    "music": -1.9286549331065743e-15
+  },
+  "knownDryDelaySamples": 2,
+  "estimatedMedianDryDelaySamples": 1.99966,
+  "dryReferenceCorrelation": 0.9999999996214943,
+  "wetSignalDoesNotAffectRegistration": true,
+  "energetic100msDryDropoutRejected": true,
+  "unmeasurableComponentsAreUnverified": true,
+  "independentFftFractionalDelaySamples": 0.497,
+  "recoveredFractionalDelaySamples": 0.49699994188523194,
+  "fractionalRegistrationMethod": "constant-dry-offset",
+  "fractionalDryCorrelation": 0.9999880739804672,
+  "recordedCasingFilteredRmsOverFullbandRms": {
+    "below2k": 0.027097223771522554,
+    "2to8k": 0.5969643625085211,
+    "above8k": 0.7703412068527661
+  }
+}

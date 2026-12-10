@@ -1,0 +1,78 @@
+{
+  "zip": "selective-hush-components-0.8.0.1.zip",
+  "sha256": "de17f9d9504091d4cad2809ba443e46b3eca3a4124589840d4536ddaf1ee8fba",
+  "method": "Isolated local Chrome. Separate tabs mix 1500 Hz and 2800 Hz tones at amplitude 0.09 each. Original and terminal channels are simultaneously measured with 8192-sample Hann projections. A local 0.2 s mono 1500 Hz WAV is imported via the actual editor. No user recording.",
+  "browser": "157.0.8103.79",
+  "id": "hobkmieolnoodcoohbdfebbjbnihcncb",
+  "panelLifecycle": [
+    {
+      "ms": 437,
+      "kind": "seen",
+      "target": "05A3517B541D32C209E6875C119A4CC9"
+    },
+    {
+      "ms": 453,
+      "kind": "seen",
+      "target": "05A3517B541D32C209E6875C119A4CC9"
+    },
+    {
+      "ms": 515,
+      "kind": "seen",
+      "target": "05A3517B541D32C209E6875C119A4CC9"
+    },
+    {
+      "ms": 828,
+      "kind": "seen",
+      "target": "05A3517B541D32C209E6875C119A4CC9"
+    },
+    {
+      "ms": 828,
+      "kind": "closed",
+      "target": "05A3517B541D32C209E6875C119A4CC9"
+    }
+  ],
+  "controls": {
+    "initial": {
+      "gunshot": 0.15,
+      "explosion": 0.15,
+      "fragment": 0.15,
+      "glass_break": 1,
+      "dog_bark": 1,
+      "scream": 1,
+      "chewing": 1,
+      "siren": 1,
+      "baby_cry": 1
+    },
+    "shown": 9,
+    "simultaneousLevels": {
+      "gunshot": 0,
+      "explosion": 0.5,
+      "fragment": 0.15,
+      "glass_break": 1,
+      "dog_bark": 1,
+      "scream": 1,
+      "chewing": 1,
+      "siren": 1,
+      "baby_cry": 1
+    },
+    "reopened": [
+      "0",
+      "0.5"
+    ]
+  },
+  "error": "Traceback (most recent call last):\n  File \"<local>\\AppData\\Local\\Programs\\Python\\Python310\\lib\\asyncio\\tasks.py\", line 456, in wait_for\n    return fut.result()\nasyncio.exceptions.CancelledError\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"<local>\\ai-sound\\tools\\qa\\component_health.py\", line 347, in run\n    try:await exercise(ctx,ext,tmp,report,requests,errors,output)\n  File \"<local>\\ai-sound\\tools\\qa\\component_health.py\", line 249, in exercise\n    await picture(page,'popup-multiple-ko.png')\n  File \"<local>\\ai-sound\\tools\\qa\\component_health.py\", line 222, in picture\n    await popup_image(panel,output/filename)\n  File \"<local>\\ai-sound\\tools\\qa\\component_health.py\", line 159, in popup_image\n    data=await panel.send('Page.captureScreenshot',{'format':'png'})\n  File \"<local>\\ai-sound\\tools\\qa\\sites.py\", line 60, in send\n    msg=await asyncio.wait_for(f,10)\n  File \"<local>\\AppData\\Local\\Programs\\Python\\Python310\\lib\\asyncio\\tasks.py\", line 458, in wait_for\n    raise exceptions.TimeoutError() from exc\nasyncio.exceptions.TimeoutError\n",
+  "network": {
+    "cdpURLs": [],
+    "cdpExternal": [],
+    "netlogAllJobs": 5,
+    "netlogOwned": 0,
+    "netlogExternal": []
+  },
+  "runtimeErrors": [],
+  "gates": {
+    "completed": false,
+    "uncaughtRuntimeErrors": true,
+    "referenceControls": false,
+    "externalRequests": false
+  }
+}

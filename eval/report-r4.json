@@ -1,0 +1,907 @@
+{
+  "revision": "r4",
+  "freeze": "7e96de848b4506f4a72f8d23419e2a6319bc92a7",
+  "release": "FAIL",
+  "blockingRows": [
+    "A3"
+  ],
+  "rows": {
+    "A1": {
+      "status": "PASS",
+      "testsPassed": 64,
+      "testsFailed": 0,
+      "goldenVectors": 16
+    },
+    "A2": {
+      "status": "PASS",
+      "recall": {
+        "scream": 0.9,
+        "gunshot": 0.9,
+        "explosion": 0.75,
+        "chewing": 0.75
+      },
+      "pairedChangedDecisions": 0
+    },
+    "A3": {
+      "status": "FAIL",
+      "guardOn": {
+        "clips": 24,
+        "durationMs": 2400000,
+        "episodes": 40,
+        "per10min": 10,
+        "byStartReason": {
+          "transient": 16,
+          "rule:scream": 4,
+          "rule:siren": 1,
+          "rule:baby_cry": 1,
+          "rule:dog_bark": 1,
+          "rule:chewing": 11,
+          "rule:explosion": 2,
+          "rule:gunshot": 1,
+          "rule:glass_break": 3
+        },
+        "attenuatedMs": 59840,
+        "attenuatedPercent": 2.493333333333333,
+        "longestContinuousMs": 2045
+      },
+      "guardOff": {
+        "clips": 24,
+        "durationMs": 2400000,
+        "episodes": 24,
+        "per10min": 6,
+        "byStartReason": {
+          "rule:scream": 4,
+          "rule:siren": 1,
+          "rule:baby_cry": 1,
+          "rule:dog_bark": 1,
+          "rule:chewing": 11,
+          "rule:explosion": 2,
+          "rule:gunshot": 1,
+          "rule:glass_break": 3
+        },
+        "attenuatedMs": 28650,
+        "attenuatedPercent": 1.19375,
+        "longestContinuousMs": 2045
+      }
+    },
+    "A4": {
+      "status": "PASS",
+      "clips": 80,
+      "reached": 73,
+      "within150": 43,
+      "medianReachedMs": 99,
+      "medianAllMs": 138
+    },
+    "A5": {
+      "status": "REPORT",
+      "clips": 76,
+      "reached": 64,
+      "within150": 2,
+      "medianReachedMs": 860.5,
+      "medianAllMs": 962.5
+    },
+    "A6": {
+      "status": "PASS",
+      "medianMs": 72.299072265625,
+      "trialsMs": [
+        83.143310546875,
+        72.299072265625,
+        65.5947265625
+      ],
+      "physicalSpeakerLatency": "UNVERIFIED"
+    },
+    "A7": {
+      "status": "REPORT",
+      "desktopOneCorePercent": 12.529491324779347,
+      "machinePercent": 0.6264745662389674,
+      "machine": {
+        "system": "Windows-10-10.0.26200-SP0",
+        "cpu": "Intel(R) Core(TM) i9-10900K CPU @ 3.70GHz",
+        "logicalCpus": 20,
+        "physicalCores": 10,
+        "ramBytes": 34271563776
+      },
+      "verifiedPlaybackSeconds": 1800.247991,
+      "laptop": "UNVERIFIED"
+    },
+    "A8": {
+      "status": "PASS",
+      "playback": {
+        "youtube": true,
+        "twitch": true,
+        "news": true,
+        "naver": true
+      },
+      "gateRole": "report-only",
+      "gunshotRecording": true,
+      "simultaneousSamples": 4,
+      "filmSha256": "b1c354985e5a542d971143165d24562e9b950da8f54c0d44be371be614aa5881"
+    },
+    "A9": {
+      "status": "PASS",
+      "safeGainReachedMs": 572.5
+    },
+    "A10": {
+      "status": "PASS",
+      "netlogExternal": 0,
+      "cdpExternal": 0
+    },
+    "A11": {
+      "status": "PASS",
+      "entries": 23,
+      "wasm": [
+        "assets/models/wasm/audio_wasm_internal.wasm",
+        "assets/models/wasm/audio_wasm_nosimd_internal.wasm"
+      ],
+      "fixtureAudio": 0,
+      "activeCapture": {
+        "chrome": true,
+        "edge": true
+      },
+      "byteIdentical": true
+    }
+  },
+  "sourceTree": "2872dfb40b5e9dbdd8049d5dc51b0b41d4dbd119",
+  "holdoutReceipt": "r4/holdout.receipt.json",
+  "holdoutSha256": "7c78cfd8748b321ec79989465cf968f3c06dde80cd94949ba008ff9cbc6cde5c",
+  "dev": {
+    "perClass": {
+      "scream": {
+        "clips": 20,
+        "hits": 20,
+        "recall": 1,
+        "leak": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 6,
+          "medianReachedMs": 190,
+          "medianAllMs": 190
+        },
+        "overrun": {
+          "meanMs": 1229.384375,
+          "observed": 20,
+          "total": 20,
+          "censored": 0
+        },
+        "negativePer10min": 0.5
+      },
+      "gunshot": {
+        "clips": 20,
+        "hits": 20,
+        "recall": 1,
+        "leak": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 17,
+          "medianReachedMs": 39,
+          "medianAllMs": 39
+        },
+        "overrun": {
+          "meanMs": 970.184375,
+          "observed": 20,
+          "total": 20,
+          "censored": 0
+        },
+        "negativePer10min": 0.5
+      },
+      "explosion": {
+        "clips": 20,
+        "hits": 17,
+        "recall": 0.85,
+        "leak": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 13,
+          "medianReachedMs": 68,
+          "medianAllMs": 76
+        },
+        "overrun": {
+          "meanMs": 760.421052631579,
+          "observed": 19,
+          "total": 20,
+          "censored": 0
+        },
+        "negativePer10min": 0.5
+      },
+      "chewing": {
+        "clips": 20,
+        "hits": 18,
+        "recall": 0.9,
+        "leak": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 0,
+          "medianReachedMs": 1023,
+          "medianAllMs": 1144.5
+        },
+        "overrun": {
+          "meanMs": 398.20588235294116,
+          "observed": 17,
+          "total": 20,
+          "censored": 0
+        },
+        "negativePer10min": 0
+      },
+      "dog_bark": {
+        "clips": 20,
+        "hits": 20,
+        "recall": 1,
+        "leak": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 4,
+          "medianReachedMs": 373.5,
+          "medianAllMs": 373.5
+        },
+        "overrun": {
+          "meanMs": 1244.3375,
+          "observed": 20,
+          "total": 20,
+          "censored": 0
+        },
+        "negativePer10min": 0
+      },
+      "siren": {
+        "clips": 20,
+        "hits": 17,
+        "recall": 0.85,
+        "leak": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 1,
+          "medianReachedMs": 502,
+          "medianAllMs": 1319.5
+        },
+        "overrun": {
+          "meanMs": 706.5404411764706,
+          "observed": 17,
+          "total": 20,
+          "censored": 0
+        },
+        "negativePer10min": 0
+      },
+      "baby_cry": {
+        "clips": 20,
+        "hits": 20,
+        "recall": 1,
+        "leak": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 613.5,
+          "medianAllMs": 613.5
+        },
+        "overrun": {
+          "meanMs": 992.55,
+          "observed": 20,
+          "total": 20,
+          "censored": 0
+        },
+        "negativePer10min": 0.25
+      },
+      "glass_break": {
+        "clips": 20,
+        "hits": 20,
+        "recall": 1,
+        "leak": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 13,
+          "medianReachedMs": 95.5,
+          "medianAllMs": 95.5
+        },
+        "overrun": {
+          "meanMs": 1384.3625,
+          "observed": 20,
+          "total": 20,
+          "censored": 0
+        },
+        "negativePer10min": 0.5
+      }
+    },
+    "A3On": {
+      "clips": 24,
+      "durationMs": 2400000,
+      "episodes": 5,
+      "per10min": 1.25,
+      "byStartReason": {
+        "transient": 2,
+        "rule:baby_cry": 1,
+        "rule:scream": 1,
+        "rule:glass_break": 1
+      },
+      "attenuatedMs": 9695,
+      "attenuatedPercent": 0.4039583333333333,
+      "longestContinuousMs": 3815
+    },
+    "A3Off": {
+      "clips": 24,
+      "durationMs": 2400000,
+      "episodes": 3,
+      "per10min": 0.75,
+      "byStartReason": {
+        "rule:baby_cry": 1,
+        "rule:scream": 1,
+        "rule:glass_break": 1
+      },
+      "attenuatedMs": 3935,
+      "attenuatedPercent": 0.16395833333333334,
+      "longestContinuousMs": 1445
+    },
+    "A4": {
+      "clips": 80,
+      "reached": 79,
+      "within150": 49,
+      "medianReachedMs": 95,
+      "medianAllMs": 96.5
+    },
+    "A5": {
+      "clips": 80,
+      "reached": 74,
+      "within150": 5,
+      "medianReachedMs": 636,
+      "medianAllMs": 708
+    },
+    "legacyA4": {
+      "clips": 60,
+      "reached": 59,
+      "within150": 36,
+      "medianReachedMs": 95,
+      "medianAllMs": 96.5
+    },
+    "legacyA5": {
+      "clips": 100,
+      "reached": 94,
+      "within150": 18,
+      "medianReachedMs": 478,
+      "medianAllMs": 578
+    },
+    "overrun": {
+      "meanMs": 978.0723039215686,
+      "observed": 153,
+      "total": 160,
+      "censored": 0
+    }
+  },
+  "holdout": {
+    "perClass": {
+      "scream": {
+        "clips": 20,
+        "hits": 18,
+        "recall": 0.9,
+        "leak": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 7,
+          "medianReachedMs": 168,
+          "medianAllMs": 217.5
+        },
+        "overrun": {
+          "meanMs": 1182.0197368421052,
+          "observed": 19,
+          "total": 20,
+          "censored": 0
+        },
+        "negativePer10min": 1.5
+      },
+      "gunshot": {
+        "clips": 20,
+        "hits": 18,
+        "recall": 0.9,
+        "leak": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 11,
+          "medianReachedMs": 93,
+          "medianAllMs": 120.5
+        },
+        "overrun": {
+          "meanMs": 960.4243421052631,
+          "observed": 19,
+          "total": 20,
+          "censored": 0
+        },
+        "negativePer10min": 4.25
+      },
+      "explosion": {
+        "clips": 20,
+        "hits": 15,
+        "recall": 0.75,
+        "leak": {
+          "clips": 20,
+          "reached": 16,
+          "within150": 11,
+          "medianReachedMs": 40,
+          "medianAllMs": 53.5
+        },
+        "overrun": {
+          "meanMs": 666.9375,
+          "observed": 16,
+          "total": 20,
+          "censored": 0
+        },
+        "negativePer10min": 5
+      },
+      "chewing": {
+        "clips": 20,
+        "hits": 15,
+        "recall": 0.75,
+        "leak": {
+          "clips": 20,
+          "reached": 15,
+          "within150": 0,
+          "medianReachedMs": 1613,
+          "medianAllMs": 1935
+        },
+        "overrun": {
+          "meanMs": 770.2166666666667,
+          "observed": 15,
+          "total": 20,
+          "censored": 0
+        },
+        "negativePer10min": 2.75
+      },
+      "dog_bark": {
+        "clips": 20,
+        "hits": 20,
+        "recall": 1,
+        "leak": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 2,
+          "medianReachedMs": 394,
+          "medianAllMs": 412.5
+        },
+        "overrun": {
+          "meanMs": 1388.9868421052631,
+          "observed": 19,
+          "total": 20,
+          "censored": 0
+        },
+        "negativePer10min": 0.5
+      },
+      "siren": {
+        "clips": 16,
+        "hits": 10,
+        "recall": 0.625,
+        "leak": {
+          "clips": 16,
+          "reached": 10,
+          "within150": 0,
+          "medianReachedMs": 361,
+          "medianAllMs": 2572
+        },
+        "overrun": {
+          "meanMs": 827.775,
+          "observed": 10,
+          "total": 16,
+          "censored": 0
+        },
+        "negativePer10min": 0.25
+      },
+      "baby_cry": {
+        "clips": 20,
+        "hits": 20,
+        "recall": 1,
+        "leak": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 908,
+          "medianAllMs": 908
+        },
+        "overrun": {
+          "meanMs": 856.4,
+          "observed": 20,
+          "total": 20,
+          "censored": 0
+        },
+        "negativePer10min": 0.25
+      },
+      "glass_break": {
+        "clips": 20,
+        "hits": 18,
+        "recall": 0.9,
+        "leak": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 14,
+          "medianReachedMs": 82,
+          "medianAllMs": 86
+        },
+        "overrun": {
+          "meanMs": 1276.404605263158,
+          "observed": 19,
+          "total": 20,
+          "censored": 0
+        },
+        "negativePer10min": 1.75
+      }
+    },
+    "A3On": {
+      "clips": 24,
+      "durationMs": 2400000,
+      "episodes": 40,
+      "per10min": 10,
+      "byStartReason": {
+        "transient": 16,
+        "rule:scream": 4,
+        "rule:siren": 1,
+        "rule:baby_cry": 1,
+        "rule:dog_bark": 1,
+        "rule:chewing": 11,
+        "rule:explosion": 2,
+        "rule:gunshot": 1,
+        "rule:glass_break": 3
+      },
+      "attenuatedMs": 59840,
+      "attenuatedPercent": 2.493333333333333,
+      "longestContinuousMs": 2045
+    },
+    "A3Off": {
+      "clips": 24,
+      "durationMs": 2400000,
+      "episodes": 24,
+      "per10min": 6,
+      "byStartReason": {
+        "rule:scream": 4,
+        "rule:siren": 1,
+        "rule:baby_cry": 1,
+        "rule:dog_bark": 1,
+        "rule:chewing": 11,
+        "rule:explosion": 2,
+        "rule:gunshot": 1,
+        "rule:glass_break": 3
+      },
+      "attenuatedMs": 28650,
+      "attenuatedPercent": 1.19375,
+      "longestContinuousMs": 2045
+    },
+    "A4": {
+      "clips": 80,
+      "reached": 73,
+      "within150": 43,
+      "medianReachedMs": 99,
+      "medianAllMs": 138
+    },
+    "A5": {
+      "clips": 76,
+      "reached": 64,
+      "within150": 2,
+      "medianReachedMs": 860.5,
+      "medianAllMs": 962.5
+    },
+    "legacyA4": {
+      "clips": 60,
+      "reached": 54,
+      "within150": 29,
+      "medianReachedMs": 140,
+      "medianAllMs": 157
+    },
+    "legacyA5": {
+      "clips": 96,
+      "reached": 83,
+      "within150": 16,
+      "medianReachedMs": 468,
+      "medianAllMs": 731
+    },
+    "overrun": {
+      "meanMs": 1014.4443430656934,
+      "observed": 137,
+      "total": 156,
+      "censored": 0
+    }
+  },
+  "pairedR3": {
+    "perClass": {
+      "scream": {
+        "clips": 20,
+        "hits": 18,
+        "recall": 0.9,
+        "leak": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 7,
+          "medianReachedMs": 168,
+          "medianAllMs": 217.5
+        },
+        "overrun": {
+          "meanMs": 1210.6513157894738,
+          "observed": 19,
+          "total": 20,
+          "censored": 0
+        },
+        "negativePer10min": 2.25
+      },
+      "gunshot": {
+        "clips": 20,
+        "hits": 18,
+        "recall": 0.9,
+        "leak": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 11,
+          "medianReachedMs": 93,
+          "medianAllMs": 120.5
+        },
+        "overrun": {
+          "meanMs": 960.4243421052631,
+          "observed": 19,
+          "total": 20,
+          "censored": 0
+        },
+        "negativePer10min": 7.5
+      },
+      "explosion": {
+        "clips": 20,
+        "hits": 15,
+        "recall": 0.75,
+        "leak": {
+          "clips": 20,
+          "reached": 17,
+          "within150": 10,
+          "medianReachedMs": 42,
+          "medianAllMs": 116
+        },
+        "overrun": {
+          "meanMs": 627.7058823529412,
+          "observed": 17,
+          "total": 20,
+          "censored": 0
+        },
+        "negativePer10min": 8.25
+      },
+      "chewing": {
+        "clips": 20,
+        "hits": 15,
+        "recall": 0.75,
+        "leak": {
+          "clips": 20,
+          "reached": 15,
+          "within150": 0,
+          "medianReachedMs": 1613,
+          "medianAllMs": 1935
+        },
+        "overrun": {
+          "meanMs": 770.2166666666667,
+          "observed": 15,
+          "total": 20,
+          "censored": 0
+        },
+        "negativePer10min": 2.75
+      },
+      "dog_bark": {
+        "clips": 20,
+        "hits": 20,
+        "recall": 1,
+        "leak": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 2,
+          "medianReachedMs": 394,
+          "medianAllMs": 412.5
+        },
+        "overrun": {
+          "meanMs": 1388.9868421052631,
+          "observed": 19,
+          "total": 20,
+          "censored": 0
+        },
+        "negativePer10min": 0.5
+      },
+      "siren": {
+        "clips": 16,
+        "hits": 10,
+        "recall": 0.625,
+        "leak": {
+          "clips": 16,
+          "reached": 10,
+          "within150": 0,
+          "medianReachedMs": 361,
+          "medianAllMs": 2572
+        },
+        "overrun": {
+          "meanMs": 827.775,
+          "observed": 10,
+          "total": 16,
+          "censored": 0
+        },
+        "negativePer10min": 0.25
+      },
+      "baby_cry": {
+        "clips": 20,
+        "hits": 20,
+        "recall": 1,
+        "leak": {
+          "clips": 20,
+          "reached": 20,
+          "within150": 0,
+          "medianReachedMs": 908,
+          "medianAllMs": 908
+        },
+        "overrun": {
+          "meanMs": 857.05,
+          "observed": 20,
+          "total": 20,
+          "censored": 0
+        },
+        "negativePer10min": 1.25
+      },
+      "glass_break": {
+        "clips": 20,
+        "hits": 18,
+        "recall": 0.9,
+        "leak": {
+          "clips": 20,
+          "reached": 19,
+          "within150": 14,
+          "medianReachedMs": 82,
+          "medianAllMs": 86
+        },
+        "overrun": {
+          "meanMs": 1276.404605263158,
+          "observed": 19,
+          "total": 20,
+          "censored": 0
+        },
+        "negativePer10min": 1.75
+      }
+    },
+    "A3On": {
+      "clips": 24,
+      "durationMs": 2400000,
+      "episodes": 56,
+      "per10min": 14,
+      "byStartReason": {
+        "transient": 29,
+        "rule:scream": 6,
+        "rule:baby_cry": 3,
+        "rule:dog_bark": 1,
+        "rule:chewing": 11,
+        "rule:explosion": 2,
+        "rule:gunshot": 1,
+        "rule:glass_break": 3
+      },
+      "attenuatedMs": 103860,
+      "attenuatedPercent": 4.3275,
+      "longestContinuousMs": 3825
+    },
+    "A3Off": {
+      "clips": 24,
+      "durationMs": 2400000,
+      "episodes": 27,
+      "per10min": 6.75,
+      "byStartReason": {
+        "rule:scream": 6,
+        "rule:baby_cry": 3,
+        "rule:dog_bark": 1,
+        "rule:chewing": 11,
+        "rule:explosion": 2,
+        "rule:gunshot": 1,
+        "rule:glass_break": 3
+      },
+      "attenuatedMs": 35385,
+      "attenuatedPercent": 1.474375,
+      "longestContinuousMs": 3145
+    },
+    "A4": {
+      "clips": 80,
+      "reached": 74,
+      "within150": 42,
+      "medianReachedMs": 126.5,
+      "medianAllMs": 143
+    },
+    "A5": {
+      "clips": 76,
+      "reached": 64,
+      "within150": 2,
+      "medianReachedMs": 860.5,
+      "medianAllMs": 962.5
+    },
+    "legacyA4": {
+      "clips": 60,
+      "reached": 55,
+      "within150": 28,
+      "medianReachedMs": 148,
+      "medianAllMs": 159.5
+    },
+    "legacyA5": {
+      "clips": 96,
+      "reached": 83,
+      "within150": 16,
+      "medianReachedMs": 468,
+      "medianAllMs": 731
+    },
+    "overrun": {
+      "meanMs": 1011.1295289855072,
+      "observed": 138,
+      "total": 156,
+      "censored": 0
+    }
+  },
+  "recallComparison": {
+    "sameHoldoutChangedDecisions": 0
+  },
+  "config": {
+    "rules": {
+      "scream": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.05
+      },
+      "gunshot": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.26171875000000006
+      },
+      "explosion": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.19921875000000003
+      },
+      "chewing": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.14843750000000003
+      },
+      "dog_bark": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.14843750000000003
+      },
+      "siren": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.10937500000000001
+      },
+      "baby_cry": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.05
+      },
+      "glass_break": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.14843750000000003
+      }
+    },
+    "transientGuard": {
+      "enabled": true,
+      "riseDb": 24,
+      "hfRatio": 0.55,
+      "minDbfs": -18,
+      "holdUntilClassifiedMs": 1100,
+      "impact": {
+        "minDbfs": -18,
+        "riseDb": 15,
+        "corroboration": {
+          "localRiseDb": 27,
+          "highRiseDb": 18
+        }
+      },
+      "attackMs": 7
+    },
+    "confirmation": {
+      "otherWindows": 1,
+      "familyWindows": 5,
+      "instantMargin": 0.2,
+      "maxGapMs": 150
+    },
+    "attackMs": 15,
+    "holdMs": 250,
+    "detectionEndOffsetMs": 500,
+    "releaseMs": 300,
+    "safeLevel": 0.2
+  },
+  "archive": "artifacts/selective-hush-0.4.0.zip",
+  "zipSha256": "7a6feebc9edf4fe3d0da3447f80b69fa7834dacd0ef6f29ec4a4439fd36ba88d",
+  "zipBytes": 7385238
+}

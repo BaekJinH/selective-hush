@@ -1,0 +1,29 @@
+{
+  "seed": "selective-hush-r5-positives-1",
+  "baseline": "77bd3caddcebac4550f5e6db01bcd8ffb889d9ab",
+  "records": 149,
+  "classCounts": {
+    "scream": 20,
+    "gunshot": 17,
+    "explosion": 18,
+    "chewing": 20,
+    "dog_bark": 20,
+    "siren": 15,
+    "baby_cry": 20,
+    "glass_break": 19
+  },
+  "creatorGroups": 134,
+  "licenses": {
+    "http://creativecommons.org/publicdomain/zero/1.0/": 68,
+    "http://creativecommons.org/licenses/by/3.0/": 46,
+    "https://creativecommons.org/licenses/by-sa/4.0": 10,
+    "https://creativecommons.org/publicdomain/mark/1.0/": 3,
+    "https://creativecommons.org/licenses/by-sa/3.0": 2,
+    "https://opendatacommons.org/licenses/dbcl/1-0/": 20
+  },
+  "labelsSha256": "f30b0ac827225f42ded7fb312ee583dea80ef666e28dfb63ddebaef8d6e46c0d",
+  "waveManifestSha256": "5a0f7116507c253d0f0d89eb8995bfcc1394ec5cebee836597269a5a17a9a014",
+  "excludedPriorFreesoundIds": 603,
+  "excludedPriorRecordistKeys": 608,
+  "note": "No previously credited Freesound recording or uploader, prior Donate-a-cry app installation, or known original / fixture hash reused. App installations do not identify distinct people. Public-upload tags and deterministic crop bounds are weak labels."
+}

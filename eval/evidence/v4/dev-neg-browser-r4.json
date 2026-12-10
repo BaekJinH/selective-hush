@@ -1,0 +1,54 @@
+{
+  "split": "r4-dev",
+  "revision": "r4",
+  "zipSha256": "7a6feebc9edf4fe3d0da3447f80b69fa7834dacd0ef6f29ec4a4439fd36ba88d",
+  "method": "First full new-dev negative with a guard-initiated episode and first with a classifier-initiated episode in pinned r3 replay, in manifest order. Replay on a fresh real tab capture with all eight rules enabled. Wet/dry RMS uses complete matched non-silent 10 ms blocks. Silent intervals are unobserved. Status transitions are collected from the actual extension.",
+  "rows": [
+    {
+      "file": "audio/negative-talk-open-speaks-115.wav",
+      "markerGain": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "observedBlocks": 9902,
+      "wetDryReducedRuns": [
+        {
+          "fromMs": 57485.9,
+          "observableMs": 950,
+          "minGain": 0.15000000607058017
+        }
+      ],
+      "productionTransitions": [
+        {
+          "wallMs": 1793942415472,
+          "reason": "rule:scream",
+          "eventId": 1
+        },
+        {
+          "wallMs": 1793942415573,
+          "reason": "pass",
+          "eventId": null
+        }
+      ]
+    },
+    {
+      "file": "audio/negative-music-kutchi-10.wav",
+      "markerGain": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "observedBlocks": 10000,
+      "wetDryReducedRuns": [],
+      "productionTransitions": []
+    }
+  ],
+  "selection": {
+    "classifier": "audio/negative-talk-open-speaks-115.wav",
+    "guard": "audio/negative-music-kutchi-10.wav"
+  },
+  "chromium": "156.0.8078.4"
+}

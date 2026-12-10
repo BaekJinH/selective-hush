@@ -1,0 +1,89 @@
+{
+  "zip": "selective-hush-components-0.8.0.1.zip",
+  "sha256": "de17f9d9504091d4cad2809ba443e46b3eca3a4124589840d4536ddaf1ee8fba",
+  "method": "Isolated local Chrome. Separate tabs mix 1500 Hz and 2800 Hz tones at amplitude 0.09 each. Original and terminal channels are simultaneously measured with 8192-sample Hann projections. A local 0.2 s mono 1500 Hz WAV is imported via the actual editor. No user recording.",
+  "browser": "157.0.8103.79",
+  "id": "eolfafjhbcojfkfkffcbdahfldbmelpd",
+  "controls": {
+    "initial": {
+      "gunshot": 0.15,
+      "explosion": 0.15,
+      "fragment": 0.15,
+      "glass_break": 1,
+      "dog_bark": 1,
+      "scream": 1,
+      "chewing": 1,
+      "siren": 1,
+      "baby_cry": 1
+    },
+    "shown": 9,
+    "simultaneousLevels": {
+      "gunshot": 0,
+      "explosion": 0.5,
+      "fragment": 0.15,
+      "glass_break": 1,
+      "dog_bark": 1,
+      "scream": 1,
+      "chewing": 1,
+      "siren": 1,
+      "baby_cry": 1
+    },
+    "reopened": [
+      "0",
+      "0.5"
+    ]
+  },
+  "observerPanelReopens": [
+    "CDPSession.send: Protocol error (Target.sendMessageToTarget): No session with given id"
+  ],
+  "unselected": {
+    "rate": 48000,
+    "delay": 512,
+    "peaks": [
+      {
+        "hz": 1500,
+        "input": 0.08999998390342402,
+        "output": 0.08999998406079547,
+        "dB": 1.5187903002484532e-08
+      },
+      {
+        "hz": 2800,
+        "input": 0.09000002655395528,
+        "output": 0.090000026797901,
+        "dB": 2.3543165954067383e-08
+      }
+    ],
+    "maxError": 0,
+    "relativeError": 0
+  },
+  "error": "Traceback (most recent call last):\n  File \"<local>\\ai-sound\\tools\\qa\\component_health.py\", line 260, in run\n    try:await exercise(ctx,ext,tmp,report,requests,errors,output)\n  File \"<local>\\ai-sound\\tools\\qa\\component_health.py\", line 201, in exercise\n    p=await popup(page)\n  File \"<local>\\ai-sound\\tools\\qa\\component_health.py\", line 143, in popup\n    p=await watch('/popup.html')\n  File \"<local>\\ai-sound\\tools\\qa\\component_health.py\", line 123, in watch\n    await monitor.send('Network.enable',{});await monitor.send('Runtime.enable',{})\n  File \"<local>\\ai-sound\\tools\\qa\\sites.py\", line 59, in send\n    await self.root.send('Target.sendMessageToTarget',{'sessionId':self.sid,'message':json.dumps(dict(id=i,method=method,params=params))})\n  File \"<local>\\AppData\\Local\\Programs\\Python\\Python310\\lib\\site-packages\\playwright\\async_api\\_generated.py\", line 13716, in send\n    await self._impl_obj.send(method=method, params=mapping.to_impl(params))\n  File \"<local>\\AppData\\Local\\Programs\\Python\\Python310\\lib\\site-packages\\playwright\\_impl\\_cdp_session.py\", line 32, in send\n    return await self._channel.send(\"send\", None, locals_to_params(locals()))\n  File \"<local>\\AppData\\Local\\Programs\\Python\\Python310\\lib\\site-packages\\playwright\\_impl\\_connection.py\", line 69, in send\n    return await self._connection.wrap_api_call(\n  File \"<local>\\AppData\\Local\\Programs\\Python\\Python310\\lib\\site-packages\\playwright\\_impl\\_connection.py\", line 559, in wrap_api_call\n    raise rewrite_error(error, f\"{parsed_st['apiName']}: {error}\") from None\nplaywright._impl._errors.Error: CDPSession.send: Protocol error (Target.sendMessageToTarget): No session with given id\n",
+  "network": {
+    "cdpURLs": [
+      "chrome-extension://eolfafjhbcojfkfkffcbdahfldbmelpd/reference-editor.html",
+      "chrome-extension://eolfafjhbcojfkfkffcbdahfldbmelpd/reference-editor.js"
+    ],
+    "cdpExternal": [],
+    "netlogAllJobs": 5,
+    "netlogOwned": 0,
+    "netlogExternal": [],
+    "positiveControl": {
+      "method": "Separate temporary MV3 test extension and profile; exactly one HTTP fetch to a 127.0.0.1 listener. The frozen product was not loaded in this profile.",
+      "chromeVersion": "157.0.8103.79",
+      "controlExtensionId": "naabfmgbfaeanijplafnmbjpbgjkhpjf",
+      "responseBytes": 9,
+      "cdpObserved": 1,
+      "netLogURLRequestJobs": 1,
+      "netLogAttributedByExtensionId": 1,
+      "netLogFields": [
+        {
+          "initiator": "chrome-extension://naabfmgbfaeanijplafnmbjpbgjkhpjf",
+          "network_isolation_key": "chrome-extension://naabfmgbfaeanijplafnmbjpbgjkhpjf chrome-extension://naabfmgbfaeanijplafnmbjpbgjkhpjf",
+          "site_for_cookies": "SiteForCookies: {site=chrome-extension://naabfmgbfaeanijplafnmbjpbgjkhpjf; schemefully_same=true}",
+          "url": "http://127.0.0.1:63482/positive"
+        }
+      ],
+      "received": 1
+    }
+  },
+  "runtimeErrors": []
+}

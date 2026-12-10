@@ -1,0 +1,122 @@
+{
+  "zip": "selective-hush-components-0.8.2.0.zip",
+  "sha256": "cd9aebe7b509b68608795771f0022b6cf69d96c31839711e00c34fb483fdd677",
+  "method": "Generated stereo test bed plus superimposed registered signals. Default built-in selections remain enabled. Observe process-only WASAPI output, no microphone, other-app or user audio. Numerical silence check at 5 ms; separate from audible quality, source suppression and long default-only CPU.",
+  "cases": [
+    {
+      "exactRegistrations": 0,
+      "simultaneouslyMixedSamples": 4,
+      "before": {
+        "currentTime": 2.1013333333333333,
+        "state": "running",
+        "stats": {
+          "underrunDuration": 0.0299,
+          "underrunEvents": 3,
+          "totalDuration": 2.0428,
+          "averageLatency": 0.046,
+          "minimumLatency": 0,
+          "maximumLatency": 0.0515
+        }
+      },
+      "after": {
+        "currentTime": 7.109333333333334,
+        "state": "running",
+        "stats": {
+          "underrunDuration": 0.0299,
+          "underrunEvents": 3,
+          "totalDuration": 7.0521,
+          "averageLatency": 0.046299999999999994,
+          "minimumLatency": 0,
+          "maximumLatency": 0.0515
+        }
+      },
+      "output": {
+        "sampleRate": 48000,
+        "blockMs": 5,
+        "blocks": 798,
+        "minRms": 0.012807719094874794,
+        "medianRms": 0.014620746739872514,
+        "quietBlocks": 0,
+        "longestQuietMs": 0
+      },
+      "ready": true
+    },
+    {
+      "exactRegistrations": 4,
+      "simultaneouslyMixedSamples": 4,
+      "before": {
+        "currentTime": 7.8213333333333335,
+        "state": "running",
+        "stats": {
+          "underrunDuration": 0.0299,
+          "underrunEvents": 3,
+          "totalDuration": 7.0521,
+          "averageLatency": 0.046299999999999994,
+          "minimumLatency": 0,
+          "maximumLatency": 0.0515
+        }
+      },
+      "after": {
+        "currentTime": 12.714666666666666,
+        "state": "running",
+        "stats": {
+          "underrunDuration": 3.1299,
+          "underrunEvents": 313,
+          "totalDuration": 15.1429,
+          "averageLatency": 0.0464,
+          "minimumLatency": 0,
+          "maximumLatency": 0.0515
+        }
+      },
+      "output": {
+        "sampleRate": 48000,
+        "blockMs": 5,
+        "blocks": 798,
+        "minRms": 0.0,
+        "medianRms": 0.0,
+        "quietBlocks": 479,
+        "longestQuietMs": 355
+      },
+      "ready": true
+    },
+    {
+      "exactRegistrations": 8,
+      "simultaneouslyMixedSamples": 8,
+      "before": {
+        "currentTime": 13.128,
+        "state": "running",
+        "stats": {
+          "underrunDuration": 3.9999000000000002,
+          "underrunEvents": 400,
+          "totalDuration": 16.7727,
+          "averageLatency": 0.0464,
+          "minimumLatency": 0,
+          "maximumLatency": 0.0515
+        }
+      },
+      "after": {
+        "currentTime": 18.810666666666666,
+        "state": "running",
+        "stats": {
+          "underrunDuration": 5.4098999999999995,
+          "underrunEvents": 541,
+          "totalDuration": 23.442700000000002,
+          "averageLatency": 0.0464,
+          "minimumLatency": 0,
+          "maximumLatency": 0.0515
+        }
+      },
+      "output": {
+        "sampleRate": 48000,
+        "blockMs": 5,
+        "blocks": 798,
+        "minRms": 0.0,
+        "medianRms": 0.014620345721730075,
+        "quietBlocks": 35,
+        "longestQuietMs": 170
+      },
+      "ready": true
+    }
+  ],
+  "browser": "157.0.8103.79"
+}

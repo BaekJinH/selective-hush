@@ -1,0 +1,446 @@
+{
+  "queueSha256": "ac2f21fb0cd09c86c2bfd3c7d99448e91b80c3d43f41fbaebee3a85c7d3c28b4",
+  "librarySha256": "8f7c1384925651815b768dbe7359cd6c2a4676298ea8fe9bf0898bd4668556cf",
+  "preregistrationSha256": "5235b81bd2a0eede282f6db42ba53c1fc1118d95e5ef5fdff3d3121864a0da35",
+  "scriptSha256": "db63b24725b0f7ac65f61455d9b73fae3b82db9df97e9e9c611ef77f8981c307",
+  "templates": {
+    "weapons/explode.ogg": 0.002125,
+    "weapons/explode2.ogg": 0.001625,
+    "weapons/explode3.ogg": 0.001875,
+    "weapons/mine/explode.ogg": 0.06575,
+    "weapons/mine/explode2.ogg": 0.046625,
+    "weapons/mine/explode3.ogg": 0.057625,
+    "weapons/pistol/primary2.ogg": 0.0,
+    "weapons/pistol/secondary.ogg": 0.000625,
+    "weapons/pistol/secondary2.ogg": 0.000375,
+    "weapons/rifle/explode.ogg": 0.007125,
+    "weapons/rifle/explode2.ogg": 0.017875,
+    "weapons/rifle/explode3.ogg": 0.009625,
+    "weapons/rifle/primary.ogg": 0.0,
+    "weapons/rifle/primary2.ogg": 0.0,
+    "weapons/rifle/primary3.ogg": 0.001875,
+    "weapons/rifle/secondary.ogg": 0.001125,
+    "weapons/shotgun/explode.ogg": 0.0005,
+    "weapons/shotgun/explode2.ogg": 0.00025,
+    "weapons/shotgun/primary.ogg": 0.00075,
+    "weapons/shotgun/primary2.ogg": 0.0005,
+    "weapons/shotgun/secondary.ogg": 0.00225,
+    "weapons/smg/primary.ogg": 0.00125,
+    "weapons/smg/secondary2.ogg": 0.00275,
+    "weapons/smg/secondary3.ogg": 0.001625
+  },
+  "totalKernels": 168,
+  "files": [
+    {
+      "file": "audio/0441719dcd2e11cde9d6230d.wav",
+      "durationMs": 80000,
+      "sha256": "86cd5f02888b4cf1512b5240baf03e25edec088230c03d4fd0b05f7506485ce2",
+      "peaks": [],
+      "maxCorrelation": {
+        "forward": 0.3343691271581386,
+        "reversed": 0.32110211526924154,
+        "randomPhase": 0.3336328546321934
+      }
+    },
+    {
+      "file": "audio/058893da78891ec32954917a.wav",
+      "durationMs": 80000,
+      "sha256": "03d21735f4c6ad42396770e9265806bcd55fc748485518c2b3018d3c4fe11c38",
+      "peaks": [],
+      "maxCorrelation": {
+        "forward": 0.28681214508383523,
+        "reversed": 0.2734457521789975,
+        "randomPhase": 0.2674853856360203
+      }
+    },
+    {
+      "file": "audio/15c89299698ec69b7d893513.wav",
+      "durationMs": 80000,
+      "sha256": "31a4c3e4bca0761388db34d217987b4c64f4f8a598ae6841668b1b8f68edc706",
+      "peaks": [],
+      "maxCorrelation": {
+        "forward": 0.37289642967838105,
+        "reversed": 0.2885024182894775,
+        "randomPhase": 0.3811503235221084
+      }
+    },
+    {
+      "file": "audio/1aee37959fdaf39dbdcc7c51.wav",
+      "durationMs": 80000,
+      "sha256": "2b6d74d50a40c91473c9e5c1e598deae9dd108502deed5a09bda826c198bc569",
+      "peaks": [],
+      "maxCorrelation": {
+        "forward": 0.0,
+        "reversed": 0.0,
+        "randomPhase": 0.0
+      }
+    },
+    {
+      "file": "audio/23e6481caa604fd8d1aa7689.wav",
+      "durationMs": 80000,
+      "sha256": "fc4af863968e333381b269914a9e6498d98a5756a702a3990393cd98c4462be3",
+      "peaks": [],
+      "maxCorrelation": {
+        "forward": 0.0,
+        "reversed": 0.0,
+        "randomPhase": 0.0
+      }
+    },
+    {
+      "file": "audio/2c596fb80aea45a43841b988.wav",
+      "durationMs": 80000,
+      "sha256": "29ba3f6127d78554041bef4d86875768460af3ee30b6a082b45a9b46205845c4",
+      "peaks": [],
+      "maxCorrelation": {
+        "forward": 0.6421335112796781,
+        "reversed": 0.3197705331914045,
+        "randomPhase": 0.31987191466132875
+      }
+    },
+    {
+      "file": "audio/36bb028c1c9e52ceabdf738e.wav",
+      "durationMs": 80000,
+      "sha256": "45dff530b8967114400f35d692c42311873e452d0cb788458def8ed50834b668",
+      "peaks": [],
+      "maxCorrelation": {
+        "forward": 0.3084476592168022,
+        "reversed": 0.2858890083725268,
+        "randomPhase": 0.3405876764118975
+      }
+    },
+    {
+      "file": "audio/3a032290542dd474d1a91636.wav",
+      "durationMs": 80000,
+      "sha256": "d39d7029735815d558af63adc11ae025c8c6dfe88debc325be7a7b0593a96fee",
+      "peaks": [],
+      "maxCorrelation": {
+        "forward": 0.4542687630042718,
+        "reversed": 0.39948303750297576,
+        "randomPhase": 0.33776281960749227
+      }
+    },
+    {
+      "file": "audio/44b16ac26f9ac720ebf1f089.wav",
+      "durationMs": 80000,
+      "sha256": "0ed578567b0a54ebbb0a3edd6eb0803aec30aef165b47a12e476a748eeeab0d5",
+      "peaks": [],
+      "maxCorrelation": {
+        "forward": 0.29624396133289266,
+        "reversed": 0.24295109783708668,
+        "randomPhase": 0.26231912440681626
+      }
+    },
+    {
+      "file": "audio/49c4892b1fb3d4447c38f92e.wav",
+      "durationMs": 80000,
+      "sha256": "74e78e5f5172f067f7722705f9e7395310cc00f6c96aa1cae79e57e8d801928c",
+      "peaks": [],
+      "maxCorrelation": {
+        "forward": 0.27070192724676045,
+        "reversed": 0.27470466772639845,
+        "randomPhase": 0.1948337791077859
+      }
+    },
+    {
+      "file": "audio/52ef6b40cee640bb8dca2212.wav",
+      "durationMs": 80000,
+      "sha256": "422fd5b22befd5338ca14e0cd183febf5e2619ed0e5a66a8db4a33fed138f5d6",
+      "peaks": [],
+      "maxCorrelation": {
+        "forward": 0.3779723977878082,
+        "reversed": 0.34993027973684243,
+        "randomPhase": 0.3335719433350846
+      }
+    },
+    {
+      "file": "audio/57a6ee4ef66c1a92d95e4478.wav",
+      "durationMs": 80000,
+      "sha256": "831ca57242e7d051f6fa6919a1c57d7d69b7c863a1f90c76a108ae9d026a1d73",
+      "peaks": [],
+      "maxCorrelation": {
+        "forward": 0.33562123267840227,
+        "reversed": 0.31136725310258806,
+        "randomPhase": 0.21386650529780987
+      }
+    },
+    {
+      "file": "audio/5dafa3df54ce5716e554bdcc.wav",
+      "durationMs": 80000,
+      "sha256": "24ced2e0c501e33a954826a8b800b71adb9f8fc7cbc3920d44523fdc403ab25f",
+      "peaks": [],
+      "maxCorrelation": {
+        "forward": 0.47938310662059236,
+        "reversed": 0.43004609612427946,
+        "randomPhase": 0.34974500028107824
+      }
+    },
+    {
+      "file": "audio/5f29ecf43cd010f6f9cf576b.wav",
+      "durationMs": 80000,
+      "sha256": "a2fb5003d071e600df18de1b9f589ef2560f12716aee59f6ee2e78e80ec2eb20",
+      "peaks": [],
+      "maxCorrelation": {
+        "forward": 0.315809084972994,
+        "reversed": 0.305410510066825,
+        "randomPhase": 0.20411537089523463
+      }
+    },
+    {
+      "file": "audio/6036a2e0377d1007b76cee51.wav",
+      "durationMs": 80000,
+      "sha256": "cdb0bb64bf116b67f41a0a1d26b1e6f369e947b1cd427394286c74c96cc75ac6",
+      "peaks": [],
+      "maxCorrelation": {
+        "forward": 0.33323276228615545,
+        "reversed": 0.2980751235652906,
+        "randomPhase": 0.29150391902679723
+      }
+    },
+    {
+      "file": "audio/61f6e482f5d71bfa22eed708.wav",
+      "durationMs": 80000,
+      "sha256": "fe89555ff0062045bccad61b80b21660370ba59afe764dd28e7fcb40d00bd7ff",
+      "peaks": [],
+      "maxCorrelation": {
+        "forward": 0.3145368981242709,
+        "reversed": 0.32356990590092854,
+        "randomPhase": 0.25619333351398854
+      }
+    },
+    {
+      "file": "audio/65570a43b5734f7cab01c60b.wav",
+      "durationMs": 80000,
+      "sha256": "ea926e0b6efc36877f96f3b425c35ec44e8427bab8dd3835730e71ffb643f2e3",
+      "peaks": [],
+      "maxCorrelation": {
+        "forward": 0.37543107493864464,
+        "reversed": 0.37683314882722313,
+        "randomPhase": 0.32031867848389095
+      }
+    },
+    {
+      "file": "audio/65841a0b87eb719dd1bd6dfe.wav",
+      "durationMs": 80000,
+      "sha256": "04ad6650e3757acd1524c44ffdc025ff51cb6e9811cc4dc4c9609dc5d1b85698",
+      "peaks": [],
+      "maxCorrelation": {
+        "forward": 0.26432891048548796,
+        "reversed": 0.29285233581999276,
+        "randomPhase": 0.22761134072583772
+      }
+    },
+    {
+      "file": "audio/7193f862d680fa0bf3766131.wav",
+      "durationMs": 80000,
+      "sha256": "25043ff0af5fcbd1dba67505c2f507499d789cd8affa4006bf8a8e9d096863a2",
+      "peaks": [],
+      "maxCorrelation": {
+        "forward": 0.37326259236068665,
+        "reversed": 0.3164437579835105,
+        "randomPhase": 0.3833415643771347
+      }
+    },
+    {
+      "file": "audio/9e9aa4c9d9ce8f4303338944.wav",
+      "durationMs": 80000,
+      "sha256": "2c10217cdbb3d6586abab63d0e8e6d0885609b6b83534e34738d5fa87bdf2447",
+      "peaks": [],
+      "maxCorrelation": {
+        "forward": 0.3105560488215511,
+        "reversed": 0.2887709295021483,
+        "randomPhase": 0.24485775891285508
+      }
+    },
+    {
+      "file": "audio/9ea58587302e217349753543.wav",
+      "durationMs": 80000,
+      "sha256": "4425a6d94f149a59b8b749472574fd3b9d1fed443d505456dd339e686a47168c",
+      "peaks": [],
+      "maxCorrelation": {
+        "forward": 0.3077225837838532,
+        "reversed": 0.2775423770930065,
+        "randomPhase": 0.25820686189238967
+      }
+    },
+    {
+      "file": "audio/a5c020dd2e106bdeb7bfd654.wav",
+      "durationMs": 80000,
+      "sha256": "e2f76cfdec2944315a82b2bfa3bafce09d1b41bd19d06d99f05213410df993e7",
+      "peaks": [],
+      "maxCorrelation": {
+        "forward": 0.4322473838371714,
+        "reversed": 0.2821356432403173,
+        "randomPhase": 0.35688900812003893
+      }
+    },
+    {
+      "file": "audio/a5d73169c12e741768e6ecfa.wav",
+      "durationMs": 80000,
+      "sha256": "5b3c70d156f55fa25a8b8800d13d91e337cf22219aabf0eb00eb6f871d55c7c9",
+      "peaks": [],
+      "maxCorrelation": {
+        "forward": 0.0,
+        "reversed": 0.0,
+        "randomPhase": 0.0
+      }
+    },
+    {
+      "file": "audio/ad73c8f63986c96c7e6ac3c6.wav",
+      "durationMs": 80000,
+      "sha256": "f893d04d5bb0a23491901a4c373e23542b68017fdb257214bd96abaa6e73c876",
+      "peaks": [],
+      "maxCorrelation": {
+        "forward": 0.3461857119624859,
+        "reversed": 0.3468289915409631,
+        "randomPhase": 0.32935451880773625
+      }
+    },
+    {
+      "file": "audio/b64fb15603d806efcbde266d.wav",
+      "durationMs": 80000,
+      "sha256": "82ae303e136a9fd6cce2eb23d7ed754344ea666fa198424bee3edf4f7859ac96",
+      "peaks": [],
+      "maxCorrelation": {
+        "forward": 0.32218927512391743,
+        "reversed": 0.3275144754608494,
+        "randomPhase": 0.28559205682289224
+      }
+    },
+    {
+      "file": "audio/ba2769c7882cec8916313929.wav",
+      "durationMs": 80000,
+      "sha256": "8394124d1bb260bbc431badf9f11db430f5100c643f396987aefd0ed2fad5138",
+      "peaks": [],
+      "maxCorrelation": {
+        "forward": 0.33336687924367026,
+        "reversed": 0.25436651286583795,
+        "randomPhase": 0.27205469481098504
+      }
+    },
+    {
+      "file": "audio/bf2a29b21d0da44d90c721a1.wav",
+      "durationMs": 80000,
+      "sha256": "08d3effe2a816b245532b8c927401c07c9b066cb172c83522a3530f733254e76",
+      "peaks": [],
+      "maxCorrelation": {
+        "forward": 0.3478474896222194,
+        "reversed": 0.34469370432722385,
+        "randomPhase": 0.31910845317722797
+      }
+    },
+    {
+      "file": "audio/c00d0d100c5270ba7a1435f0.wav",
+      "durationMs": 80000,
+      "sha256": "a177fcfb55cc36e387e8664be632ddc27e38dbda0014214d419b7ad528781e15",
+      "peaks": [],
+      "maxCorrelation": {
+        "forward": 0.45107180892399573,
+        "reversed": 0.39846701866924117,
+        "randomPhase": 0.4049654221565206
+      }
+    },
+    {
+      "file": "audio/c16e597edfbc804f6c89dc36.wav",
+      "durationMs": 80000,
+      "sha256": "b6f2b72773ce47a52bac9f77db9e85c813871fcd01a66168834150aa581defdf",
+      "peaks": [],
+      "maxCorrelation": {
+        "forward": 0.262069020651472,
+        "reversed": 0.2564282105894253,
+        "randomPhase": 0.20622660027356618
+      }
+    },
+    {
+      "file": "audio/d3d87adefbbdf0cbd7a7ce2e.wav",
+      "durationMs": 80000,
+      "sha256": "6d35ba47e64916bb90c53ecf6dd6037aba19c93020751f733426e8a835b353ce",
+      "peaks": [],
+      "maxCorrelation": {
+        "forward": 0.3233702611511406,
+        "reversed": 0.28632240725663993,
+        "randomPhase": 0.30538509148214116
+      }
+    },
+    {
+      "file": "audio/d94d44f8ae3e0b207ddffed7.wav",
+      "durationMs": 80000,
+      "sha256": "e53c79c9ebd61fa7bcdc76505cdc48f59dca9e191e62c31b3b474134f3b0315f",
+      "peaks": [
+        {
+          "path": "weapons/mine/explode.ogg",
+          "label": "explosion",
+          "assetStartS": 0.06575,
+          "kind": "forward",
+          "speed": 1.0,
+          "startMs": 67023.625,
+          "endMs": 67215.625,
+          "correlation": 0.6815410989326184,
+          "halfCorrelations": [
+            0.767356004004351,
+            0.5766468500589413
+          ]
+        }
+      ],
+      "maxCorrelation": {
+        "forward": 0.7210671551983625,
+        "reversed": 0.35712045606133924,
+        "randomPhase": 0.3194048533142894
+      }
+    },
+    {
+      "file": "audio/db359299ad07334d8e6280f7.wav",
+      "durationMs": 80000,
+      "sha256": "fc9d9985e3239fe67f54342c15969b7b8f8f5b9a475e339645ca66f6668e3919",
+      "peaks": [],
+      "maxCorrelation": {
+        "forward": 0.3105555220903978,
+        "reversed": 0.31462881436601375,
+        "randomPhase": 0.2941589244363026
+      }
+    },
+    {
+      "file": "audio/e9ce0f2d4a1380e3418887f2.wav",
+      "durationMs": 80000,
+      "sha256": "500aae27dea826582944f00ed2471bfeb1ddb6b7570e896c7bb7021bb5b9a3c2",
+      "peaks": [],
+      "maxCorrelation": {
+        "forward": 0.6667400514197728,
+        "reversed": 0.3007177166185347,
+        "randomPhase": 0.28320441368113697
+      }
+    },
+    {
+      "file": "audio/ed2ef1a8e2788abe9dcc3964.wav",
+      "durationMs": 80000,
+      "sha256": "c04468a4d2d3d8b4fef6eaccdd159edc962f4fe7604e97e1ad1e01bc10796f6d",
+      "peaks": [],
+      "maxCorrelation": {
+        "forward": 0.29362952027715866,
+        "reversed": 0.28205580397728225,
+        "randomPhase": 0.21590372548094722
+      }
+    },
+    {
+      "file": "audio/f2064ee52cc28bd023d276a0.wav",
+      "durationMs": 80000,
+      "sha256": "e38d9191ce76d36252f46973a87427cea84b02c75643e8fe0e90cdef8969526d",
+      "peaks": [],
+      "maxCorrelation": {
+        "forward": 0.39390547891524164,
+        "reversed": 0.35441082630794857,
+        "randomPhase": 0.3355685923027122
+      }
+    },
+    {
+      "file": "audio/f48898bd3cfa058a5735d8b9.wav",
+      "durationMs": 80000,
+      "sha256": "a8983965746eb5442dd12592916d4cffbad668cadb29d3eaa07bf717bfc735c2",
+      "peaks": [],
+      "maxCorrelation": {
+        "forward": 0.36647892622279377,
+        "reversed": 0.3121034321110946,
+        "randomPhase": 0.25872743868144943
+      }
+    }
+  ]
+}

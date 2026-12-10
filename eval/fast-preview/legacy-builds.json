@@ -1,0 +1,35 @@
+{
+  "baselineSource": "befe786750b293174a8f7d17ccd8f97b3585b532",
+  "candidateSource": "0d1df257c791ad99b99abd49cb926cb29dcff9a5",
+  "method": "Archived the baseline production/build sources, installed pinned packages offline, built each existing profile and compared ZIP bytes against the same profile built with the candidate sources.",
+  "profiles": {
+    "default": {
+      "bytes": 7387189,
+      "baselineSha256": "92d4b097c91af4f555c33066cc5ac0f6144b40142617a673511e3b6722547c3a",
+      "candidateSha256": "92d4b097c91af4f555c33066cc5ac0f6144b40142617a673511e3b6722547c3a",
+      "byteIdentical": true
+    },
+    "r5-preview": {
+      "bytes": 7387334,
+      "baselineSha256": "68d96c2ec378d169f6fd9ff8ad62384b481d9b5d9f3d34a05397b59f527dca26",
+      "candidateSha256": "68d96c2ec378d169f6fd9ff8ad62384b481d9b5d9f3d34a05397b59f527dca26",
+      "byteIdentical": true
+    },
+    "r5-preview-c": {
+      "bytes": 7387452,
+      "baselineSha256": "a8e5aecf68eb0d8171dc9054488247c9aa60e11c6baef94d22cb425e1681b87a",
+      "candidateSha256": "a8e5aecf68eb0d8171dc9054488247c9aa60e11c6baef94d22cb425e1681b87a",
+      "byteIdentical": true,
+      "releasedArchive": "artifacts/selective-hush-0.5.0.2-preview-c.zip",
+      "releaseArchiveByteIdentical": true
+    },
+    "selective-gunshot": {
+      "bytes": 337025,
+      "baselineSha256": "f9149d2f5fad2926a0713dad5a413189a2898f07fe082000419bb47db6d1b262",
+      "candidateSha256": "f9149d2f5fad2926a0713dad5a413189a2898f07fe082000419bb47db6d1b262",
+      "byteIdentical": true,
+      "releasedArchive": "artifacts/selective-hush-selective-gunshot-0.6.0.3.zip",
+      "releaseArchiveByteIdentical": true
+    }
+  }
+}

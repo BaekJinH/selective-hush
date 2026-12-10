@@ -1,0 +1,29 @@
+{
+  "browserName": "edge",
+  "bundle": "extension",
+  "version": "156.0.4314.58",
+  "guardOn": true,
+  "workerLoaded": true,
+  "captured": [
+    {
+      "fullscreen": false,
+      "status": "active",
+      "tabId": 1307223625
+    }
+  ],
+  "status": {
+    "ok": true,
+    "value": {
+      "active": true,
+      "reason": "pass",
+      "last": null,
+      "bypassed": false,
+      "counts": {},
+      "guardCount": 0,
+      "events": [],
+      "currentEvent": null,
+      "recoveryUntil": 0,
+      "sessionId": "309feacc-ee7b-4e72-b4fe-f9ffb50b9869"
+    }
+  }
+}

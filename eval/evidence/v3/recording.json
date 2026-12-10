@@ -1,0 +1,36 @@
+{
+  "zipSha256": "915703f88520e8cac1347cde30777e43dc10b2cbab968919270ac3a73e8b3bef",
+  "file": "youtube-duck-30s.mp4",
+  "sha256": "65ab754efefe01a16711ba1aa575db3b0b130d0443b20d1c6a4993ed7b688d78",
+  "seconds": 30.0,
+  "streams": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1412,
+      "height": 760,
+      "duration": "30.000000"
+    },
+    {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "duration": "29.992000"
+    }
+  ],
+  "guardOn": true,
+  "gunshotCount": [
+    1,
+    3
+  ],
+  "nativeAmberObservations": 95,
+  "confirmedOverlayAmberAndIncrementedCounterAtSeconds": [
+    25.906,
+    26.141,
+    26.453,
+    26.703,
+    26.953,
+    27.203
+  ],
+  "selectedStillAtSeconds": 26.141,
+  "method": "Captured the tab, original Win32 toolbar pixels and the live native-popup surface during the same run. Placed the popup beside the player, and muxed the post-gain audio."
+}

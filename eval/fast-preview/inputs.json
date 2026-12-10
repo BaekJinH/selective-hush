@@ -1,0 +1,289 @@
+{
+  "sampleRate": 48000,
+  "cases": [
+    {
+      "name": "compound",
+      "sources": [
+        "fixtures/r5-dev/positives/audio/gunshot-234305.wav",
+        "fixtures/r5-dev/positives/audio/explosion-132929.wav",
+        "fixtures/r5-supplement/audio/conversation-62333.wav",
+        "generated music"
+      ],
+      "inputSha256": "0afa2b7ea59cae3047ad0bb7b69f09ca2e1cde216d536bbcd60c3ee89e049bfd",
+      "durationSec": 6.0,
+      "eventSec": [
+        1.4,
+        4.25
+      ],
+      "modes": [
+        "default",
+        "mute",
+        "bypass"
+      ]
+    },
+    {
+      "name": "cannon",
+      "sources": [
+        "fixtures/r4-dev/audio/explosion-351963.wav"
+      ],
+      "inputSha256": "97bc59d46fbd3291d06d03b179585c6240f12b227f7925abdad2ee3dbc88453d",
+      "durationSec": 6.0,
+      "eventSec": [
+        1.0,
+        4.65
+      ],
+      "modes": [
+        "default"
+      ]
+    },
+    {
+      "name": "quiet-cannon",
+      "sources": [
+        "fixtures/r4-dev/audio/explosion-351963.wav"
+      ],
+      "inputSha256": "d26b6625595580516fba3755c1517400389a76254a483a0f0db33acdaca76e4f",
+      "durationSec": 6.0,
+      "eventSec": [
+        1.0,
+        4.65
+      ],
+      "modes": [
+        "classifier"
+      ]
+    },
+    {
+      "name": "loud-speech",
+      "sources": [
+        "fixtures/r5-supplement/audio/conversation-62333.wav"
+      ],
+      "inputSha256": "7ad094d9755bb2f7cb8797d5e88bfd60381a02e7853f94771f033ceefc2a19c2",
+      "durationSec": 6.0,
+      "eventSec": [
+        0,
+        6
+      ],
+      "modes": [
+        "default",
+        "no-rules",
+        "speech"
+      ]
+    },
+    {
+      "name": "loud-music",
+      "sources": [
+        "generated music"
+      ],
+      "inputSha256": "5dab9112ca38e1e603bc1594416e325d5c07eddbd69adf7c7dc1dc4334ad69c3",
+      "durationSec": 6.0,
+      "eventSec": [
+        0,
+        6
+      ],
+      "modes": [
+        "default"
+      ]
+    },
+    {
+      "name": "quiet-baby_cry",
+      "sources": [
+        "fixtures/r5-dev/positives/audio/baby_cry-c63e7bc9eb73d81b.wav"
+      ],
+      "inputSha256": "a61a16c824fb752d84ae52652fdb13f68ef7ddbae41b541ccded32c2a7df3ac9",
+      "durationSec": 4.0,
+      "eventSec": [
+        1,
+        3.0
+      ],
+      "modes": [
+        "classifier"
+      ]
+    },
+    {
+      "name": "quiet-chewing",
+      "sources": [
+        "fixtures/r5-dev/positives/audio/chewing-413645.wav"
+      ],
+      "inputSha256": "4cd960a93e82d0f562fd421209a01e75171e35854ca6e31cf6d19b003cbd5fdc",
+      "durationSec": 4.0,
+      "eventSec": [
+        1,
+        3.0
+      ],
+      "modes": [
+        "classifier"
+      ]
+    },
+    {
+      "name": "quiet-dog_bark",
+      "sources": [
+        "fixtures/r5-dev/positives/audio/dog_bark-359120.wav"
+      ],
+      "inputSha256": "bf495f9137f45af8b74e75bbac5833881fe804c9bd03aa2784f552d631508ac3",
+      "durationSec": 4.0,
+      "eventSec": [
+        1,
+        3.0
+      ],
+      "modes": [
+        "classifier"
+      ]
+    },
+    {
+      "name": "quiet-explosion",
+      "sources": [
+        "fixtures/r5-dev/positives/audio/explosion-376817.wav"
+      ],
+      "inputSha256": "a6329ecd177a34239a24ce5d39256d6d24ac1a1153e2141605ea448f89fa3202",
+      "durationSec": 4.0,
+      "eventSec": [
+        1,
+        3.0
+      ],
+      "modes": [
+        "classifier"
+      ]
+    },
+    {
+      "name": "quiet-glass_break",
+      "sources": [
+        "fixtures/r5-dev/positives/audio/glass_break-141515.wav"
+      ],
+      "inputSha256": "666fc487b4bbdd8200c524f68c15eb400d64b9ff93952eddff968043cf0bdbf6",
+      "durationSec": 4.0,
+      "eventSec": [
+        1,
+        3.0
+      ],
+      "modes": [
+        "classifier"
+      ]
+    },
+    {
+      "name": "quiet-gunshot",
+      "sources": [
+        "fixtures/r5-dev/positives/audio/gunshot-234305.wav"
+      ],
+      "inputSha256": "e5aee8f6aee5c50ce556b5e5141d0683982028fe96bf04ed5f228f8b8982f6bc",
+      "durationSec": 2.75,
+      "eventSec": [
+        1,
+        1.75
+      ],
+      "modes": [
+        "classifier"
+      ]
+    },
+    {
+      "name": "quiet-scream",
+      "sources": [
+        "fixtures/r5-dev/positives/audio/scream-420015.wav"
+      ],
+      "inputSha256": "32cdeb25513d443868f5fa7cdf7c269aa64ffb60abc9e06c9d7bd7d491cb0714",
+      "durationSec": 4.0,
+      "eventSec": [
+        1,
+        3.0
+      ],
+      "modes": [
+        "classifier"
+      ]
+    },
+    {
+      "name": "quiet-siren",
+      "sources": [
+        "fixtures/r5-dev/positives/audio/siren-116586807.wav"
+      ],
+      "inputSha256": "cb150678e44e720052d8aaa30c08b36b3e47347245aba9fa83b70a4ac1f6d136",
+      "durationSec": 4.0,
+      "eventSec": [
+        1,
+        3.0
+      ],
+      "modes": [
+        "classifier"
+      ]
+    }
+  ],
+  "sources": {
+    "fixtures/r5-dev/positives/audio/gunshot-234305.wav": {
+      "title": "Gunshot",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "author": "paulnorthyorks",
+      "source": "https://freesound.org/s/234305/",
+      "sha256": "bd9dfb1c8277107121ab2de3ecc8f289ad252462db99e42805d00209a0dc21ac"
+    },
+    "fixtures/r5-dev/positives/audio/explosion-132929.wav": {
+      "title": "Explosion and Rubble/Debris",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "CkSned",
+      "source": "https://freesound.org/s/132929/",
+      "sha256": "68156754f5cf4a23608d5dd819920ae3908368758eaa6e3fcd693d1673c0d651"
+    },
+    "fixtures/r4-dev/audio/explosion-351963.wav": {
+      "title": "CannonFireFromAlamance.wav",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "author": "CLaforet",
+      "source": "https://freesound.org/s/351963/",
+      "sha256": "2c27320dd9dd0ca23bb64a0a5191f1577da04140ea0b3e2831834d4fcf32b23b"
+    },
+    "fixtures/r5-supplement/audio/conversation-62333.wav": {
+      "title": "Shelby talk.wav",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "bsumusictech",
+      "source": "https://freesound.org/s/62333/",
+      "sha256": "d4b282e16a5d41abadb2ffa2451b3a762bdac2f6933ef1dc255415df41396ab4"
+    },
+    "fixtures/r5-dev/positives/audio/baby_cry-c63e7bc9eb73d81b.wav": {
+      "title": "Infant cry c63e7bc9eb73d81b",
+      "license": "https://opendatacommons.org/licenses/dbcl/1-0/",
+      "author": "Donate-a-cry contributor",
+      "source": "https://github.com/gveres/donateacry-corpus/blob/6baf5aca0460964ad072653585837f968a87c2af/donateacry_corpus_cleaned_and_updated_data/hungry/b9d0daab-43c8-41f1-86af-3bcdea9af63c-1429979961789-1.7-f-22-hu.wav",
+      "sha256": "d02ecfa4daead36e6c5fe8a2cc04a92093554110a086bfd03d8b12293553c21c",
+      "databaseLicense": "https://opendatacommons.org/licenses/odbl/1-0/"
+    },
+    "fixtures/r5-dev/positives/audio/chewing-413645.wav": {
+      "title": "Mixed Pickle.wav",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "S_Beuting",
+      "source": "https://freesound.org/s/413645/",
+      "sha256": "1613d834c423c9d452e01abc412cb9bcc6c8ffa06380685690055e66b9bd7631"
+    },
+    "fixtures/r5-dev/positives/audio/dog_bark-359120.wav": {
+      "title": "Windchimes + Neighborhood Mutt",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "robinsonwill",
+      "source": "https://freesound.org/s/359120/",
+      "sha256": "c6fef52d9a15fdeb6d4607d280a4968228e11c3440d5f033eb3c2a99ce518631"
+    },
+    "fixtures/r5-dev/positives/audio/explosion-376817.wav": {
+      "title": "Impact Cinematic",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "author": "original_sound",
+      "source": "https://freesound.org/s/376817/",
+      "sha256": "63dff0ff84fcc382f087c6eda6408b11eeb42fcfe199b5d46077426405b24f9d"
+    },
+    "fixtures/r5-dev/positives/audio/glass_break-141515.wav": {
+      "title": "3 Old Flashbulbs.wav",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "author": "Cheeseheadburger",
+      "source": "https://freesound.org/s/141515/",
+      "sha256": "81310f779b15df7e5ef7717ab33b503d09e37afbc8c60c785c3d3d3e2be6bc42"
+    },
+    "fixtures/r5-dev/positives/audio/scream-420015.wav": {
+      "title": "crit - Shout - scream",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "albertgrinyo",
+      "source": "https://freesound.org/s/420015/",
+      "sha256": "6658e1d2f9fbf314ba7f84f9f1190e8c5b40d4a43a8430e6af091fca84e0468d"
+    },
+    "fixtures/r5-dev/positives/audio/siren-116586807.wav": {
+      "title": "Luxembourg alarme1 - Préalarme.ogg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "GilPe",
+      "source": "https://commons.wikimedia.org/wiki/File:Luxembourg_alarme1_-_Pr%C3%A9alarme.ogg",
+      "sha256": "383d174b7d8d39a6b31e54c125391d85065c284aa2d978a25b691f5b085e95e6"
+    }
+  },
+  "generatedMusic": "Deterministic original score from layered_stems.music(0).",
+  "set": "Development diagnostics. Previously used development source recordings, newly constructed mixes and gain levels. No r2-r5 holdout audio. Never use these measurements for tuning in this pass."
+}

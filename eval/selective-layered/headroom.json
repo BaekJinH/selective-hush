@@ -1,0 +1,21 @@
+{
+  "sampleRate": 48000,
+  "frequencyHz": 750,
+  "originalAmplitude": 0.72,
+  "requestedGain": 2,
+  "steadyDurationSeconds": 0.5,
+  "addedDelaySamples": 120,
+  "method": "Perfect target estimate, no background, no model. Same dry input at 200%. Last 0.5 seconds, no normalization.",
+  "previousPerSampleCap": {
+    "peak": 1,
+    "fundamentalAmplitude": 1.161894581789885,
+    "achievedGainDb": 4.156684601070198,
+    "residualToFundamentalDb": -17.058513169502664
+  },
+  "smoothComponentLimit": {
+    "peak": 1.0000000000000098,
+    "fundamentalAmplitude": 1.0042646217265507,
+    "achievedGainDb": 2.890313343754091,
+    "residualToFundamentalDb": -49.63843086360279
+  }
+}

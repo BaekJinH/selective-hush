@@ -1,0 +1,14 @@
+{
+  "componentName": {"message":"Selective Hush · 선택 소리 분리"},
+  "description": {"message":"기기 안에서 선택한 소리 성분을 추정하고 음량을 조절합니다."},
+  "componentTitle": {"message":"이 탭의 소리 분리"},
+  "chooseSound": {"message":"줄일 소리"},
+  "componentHelp": {"message":"여러 소리를 고르고 각각 남길 음량을 정하세요. 음소거를 선택해도 추정에서 빠진 소리는 남고, 겹친 대사나 음악이 함께 줄 수 있습니다."},
+  "gunshot": {"message":"총성·연발음"},
+  "explosion": {"message":"폭음·포격"},
+  "fragment": {"message":"파편·낙하음"},
+  "fault": {"message":"소리 분리 오류 · 원본 재생"},
+  "waiting": {"message":"소리 분리 준비 중"},
+  "editing": {"message":"선택한 소리 성분 줄이는 중"},
+  "comparing": {"message":"원본 듣는 중"}
+}

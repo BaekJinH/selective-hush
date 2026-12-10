@@ -1,0 +1,21 @@
+{
+  "protocol": "hush-release-v2-1",
+  "baselineCommit": "aa02cd324b318d5260c9a2f12e13219a5f0eabb7",
+  "testLabelSha256": "4574570f9c7ef0fde3b2576d6615f38a0a8e829a47f220530e9a5176a94e5c67",
+  "reduceLevel": 0.15,
+  "tickMs": 5,
+  "maxClassFalsePer10Min": 0.5,
+  "medMin": 0,
+  "medMax": 1,
+  "guardGrid": {
+    "riseDb": [12, 18, 24, 30],
+    "hfRatio": [0.15, 0.35, 0.55, 0.75],
+    "minDbfs": [-36, -30, -24, -18]
+  },
+  "guardPreference": "Prefer dev A3 <= 2.0. Within feasible settings maximize number of A4 events reaching level+0.05 in 150 ms; then minimize all-event A4 median (misses last), then minimize A3 rate. If none feasible minimize A3 first. Remaining ties prefer closest grid steps to [12,0.35,-30], then declared order.",
+  "thresholdPreference": "Within [0,1], evaluate every distinct dev decision regime for each rule (observed negative-window and positive-max boundaries, equality included), using classifier-only audible episodes. Maximize class recall subject to the cap; ties minimize false episode count then prefer thresholds in [0.05,0.90] to keep sensitivity tiers ordered, then take least restrictive threshold. If no feasible threshold exists abort calibration and report impossibility.",
+  "overrunDecision": "Same annotated dev positives, baseline engine/old guard/Med=0.45/hold=250 with hop 250 vs hop 100 ms. If sample-pooled mean overrun for hop-only 100 ms exceeds 700 ms, enable nominal detection-end compensation of 500 ms. No backdating actual gain. Count already recovered as 0; exclude no attenuation and right-censored recoveries and report n.",
+  "guardOnMetrics": "All eight rules for negative episodes (count crossing below gain 0.95 from at least 0.95). On positive clips enable just the labeled rule; the guard arms only for selected transient classes. Report clip-level recall from any overlapping classifier window independently of gain. Leak endpoints use selected target + 0.05 before labeled offset, missed endpoints rank infinite.",
+  "testPolicy": "Single inference pass at the frozen revision over original 100 WAVs. Replay the cached results with guard on/off. Apply only the predeclared A3 default-off fallback. No rerun for default-off packaging or any threshold/parameter decision."
+}
+

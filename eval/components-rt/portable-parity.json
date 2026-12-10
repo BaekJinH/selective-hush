@@ -1,0 +1,353 @@
+{
+  "baselineCommit": "c372925b60921a0203410dda1650f6ca2f771114",
+  "processor": "Intel(R) Core(TM) i9-10900K CPU @ 3.70GHz",
+  "node": "v22.20.0",
+  "sourceFixture": "tools/eval/component-reference-cost.mjs generated reference-controls.json and mixture-{0,1,4,8}.f32",
+  "timestamp": "2026-11-18T12:03:10.871Z",
+  "rate": 48000,
+  "block": 128,
+  "deadlineMs": 2.6666666666666665,
+  "method": "Alternating paired synchronous stereo renderer measurements, 640 warmup blocks then 4 s. Below-normal process priority. Includes ordinary class models. One process wall clock; no browser or physical output claims.",
+  "signedSamples": [
+    {
+      "count": 0,
+      "runs": [
+        {
+          "trial": 1,
+          "baseline": {
+            "realTimePercent": 17.984602499999347,
+            "p95Ms": 1.36620000000039,
+            "p99Ms": 1.5581999999994878,
+            "maxMs": 2.3453000000008615,
+            "overDeadline": 0,
+            "blocks": 1500
+          },
+          "candidate": {
+            "realTimePercent": 18.69663249999962,
+            "p95Ms": 1.4356000000007043,
+            "p99Ms": 1.6427999999996246,
+            "maxMs": 2.1754000000000815,
+            "overDeadline": 0,
+            "blocks": 1500
+          },
+          "identical": true,
+          "baselineSignedSha256": "58879d9c595cc6ca46676d0bc1d79af5ec41cdd1cb9863b0bf1e8ffe776497a6",
+          "candidateSignedSha256": "58879d9c595cc6ca46676d0bc1d79af5ec41cdd1cb9863b0bf1e8ffe776497a6",
+          "stereoSamples": 384000
+        },
+        {
+          "trial": 2,
+          "baseline": {
+            "realTimePercent": 17.315132500000114,
+            "p95Ms": 1.2217000000000553,
+            "p99Ms": 1.573499999998603,
+            "maxMs": 2.282500000001164,
+            "overDeadline": 0,
+            "blocks": 1500
+          },
+          "candidate": {
+            "realTimePercent": 17.71183000000187,
+            "p95Ms": 1.285200000000259,
+            "p99Ms": 1.5828999999994267,
+            "maxMs": 1.7853999999988446,
+            "overDeadline": 0,
+            "blocks": 1500
+          },
+          "identical": true,
+          "baselineSignedSha256": "58879d9c595cc6ca46676d0bc1d79af5ec41cdd1cb9863b0bf1e8ffe776497a6",
+          "candidateSignedSha256": "58879d9c595cc6ca46676d0bc1d79af5ec41cdd1cb9863b0bf1e8ffe776497a6",
+          "stereoSamples": 384000
+        },
+        {
+          "trial": 3,
+          "baseline": {
+            "realTimePercent": 16.64798249999872,
+            "p95Ms": 1.0177000000003318,
+            "p99Ms": 1.4770000000007713,
+            "maxMs": 1.768899999999121,
+            "overDeadline": 0,
+            "blocks": 1500
+          },
+          "candidate": {
+            "realTimePercent": 17.115854999999375,
+            "p95Ms": 1.1232999999992899,
+            "p99Ms": 1.581000000000131,
+            "maxMs": 2.0486999999993714,
+            "overDeadline": 0,
+            "blocks": 1500
+          },
+          "identical": true,
+          "baselineSignedSha256": "58879d9c595cc6ca46676d0bc1d79af5ec41cdd1cb9863b0bf1e8ffe776497a6",
+          "candidateSignedSha256": "58879d9c595cc6ca46676d0bc1d79af5ec41cdd1cb9863b0bf1e8ffe776497a6",
+          "stereoSamples": 384000
+        }
+      ]
+    },
+    {
+      "count": 1,
+      "runs": [
+        {
+          "trial": 1,
+          "baseline": {
+            "realTimePercent": 20.851637500000333,
+            "p95Ms": 1.3044000000008964,
+            "p99Ms": 1.6661000000003696,
+            "maxMs": 3.365299999999479,
+            "overDeadline": 1,
+            "blocks": 1500
+          },
+          "candidate": {
+            "realTimePercent": 19.36967499999937,
+            "p95Ms": 1.1281999999991967,
+            "p99Ms": 1.7528999999994994,
+            "maxMs": 3.9214000000029046,
+            "overDeadline": 9,
+            "blocks": 1500
+          },
+          "identical": true,
+          "baselineSignedSha256": "f184cfa7307ac8f6b906094aa224bec757107dc036d474d0472627b0e2011e89",
+          "candidateSignedSha256": "f184cfa7307ac8f6b906094aa224bec757107dc036d474d0472627b0e2011e89",
+          "stereoSamples": 384000
+        },
+        {
+          "trial": 2,
+          "baseline": {
+            "realTimePercent": 21.274355000001652,
+            "p95Ms": 1.3400000000001455,
+            "p99Ms": 1.7951000000030035,
+            "maxMs": 2.1349999999983993,
+            "overDeadline": 0,
+            "blocks": 1500
+          },
+          "candidate": {
+            "realTimePercent": 19.659857499999816,
+            "p95Ms": 1.2698999999993248,
+            "p99Ms": 1.8817999999992026,
+            "maxMs": 2.209999999999127,
+            "overDeadline": 0,
+            "blocks": 1500
+          },
+          "identical": true,
+          "baselineSignedSha256": "f184cfa7307ac8f6b906094aa224bec757107dc036d474d0472627b0e2011e89",
+          "candidateSignedSha256": "f184cfa7307ac8f6b906094aa224bec757107dc036d474d0472627b0e2011e89",
+          "stereoSamples": 384000
+        },
+        {
+          "trial": 3,
+          "baseline": {
+            "realTimePercent": 20.66304500000224,
+            "p95Ms": 1.2394999999996799,
+            "p99Ms": 1.716100000001461,
+            "maxMs": 2.689600000001519,
+            "overDeadline": 1,
+            "blocks": 1500
+          },
+          "candidate": {
+            "realTimePercent": 19.38285499999938,
+            "p95Ms": 1.3058000000019092,
+            "p99Ms": 1.6422999999995227,
+            "maxMs": 2.0720000000001164,
+            "overDeadline": 0,
+            "blocks": 1500
+          },
+          "identical": true,
+          "baselineSignedSha256": "f184cfa7307ac8f6b906094aa224bec757107dc036d474d0472627b0e2011e89",
+          "candidateSignedSha256": "f184cfa7307ac8f6b906094aa224bec757107dc036d474d0472627b0e2011e89",
+          "stereoSamples": 384000
+        }
+      ]
+    },
+    {
+      "count": 4,
+      "runs": [
+        {
+          "trial": 1,
+          "baseline": {
+            "realTimePercent": 64.08649000000132,
+            "p95Ms": 4.117000000002008,
+            "p99Ms": 5.227999999999156,
+            "maxMs": 8.814699999998993,
+            "overDeadline": 375,
+            "blocks": 1500
+          },
+          "candidate": {
+            "realTimePercent": 25.517209999999615,
+            "p95Ms": 1.437900000000809,
+            "p99Ms": 2.007000000001426,
+            "maxMs": 2.4822000000021944,
+            "overDeadline": 0,
+            "blocks": 1500
+          },
+          "identical": true,
+          "baselineSignedSha256": "c0589686f209b04a76a0ca3302b78000ebaed7dba3f753ab541b80a11d192d3b",
+          "candidateSignedSha256": "c0589686f209b04a76a0ca3302b78000ebaed7dba3f753ab541b80a11d192d3b",
+          "stereoSamples": 384000
+        },
+        {
+          "trial": 2,
+          "baseline": {
+            "realTimePercent": 64.51309750000046,
+            "p95Ms": 4.116600000001199,
+            "p99Ms": 5.3237999999983,
+            "maxMs": 9.354100000000471,
+            "overDeadline": 378,
+            "blocks": 1500
+          },
+          "candidate": {
+            "realTimePercent": 26.115184999999656,
+            "p95Ms": 1.5594999999993888,
+            "p99Ms": 1.8915000000015425,
+            "maxMs": 2.4716000000007625,
+            "overDeadline": 0,
+            "blocks": 1500
+          },
+          "identical": true,
+          "baselineSignedSha256": "c0589686f209b04a76a0ca3302b78000ebaed7dba3f753ab541b80a11d192d3b",
+          "candidateSignedSha256": "c0589686f209b04a76a0ca3302b78000ebaed7dba3f753ab541b80a11d192d3b",
+          "stereoSamples": 384000
+        },
+        {
+          "trial": 3,
+          "baseline": {
+            "realTimePercent": 63.01114499999976,
+            "p95Ms": 4.0833999999958905,
+            "p99Ms": 5.028800000000047,
+            "maxMs": 7.826700000001438,
+            "overDeadline": 370,
+            "blocks": 1500
+          },
+          "candidate": {
+            "realTimePercent": 24.79069999999465,
+            "p95Ms": 1.3700000000026193,
+            "p99Ms": 1.8329000000012456,
+            "maxMs": 2.274299999997311,
+            "overDeadline": 0,
+            "blocks": 1500
+          },
+          "identical": true,
+          "baselineSignedSha256": "c0589686f209b04a76a0ca3302b78000ebaed7dba3f753ab541b80a11d192d3b",
+          "candidateSignedSha256": "c0589686f209b04a76a0ca3302b78000ebaed7dba3f753ab541b80a11d192d3b",
+          "stereoSamples": 384000
+        }
+      ]
+    },
+    {
+      "count": 8,
+      "runs": [
+        {
+          "trial": 1,
+          "baseline": {
+            "realTimePercent": 47.22840000000197,
+            "p95Ms": 2.3211999999984982,
+            "p99Ms": 3.0776000000041677,
+            "maxMs": 3.8004000000000815,
+            "overDeadline": 38,
+            "blocks": 1500
+          },
+          "candidate": {
+            "realTimePercent": 30.582375000001775,
+            "p95Ms": 1.5552999999999884,
+            "p99Ms": 2.1886000000013155,
+            "maxMs": 2.591499999994994,
+            "overDeadline": 0,
+            "blocks": 1500
+          },
+          "identical": true,
+          "baselineSignedSha256": "7bf5a1f53a400517169fb8daab7e1c649a9445b675c0882956bfb568af8e29e7",
+          "candidateSignedSha256": "7bf5a1f53a400517169fb8daab7e1c649a9445b675c0882956bfb568af8e29e7",
+          "stereoSamples": 384000
+        },
+        {
+          "trial": 2,
+          "baseline": {
+            "realTimePercent": 46.60707250000032,
+            "p95Ms": 2.5134000000034575,
+            "p99Ms": 3.142199999994773,
+            "maxMs": 3.915999999997439,
+            "overDeadline": 55,
+            "blocks": 1500
+          },
+          "candidate": {
+            "realTimePercent": 32.38074249999663,
+            "p95Ms": 1.945899999998801,
+            "p99Ms": 2.303699999996752,
+            "maxMs": 2.6975000000020373,
+            "overDeadline": 1,
+            "blocks": 1500
+          },
+          "identical": true,
+          "baselineSignedSha256": "7bf5a1f53a400517169fb8daab7e1c649a9445b675c0882956bfb568af8e29e7",
+          "candidateSignedSha256": "7bf5a1f53a400517169fb8daab7e1c649a9445b675c0882956bfb568af8e29e7",
+          "stereoSamples": 384000
+        },
+        {
+          "trial": 3,
+          "baseline": {
+            "realTimePercent": 43.83707750000012,
+            "p95Ms": 2.204700000002049,
+            "p99Ms": 2.988199999999779,
+            "maxMs": 3.720599999993283,
+            "overDeadline": 33,
+            "blocks": 1500
+          },
+          "candidate": {
+            "realTimePercent": 30.745547500004612,
+            "p95Ms": 1.594199999999546,
+            "p99Ms": 2.130700000001525,
+            "maxMs": 2.5824000000066007,
+            "overDeadline": 0,
+            "blocks": 1500
+          },
+          "identical": true,
+          "baselineSignedSha256": "7bf5a1f53a400517169fb8daab7e1c649a9445b675c0882956bfb568af8e29e7",
+          "candidateSignedSha256": "7bf5a1f53a400517169fb8daab7e1c649a9445b675c0882956bfb568af8e29e7",
+          "stereoSamples": 384000
+        }
+      ]
+    }
+  ],
+  "transitionChecks": [
+    {
+      "rate": 8000,
+      "microUnits": 8672,
+      "baseline": "427ba1702f990ae2b5ed88cf0904917b5b1384a41cb46f7f455df7d22eec0a4b",
+      "candidate": "427ba1702f990ae2b5ed88cf0904917b5b1384a41cb46f7f455df7d22eec0a4b",
+      "match": true
+    },
+    {
+      "rate": 16000,
+      "microUnits": 17344,
+      "baseline": "90aa875e69a0104efa724335ef822f2764ad3ff8c46806fbe6c9f8cfc69572a8",
+      "candidate": "90aa875e69a0104efa724335ef822f2764ad3ff8c46806fbe6c9f8cfc69572a8",
+      "match": true
+    },
+    {
+      "rate": 44100,
+      "microUnits": 50438,
+      "baseline": "204bdfa1a8eaa7934dadc61c2576cd1bbda5d12ebed2b4f3a25e186189c42fec",
+      "candidate": "204bdfa1a8eaa7934dadc61c2576cd1bbda5d12ebed2b4f3a25e186189c42fec",
+      "match": true
+    },
+    {
+      "rate": 48000,
+      "microUnits": 54912,
+      "baseline": "a39735989d8556c715d638fb772cb9420d26f85b37f1cc69dc32a00410e30364",
+      "candidate": "a39735989d8556c715d638fb772cb9420d26f85b37f1cc69dc32a00410e30364",
+      "match": true
+    },
+    {
+      "rate": 96000,
+      "microUnits": 121222,
+      "baseline": "f1355049fb1d14ea6d6558c9fafb08b1884ce9d41d22e439a6f81b0bdf32a9f5",
+      "candidate": "f1355049fb1d14ea6d6558c9fafb08b1884ce9d41d22e439a6f81b0bdf32a9f5",
+      "match": true
+    },
+    {
+      "rate": 192000,
+      "microUnits": 242444,
+      "baseline": "5346306a5ad67a9b2f1231b76d440ee38583e4633a03328d227b225e14855534",
+      "candidate": "5346306a5ad67a9b2f1231b76d440ee38583e4633a03328d227b225e14855534",
+      "match": true
+    }
+  ]
+}

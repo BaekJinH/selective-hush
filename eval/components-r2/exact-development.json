@@ -1,0 +1,97 @@
+{
+  "method": "Two source-aligned occurrences with concurrent recorded dialogue and score. Residual includes any output difference from the known clean bed. Different-author and clean cases are specificity controls for the identical recording mode.",
+  "sources": [
+    {
+      "source": "https://freesound.org/s/160590/",
+      "title": "Assault Rifle (Single Burst)",
+      "author": "Keatonmcq",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "validation",
+      "group": "gunshot",
+      "path": "tools/eval/.cache/dev/160590.wav",
+      "sha256": "b8b005f0e7555d28157f8b0368115ed094c36c41488538950e7bf27a2c86fe9e"
+    },
+    {
+      "source": "https://freesound.org/s/371548/",
+      "title": "RIFLE_GUN_TIKKA_T3_TACTICAL_SHOT_03.wav",
+      "author": "Mattix145",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "validation",
+      "group": "gunshot",
+      "path": "tools/eval/.cache/dev/371548.wav",
+      "sha256": "4fef606e621135893b25a4740fd7682742e1ad7dd25d9ef6f3ae8b2bb4e61c4a"
+    },
+    {
+      "source": "https://freesound.org/s/60689/",
+      "title": "Good Morning.wav",
+      "author": "barrigan",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "validation",
+      "group": "bed",
+      "path": "work/context-fullband/fsd-new-bed-60689.wav",
+      "sha256": "03268cbb39450fa0bdee7c89c67c831a1633befac2da6bc8daf19c00028ad319"
+    }
+  ],
+  "rows": [
+    {
+      "condition": "same",
+      "level": 0,
+      "wallMs": 779.9691,
+      "sampleRate": 48000,
+      "samples": 192000,
+      "maxAbsoluteChange": 0.1049032062292099,
+      "residualToDryTargetDb": -43.95195250404597,
+      "first20ResidualToDryTargetDb": -8.572622779214395
+    },
+    {
+      "condition": "same",
+      "level": 0.15,
+      "wallMs": 704.7690000000001,
+      "sampleRate": 48000,
+      "samples": 192000,
+      "maxAbsoluteChange": 0.08916772529482841,
+      "residualToDryTargetDb": -16.317459077721384,
+      "first20ResidualToDryTargetDb": -8.15569455255319
+    },
+    {
+      "condition": "different",
+      "level": 0,
+      "wallMs": 630.8513000000003,
+      "sampleRate": 48000,
+      "samples": 192000,
+      "maxAbsoluteChange": 0,
+      "residualToDryTargetDb": 1.892310394807388e-9,
+      "first20ResidualToDryTargetDb": -2.5623545317245004e-9
+    },
+    {
+      "condition": "different",
+      "level": 0.15,
+      "wallMs": 614.5409,
+      "sampleRate": 48000,
+      "samples": 192000,
+      "maxAbsoluteChange": 0,
+      "residualToDryTargetDb": 1.892310394807388e-9,
+      "first20ResidualToDryTargetDb": -2.5623545317245004e-9
+    },
+    {
+      "condition": "clean",
+      "level": 0,
+      "wallMs": 628.4793,
+      "sampleRate": 48000,
+      "samples": 192000,
+      "maxAbsoluteChange": 0,
+      "residualToDryTargetDb": null,
+      "first20ResidualToDryTargetDb": null
+    },
+    {
+      "condition": "clean",
+      "level": 0.15,
+      "wallMs": 619.3417,
+      "sampleRate": 48000,
+      "samples": 192000,
+      "maxAbsoluteChange": 0,
+      "residualToDryTargetDb": null,
+      "first20ResidualToDryTargetDb": null
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+* text=auto
+*.wav binary
+packages/engine/src/gunshot-mask-v*.json -text
+eval/selective/gunshot-training.json text eol=lf
+eval/selective-layered/chrome-inputs.json -text whitespace=cr-at-eol
+eval/selective-layered/p90-input.json -text whitespace=cr-at-eol
+eval/selective-context/*.json -text whitespace=cr-at-eol
+eval/selective-context/**/*.json -text whitespace=cr-at-eol
+fixtures/selective-context-dev/*.json -text whitespace=cr-at-eol
+packages/engine/test/selective/context-mask-parity.json -text whitespace=cr-at-eol
+apps/extension/selective/popup.html -text
+apps/extension/selective/popup.css -text
+apps/extension/fast/panel.html -text
+apps/extension/fast/popup.css -text
+apps/extension/component/*.html -text
+apps/extension/component/popup.css -text
+packages/engine/src/component-mask-v*.json -text whitespace=cr-at-eol
+packages/engine/assets/COMPONENT-MASK-NOTICE.txt -text whitespace=cr-at-eol
+eval/component-preview/inputs.json -text
+eval/components-r2/*inputs.json -text whitespace=cr-at-eol
+eval/components-r3/*inputs.json -text whitespace=cr-at-eol
+eval/components-r2/negative-plan.json -text whitespace=cr-at-eol
+eval/components-r2/negative-sources.json -text whitespace=cr-at-eol
+eval/components-r3/negative-plan.json -text whitespace=cr-at-eol
+eval/components-r3/negative-sources.json -text whitespace=cr-at-eol
+eval/components-rt/listen/*inputs.json -text whitespace=cr-at-eol
+eval/components-rt/youtube-cpu-0.8.2.4.json -text whitespace=cr-at-eol
+eval/fast-preview/inputs.json -text
+packages/engine/assets/GUNSHOT-MASK-NOTICE.txt -text
+*.tflite binary
+*.png binary
+*.mp4 binary
+artifacts/*.zip binary
+fixtures/labels.csv -text
+fixtures/dev/labels.csv -text
+fixtures/r3-holdout/labels.csv -text
+fixtures/r4-dev/labels.csv -text
+fixtures/r4-holdout/labels.csv -text
+# The one-pass receipt records a SHA-256 of these exact output bytes.
+eval/release-test.json -text
+eval/r3/holdout-results.json -text
+eval/r4/holdout-results.json -text
+fixtures/r5-*/positives/labels.csv -text
+fixtures/r5-*/mixed/labels.csv -text
+fixtures/r5-*/scenes/*.json -text
+eval/r5/holdout-results.json -text
+eval/r5/asset-scan-anonymous.json -text
+eval/r5/asset-library.json -text
+tools/eval/r5-asset-match-policy.md text eol=lf
+tools/eval/r5-asset-match.py text eol=lf
+docs/DESIGN.md -text
+# Copy these release inputs byte-for-byte on every checkout.
+apps/extension/manifest.json -text
+apps/extension/*.html -text
+apps/extension/popup.css -text
+apps/extension/_locales/*/messages.json -text
+packages/detector-yamnet/assets/*.txt -text

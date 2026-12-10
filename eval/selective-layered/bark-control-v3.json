@@ -1,0 +1,35 @@
+{
+  "url": "<third-party-video-url-removed>",
+  "http": 200,
+  "chrome": "156.0.8078.81",
+  "archiveSha256": "917b912640f52f6ca92c6bf4d72f96d67185b46aae6fcc15586926b9baa5b669",
+  "rows": [
+    {
+      "targetGain": 1,
+      "endMediaSeconds": 30.103679,
+      "sampleRate": 48000,
+      "algorithmDelaySamples": 3192,
+      "audibleFrames": 2171,
+      "totalFrames": 3061,
+      "frameMs": 10,
+      "levelChangeDb": 0.0,
+      "framesMovedOver3Db": 0,
+      "framesLoweredOver6Db": 0,
+      "maxSampleDifference": 0.0
+    },
+    {
+      "targetGain": 0.15,
+      "endMediaSeconds": 30.072633,
+      "sampleRate": 48000,
+      "algorithmDelaySamples": 3192,
+      "audibleFrames": 2168,
+      "totalFrames": 3052,
+      "frameMs": 10,
+      "levelChangeDb": -0.011177029871753102,
+      "framesMovedOver3Db": 0,
+      "framesLoweredOver6Db": 0,
+      "maxSampleDifference": 0.06918418407440186
+    }
+  ],
+  "method": "Gunshot-only model, same first 30 s twice. Synchronous live pre/post taps; numerically remove the known fixed delay. Audible 10 ms frames above -50 dBFS. No source labels or reference stems. Only aggregate numbers retained."
+}

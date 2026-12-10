@@ -1,0 +1,2307 @@
+{
+  "split": "test",
+  "receipt": "eval/release-test.receipt.json",
+  "freeze": "d9b5bdbb90ccd45ae2cd94b9e5393d7a01c206a7",
+  "config": {
+    "med": {
+      "scream": 0.05,
+      "gunshot": 0.26171875000000006,
+      "explosion": 0.19921875000000003,
+      "chewing": 0.14843750000000003,
+      "dog_bark": 0.14843750000000003,
+      "siren": 0.10937500000000001,
+      "baby_cry": 0.05,
+      "glass_break": 0.14843750000000003
+    },
+    "riseDb": 24,
+    "hfRatio": 0.55,
+    "minDbfs": -18,
+    "holdMs": 250,
+    "detectionEndOffsetMs": 500
+  },
+  "measuredAt": "2026-11-06T03:10:28.160Z",
+  "metrics": {
+    "perClass": {
+      "scream": {
+        "clips": 10,
+        "hits": 10,
+        "recall": 1,
+        "leak": {
+          "clips": 10,
+          "reached": 10,
+          "within150": 3,
+          "medianReachedMs": 178,
+          "medianAllMs": 178
+        },
+        "overrun": {
+          "meanMs": 1509.76875,
+          "observed": 10,
+          "total": 10,
+          "censored": 0
+        },
+        "negativePer10min": 0.8589667042136522
+      },
+      "gunshot": {
+        "clips": 10,
+        "hits": 9,
+        "recall": 0.9,
+        "leak": {
+          "clips": 10,
+          "reached": 10,
+          "within150": 1,
+          "medianReachedMs": 311.5,
+          "medianAllMs": 311.5
+        },
+        "overrun": {
+          "meanMs": 987.4,
+          "observed": 10,
+          "total": 10,
+          "censored": 0
+        },
+        "negativePer10min": 0.8589667042136522
+      },
+      "explosion": {
+        "clips": 10,
+        "hits": 10,
+        "recall": 1,
+        "leak": {
+          "clips": 10,
+          "reached": 10,
+          "within150": 1,
+          "medianReachedMs": 408,
+          "medianAllMs": 408
+        },
+        "overrun": {
+          "meanMs": 1049.6375,
+          "observed": 10,
+          "total": 10,
+          "censored": 0
+        },
+        "negativePer10min": 0.8589667042136522
+      },
+      "chewing": {
+        "clips": 10,
+        "hits": 9,
+        "recall": 0.9,
+        "leak": {
+          "clips": 10,
+          "reached": 9,
+          "within150": 0,
+          "medianReachedMs": 910,
+          "medianAllMs": 1364.5
+        },
+        "overrun": {
+          "meanMs": 580.4375,
+          "observed": 9,
+          "total": 10,
+          "censored": 0
+        },
+        "negativePer10min": 0
+      },
+      "dog_bark": {
+        "clips": 10,
+        "hits": 10,
+        "recall": 1,
+        "leak": {
+          "clips": 10,
+          "reached": 10,
+          "within150": 2,
+          "medianReachedMs": 224.5,
+          "medianAllMs": 224.5
+        },
+        "overrun": {
+          "meanMs": 1457.21875,
+          "observed": 10,
+          "total": 10,
+          "censored": 0
+        },
+        "negativePer10min": 0.8589667042136522
+      },
+      "siren": {
+        "clips": 10,
+        "hits": 9,
+        "recall": 0.9,
+        "leak": {
+          "clips": 10,
+          "reached": 9,
+          "within150": 1,
+          "medianReachedMs": 379,
+          "medianAllMs": 443
+        },
+        "overrun": {
+          "meanMs": 1034.9305555555557,
+          "observed": 9,
+          "total": 10,
+          "censored": 0
+        },
+        "negativePer10min": 0
+      },
+      "baby_cry": {
+        "clips": 10,
+        "hits": 10,
+        "recall": 1,
+        "leak": {
+          "clips": 10,
+          "reached": 9,
+          "within150": 1,
+          "medianReachedMs": 459,
+          "medianAllMs": 495.5
+        },
+        "overrun": {
+          "meanMs": 1226.8333333333333,
+          "observed": 9,
+          "total": 10,
+          "censored": 0
+        },
+        "negativePer10min": 0
+      },
+      "glass_break": {
+        "clips": 10,
+        "hits": 10,
+        "recall": 1,
+        "leak": {
+          "clips": 10,
+          "reached": 10,
+          "within150": 5,
+          "medianReachedMs": 133.5,
+          "medianAllMs": 133.5
+        },
+        "overrun": {
+          "meanMs": 1415.28125,
+          "observed": 10,
+          "total": 10,
+          "censored": 0
+        },
+        "negativePer10min": 0.8589667042136522
+      }
+    },
+    "A3On": {
+      "clips": 20,
+      "durationMs": 698513.6875,
+      "episodes": 2,
+      "per10min": 1.7179334084273044,
+      "byStartReason": {
+        "rule:dog_bark": 1,
+        "transient": 1
+      }
+    },
+    "A3Off": {
+      "clips": 20,
+      "durationMs": 698513.6875,
+      "episodes": 1,
+      "per10min": 0.8589667042136522,
+      "byStartReason": {
+        "rule:dog_bark": 1
+      }
+    },
+    "A4": {
+      "clips": 40,
+      "reached": 40,
+      "within150": 10,
+      "medianReachedMs": 230,
+      "medianAllMs": 230
+    },
+    "A5": {
+      "clips": 40,
+      "reached": 37,
+      "within150": 4,
+      "medianReachedMs": 411,
+      "medianAllMs": 441.5
+    },
+    "legacyA4": {
+      "clips": 30,
+      "reached": 30,
+      "within150": 5,
+      "medianReachedMs": 260.5,
+      "medianAllMs": 260.5
+    },
+    "legacyA5": {
+      "clips": 50,
+      "reached": 47,
+      "within150": 9,
+      "medianReachedMs": 324,
+      "medianAllMs": 364
+    },
+    "overrun": {
+      "meanMs": 1165.8814935064936,
+      "observed": 77,
+      "total": 80,
+      "censored": 0
+    }
+  },
+  "machine": {
+    "cpu": "Intel(R) Core(TM) i9-10900K CPU @ 3.70GHz",
+    "logicalCpus": 20,
+    "node": "v22.20.0"
+  },
+  "inference": {
+    "windows": 14150,
+    "medianMs": 5.1485,
+    "meanMs": 5.141554416961096
+  },
+  "files": [
+    {
+      "file": "audio/scream-400182.wav",
+      "id": "scream",
+      "onsetMs": 1382,
+      "offsetMs": 3342,
+      "durationMs": 5342,
+      "sha256": "a6c826f798fe57c18462f919638e3ebeb4dc9974d9ff3303169138e195d00a9d",
+      "windows": 44,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:scream": 1
+      },
+      "leakMs": 248,
+      "censored": false,
+      "overrunMs": 1793,
+      "maxScore": 0.73828125,
+      "detected": true
+    },
+    {
+      "file": "audio/scream-345933.wav",
+      "id": "scream",
+      "onsetMs": 1383,
+      "offsetMs": 2633,
+      "durationMs": 4633,
+      "sha256": "3b36790a82fc5c0fd617dec503a0683ab338fea1a081acb599d05c71f41f4cee",
+      "windows": 37,
+      "episodes": 1,
+      "byStartReason": {
+        "transient": 1
+      },
+      "leakMs": 152,
+      "censored": false,
+      "overrunMs": 1497,
+      "maxScore": 0.33203125,
+      "detected": true
+    },
+    {
+      "file": "audio/scream-90790.wav",
+      "id": "scream",
+      "onsetMs": 1240,
+      "offsetMs": 1820,
+      "durationMs": 3820,
+      "sha256": "6975278287353f15cdb055fb1f7729b189b5003d10d0fdb18fc843ffde2fc526",
+      "windows": 29,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:scream": 1
+      },
+      "leakMs": 90,
+      "censored": false,
+      "overrunMs": 1815,
+      "maxScore": 0.5859375,
+      "detected": true
+    },
+    {
+      "file": "audio/scream-415353.wav",
+      "id": "scream",
+      "onsetMs": 1303,
+      "offsetMs": 2683,
+      "durationMs": 4683,
+      "sha256": "1386d396c108519abadb301c34e9a68e39f7c417898cc9f1d9ab1635558043ea",
+      "windows": 38,
+      "episodes": 1,
+      "byStartReason": {
+        "transient": 1
+      },
+      "leakMs": 172,
+      "censored": false,
+      "overrunMs": 1747,
+      "maxScore": 0.5859375,
+      "detected": true
+    },
+    {
+      "file": "audio/scream-159460.wav",
+      "id": "scream",
+      "onsetMs": 1410,
+      "offsetMs": 5425.5625,
+      "durationMs": 7425.5625,
+      "sha256": "6261986d90a87b98925bb8233cb3dad7bab1c9dcfdb23717cb521dd0f8a03b6e",
+      "windows": 65,
+      "episodes": 2,
+      "byStartReason": {
+        "rule:scream": 2
+      },
+      "leakMs": 620,
+      "censored": false,
+      "overrunMs": 1609.4375,
+      "maxScore": 0.33203125,
+      "detected": true
+    },
+    {
+      "file": "audio/scream-243376.wav",
+      "id": "scream",
+      "onsetMs": 1326,
+      "offsetMs": 4176,
+      "durationMs": 6176,
+      "sha256": "74f13ff9d9924c7a1df7a8b444d4b2c69fdd4169be754d444dd8489dc9578f24",
+      "windows": 53,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:scream": 1
+      },
+      "leakMs": 499,
+      "censored": false,
+      "overrunMs": 1659,
+      "maxScore": 0.5859375,
+      "detected": true
+    },
+    {
+      "file": "audio/scream-398007.wav",
+      "id": "scream",
+      "onsetMs": 1207,
+      "offsetMs": 3958.75,
+      "durationMs": 5958.75,
+      "sha256": "8e73ea1a777b95a63d67d13bc75a46af7cf5473506e50c562042276e5b103e24",
+      "windows": 50,
+      "episodes": 2,
+      "byStartReason": {
+        "rule:scream": 2
+      },
+      "leakMs": 1018,
+      "censored": false,
+      "overrunMs": 376.25,
+      "maxScore": 0.4140625,
+      "detected": true
+    },
+    {
+      "file": "audio/scream-382991.wav",
+      "id": "scream",
+      "onsetMs": 1441,
+      "offsetMs": 2621,
+      "durationMs": 4621,
+      "sha256": "8b6fa7551940a6a808401e5186406ff820a16d44768965393ce1c3852d967c38",
+      "windows": 37,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:scream": 1
+      },
+      "leakMs": 184,
+      "censored": false,
+      "overrunMs": 1614,
+      "maxScore": 0.66796875,
+      "detected": true
+    },
+    {
+      "file": "audio/scream-416840.wav",
+      "id": "scream",
+      "onsetMs": 1290,
+      "offsetMs": 2210,
+      "durationMs": 4210,
+      "sha256": "b3d20752376476bfb528dda0e714376d12314b3bf09bff193e63083f1394d803",
+      "windows": 33,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:scream": 1
+      },
+      "leakMs": 135,
+      "censored": false,
+      "overrunMs": 1720,
+      "maxScore": 0.33203125,
+      "detected": true
+    },
+    {
+      "file": "audio/scream-84353.wav",
+      "id": "scream",
+      "onsetMs": 1303,
+      "offsetMs": 2863,
+      "durationMs": 4863,
+      "sha256": "1b957bae7a94669f8443bdbd10702a8e295ee7e845a68d23fce731b0c3ea30c4",
+      "windows": 39,
+      "episodes": 1,
+      "byStartReason": {
+        "transient": 1
+      },
+      "leakMs": 122,
+      "censored": false,
+      "overrunMs": 1267,
+      "maxScore": 0.26171875,
+      "detected": true
+    },
+    {
+      "file": "audio/gunshot-185034.wav",
+      "id": "gunshot",
+      "onsetMs": 1234,
+      "offsetMs": 2284,
+      "durationMs": 4284,
+      "sha256": "a717b6595e301737fa8786590e6d83b8abf9643a5122f370295d375f667e9537",
+      "windows": 34,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:gunshot": 1
+      },
+      "leakMs": 496,
+      "censored": false,
+      "overrunMs": 1346,
+      "maxScore": 0.73828125,
+      "detected": true
+    },
+    {
+      "file": "audio/gunshot-423109.wav",
+      "id": "gunshot",
+      "onsetMs": 1309,
+      "offsetMs": 2079,
+      "durationMs": 4079,
+      "sha256": "416cc4e4d922b7374b1565270cc7083ff66bf503070eda29a1a311b3878ca27d",
+      "windows": 32,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:gunshot": 1
+      },
+      "leakMs": 416,
+      "censored": false,
+      "overrunMs": 551,
+      "maxScore": 0.5,
+      "detected": true
+    },
+    {
+      "file": "audio/gunshot-232868.wav",
+      "id": "gunshot",
+      "onsetMs": 1318,
+      "offsetMs": 19068,
+      "durationMs": 21068,
+      "sha256": "6cb00e8a00738cafc53fc890f34e91ae0199c0dd2b5a3e60153761cbd06b2a2a",
+      "windows": 201,
+      "episodes": 1,
+      "byStartReason": {
+        "transient": 1
+      },
+      "leakMs": 207,
+      "censored": false,
+      "overrunMs": 662,
+      "maxScore": 0.95703125,
+      "detected": true
+    },
+    {
+      "file": "audio/gunshot-192104.wav",
+      "id": "gunshot",
+      "onsetMs": 1304,
+      "offsetMs": 2684,
+      "durationMs": 4684,
+      "sha256": "c8e2c98cdf2be29e5a672d9342d239c9eb18f2337acac707105a8781aa64e800",
+      "windows": 38,
+      "episodes": 1,
+      "byStartReason": {
+        "transient": 1
+      },
+      "leakMs": 191,
+      "censored": false,
+      "overrunMs": 951,
+      "maxScore": 0.5,
+      "detected": true
+    },
+    {
+      "file": "audio/gunshot-171236.wav",
+      "id": "gunshot",
+      "onsetMs": 1436,
+      "offsetMs": 3056,
+      "durationMs": 5056,
+      "sha256": "0615ab70239bb58b51b0b80b29a17c93fa19c0dd124205e707cde68e51f2a167",
+      "windows": 41,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:gunshot": 1
+      },
+      "leakMs": 189,
+      "censored": false,
+      "overrunMs": 1479,
+      "maxScore": 0.80078125,
+      "detected": true
+    },
+    {
+      "file": "audio/gunshot-255716.wav",
+      "id": "gunshot",
+      "onsetMs": 1416,
+      "offsetMs": 1756,
+      "durationMs": 3756,
+      "sha256": "fcb0cece30db96aa4f6ced08a01db6e351fd93bb290c4d03a44f937d0370e3b7",
+      "windows": 28,
+      "episodes": 1,
+      "byStartReason": {
+        "transient": 1
+      },
+      "leakMs": 89,
+      "censored": false,
+      "overrunMs": 1704,
+      "maxScore": 0.08203125,
+      "detected": false
+    },
+    {
+      "file": "audio/gunshot-67020.wav",
+      "id": "gunshot",
+      "onsetMs": 1220,
+      "offsetMs": 1790,
+      "durationMs": 3790,
+      "sha256": "15ecd0708620c5f9190238ae74ddc015beac501a28bdf6bbc881063ed99a43c7",
+      "windows": 29,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:gunshot": 1
+      },
+      "leakMs": 205,
+      "censored": false,
+      "overrunMs": 1345,
+      "maxScore": 0.73828125,
+      "detected": true
+    },
+    {
+      "file": "audio/gunshot-131571.wav",
+      "id": "gunshot",
+      "onsetMs": 1271,
+      "offsetMs": 2621,
+      "durationMs": 4621,
+      "sha256": "b10bf722a01a8d26de9d12b196e63b70be82ce7a385d894929d9a51c8d162532",
+      "windows": 37,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:gunshot": 1
+      },
+      "leakMs": 454,
+      "censored": false,
+      "overrunMs": 1309,
+      "maxScore": 0.8515625,
+      "detected": true
+    },
+    {
+      "file": "audio/gunshot-318973.wav",
+      "id": "gunshot",
+      "onsetMs": 1423,
+      "offsetMs": 2503,
+      "durationMs": 4503,
+      "sha256": "81b86dd826fa3e856f533353df5a9297ce4fbfd9995fdfd4538e8e12671d983b",
+      "windows": 36,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:gunshot": 1
+      },
+      "leakMs": 602,
+      "censored": false,
+      "overrunMs": 527,
+      "maxScore": 0.4140625,
+      "detected": true
+    },
+    {
+      "file": "audio/gunshot-174290.wav",
+      "id": "gunshot",
+      "onsetMs": 1240,
+      "offsetMs": 27933.6875,
+      "durationMs": 29933.6875,
+      "sha256": "8f2a6749a7bca934572562879136cf52a3c0597519549456838f98e812849c07",
+      "windows": 290,
+      "episodes": 4,
+      "byStartReason": {
+        "rule:gunshot": 4
+      },
+      "leakMs": 690,
+      "censored": false,
+      "overrunMs": 0,
+      "maxScore": 0.73828125,
+      "detected": true
+    },
+    {
+      "file": "audio/explosion-55830.wav",
+      "id": "explosion",
+      "onsetMs": 1280,
+      "offsetMs": 3090,
+      "durationMs": 5090,
+      "sha256": "853d3b8d4c4c47701edf338b30d820fe92b02a7c4ee7a4b7cccf6d8dc27974bb",
+      "windows": 42,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:explosion": 1
+      },
+      "leakMs": 745,
+      "censored": false,
+      "overrunMs": 1240,
+      "maxScore": 0.4140625,
+      "detected": true
+    },
+    {
+      "file": "audio/explosion-398283.wav",
+      "id": "explosion",
+      "onsetMs": 1233,
+      "offsetMs": 4043,
+      "durationMs": 6043,
+      "sha256": "c34850204c6b080f0399b52e0893ea86428aa38e6c3ce86c91214d1d927a31b5",
+      "windows": 51,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:explosion": 1
+      },
+      "leakMs": 197,
+      "censored": false,
+      "overrunMs": 1587,
+      "maxScore": 0.8515625,
+      "detected": true
+    },
+    {
+      "file": "audio/explosion-210613.wav",
+      "id": "explosion",
+      "onsetMs": 1313,
+      "offsetMs": 5863,
+      "durationMs": 7863,
+      "sha256": "236749beb17647d884d0d31ba257eb0b682d878403b5c2cecda10f9984138a6e",
+      "windows": 69,
+      "episodes": 2,
+      "byStartReason": {
+        "rule:explosion": 2
+      },
+      "leakMs": 212,
+      "censored": false,
+      "overrunMs": 972,
+      "maxScore": 0.73828125,
+      "detected": true
+    },
+    {
+      "file": "audio/explosion-14615.wav",
+      "id": "explosion",
+      "onsetMs": 1315,
+      "offsetMs": 5505,
+      "durationMs": 7505,
+      "sha256": "057d3bb2456feec13dc8700c3ee802b5846ea85633e6f07797bb4258ad0d5ad4",
+      "windows": 66,
+      "episodes": 1,
+      "byStartReason": {
+        "transient": 1
+      },
+      "leakMs": 490,
+      "censored": false,
+      "overrunMs": 1425,
+      "maxScore": 0.95703125,
+      "detected": true
+    },
+    {
+      "file": "audio/explosion-151402.wav",
+      "id": "explosion",
+      "onsetMs": 1352,
+      "offsetMs": 6319.625,
+      "durationMs": 8319.625,
+      "sha256": "2996584240e80db25070b41587690ba3e7e23dd9d8ade45fc0014682a5321914",
+      "windows": 74,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:explosion": 1
+      },
+      "leakMs": 273,
+      "censored": false,
+      "overrunMs": 515.375,
+      "maxScore": 0.91796875,
+      "detected": true
+    },
+    {
+      "file": "audio/explosion-399303.wav",
+      "id": "explosion",
+      "onsetMs": 1253,
+      "offsetMs": 4183,
+      "durationMs": 6183,
+      "sha256": "0071a226ca3bc9f610bdfcc25c7f2779c7df88c80326f9f594858bcb5cee6ca1",
+      "windows": 53,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:explosion": 1
+      },
+      "leakMs": 472,
+      "censored": false,
+      "overrunMs": 1047,
+      "maxScore": 0.8515625,
+      "detected": true
+    },
+    {
+      "file": "audio/explosion-380447.wav",
+      "id": "explosion",
+      "onsetMs": 1397,
+      "offsetMs": 3007,
+      "durationMs": 5007,
+      "sha256": "678b09f3b124e2707c10f5781a8ef23da5a37510ced72b2757240be91cfb591b",
+      "windows": 41,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:explosion": 1
+      },
+      "leakMs": 133,
+      "censored": false,
+      "overrunMs": 228,
+      "maxScore": 0.5859375,
+      "detected": true
+    },
+    {
+      "file": "audio/explosion-95812.wav",
+      "id": "explosion",
+      "onsetMs": 1262,
+      "offsetMs": 17092,
+      "durationMs": 19092,
+      "sha256": "77df2ab4ecae563a28996a2431a0199501191341a17c2ee103a8ab9aab43e89b",
+      "windows": 182,
+      "episodes": 3,
+      "byStartReason": {
+        "transient": 1,
+        "rule:explosion": 2
+      },
+      "leakMs": 1003,
+      "censored": false,
+      "overrunMs": 1543,
+      "maxScore": 0.95703125,
+      "detected": true
+    },
+    {
+      "file": "audio/explosion-108640.wav",
+      "id": "explosion",
+      "onsetMs": 1340,
+      "offsetMs": 3490,
+      "durationMs": 5490,
+      "sha256": "7d39fcab9e2f82a2ade95a1fc6c84f52cb79e9cd2a005bd2b24fba9f6259e4e6",
+      "windows": 46,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:explosion": 1
+      },
+      "leakMs": 885,
+      "censored": false,
+      "overrunMs": 545,
+      "maxScore": 0.5,
+      "detected": true
+    },
+    {
+      "file": "audio/explosion-353421.wav",
+      "id": "explosion",
+      "onsetMs": 1371,
+      "offsetMs": 6841,
+      "durationMs": 8841,
+      "sha256": "fe4f247e875229bec1e815c360b2d2c3279f7fa4530cb12598904758a7abd39e",
+      "windows": 79,
+      "episodes": 1,
+      "byStartReason": {
+        "transient": 1
+      },
+      "leakMs": 344,
+      "censored": false,
+      "overrunMs": 1394,
+      "maxScore": 0.80078125,
+      "detected": true
+    },
+    {
+      "file": "audio/chewing-246206.wav",
+      "id": "chewing",
+      "onsetMs": 1406,
+      "offsetMs": 2766,
+      "durationMs": 4766,
+      "sha256": "05884c208026e1eeb1ef3eeaef617cb0419946b60ebae3037cac6b6ea53b987d",
+      "windows": 38,
+      "episodes": 0,
+      "byStartReason": {},
+      "leakMs": null,
+      "censored": false,
+      "overrunMs": null,
+      "maxScore": 0.01171875,
+      "detected": false
+    },
+    {
+      "file": "audio/chewing-430011.wav",
+      "id": "chewing",
+      "onsetMs": 1211,
+      "offsetMs": 4691,
+      "durationMs": 6691,
+      "sha256": "6a9c6366de9d17ed923658914e48c4dee69d5c93f7aab4904d18c26633d0f7f6",
+      "windows": 58,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:chewing": 1
+      },
+      "leakMs": 1819,
+      "censored": false,
+      "overrunMs": 544,
+      "maxScore": 0.5,
+      "detected": true
+    },
+    {
+      "file": "audio/chewing-144172.wav",
+      "id": "chewing",
+      "onsetMs": 1372,
+      "offsetMs": 4387.6875,
+      "durationMs": 6387.6875,
+      "sha256": "c5d74ab21d905ed7235dccfd5a7d4f0019e0c8844d40346fce9b475c1dc60ed4",
+      "windows": 55,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:chewing": 1
+      },
+      "leakMs": 2253,
+      "censored": false,
+      "overrunMs": 147.3125,
+      "maxScore": 0.19921875,
+      "detected": true
+    },
+    {
+      "file": "audio/chewing-349096.wav",
+      "id": "chewing",
+      "onsetMs": 1296,
+      "offsetMs": 6426,
+      "durationMs": 8426,
+      "sha256": "681b683b2a72cc190ad87cd5b88e01f69aaefc25086e1e96810e0a53db800603",
+      "windows": 75,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:chewing": 1
+      },
+      "leakMs": 2434,
+      "censored": false,
+      "overrunMs": 0,
+      "maxScore": 0.80078125,
+      "detected": true
+    },
+    {
+      "file": "audio/chewing-187331.wav",
+      "id": "chewing",
+      "onsetMs": 1281,
+      "offsetMs": 15031,
+      "durationMs": 17031,
+      "sha256": "a53482d6bf565452c2368d18d07e787d61e2dd2c698f3a251f924376411c3d99",
+      "windows": 161,
+      "episodes": 2,
+      "byStartReason": {
+        "rule:chewing": 2
+      },
+      "leakMs": 349,
+      "censored": false,
+      "overrunMs": 1199,
+      "maxScore": 0.94140625,
+      "detected": true
+    },
+    {
+      "file": "audio/chewing-35697.wav",
+      "id": "chewing",
+      "onsetMs": 1397,
+      "offsetMs": 19705.9375,
+      "durationMs": 21705.9375,
+      "sha256": "10b198116895a09cec87d126548ead49bd0eb288fd7ad4c2c94e86437bb143de",
+      "windows": 208,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:chewing": 1
+      },
+      "leakMs": 1928,
+      "censored": false,
+      "overrunMs": 0,
+      "maxScore": 0.94140625,
+      "detected": true
+    },
+    {
+      "file": "audio/chewing-369265.wav",
+      "id": "chewing",
+      "onsetMs": 1215,
+      "offsetMs": 3225,
+      "durationMs": 5225,
+      "sha256": "dd13bac39a90912ec32a9c48710a07dfd2c1ac6a1b5631f8257a059c9e1236ff",
+      "windows": 43,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:chewing": 1
+      },
+      "leakMs": 910,
+      "censored": false,
+      "overrunMs": 1010,
+      "maxScore": 0.5859375,
+      "detected": true
+    },
+    {
+      "file": "audio/chewing-412768.wav",
+      "id": "chewing",
+      "onsetMs": 1218,
+      "offsetMs": 24468,
+      "durationMs": 26468,
+      "sha256": "379986dd3052292878c8e829fa6aecb44f0154c2643996e51bce54efc46e55c5",
+      "windows": 255,
+      "episodes": 3,
+      "byStartReason": {
+        "rule:chewing": 3
+      },
+      "leakMs": 312,
+      "censored": false,
+      "overrunMs": 67,
+      "maxScore": 0.94140625,
+      "detected": true
+    },
+    {
+      "file": "audio/chewing-403191.wav",
+      "id": "chewing",
+      "onsetMs": 1391,
+      "offsetMs": 7184.375,
+      "durationMs": 9184.375,
+      "sha256": "660bfeaf34306b48d6f4ec84e8a4a7731fdb6bd14e4133b1062af8639a4cccf9",
+      "windows": 83,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:chewing": 1
+      },
+      "leakMs": 734,
+      "censored": false,
+      "overrunMs": 945.625,
+      "maxScore": 0.95703125,
+      "detected": true
+    },
+    {
+      "file": "audio/chewing-326464.wav",
+      "id": "chewing",
+      "onsetMs": 1414,
+      "offsetMs": 5124,
+      "durationMs": 7124,
+      "sha256": "df9f0703d65aacfce028098322523b2914d31bcfc9fab9d049d4e1e407d86fe4",
+      "windows": 62,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:chewing": 1
+      },
+      "leakMs": 411,
+      "censored": false,
+      "overrunMs": 1311,
+      "maxScore": 0.91796875,
+      "detected": true
+    },
+    {
+      "file": "audio/dog_bark-274471.wav",
+      "id": "dog_bark",
+      "onsetMs": 1421,
+      "offsetMs": 19911,
+      "durationMs": 21911,
+      "sha256": "88e0c1fd81c9fdfbcd0e32479cbba29e8ae51188b067fc4988a7d62a7e015662",
+      "windows": 210,
+      "episodes": 2,
+      "byStartReason": {
+        "rule:dog_bark": 2
+      },
+      "leakMs": 509,
+      "censored": false,
+      "overrunMs": 619,
+      "maxScore": 0.96875,
+      "detected": true
+    },
+    {
+      "file": "audio/dog_bark-338322.wav",
+      "id": "dog_bark",
+      "onsetMs": 1272,
+      "offsetMs": 18502,
+      "durationMs": 20502,
+      "sha256": "c843e0f519463a4f056349afdbe225b731e34e204b96bd8450872aaac38c3124",
+      "windows": 196,
+      "episodes": 3,
+      "byStartReason": {
+        "rule:dog_bark": 3
+      },
+      "leakMs": 258,
+      "censored": false,
+      "overrunMs": 1433,
+      "maxScore": 0.96875,
+      "detected": true
+    },
+    {
+      "file": "audio/dog_bark-115535.wav",
+      "id": "dog_bark",
+      "onsetMs": 1235,
+      "offsetMs": 1725,
+      "durationMs": 3725,
+      "sha256": "10585774be78d77d4b0087dfdc3b8695bf8d9bd88e32a4350c4d7c6a020c0b2f",
+      "windows": 28,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:dog_bark": 1
+      },
+      "leakMs": 295,
+      "censored": false,
+      "overrunMs": 1410,
+      "maxScore": 0.80078125,
+      "detected": true
+    },
+    {
+      "file": "audio/dog_bark-166489.wav",
+      "id": "dog_bark",
+      "onsetMs": 1439,
+      "offsetMs": 17189,
+      "durationMs": 19189,
+      "sha256": "812234bba5fa7c66aa8f2e9cd31488735787a18b6d044e8e426232a8d65f0360",
+      "windows": 183,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:dog_bark": 1
+      },
+      "leakMs": 191,
+      "censored": false,
+      "overrunMs": 1546,
+      "maxScore": 0.98046875,
+      "detected": true
+    },
+    {
+      "file": "audio/dog_bark-361544.wav",
+      "id": "dog_bark",
+      "onsetMs": 1244,
+      "offsetMs": 6264,
+      "durationMs": 8264,
+      "sha256": "e7f6cb2e59886dbe4b919bf7953edb967707e5a785b43df59178a88bdf362386",
+      "windows": 73,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:dog_bark": 1
+      },
+      "leakMs": 186,
+      "censored": false,
+      "overrunMs": 1666,
+      "maxScore": 0.984375,
+      "detected": true
+    },
+    {
+      "file": "audio/dog_bark-207962.wav",
+      "id": "dog_bark",
+      "onsetMs": 1412,
+      "offsetMs": 5912,
+      "durationMs": 7912,
+      "sha256": "5fcfc35363e5f45c77dbe03824e35911e74103feee0a978cbe375212999675af",
+      "windows": 70,
+      "episodes": 2,
+      "byStartReason": {
+        "rule:dog_bark": 2
+      },
+      "leakMs": 118,
+      "censored": false,
+      "overrunMs": 1618,
+      "maxScore": 0.95703125,
+      "detected": true
+    },
+    {
+      "file": "audio/dog_bark-348129.wav",
+      "id": "dog_bark",
+      "onsetMs": 1329,
+      "offsetMs": 5979,
+      "durationMs": 7979,
+      "sha256": "6c9fd08b79305bbaadf3f3a18dda2114e9215763717d83457c83e22cf9096459",
+      "windows": 71,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:dog_bark": 1
+      },
+      "leakMs": 301,
+      "censored": false,
+      "overrunMs": 1756,
+      "maxScore": 0.984375,
+      "detected": true
+    },
+    {
+      "file": "audio/dog_bark-328055.wav",
+      "id": "dog_bark",
+      "onsetMs": 1255,
+      "offsetMs": 20155,
+      "durationMs": 22155,
+      "sha256": "606d218596c8f2074606e40d71f9627da9161b7f49ab80b9dff8f7617dae954e",
+      "windows": 212,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:dog_bark": 1
+      },
+      "leakMs": 170,
+      "censored": false,
+      "overrunMs": 1680,
+      "maxScore": 0.96875,
+      "detected": true
+    },
+    {
+      "file": "audio/dog_bark-344955.wav",
+      "id": "dog_bark",
+      "onsetMs": 1405,
+      "offsetMs": 15360.8125,
+      "durationMs": 17360.8125,
+      "sha256": "556aec2b9c423f8ee2a2f0c733906663a7d2c3eea8c32c1c6695544365d51bf4",
+      "windows": 164,
+      "episodes": 2,
+      "byStartReason": {
+        "rule:dog_bark": 2
+      },
+      "leakMs": 125,
+      "censored": false,
+      "overrunMs": 1674.1875,
+      "maxScore": 0.96875,
+      "detected": true
+    },
+    {
+      "file": "audio/dog_bark-424593.wav",
+      "id": "dog_bark",
+      "onsetMs": 1293,
+      "offsetMs": 12065,
+      "durationMs": 14065,
+      "sha256": "3c8406f16f1b583e699fabb898aa986f6d89f688581b1b96925b2389b67d3618",
+      "windows": 131,
+      "episodes": 5,
+      "byStartReason": {
+        "rule:dog_bark": 5
+      },
+      "leakMs": 437,
+      "censored": false,
+      "overrunMs": 1170,
+      "maxScore": 0.91796875,
+      "detected": true
+    },
+    {
+      "file": "audio/siren-242101.wav",
+      "id": "siren",
+      "onsetMs": 1301,
+      "offsetMs": 10941,
+      "durationMs": 12941,
+      "sha256": "c4327573d135cf35e37176790c0ede92a17e94c0e55b38aef1cf42710a7ad14a",
+      "windows": 120,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:siren": 1
+      },
+      "leakMs": 324,
+      "censored": false,
+      "overrunMs": 1489,
+      "maxScore": 0.94140625,
+      "detected": true
+    },
+    {
+      "file": "audio/siren-414494.wav",
+      "id": "siren",
+      "onsetMs": 1444,
+      "offsetMs": 4699.9375,
+      "durationMs": 6699.9375,
+      "sha256": "83dc121e7aa834d064c14a0a4b73266dc2cc60928fc20ff8d7294b5704868e60",
+      "windows": 58,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:siren": 1
+      },
+      "leakMs": 286,
+      "censored": false,
+      "overrunMs": 1235.0625,
+      "maxScore": 0.890625,
+      "detected": true
+    },
+    {
+      "file": "audio/siren-369202.wav",
+      "id": "siren",
+      "onsetMs": 1402,
+      "offsetMs": 5282,
+      "durationMs": 7282,
+      "sha256": "2515021d302c26a600b83ea298797e5992ee68a0cc47ca670fcb52f175334f7c",
+      "windows": 64,
+      "episodes": 0,
+      "byStartReason": {},
+      "leakMs": null,
+      "censored": false,
+      "overrunMs": null,
+      "maxScore": 0.05859375,
+      "detected": false
+    },
+    {
+      "file": "audio/siren-345813.wav",
+      "id": "siren",
+      "onsetMs": 1263,
+      "offsetMs": 5179.5625,
+      "durationMs": 7179.5625,
+      "sha256": "1f9ac68dc00c2db9d099c2cc28168904bd74901b9d92376d441d7c74ac2ddc74",
+      "windows": 63,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:siren": 1
+      },
+      "leakMs": 162,
+      "censored": false,
+      "overrunMs": 1355.4375,
+      "maxScore": 0.95703125,
+      "detected": true
+    },
+    {
+      "file": "audio/siren-58368.wav",
+      "id": "siren",
+      "onsetMs": 1318,
+      "offsetMs": 21535.125,
+      "durationMs": 23535.125,
+      "sha256": "2f372cb21c66d0b78a662c02d8c53a8cdd5b4c1ac6ba5ccdc49c1b930b338bef",
+      "windows": 226,
+      "episodes": 3,
+      "byStartReason": {
+        "rule:siren": 3
+      },
+      "leakMs": 507,
+      "censored": false,
+      "overrunMs": 1499.875,
+      "maxScore": 0.9921875,
+      "detected": true
+    },
+    {
+      "file": "audio/siren-70938.wav",
+      "id": "siren",
+      "onsetMs": 1388,
+      "offsetMs": 4518,
+      "durationMs": 6518,
+      "sha256": "2906c65da6dff232594d392c4a18c2a82a03d23790784648e23dba7de49ccda0",
+      "windows": 56,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:siren": 1
+      },
+      "leakMs": 137,
+      "censored": false,
+      "overrunMs": 817,
+      "maxScore": 0.98046875,
+      "detected": true
+    },
+    {
+      "file": "audio/siren-371179.wav",
+      "id": "siren",
+      "onsetMs": 1379,
+      "offsetMs": 7659,
+      "durationMs": 9659,
+      "sha256": "f20926723de40e202182e026169011a617264e7f15273cc484f401ef6cb59307",
+      "windows": 87,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:siren": 1
+      },
+      "leakMs": 1146,
+      "censored": false,
+      "overrunMs": 1171,
+      "maxScore": 0.73828125,
+      "detected": true
+    },
+    {
+      "file": "audio/siren-431651.wav",
+      "id": "siren",
+      "onsetMs": 1351,
+      "offsetMs": 4651,
+      "durationMs": 6651,
+      "sha256": "d45e9077de280eb6f9da9a9e0312dd1f1df389829b4923cbf1007c8fa514e084",
+      "windows": 57,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:siren": 1
+      },
+      "leakMs": 379,
+      "censored": false,
+      "overrunMs": 1379,
+      "maxScore": 0.91796875,
+      "detected": true
+    },
+    {
+      "file": "audio/siren-361333.wav",
+      "id": "siren",
+      "onsetMs": 1283,
+      "offsetMs": 4533,
+      "durationMs": 6533,
+      "sha256": "f7ba88a6e4a52fcf2fbe5b0ee2c90f356b78903e4b6e1b351510fb80493dc204",
+      "windows": 56,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:siren": 1
+      },
+      "leakMs": 1647,
+      "censored": false,
+      "overrunMs": 0,
+      "maxScore": 0.1484375,
+      "detected": true
+    },
+    {
+      "file": "audio/siren-59512.wav",
+      "id": "siren",
+      "onsetMs": 1212,
+      "offsetMs": 25062,
+      "durationMs": 27062,
+      "sha256": "46e3d0b17c23d35a1d1ad1360c285794b2c037ea076df4e0401e9c9814d18066",
+      "windows": 261,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:siren": 1
+      },
+      "leakMs": 2818,
+      "censored": false,
+      "overrunMs": 368,
+      "maxScore": 0.98046875,
+      "detected": true
+    },
+    {
+      "file": "audio/baby_cry-59454.wav",
+      "id": "baby_cry",
+      "onsetMs": 1404,
+      "offsetMs": 2854,
+      "durationMs": 4854,
+      "sha256": "ceae586396f33483b82d71815ffe1da185fe04076dfff5680c55cbcf80743a6b",
+      "windows": 39,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:baby_cry": 1
+      },
+      "leakMs": null,
+      "censored": false,
+      "overrunMs": null,
+      "maxScore": 0.109375,
+      "detected": true
+    },
+    {
+      "file": "audio/baby_cry-59578.wav",
+      "id": "baby_cry",
+      "onsetMs": 1278,
+      "offsetMs": 24408,
+      "durationMs": 26408,
+      "sha256": "14b7e1e02b95083996118669f8cd6a98b956173c34b30c948a804df3fad9117d",
+      "windows": 255,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:baby_cry": 1
+      },
+      "leakMs": 747,
+      "censored": false,
+      "overrunMs": 1622,
+      "maxScore": 0.9921875,
+      "detected": true
+    },
+    {
+      "file": "audio/baby_cry-50666.wav",
+      "id": "baby_cry",
+      "onsetMs": 1366,
+      "offsetMs": 5706,
+      "durationMs": 7706,
+      "sha256": "ea1ea55b9e977e0c1cef43a70b85fb19d457e51cd86e723284b0b6de43781963",
+      "windows": 68,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:baby_cry": 1
+      },
+      "leakMs": 459,
+      "censored": false,
+      "overrunMs": 1429,
+      "maxScore": 0.94140625,
+      "detected": true
+    },
+    {
+      "file": "audio/baby_cry-332162.wav",
+      "id": "baby_cry",
+      "onsetMs": 1362,
+      "offsetMs": 21542,
+      "durationMs": 23542,
+      "sha256": "da89cb2c2874ed960f9c7ad06d655d411119984f8396e7d531c394aa9a77dc11",
+      "windows": 226,
+      "episodes": 2,
+      "byStartReason": {
+        "rule:baby_cry": 2
+      },
+      "leakMs": 263,
+      "censored": false,
+      "overrunMs": 1688,
+      "maxScore": 0.99609375,
+      "detected": true
+    },
+    {
+      "file": "audio/baby_cry-351770.wav",
+      "id": "baby_cry",
+      "onsetMs": 1220,
+      "offsetMs": 19180,
+      "durationMs": 21180,
+      "sha256": "485a0e5b5eaec09db57a23212e2db85a64c5c6d791425071906be99d94512b91",
+      "windows": 203,
+      "episodes": 2,
+      "byStartReason": {
+        "rule:baby_cry": 2
+      },
+      "leakMs": 110,
+      "censored": false,
+      "overrunMs": 1655,
+      "maxScore": 0.9921875,
+      "detected": true
+    },
+    {
+      "file": "audio/baby_cry-79598.wav",
+      "id": "baby_cry",
+      "onsetMs": 1298,
+      "offsetMs": 14308,
+      "durationMs": 16308,
+      "sha256": "ef2c9b51101fdcb4dd43fe319a695666790fdbd852f0b971941a7488eaf80535",
+      "windows": 154,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:baby_cry": 1
+      },
+      "leakMs": 532,
+      "censored": false,
+      "overrunMs": 1427,
+      "maxScore": 0.99609375,
+      "detected": true
+    },
+    {
+      "file": "audio/baby_cry-180180.wav",
+      "id": "baby_cry",
+      "onsetMs": 1380,
+      "offsetMs": 19890,
+      "durationMs": 21890,
+      "sha256": "a3267306d50c410b36e865a9a65acf7e5cce99c2599f4306e2668ce1237d6ce8",
+      "windows": 210,
+      "episodes": 4,
+      "byStartReason": {
+        "rule:baby_cry": 4
+      },
+      "leakMs": 745,
+      "censored": false,
+      "overrunMs": 840,
+      "maxScore": 0.9921875,
+      "detected": true
+    },
+    {
+      "file": "audio/baby_cry-146926.wav",
+      "id": "baby_cry",
+      "onsetMs": 1376,
+      "offsetMs": 14201.5,
+      "durationMs": 16201.5,
+      "sha256": "8d067c0dcf73be6eb952aa23391ce6bad57a58fe60fbd16330da5077684efa5f",
+      "windows": 153,
+      "episodes": 3,
+      "byStartReason": {
+        "rule:baby_cry": 3
+      },
+      "leakMs": 1049,
+      "censored": false,
+      "overrunMs": 1233.5,
+      "maxScore": 0.984375,
+      "detected": true
+    },
+    {
+      "file": "audio/baby_cry-154834.wav",
+      "id": "baby_cry",
+      "onsetMs": 1284,
+      "offsetMs": 7290,
+      "durationMs": 9290,
+      "sha256": "11d2e7af0190b9587bf9c1ccc4eaddf0884a7782726c91194c7e1604c0b4cedc",
+      "windows": 84,
+      "episodes": 2,
+      "byStartReason": {
+        "rule:baby_cry": 2
+      },
+      "leakMs": 446,
+      "censored": false,
+      "overrunMs": 45,
+      "maxScore": 0.80078125,
+      "detected": true
+    },
+    {
+      "file": "audio/baby_cry-211528.wav",
+      "id": "baby_cry",
+      "onsetMs": 1228,
+      "offsetMs": 24028,
+      "durationMs": 26028,
+      "sha256": "2ecae9a51f21b75d211f9a3ecbecc630b25ce5a15c285ab1f936c7fc20af81a8",
+      "windows": 251,
+      "episodes": 2,
+      "byStartReason": {
+        "rule:baby_cry": 2
+      },
+      "leakMs": 197,
+      "censored": false,
+      "overrunMs": 1102,
+      "maxScore": 0.984375,
+      "detected": true
+    },
+    {
+      "file": "audio/glass_break-356312.wav",
+      "id": "glass_break",
+      "onsetMs": 1262,
+      "offsetMs": 3872,
+      "durationMs": 5872,
+      "sha256": "c91477fec96d48d5a03511df325d1357d0a30feb0c1e05869ffe2208a33a51d3",
+      "windows": 49,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:glass_break": 1
+      },
+      "leakMs": 168,
+      "censored": false,
+      "overrunMs": 0,
+      "maxScore": 0.8515625,
+      "detected": true
+    },
+    {
+      "file": "audio/glass_break-97669.wav",
+      "id": "glass_break",
+      "onsetMs": 1369,
+      "offsetMs": 3789,
+      "durationMs": 5789,
+      "sha256": "339677a83b5d8c2bb6cd2ef9d86e6d6a289a81a006a3f6b4c789aadd20642dbd",
+      "windows": 49,
+      "episodes": 1,
+      "byStartReason": {
+        "transient": 1
+      },
+      "leakMs": 56,
+      "censored": false,
+      "overrunMs": 1846,
+      "maxScore": 0.91796875,
+      "detected": true
+    },
+    {
+      "file": "audio/glass_break-33629.wav",
+      "id": "glass_break",
+      "onsetMs": 1329,
+      "offsetMs": 3339,
+      "durationMs": 5339,
+      "sha256": "9cf77c97fcdeda1822fdc2bda490d617fb54e5d91de10ae36313beb7507a0ef2",
+      "windows": 44,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:glass_break": 1
+      },
+      "leakMs": 1201,
+      "censored": false,
+      "overrunMs": 596,
+      "maxScore": 0.5859375,
+      "detected": true
+    },
+    {
+      "file": "audio/glass_break-369070.wav",
+      "id": "glass_break",
+      "onsetMs": 1270,
+      "offsetMs": 2640,
+      "durationMs": 4640,
+      "sha256": "81e1d21a0e175e0a3e567a5b8ac87fa8c273f8e38caf8b750e7544fbf491df88",
+      "windows": 37,
+      "episodes": 1,
+      "byStartReason": {
+        "transient": 1
+      },
+      "leakMs": 55,
+      "censored": false,
+      "overrunMs": 1795,
+      "maxScore": 0.890625,
+      "detected": true
+    },
+    {
+      "file": "audio/glass_break-315646.wav",
+      "id": "glass_break",
+      "onsetMs": 1346,
+      "offsetMs": 2846,
+      "durationMs": 4846,
+      "sha256": "474e2f06bd9afd1e66f346361edebcc02ca7ab8763a6b127a7f93d7152ce9383",
+      "windows": 39,
+      "episodes": 1,
+      "byStartReason": {
+        "transient": 1
+      },
+      "leakMs": 99,
+      "censored": false,
+      "overrunMs": 1089,
+      "maxScore": 0.5,
+      "detected": true
+    },
+    {
+      "file": "audio/glass_break-159462.wav",
+      "id": "glass_break",
+      "onsetMs": 1412,
+      "offsetMs": 2302,
+      "durationMs": 4302,
+      "sha256": "3d9dbef6e403968b040fb337f33d56fd5943ea48521c86579b21476d147a4e0e",
+      "windows": 34,
+      "episodes": 1,
+      "byStartReason": {
+        "transient": 1
+      },
+      "leakMs": 53,
+      "censored": false,
+      "overrunMs": 1833,
+      "maxScore": 0.95703125,
+      "detected": true
+    },
+    {
+      "file": "audio/glass_break-171994.wav",
+      "id": "glass_break",
+      "onsetMs": 1444,
+      "offsetMs": 2873.1875,
+      "durationMs": 4873.1875,
+      "sha256": "600b9991ff6ca4992c45a9c2c5a91c1006246bb44ebaea7730976efcaffb03c4",
+      "windows": 39,
+      "episodes": 1,
+      "byStartReason": {
+        "transient": 1
+      },
+      "leakMs": 281,
+      "censored": false,
+      "overrunMs": 1761.8125,
+      "maxScore": 0.80078125,
+      "detected": true
+    },
+    {
+      "file": "audio/glass_break-391327.wav",
+      "id": "glass_break",
+      "onsetMs": 1277,
+      "offsetMs": 2117,
+      "durationMs": 4117,
+      "sha256": "2b57a5b1982914379f03f2bc7a1bf2dffba61f61aada202f5cd88bdb9089d927",
+      "windows": 32,
+      "episodes": 1,
+      "byStartReason": {
+        "transient": 1
+      },
+      "leakMs": 58,
+      "censored": false,
+      "overrunMs": 1813,
+      "maxScore": 0.890625,
+      "detected": true
+    },
+    {
+      "file": "audio/glass_break-386906.wav",
+      "id": "glass_break",
+      "onsetMs": 1356,
+      "offsetMs": 2086,
+      "durationMs": 4086,
+      "sha256": "ff922e2bb96890bdd8e2f3cb0c1b3092038f445e2b7e09f6a5525f1dd3e7b37c",
+      "windows": 32,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:glass_break": 1
+      },
+      "leakMs": 474,
+      "censored": false,
+      "overrunMs": 1744,
+      "maxScore": 0.80078125,
+      "detected": true
+    },
+    {
+      "file": "audio/glass_break-341070.wav",
+      "id": "glass_break",
+      "onsetMs": 1270,
+      "offsetMs": 1960,
+      "durationMs": 3960,
+      "sha256": "279c4858141722c674b1b60c03d664cbed387fe6381152f6015f23dd35c80a30",
+      "windows": 30,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:glass_break": 1
+      },
+      "leakMs": 260,
+      "censored": false,
+      "overrunMs": 1675,
+      "maxScore": 0.890625,
+      "detected": true
+    },
+    {
+      "file": "audio/talk-197341.wav",
+      "id": "negative",
+      "onsetMs": 0,
+      "offsetMs": 30000,
+      "durationMs": 30000,
+      "sha256": "15017b3b5ed414262481a8044f58e60dfbe372b84a1be7d4ebb67f2870bcb468",
+      "windows": 291,
+      "episodes": 0,
+      "byStartReason": {},
+      "leakMs": null,
+      "censored": false,
+      "overrunMs": null,
+      "guardOff": {
+        "episodes": 0,
+        "byStartReason": {},
+        "leakMs": null,
+        "censored": false,
+        "overrunMs": null
+      },
+      "perClass": {
+        "scream": 0,
+        "gunshot": 0,
+        "explosion": 0,
+        "chewing": 0,
+        "dog_bark": 0,
+        "siren": 0,
+        "baby_cry": 0,
+        "glass_break": 0
+      }
+    },
+    {
+      "file": "audio/talk-90422.wav",
+      "id": "negative",
+      "onsetMs": 0,
+      "offsetMs": 23022.625,
+      "durationMs": 23022.625,
+      "sha256": "ea4652ae171c14b54ab899877b451c0f23cbb8a656d064b0cec906995b883000",
+      "windows": 221,
+      "episodes": 1,
+      "byStartReason": {
+        "rule:dog_bark": 1
+      },
+      "leakMs": 4830,
+      "censored": false,
+      "overrunMs": 0,
+      "guardOff": {
+        "episodes": 1,
+        "byStartReason": {
+          "rule:dog_bark": 1
+        },
+        "leakMs": 4830,
+        "censored": false,
+        "overrunMs": 0
+      },
+      "perClass": {
+        "scream": 0,
+        "gunshot": 0,
+        "explosion": 0,
+        "chewing": 0,
+        "dog_bark": 1,
+        "siren": 0,
+        "baby_cry": 0,
+        "glass_break": 0
+      }
+    },
+    {
+      "file": "audio/talk-132902.wav",
+      "id": "negative",
+      "onsetMs": 0,
+      "offsetMs": 17423.6875,
+      "durationMs": 17423.6875,
+      "sha256": "bd2d893ac1bb6bae4fad5f407e339d96ffe77f4f74b84c5a5f8505c636cee005",
+      "windows": 165,
+      "episodes": 0,
+      "byStartReason": {},
+      "leakMs": null,
+      "censored": false,
+      "overrunMs": null,
+      "guardOff": {
+        "episodes": 0,
+        "byStartReason": {},
+        "leakMs": null,
+        "censored": false,
+        "overrunMs": null
+      },
+      "perClass": {
+        "scream": 0,
+        "gunshot": 0,
+        "explosion": 0,
+        "chewing": 0,
+        "dog_bark": 0,
+        "siren": 0,
+        "baby_cry": 0,
+        "glass_break": 0
+      }
+    },
+    {
+      "file": "audio/talk-153108.wav",
+      "id": "negative",
+      "onsetMs": 0,
+      "offsetMs": 5783.25,
+      "durationMs": 5783.25,
+      "sha256": "0f8adae35caa60f264a230e8280e96352a017ce8a1076dc821821d117e0ebdd0",
+      "windows": 49,
+      "episodes": 0,
+      "byStartReason": {},
+      "leakMs": null,
+      "censored": false,
+      "overrunMs": null,
+      "guardOff": {
+        "episodes": 0,
+        "byStartReason": {},
+        "leakMs": null,
+        "censored": false,
+        "overrunMs": null
+      },
+      "perClass": {
+        "scream": 0,
+        "gunshot": 0,
+        "explosion": 0,
+        "chewing": 0,
+        "dog_bark": 0,
+        "siren": 0,
+        "baby_cry": 0,
+        "glass_break": 0
+      }
+    },
+    {
+      "file": "audio/music-121008.wav",
+      "id": "negative",
+      "onsetMs": 0,
+      "offsetMs": 7680,
+      "durationMs": 7680,
+      "sha256": "c3e72784e469d1dc22d7c49afd991ebf6ea8757db93135d61d1b43a7d0f9e653",
+      "windows": 68,
+      "episodes": 0,
+      "byStartReason": {},
+      "leakMs": null,
+      "censored": false,
+      "overrunMs": null,
+      "guardOff": {
+        "episodes": 0,
+        "byStartReason": {},
+        "leakMs": null,
+        "censored": false,
+        "overrunMs": null
+      },
+      "perClass": {
+        "scream": 0,
+        "gunshot": 0,
+        "explosion": 0,
+        "chewing": 0,
+        "dog_bark": 0,
+        "siren": 0,
+        "baby_cry": 0,
+        "glass_break": 0
+      }
+    },
+    {
+      "file": "audio/music-369676.wav",
+      "id": "negative",
+      "onsetMs": 0,
+      "offsetMs": 10324.9375,
+      "durationMs": 10324.9375,
+      "sha256": "479a424c72bd660923d20643fdab4dd4f484337ee1a5b098947f14efe5542a0f",
+      "windows": 94,
+      "episodes": 0,
+      "byStartReason": {},
+      "leakMs": null,
+      "censored": false,
+      "overrunMs": null,
+      "guardOff": {
+        "episodes": 0,
+        "byStartReason": {},
+        "leakMs": null,
+        "censored": false,
+        "overrunMs": null
+      },
+      "perClass": {
+        "scream": 0,
+        "gunshot": 0,
+        "explosion": 0,
+        "chewing": 0,
+        "dog_bark": 0,
+        "siren": 0,
+        "baby_cry": 0,
+        "glass_break": 0
+      }
+    },
+    {
+      "file": "audio/music-74201.wav",
+      "id": "negative",
+      "onsetMs": 0,
+      "offsetMs": 2666.6875,
+      "durationMs": 2666.6875,
+      "sha256": "d97f573f8cbe3b4ff6de4702cd8641f5d481520ed4713fa5000481c909272108",
+      "windows": 17,
+      "episodes": 0,
+      "byStartReason": {},
+      "leakMs": null,
+      "censored": false,
+      "overrunMs": null,
+      "guardOff": {
+        "episodes": 0,
+        "byStartReason": {},
+        "leakMs": null,
+        "censored": false,
+        "overrunMs": null
+      },
+      "perClass": {
+        "scream": 0,
+        "gunshot": 0,
+        "explosion": 0,
+        "chewing": 0,
+        "dog_bark": 0,
+        "siren": 0,
+        "baby_cry": 0,
+        "glass_break": 0
+      }
+    },
+    {
+      "file": "audio/music-164351.wav",
+      "id": "negative",
+      "onsetMs": 0,
+      "offsetMs": 9612.5,
+      "durationMs": 9612.5,
+      "sha256": "ca13d4ea844459a37e1be2b4bf475fa97019b07c8439a748b219e3583e01a912",
+      "windows": 87,
+      "episodes": 0,
+      "byStartReason": {},
+      "leakMs": null,
+      "censored": false,
+      "overrunMs": null,
+      "guardOff": {
+        "episodes": 0,
+        "byStartReason": {},
+        "leakMs": null,
+        "censored": false,
+        "overrunMs": null
+      },
+      "perClass": {
+        "scream": 0,
+        "gunshot": 0,
+        "explosion": 0,
+        "chewing": 0,
+        "dog_bark": 0,
+        "siren": 0,
+        "baby_cry": 0,
+        "glass_break": 0
+      }
+    },
+    {
+      "file": "audio/vlog-30.wav",
+      "id": "negative",
+      "onsetMs": 0,
+      "offsetMs": 48000,
+      "durationMs": 48000,
+      "sha256": "604a60501d01541a95bd98b399b339e36f49e7dd65d3aed9c002d81a1715ba4b",
+      "windows": 471,
+      "episodes": 1,
+      "byStartReason": {
+        "transient": 1
+      },
+      "leakMs": 205,
+      "censored": false,
+      "overrunMs": 0,
+      "guardOff": {
+        "episodes": 0,
+        "byStartReason": {},
+        "leakMs": null,
+        "censored": false,
+        "overrunMs": null
+      },
+      "perClass": {
+        "scream": 1,
+        "gunshot": 1,
+        "explosion": 1,
+        "chewing": 0,
+        "dog_bark": 0,
+        "siren": 0,
+        "baby_cry": 0,
+        "glass_break": 1
+      }
+    },
+    {
+      "file": "audio/vlog-100.wav",
+      "id": "negative",
+      "onsetMs": 0,
+      "offsetMs": 48000,
+      "durationMs": 48000,
+      "sha256": "7954faf6b9f19ae557521a266fab615b555fce2b05fc9c67e01f61080900d26e",
+      "windows": 471,
+      "episodes": 0,
+      "byStartReason": {},
+      "leakMs": null,
+      "censored": false,
+      "overrunMs": null,
+      "guardOff": {
+        "episodes": 0,
+        "byStartReason": {},
+        "leakMs": null,
+        "censored": false,
+        "overrunMs": null
+      },
+      "perClass": {
+        "scream": 0,
+        "gunshot": 0,
+        "explosion": 0,
+        "chewing": 0,
+        "dog_bark": 0,
+        "siren": 0,
+        "baby_cry": 0,
+        "glass_break": 0
+      }
+    },
+    {
+      "file": "audio/vlog-175.wav",
+      "id": "negative",
+      "onsetMs": 0,
+      "offsetMs": 48000,
+      "durationMs": 48000,
+      "sha256": "c40832ff003b493378edddd74c2f6f7cc0ed05f1856083d41568e54b3370f08c",
+      "windows": 471,
+      "episodes": 0,
+      "byStartReason": {},
+      "leakMs": null,
+      "censored": false,
+      "overrunMs": null,
+      "guardOff": {
+        "episodes": 0,
+        "byStartReason": {},
+        "leakMs": null,
+        "censored": false,
+        "overrunMs": null
+      },
+      "perClass": {
+        "scream": 0,
+        "gunshot": 0,
+        "explosion": 0,
+        "chewing": 0,
+        "dog_bark": 0,
+        "siren": 0,
+        "baby_cry": 0,
+        "glass_break": 0
+      }
+    },
+    {
+      "file": "audio/vlog-250.wav",
+      "id": "negative",
+      "onsetMs": 0,
+      "offsetMs": 48000,
+      "durationMs": 48000,
+      "sha256": "e5202a3e8a247cc34402d79e6374046ccc1cfdf39db9bf78b355ae18fc45303c",
+      "windows": 471,
+      "episodes": 0,
+      "byStartReason": {},
+      "leakMs": null,
+      "censored": false,
+      "overrunMs": null,
+      "guardOff": {
+        "episodes": 0,
+        "byStartReason": {},
+        "leakMs": null,
+        "censored": false,
+        "overrunMs": null
+      },
+      "perClass": {
+        "scream": 0,
+        "gunshot": 0,
+        "explosion": 0,
+        "chewing": 0,
+        "dog_bark": 0,
+        "siren": 0,
+        "baby_cry": 0,
+        "glass_break": 0
+      }
+    },
+    {
+      "file": "audio/lecture-110.wav",
+      "id": "negative",
+      "onsetMs": 0,
+      "offsetMs": 55000,
+      "durationMs": 55000,
+      "sha256": "30293abb07b48ee82a5df1619d0d0186474c52a7e74a495eacb1b7c388161fa0",
+      "windows": 541,
+      "episodes": 0,
+      "byStartReason": {},
+      "leakMs": null,
+      "censored": false,
+      "overrunMs": null,
+      "guardOff": {
+        "episodes": 0,
+        "byStartReason": {},
+        "leakMs": null,
+        "censored": false,
+        "overrunMs": null
+      },
+      "perClass": {
+        "scream": 0,
+        "gunshot": 0,
+        "explosion": 0,
+        "chewing": 0,
+        "dog_bark": 0,
+        "siren": 0,
+        "baby_cry": 0,
+        "glass_break": 0
+      }
+    },
+    {
+      "file": "audio/lecture-230.wav",
+      "id": "negative",
+      "onsetMs": 0,
+      "offsetMs": 55000,
+      "durationMs": 55000,
+      "sha256": "0d2a1ed9a6fafb72c03c38a3759ba8499d176fa80652d83cbb9da91404f29a41",
+      "windows": 541,
+      "episodes": 0,
+      "byStartReason": {},
+      "leakMs": null,
+      "censored": false,
+      "overrunMs": null,
+      "guardOff": {
+        "episodes": 0,
+        "byStartReason": {},
+        "leakMs": null,
+        "censored": false,
+        "overrunMs": null
+      },
+      "perClass": {
+        "scream": 0,
+        "gunshot": 0,
+        "explosion": 0,
+        "chewing": 0,
+        "dog_bark": 0,
+        "siren": 0,
+        "baby_cry": 0,
+        "glass_break": 0
+      }
+    },
+    {
+      "file": "audio/lecture-350.wav",
+      "id": "negative",
+      "onsetMs": 0,
+      "offsetMs": 55000,
+      "durationMs": 55000,
+      "sha256": "0127fb638d8ade6d658f61e79c70f90d0f4acee41516196d9c34d8dd8c021208",
+      "windows": 541,
+      "episodes": 0,
+      "byStartReason": {},
+      "leakMs": null,
+      "censored": false,
+      "overrunMs": null,
+      "guardOff": {
+        "episodes": 0,
+        "byStartReason": {},
+        "leakMs": null,
+        "censored": false,
+        "overrunMs": null
+      },
+      "perClass": {
+        "scream": 0,
+        "gunshot": 0,
+        "explosion": 0,
+        "chewing": 0,
+        "dog_bark": 0,
+        "siren": 0,
+        "baby_cry": 0,
+        "glass_break": 0
+      }
+    },
+    {
+      "file": "audio/lecture-470.wav",
+      "id": "negative",
+      "onsetMs": 0,
+      "offsetMs": 55000,
+      "durationMs": 55000,
+      "sha256": "e1ab482a54408c49af9df98b85713043f3b6f34be32549fb3f8c383387ae50d6",
+      "windows": 541,
+      "episodes": 0,
+      "byStartReason": {},
+      "leakMs": null,
+      "censored": false,
+      "overrunMs": null,
+      "guardOff": {
+        "episodes": 0,
+        "byStartReason": {},
+        "leakMs": null,
+        "censored": false,
+        "overrunMs": null
+      },
+      "perClass": {
+        "scream": 0,
+        "gunshot": 0,
+        "explosion": 0,
+        "chewing": 0,
+        "dog_bark": 0,
+        "siren": 0,
+        "baby_cry": 0,
+        "glass_break": 0
+      }
+    },
+    {
+      "file": "audio/game-ambience-0.wav",
+      "id": "negative",
+      "onsetMs": 0,
+      "offsetMs": 45000,
+      "durationMs": 45000,
+      "sha256": "ceab30b04c326510cdce20fdff58a4c38cd57c2e7a9f5d2ca9eadfc5b40e1545",
+      "windows": 441,
+      "episodes": 0,
+      "byStartReason": {},
+      "leakMs": null,
+      "censored": false,
+      "overrunMs": null,
+      "guardOff": {
+        "episodes": 0,
+        "byStartReason": {},
+        "leakMs": null,
+        "censored": false,
+        "overrunMs": null
+      },
+      "perClass": {
+        "scream": 0,
+        "gunshot": 0,
+        "explosion": 0,
+        "chewing": 0,
+        "dog_bark": 0,
+        "siren": 0,
+        "baby_cry": 0,
+        "glass_break": 0
+      }
+    },
+    {
+      "file": "audio/game-ambience-46.wav",
+      "id": "negative",
+      "onsetMs": 0,
+      "offsetMs": 45000,
+      "durationMs": 45000,
+      "sha256": "d4b11406df9da975cd1ff5c9d65c1577b37f07bb437af98c405d5c0c779be68f",
+      "windows": 441,
+      "episodes": 0,
+      "byStartReason": {},
+      "leakMs": null,
+      "censored": false,
+      "overrunMs": null,
+      "guardOff": {
+        "episodes": 0,
+        "byStartReason": {},
+        "leakMs": null,
+        "censored": false,
+        "overrunMs": null
+      },
+      "perClass": {
+        "scream": 0,
+        "gunshot": 0,
+        "explosion": 0,
+        "chewing": 0,
+        "dog_bark": 0,
+        "siren": 0,
+        "baby_cry": 0,
+        "glass_break": 0
+      }
+    },
+    {
+      "file": "audio/game-ambience-92.wav",
+      "id": "negative",
+      "onsetMs": 0,
+      "offsetMs": 45000,
+      "durationMs": 45000,
+      "sha256": "969f5a401e268f3820e860b502304ae0e8ed5e9e30b2dfed656926896d97626a",
+      "windows": 441,
+      "episodes": 0,
+      "byStartReason": {},
+      "leakMs": null,
+      "censored": false,
+      "overrunMs": null,
+      "guardOff": {
+        "episodes": 0,
+        "byStartReason": {},
+        "leakMs": null,
+        "censored": false,
+        "overrunMs": null
+      },
+      "perClass": {
+        "scream": 0,
+        "gunshot": 0,
+        "explosion": 0,
+        "chewing": 0,
+        "dog_bark": 0,
+        "siren": 0,
+        "baby_cry": 0,
+        "glass_break": 0
+      }
+    },
+    {
+      "file": "audio/game-ambience-138.wav",
+      "id": "negative",
+      "onsetMs": 0,
+      "offsetMs": 45000,
+      "durationMs": 45000,
+      "sha256": "ca4e2341ce10c783a96dcec2755a6e885637e07af1ffec21e4acc70d138044c8",
+      "windows": 441,
+      "episodes": 0,
+      "byStartReason": {},
+      "leakMs": null,
+      "censored": false,
+      "overrunMs": null,
+      "guardOff": {
+        "episodes": 0,
+        "byStartReason": {},
+        "leakMs": null,
+        "censored": false,
+        "overrunMs": null
+      },
+      "perClass": {
+        "scream": 0,
+        "gunshot": 0,
+        "explosion": 0,
+        "chewing": 0,
+        "dog_bark": 0,
+        "siren": 0,
+        "baby_cry": 0,
+        "glass_break": 0
+      }
+    }
+  ]
+}

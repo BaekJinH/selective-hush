@@ -1,0 +1,338 @@
+{
+  "formatVersion": 5,
+  "description": "Five weak other-family results are needed after a speech window, including the exact 500 ms boundary. A later new run outside that context admits its first full hit.",
+  "sampleRate": 16000,
+  "blockMs": 10,
+  "config": {
+    "rules": {
+      "scream": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.05
+      },
+      "gunshot": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.26171875000000006
+      },
+      "explosion": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.19921875000000003
+      },
+      "chewing": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.14843750000000003
+      },
+      "dog_bark": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.14843750000000003
+      },
+      "siren": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.10937500000000001
+      },
+      "baby_cry": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.05
+      },
+      "glass_break": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.14843750000000003
+      }
+    },
+    "transientGuard": {
+      "enabled": true,
+      "riseDb": 24,
+      "hfRatio": 0.55,
+      "minDbfs": -18,
+      "holdUntilClassifiedMs": 1100,
+      "impact": {
+        "minDbfs": -18,
+        "riseDb": 15,
+        "corroboration": {
+          "localRiseDb": 27,
+          "highRiseDb": 18
+        }
+      },
+      "attackMs": 5,
+      "spectralImpulse": {
+        "minDbfs": -24,
+        "immediateShare": 0.9,
+        "decayShare": 0.7,
+        "decayDb": 6,
+        "loud": {
+          "minDbfs": -15,
+          "share": 0.75
+        }
+      },
+      "contextEvidence": {
+        "brightHighRiseDb": 12,
+        "impactNovelShare": 0.25
+      }
+    },
+    "confirmation": {
+      "otherWindows": 1,
+      "familyWindows": 5,
+      "instantMargin": 0.2,
+      "maxGapMs": 150,
+      "contextHoldMs": 500,
+      "priorSupport": {
+        "fraction": 0.5,
+        "required": 5,
+        "contextOnly": true
+      }
+    },
+    "attackMs": 15,
+    "holdMs": 250,
+    "detectionEndOffsetMs": 500,
+    "releaseMs": 300,
+    "safeLevel": 0.2
+  },
+  "framesRle": [
+    {
+      "count": 14400,
+      "value": 0
+    }
+  ],
+  "events": [
+    {
+      "atMs": 100,
+      "detection": {
+        "tStartMs": 0,
+        "tEndMs": 100,
+        "topFamily": "speech",
+        "scores": {
+          "scream": 0
+        }
+      }
+    },
+    {
+      "atMs": 200,
+      "detection": {
+        "tStartMs": 0,
+        "tEndMs": 200,
+        "topFamily": "other",
+        "scores": {
+          "scream": 0.07
+        }
+      }
+    },
+    {
+      "atMs": 300,
+      "detection": {
+        "tStartMs": 0,
+        "tEndMs": 300,
+        "topFamily": "other",
+        "scores": {
+          "scream": 0.07
+        }
+      }
+    },
+    {
+      "atMs": 400,
+      "detection": {
+        "tStartMs": 0,
+        "tEndMs": 400,
+        "topFamily": "other",
+        "scores": {
+          "scream": 0.07
+        }
+      }
+    },
+    {
+      "atMs": 500,
+      "detection": {
+        "tStartMs": 0,
+        "tEndMs": 500,
+        "topFamily": "other",
+        "scores": {
+          "scream": 0.07
+        }
+      }
+    },
+    {
+      "atMs": 600,
+      "detection": {
+        "tStartMs": 0,
+        "tEndMs": 600,
+        "topFamily": "other",
+        "scores": {
+          "scream": 0.07
+        }
+      }
+    },
+    {
+      "atMs": 700,
+      "detection": {
+        "tStartMs": 0,
+        "tEndMs": 700,
+        "topFamily": "other",
+        "scores": {
+          "scream": 0
+        }
+      }
+    },
+    {
+      "atMs": 800,
+      "detection": {
+        "tStartMs": 0,
+        "tEndMs": 800,
+        "topFamily": "other",
+        "scores": {
+          "scream": 0.07
+        }
+      }
+    },
+    {
+      "atMs": 900,
+      "detection": {
+        "tStartMs": 0,
+        "tEndMs": 900,
+        "topFamily": "other",
+        "scores": {
+          "scream": 0
+        }
+      }
+    }
+  ],
+  "expectedCommands": [
+    {
+      "atMs": 0,
+      "reason": "pass",
+      "value": 1,
+      "timeConstantMs": 300
+    },
+    {
+      "atMs": 600,
+      "reason": "rule:scream",
+      "value": 0.15,
+      "timeConstantMs": 5
+    },
+    {
+      "atMs": 700,
+      "reason": "pass",
+      "value": 1,
+      "timeConstantMs": 300
+    },
+    {
+      "atMs": 800,
+      "reason": "rule:scream",
+      "value": 0.15,
+      "timeConstantMs": 5
+    },
+    {
+      "atMs": 900,
+      "reason": "pass",
+      "value": 1,
+      "timeConstantMs": 300
+    }
+  ],
+  "expectedGainEvery10Ms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0.26503499,
+    0.16556829,
+    0.15210694,
+    0.15028514,
+    0.15003859,
+    0.15000522,
+    0.15000071,
+    0.1500001,
+    0.15000001,
+    0.15,
+    0.17786632,
+    0.20481906,
+    0.2308882,
+    0.25610268,
+    0.28049054,
+    0.30407886,
+    0.32689387,
+    0.34896091,
+    0.37030451,
+    0.39094839,
+    0.18260882,
+    0.15441312,
+    0.15059725,
+    0.15008083,
+    0.15001094,
+    0.15000148,
+    0.1500002,
+    0.15000003,
+    0.15,
+    0.15
+  ],
+  "tolerance": 0.00001
+}

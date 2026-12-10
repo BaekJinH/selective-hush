@@ -1,0 +1,327 @@
+{
+  "sources": {
+    "51055": {
+      "role": "gunshot",
+      "author": "ingsey101",
+      "title": "machine and pistol shots.wav",
+      "source": "https://freesound.org/s/51055/",
+      "license": "https://creativecommons.org/licenses/by/3.0/",
+      "download": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/51055.wav",
+      "sha256": "9400d1d2329d5c5620e60767e9947ad6bf240d218130db5caa78327105722a9e",
+      "localOriginal": "work/components-rt-listen/originals/51055.wav",
+      "originalFrames48k": 628332,
+      "cropStart48k": 11760,
+      "cropFrames": 20160,
+      "clipPeak": 0.095
+    },
+    "14742": {
+      "role": "explosion",
+      "author": "Mr Sensible",
+      "title": "Shells1.mp3",
+      "source": "https://freesound.org/s/14742/",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "download": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/14742.wav",
+      "sha256": "ae3ed965863b46d2f69cddbfa7f995f4a5a8d5c6158b76bc6c62d8df3f4a1ad6",
+      "localOriginal": "work/components-rt-listen/originals/14742.wav",
+      "originalFrames48k": 616908,
+      "cropStart48k": 18480,
+      "cropFrames": 31200,
+      "clipPeak": 0.115
+    },
+    "19778": {
+      "role": "fragment",
+      "author": "jmaimarc",
+      "title": "coindrop1.wav",
+      "source": "https://freesound.org/s/19778/",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "download": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/19778.wav",
+      "sha256": "1db56648fe34071369e634fa0a2b766c1e548ebe232f7031b05094260c1fa611",
+      "localOriginal": "work/components-rt-listen/originals/19778.wav",
+      "originalFrames48k": 38453,
+      "cropStart48k": 720,
+      "cropFrames": 15360,
+      "clipPeak": 0.075
+    },
+    "97834": {
+      "role": "speech",
+      "author": "epanody",
+      "title": "voiceprint accepted.wav",
+      "source": "https://freesound.org/s/97834/",
+      "license": "https://creativecommons.org/licenses/by/3.0/",
+      "download": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/97834.wav",
+      "sha256": "1b52710ba1c542c4928a4866f0ae6a76c489ce26fec65c11d3fdb2669bdb99ba",
+      "localOriginal": "work/components-rt-listen/originals/97834.wav",
+      "originalFrames48k": 95295,
+      "cropStart48k": 0,
+      "cropFrames": 192000,
+      "clipPeak": 0.2
+    },
+    "368068": {
+      "role": "music",
+      "author": "furbyguy",
+      "title": "Rock/Metal Guitar Riff 1.wav",
+      "source": "https://freesound.org/s/368068/",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "download": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/368068.wav",
+      "sha256": "4938f8fc838176d07ad8fe81d6321ee5753c631ab34ecf67096036a5e7906bec",
+      "localOriginal": "work/components-rt-listen/originals/368068.wav",
+      "originalFrames48k": 192000,
+      "cropStart48k": 0,
+      "cropFrames": 192000,
+      "clipPeak": 0.14
+    }
+  },
+  "sourceRevision": "ccf1acaff12f3f4a4c10052dddafbb6d22152c9b",
+  "cases": [
+    {
+      "name": "mix",
+      "inputSha256": "a0784cf3e3ac1a328d5a63b07a9bb29e103cba7e2c3aa5a460955973aaaa2c6f",
+      "roles": [
+        "gunshot",
+        "explosion",
+        "fragment",
+        "speech",
+        "music"
+      ],
+      "durationSec": 4,
+      "events": [
+        {
+          "role": "gunshot",
+          "sourceId": "51055",
+          "repeat": 1,
+          "start": 0.55,
+          "end": 0.97
+        },
+        {
+          "role": "gunshot",
+          "sourceId": "51055",
+          "repeat": 2,
+          "start": 1.63,
+          "end": 2.05
+        },
+        {
+          "role": "gunshot",
+          "sourceId": "51055",
+          "repeat": 3,
+          "start": 2.75,
+          "end": 3.17
+        },
+        {
+          "role": "explosion",
+          "sourceId": "14742",
+          "repeat": 1,
+          "start": 0.652,
+          "end": 1.302
+        },
+        {
+          "role": "explosion",
+          "sourceId": "14742",
+          "repeat": 2,
+          "start": 1.732,
+          "end": 2.382
+        },
+        {
+          "role": "explosion",
+          "sourceId": "14742",
+          "repeat": 3,
+          "start": 2.852,
+          "end": 3.502
+        },
+        {
+          "role": "fragment",
+          "sourceId": "19778",
+          "repeat": 1,
+          "start": 0.571,
+          "end": 0.891
+        },
+        {
+          "role": "fragment",
+          "sourceId": "19778",
+          "repeat": 2,
+          "start": 1.651,
+          "end": 1.971
+        },
+        {
+          "role": "fragment",
+          "sourceId": "19778",
+          "repeat": 3,
+          "start": 2.771,
+          "end": 3.091
+        }
+      ],
+      "peak": 0.28378697220363347
+    },
+    {
+      "name": "absent",
+      "inputSha256": "57b9967dba8902b6ff77aa55ad6bf37832e13004e8acfc7a696ad0bcce2863ab",
+      "roles": [
+        "speech",
+        "music",
+        "explosion"
+      ],
+      "durationSec": 4,
+      "events": [
+        {
+          "role": "explosion",
+          "sourceId": "14742",
+          "repeat": 1,
+          "start": 0.652,
+          "end": 1.302
+        },
+        {
+          "role": "explosion",
+          "sourceId": "14742",
+          "repeat": 2,
+          "start": 1.732,
+          "end": 2.382
+        },
+        {
+          "role": "explosion",
+          "sourceId": "14742",
+          "repeat": 3,
+          "start": 2.852,
+          "end": 3.502
+        }
+      ],
+      "peak": 0.24293161617101364
+    },
+    {
+      "name": "gun-alone",
+      "inputSha256": "7e0e985f409b4dd34fc16bc6324a1bb73d95de9764e733c7f123b54eae1fab74",
+      "roles": [
+        "gunshot"
+      ],
+      "durationSec": 4,
+      "events": [
+        {
+          "role": "gunshot",
+          "sourceId": "51055",
+          "repeat": 1,
+          "start": 0.55,
+          "end": 0.97
+        },
+        {
+          "role": "gunshot",
+          "sourceId": "51055",
+          "repeat": 2,
+          "start": 1.63,
+          "end": 2.05
+        },
+        {
+          "role": "gunshot",
+          "sourceId": "51055",
+          "repeat": 3,
+          "start": 2.75,
+          "end": 3.17
+        }
+      ],
+      "peak": 0.095
+    },
+    {
+      "name": "metal-alone",
+      "inputSha256": "fd2bff56316c65053a1834ba7823d2efd61a84d559934393443bb5a296593dd8",
+      "roles": [
+        "fragment"
+      ],
+      "durationSec": 4,
+      "events": [
+        {
+          "role": "fragment",
+          "sourceId": "19778",
+          "repeat": 1,
+          "start": 0.571,
+          "end": 0.891
+        },
+        {
+          "role": "fragment",
+          "sourceId": "19778",
+          "repeat": 2,
+          "start": 1.651,
+          "end": 1.971
+        },
+        {
+          "role": "fragment",
+          "sourceId": "19778",
+          "repeat": 3,
+          "start": 2.771,
+          "end": 3.091
+        }
+      ],
+      "peak": 0.075
+    }
+  ],
+  "profiles": {
+    "original": [
+      [],
+      [
+        "mix"
+      ],
+      "unselected"
+    ],
+    "default": [
+      [],
+      [
+        "mix",
+        "absent"
+      ],
+      "reduce"
+    ],
+    "gun": [
+      [
+        "gunshot"
+      ],
+      [
+        "mix",
+        "gun-alone",
+        "absent"
+      ],
+      "unselected"
+    ],
+    "gun-metal": [
+      [
+        "gunshot",
+        "fragment"
+      ],
+      [
+        "mix",
+        "gun-alone",
+        "metal-alone",
+        "absent"
+      ],
+      "unselected"
+    ]
+  },
+  "references": {
+    "gunshot": {
+      "file": "gunshot-reference.wav",
+      "sha256": "7771492286ff912288106fc6de30d5afac79e38fa8fe6f72b0b0c7c20ec0dc97",
+      "frames": 20160
+    },
+    "fragment": {
+      "file": "fragment-reference.wav",
+      "sha256": "d26d8e7802ce13b80c19b353443e4225196ac6066492e287e4b6cb40764a92d0",
+      "frames": 15360
+    }
+  },
+  "priorSourceAudit": {
+    "revision": "00f6bd4",
+    "priorIds": 1016,
+    "priorAuthors": 945,
+    "priorDigests": 3043,
+    "sameIds": 0,
+    "sameDeclaredAuthors": 0,
+    "sameSourceBytes": 0,
+    "previousPcmOpened": 0
+  },
+  "rate": 48000,
+  "measures": {
+    "dryRegistrationCorrelationMin": 0.98,
+    "alignedStemReconstructionMaxDb": -18,
+    "acceptedRetry": "One retry only for failed dry registration. All attempts are kept.",
+    "whole": "On selected-active intervals, sum of signed aligned selected sources sets the denominator. Wet minus (dry minus requested removed waveform) counts both remaining target and collateral changes.",
+    "first": "Per selected event, the first 20 ms after the registered placement. Same ideal and within-window removed-source denominator.",
+    "controls": "Report actual wet/dry waveform ratio, wet-minus-dry error and largest sample change. Absent exact-reference controls contain speech, music and the independent firework. Generic selects the firework on that same control.",
+    "selected": "Default gunshot, explosion and fragment each at 15%. Exact modes mute the registered source(s) with all built-ins at unity. Original uses all controls at unity.",
+    "export": "Real paired tabCapture dry and post-separator output, common original level, joins separated by 650 ms silence."
+  }
+}

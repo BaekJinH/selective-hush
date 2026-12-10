@@ -1,0 +1,52 @@
+{
+  "seed": 159286,
+  "refinement": true,
+  "pairedCounterfactual": true,
+  "auxiliaryReportLossWeight": 0,
+  "percussionFraction": 0.25,
+  "broadPercussionFraction": 0.125,
+  "positiveExampleFraction": 0.5,
+  "training": 7680,
+  "validation": 672,
+  "epochs": 18,
+  "validationLoss": [
+    0.20659735585962022,
+    0.21716579156262533,
+    0.2081434577703476,
+    0.2172183415719441,
+    0.217836289533547,
+    0.2110805915934699,
+    0.20692111551761627,
+    0.219688104731696,
+    0.21813063004187175,
+    0.21592172448124206,
+    0.21261347191674368,
+    0.2149927169084549,
+    0.20951720007828303,
+    0.20618732699326106,
+    0.21349712141922542,
+    0.21623017213174275,
+    0.21273450979164668,
+    0.21469054158244813
+  ],
+  "selectedEpoch": 14,
+  "device": "cuda",
+  "seconds": 345.65599999999904,
+  "manifest": "fixtures\\selective-context-dev\\sources-expanded.json",
+  "manifestSha256": "04a875cfd7bb9f9119d52b8330ca87612f6efd1c5850b9fa6fe629669e353aed",
+  "modelSha256": "014e3ec4316f88961fd09f0584cfcb6d97945bc16f2b3a620ddfe9e9578e0e1c",
+  "groupSizes": {
+    "train": {
+      "shot": 63,
+      "bed": 22,
+      "distractor": 128,
+      "explosion": 64
+    },
+    "validation": {
+      "shot": 6,
+      "bed": 6,
+      "distractor": 32,
+      "explosion": 6
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "method": "Post-freeze actual Chrome. Exact editor import, all built-ins off, registered reference 0%. Wet minus (actual dry minus registered aligned target) counts both surviving target and collateral changes against the output. Independent untouched stem sum also reported. Ratios reference the dry target amplitude over target-active sections. One retry only for a failed dry clock. Zero error is clipped at floating measurement floor.",
+  "rows": [
+    {
+      "reference": "burst",
+      "sourceId": "160773",
+      "scene": "burst",
+      "dryRegistration": 0.9999999920472739,
+      "accepted": true,
+      "dryStemSumErrorDb": -72.62932224178857,
+      "actualChangeVsInputDb": -29.92166018222528,
+      "newSilenceSamples": 0,
+      "combinedResidualAndCollateralDb": -0.4348191389066338,
+      "wetVsKnownCleanStemsRelativeTargetDb": -0.4349317934825669,
+      "wetVsKnownCleanStemsRelativeCleanDb": -18.824923640658028,
+      "first20msResidualDb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "listening": {
+        "file": "reference-burst-comparison.wav",
+        "sha256": "494d8d87ea1d395a9fb3fc1265a9963b1ace76ac672f2b377c313b99f0e7cde2",
+        "startsSec": [
+          0,
+          4.65
+        ],
+        "durationSec": 8.65
+      }
+    },
+    {
+      "reference": "burst",
+      "sourceId": "160773",
+      "scene": "isolated-burst",
+      "dryRegistration": 0.9999999347140078,
+      "accepted": true,
+      "dryStemSumErrorDb": -57.24357344375335,
+      "actualChangeVsInputDb": -18.654779342812674,
+      "newSilenceSamples": 0,
+      "combinedResidualAndCollateralDb": 0.030413195637983614,
+      "first20msResidualDb": [
+        0.257969864810063,
+        0.257969864810063,
+        0.257969864810063
+      ]
+    },
+    {
+      "reference": "burst",
+      "sourceId": "160773",
+      "scene": "clean-bed",
+      "dryRegistration": 0.9999999977908575,
+      "accepted": true,
+      "dryStemSumErrorDb": -73.02313471754368,
+      "actualChangeVsInputDb": -53.636226562060294,
+      "newSilenceSamples": 0,
+      "maxAbsDifference": 0.0033997390419244766,
+      "wholeGainDb": 9.949500087594977e-06
+    },
+    {
+      "reference": "artillery",
+      "sourceId": "171475",
+      "scene": "artillery",
+      "dryRegistration": 0.9999995651501694,
+      "accepted": true,
+      "dryStemSumErrorDb": -60.42817759813271,
+      "actualChangeVsInputDb": -14.333168639744954,
+      "newSilenceSamples": 0,
+      "combinedResidualAndCollateralDb": -1.1901784094535086,
+      "wetVsKnownCleanStemsRelativeTargetDb": -1.1902597010691274,
+      "wetVsKnownCleanStemsRelativeCleanDb": -8.621640024083693,
+      "first20msResidualDb": [
+        0.0,
+        -1.0542695508474231,
+        -2.829276769030489
+      ],
+      "listening": {
+        "file": "reference-artillery-comparison.wav",
+        "sha256": "f25fefd0c3f018c6b1abbb7e621e6f2f74b115b753936f7ef1f8c7f32df19ef4",
+        "startsSec": [
+          0,
+          4.65
+        ],
+        "durationSec": 8.65
+      }
+    },
+    {
+      "reference": "artillery",
+      "sourceId": "171475",
+      "scene": "isolated-cannon",
+      "dryRegistration": 0.0,
+      "accepted": false
+    },
+    {
+      "reference": "artillery",
+      "sourceId": "171475",
+      "scene": "clean-bed",
+      "dryRegistration": 0.9999999977908575,
+      "accepted": true,
+      "dryStemSumErrorDb": -73.02313471754368,
+      "actualChangeVsInputDb": -324.3981246493883,
+      "newSilenceSamples": 0,
+      "maxAbsDifference": 0.0,
+      "wholeGainDb": 0.0
+    }
+  ]
+}

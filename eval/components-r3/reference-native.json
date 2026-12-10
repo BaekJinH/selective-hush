@@ -1,0 +1,124 @@
+{
+  "method": "Post-freeze actual Chrome. Exact editor import, all built-ins off, registered reference 0%. Wet minus (actual dry minus registered aligned target) counts both surviving target and collateral changes against the output. Independent untouched stem sum also reported. Ratios reference the dry target amplitude over target-active sections. One retry only for a failed dry clock. Zero error is clipped at floating measurement floor.",
+  "rows": [
+    {
+      "reference": "burst",
+      "sourceId": "383796",
+      "scene": "burst",
+      "dryRegistration": 0.9999991450866199,
+      "accepted": true,
+      "dryStemSumErrorDb": -57.54251939196047,
+      "actualChangeVsInputDb": -14.93249034030034,
+      "newSilenceSamples": 0,
+      "combinedResidualAndCollateralDb": -3.167337571437077,
+      "wetVsKnownCleanStemsRelativeTargetDb": -3.1699237021235414,
+      "wetVsKnownCleanStemsRelativeCleanDb": -11.732335365209591,
+      "first20msResidualDb": [
+        -1.4690115216568551,
+        -2.9034396853073567,
+        -31.25536190983315
+      ],
+      "listening": {
+        "file": "reference-burst-comparison.wav",
+        "sha256": "2991b3c85dac99f6bb3ea729fb7611f471b73cd8ce669bd12832435a5485ae84",
+        "startsSec": [
+          0,
+          4.65
+        ],
+        "durationSec": 8.65
+      }
+    },
+    {
+      "reference": "burst",
+      "sourceId": "383796",
+      "scene": "isolated-burst",
+      "dryRegistration": 0.9999999410409307,
+      "accepted": true,
+      "dryStemSumErrorDb": -64.22553962759712,
+      "actualChangeVsInputDb": 0.18056322088436505,
+      "newSilenceSamples": 0,
+      "combinedResidualAndCollateralDb": -33.05914796634166,
+      "first20msResidualDb": [
+        -35.32689318616562,
+        -35.32689318616562,
+        -35.32689318616562
+      ]
+    },
+    {
+      "reference": "burst",
+      "sourceId": "383796",
+      "scene": "clean-bed",
+      "dryRegistration": 0.9999999920505269,
+      "accepted": true,
+      "dryStemSumErrorDb": -72.43984333930274,
+      "actualChangeVsInputDb": -324.95858566850336,
+      "newSilenceSamples": 0,
+      "maxAbsDifference": 0.0,
+      "wholeGainDb": 0.0
+    },
+    {
+      "reference": "artillery",
+      "sourceId": "125348",
+      "scene": "artillery",
+      "dryRegistration": 0.9999897538577969,
+      "accepted": true,
+      "dryStemSumErrorDb": -46.87864880005267,
+      "actualChangeVsInputDb": -14.541701746479154,
+      "newSilenceSamples": 0,
+      "combinedResidualAndCollateralDb": -4.7670545673441165,
+      "wetVsKnownCleanStemsRelativeTargetDb": -4.762011536173913,
+      "wetVsKnownCleanStemsRelativeCleanDb": -15.819614257839111,
+      "first20msResidualDb": [
+        -35.33954387264923,
+        -31.727761626615177,
+        0.0
+      ],
+      "listening": {
+        "file": "reference-artillery-comparison.wav",
+        "sha256": "3465c8fe5459a2da5945f3ca1e01631a7ef5e576a1498f5b8bbd16b356824cba",
+        "startsSec": [
+          0,
+          4.65
+        ],
+        "durationSec": 8.65
+      }
+    },
+    {
+      "reference": "artillery",
+      "sourceId": "125348",
+      "scene": "isolated-cannon",
+      "dryRegistration": 0.9999999867354162,
+      "accepted": true,
+      "dryStemSumErrorDb": -64.36157291743169,
+      "actualChangeVsInputDb": 0.013629091321876351,
+      "newSilenceSamples": 9,
+      "combinedResidualAndCollateralDb": -48.72707343723843,
+      "first20msResidualDb": [
+        -46.57107526021906,
+        -46.571075260112536,
+        -46.571075260112536
+      ],
+      "listening": {
+        "file": "reference-isolated-cannon-comparison.wav",
+        "sha256": "6040188785e1de2f7fbc4bb3b1d8f4ec1fe5c18ce5e38e70238672fb456ee037",
+        "startsSec": [
+          0,
+          4.65
+        ],
+        "durationSec": 8.65
+      }
+    },
+    {
+      "reference": "artillery",
+      "sourceId": "125348",
+      "scene": "clean-bed",
+      "dryRegistration": 0.999999994416746,
+      "accepted": true,
+      "dryStemSumErrorDb": -72.85180452428553,
+      "actualChangeVsInputDb": -324.9585888492038,
+      "newSilenceSamples": 0,
+      "maxAbsDifference": 0.0,
+      "wholeGainDb": 0.0
+    }
+  ]
+}

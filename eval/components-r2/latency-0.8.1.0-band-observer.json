@@ -1,0 +1,782 @@
+{
+  "archive": "selective-hush-components-0.8.1.0.zip",
+  "sha256": "faa90548d5aff0c18fe668082e5cab2b8c871e7666c16dccf9fa27a6d7d66b1f",
+  "method": "Three independent headed Chrome profiles, one acquisition at a time. Each 800 Hz and 2200 Hz pair starts on the same sample of one uncaptured AudioContext. The 2200 Hz reference plays directly. The 800 Hz test signal enters a same-origin second tab through the same MediaStream bridge in both phases. Seven 450 ms-spaced pairs per phase. The test tab first plays directly; then real tabCapture runs the packaged default component processor, with gunshot, fragment and explosion at 15%. A zero-output monitor counts first audible samples at the respective output. Compare phase medians by Chrome output timestamps, and independently by the same isolated Chrome process-tree WASAPI waveform. Subtract the direct phase to remove the common test bridge. No device-wide capture, microphone, physical speaker measurement or user audio.",
+  "profiles": [
+    {
+      "chromium": "157.0.8103.79",
+      "settings": {
+        "preset": "startle",
+        "rules": {
+          "scream": {
+            "enabled": true,
+            "action": "reduce",
+            "level": 0.15,
+            "threshold": 0.05,
+            "sensitivity": "med"
+          },
+          "gunshot": {
+            "enabled": true,
+            "action": "reduce",
+            "level": 0.15,
+            "threshold": 0.26171875000000006,
+            "sensitivity": "med"
+          },
+          "explosion": {
+            "enabled": true,
+            "action": "reduce",
+            "level": 0.15,
+            "threshold": 0.19921875000000003,
+            "sensitivity": "med"
+          },
+          "chewing": {
+            "enabled": false,
+            "action": "reduce",
+            "level": 0.15,
+            "threshold": 0.14843750000000003,
+            "sensitivity": "med"
+          },
+          "dog_bark": {
+            "enabled": false,
+            "action": "reduce",
+            "level": 0.15,
+            "threshold": 0.14843750000000003,
+            "sensitivity": "med"
+          },
+          "siren": {
+            "enabled": false,
+            "action": "reduce",
+            "level": 0.15,
+            "threshold": 0.10937500000000001,
+            "sensitivity": "med"
+          },
+          "baby_cry": {
+            "enabled": false,
+            "action": "reduce",
+            "level": 0.15,
+            "threshold": 0.05,
+            "sensitivity": "med"
+          },
+          "glass_break": {
+            "enabled": true,
+            "action": "reduce",
+            "level": 0.15,
+            "threshold": 0.14843750000000003,
+            "sensitivity": "med"
+          }
+        },
+        "preDelayMs": 0,
+        "guard": true,
+        "overlay": true
+      },
+      "targetGain": null,
+      "dspDelaySamples": 512,
+      "direct": {
+        "sourceMarkerAudioSec": [
+          1.8420208333333334,
+          2.2920208333333334,
+          2.742020833333333,
+          3.1920208333333333,
+          3.6420208333333335,
+          4.092020833333334,
+          4.542020833333333
+        ],
+        "referenceMarkerAudioSec": [
+          1.9220000000000002,
+          2.3720000000000003,
+          2.822,
+          3.2720000000000002,
+          3.7220000000000004,
+          4.172000000000001,
+          4.622
+        ],
+        "outputClockStart": {
+          "contextTime": 1.1177919999999997,
+          "wallMs": 1794999635081.2,
+          "baseLatencyMs": 10,
+          "outputLatencyMs": 40,
+          "sampleRate": 48000,
+          "state": "running"
+        },
+        "outputClockEnd": {
+          "contextTime": 5.027926,
+          "wallMs": 1794999638991.3,
+          "baseLatencyMs": 10,
+          "outputLatencyMs": 40,
+          "sampleRate": 48000,
+          "state": "running"
+        },
+        "referenceClockStart": {
+          "contextTime": 1.2146640000000002,
+          "wallMs": 1794999635081.3,
+          "baseLatencyMs": 10,
+          "outputLatencyMs": 48,
+          "sampleRate": 48000,
+          "state": "running"
+        },
+        "referenceClockEnd": {
+          "contextTime": 5.12486,
+          "wallMs": 1794999638991.4001,
+          "baseLatencyMs": 10,
+          "outputLatencyMs": 48,
+          "sampleRate": 48000,
+          "state": "running"
+        },
+        "markerMinusReferenceMs": [
+          16.8547,
+          16.8547,
+          16.8547,
+          16.8547,
+          16.8547,
+          16.8547,
+          16.8547
+        ],
+        "medianMs": 16.854736328125,
+        "wasapi": {
+          "sampleRate": 48000,
+          "testOnsetsMs": [
+            736.875,
+            1186.875,
+            1636.875,
+            2086.875,
+            2536.875,
+            2986.875,
+            3436.875
+          ],
+          "controlOnsetsMs": [
+            716.8333333333334,
+            1166.8333333333335,
+            1616.8333333333333,
+            2066.8333333333335,
+            2516.8333333333335,
+            2966.833333333333,
+            3416.8333333333335
+          ],
+          "testMinusControlMs": [
+            20.04166666666663,
+            20.041666666666515,
+            20.041666666666742,
+            20.041666666666515,
+            20.041666666666515,
+            20.04166666666697,
+            20.041666666666515
+          ],
+          "medianMs": 20.041666666666515
+        }
+      },
+      "captured": {
+        "sourceMarkerAudioSec": [
+          3.4422291666666665,
+          3.8922291666666666,
+          4.342229166666667,
+          4.792229166666667,
+          5.242229166666666,
+          5.6922291666666665,
+          6.142229166666667
+        ],
+        "referenceMarkerAudioSec": [
+          10.140666666666666,
+          10.590666666666666,
+          11.040666666666667,
+          11.490666666666666,
+          11.940666666666667,
+          12.390666666666666,
+          12.840666666666667
+        ],
+        "outputClockStart": {
+          "contextTime": 2.6408310000000004,
+          "wallMs": 1794999643294.0999,
+          "baseLatencyMs": 10,
+          "outputLatencyMs": 40,
+          "sampleRate": 48000,
+          "state": "running"
+        },
+        "outputClockEnd": {
+          "contextTime": 6.559843,
+          "wallMs": 1794999647213.2,
+          "baseLatencyMs": 10,
+          "outputLatencyMs": 40,
+          "sampleRate": 48000,
+          "state": "running"
+        },
+        "referenceClockStart": {
+          "contextTime": 9.434854,
+          "wallMs": 1794999643301.5,
+          "baseLatencyMs": 10,
+          "outputLatencyMs": 48,
+          "sampleRate": 48000,
+          "state": "running"
+        },
+        "referenceClockEnd": {
+          "contextTime": 13.344881,
+          "wallMs": 1794999647211.5,
+          "baseLatencyMs": 10,
+          "outputLatencyMs": 48,
+          "sampleRate": 48000,
+          "state": "running"
+        },
+        "markerMinusReferenceMs": [
+          88.3005,
+          88.3005,
+          88.3005,
+          88.3005,
+          88.3005,
+          88.3005,
+          88.3005
+        ],
+        "medianMs": 88.300537109375,
+        "wasapi": {
+          "sampleRate": 48000,
+          "testOnsetsMs": [
+            725.2291666666667,
+            855.5833333333334,
+            1175.2291666666667,
+            1305.5833333333333,
+            1625.2291666666667,
+            1755.5833333333333,
+            2075.2291666666665,
+            2205.583333333333,
+            2525.2291666666665,
+            2655.5833333333335,
+            2975.229166666667,
+            3105.583333333333,
+            3425.2291666666665,
+            3555.5833333333335
+          ],
+          "controlOnsetsMs": [
+            725.5,
+            1175.5,
+            1625.5,
+            2075.5,
+            2525.5,
+            2975.5,
+            3425.5
+          ],
+          "testMinusControlMs": [],
+          "medianMs": null
+        }
+      },
+      "addedBrowserMs": 71.44580078125,
+      "addedWasapiMs": null
+    },
+    {
+      "chromium": "157.0.8103.79",
+      "settings": {
+        "preset": "startle",
+        "rules": {
+          "scream": {
+            "enabled": true,
+            "action": "reduce",
+            "level": 0.15,
+            "threshold": 0.05,
+            "sensitivity": "med"
+          },
+          "gunshot": {
+            "enabled": true,
+            "action": "reduce",
+            "level": 0.15,
+            "threshold": 0.26171875000000006,
+            "sensitivity": "med"
+          },
+          "explosion": {
+            "enabled": true,
+            "action": "reduce",
+            "level": 0.15,
+            "threshold": 0.19921875000000003,
+            "sensitivity": "med"
+          },
+          "chewing": {
+            "enabled": false,
+            "action": "reduce",
+            "level": 0.15,
+            "threshold": 0.14843750000000003,
+            "sensitivity": "med"
+          },
+          "dog_bark": {
+            "enabled": false,
+            "action": "reduce",
+            "level": 0.15,
+            "threshold": 0.14843750000000003,
+            "sensitivity": "med"
+          },
+          "siren": {
+            "enabled": false,
+            "action": "reduce",
+            "level": 0.15,
+            "threshold": 0.10937500000000001,
+            "sensitivity": "med"
+          },
+          "baby_cry": {
+            "enabled": false,
+            "action": "reduce",
+            "level": 0.15,
+            "threshold": 0.05,
+            "sensitivity": "med"
+          },
+          "glass_break": {
+            "enabled": true,
+            "action": "reduce",
+            "level": 0.15,
+            "threshold": 0.14843750000000003,
+            "sensitivity": "med"
+          }
+        },
+        "preDelayMs": 0,
+        "guard": true,
+        "overlay": true
+      },
+      "targetGain": null,
+      "dspDelaySamples": 512,
+      "direct": {
+        "sourceMarkerAudioSec": [
+          1.8720208333333332,
+          2.322020833333333,
+          2.7720208333333334,
+          3.222020833333333,
+          3.6720208333333333,
+          4.122020833333333,
+          4.572020833333333
+        ],
+        "referenceMarkerAudioSec": [
+          1.9620000000000002,
+          2.4120000000000004,
+          2.862,
+          3.3120000000000003,
+          3.7620000000000005,
+          4.212,
+          4.662000000000001
+        ],
+        "outputClockStart": {
+          "contextTime": 1.138297,
+          "wallMs": 1794999651235.4,
+          "baseLatencyMs": 10,
+          "outputLatencyMs": 40,
+          "sampleRate": 48000,
+          "state": "running"
+        },
+        "outputClockEnd": {
+          "contextTime": 5.067896,
+          "wallMs": 1794999655165,
+          "baseLatencyMs": 10,
+          "outputLatencyMs": 40,
+          "sampleRate": 48000,
+          "state": "running"
+        },
+        "referenceClockStart": {
+          "contextTime": 1.245306,
+          "wallMs": 1794999651235.4,
+          "baseLatencyMs": 10,
+          "outputLatencyMs": 48,
+          "sampleRate": 48000,
+          "state": "running"
+        },
+        "referenceClockEnd": {
+          "contextTime": 5.174982,
+          "wallMs": 1794999655165.0999,
+          "baseLatencyMs": 10,
+          "outputLatencyMs": 48,
+          "sampleRate": 48000,
+          "state": "running"
+        },
+        "markerMinusReferenceMs": [
+          17.0068,
+          17.0068,
+          17.0068,
+          17.0068,
+          17.0068,
+          17.0068,
+          17.0068
+        ],
+        "medianMs": 17.0068359375,
+        "wasapi": {
+          "sampleRate": 48000,
+          "testOnsetsMs": [
+            746.875,
+            1196.875,
+            1646.875,
+            2096.875,
+            2546.875,
+            2996.875,
+            3446.875
+          ],
+          "controlOnsetsMs": [
+            726.8333333333334,
+            1176.8333333333335,
+            1626.8333333333333,
+            2076.8333333333335,
+            2526.8333333333335,
+            2976.8333333333335,
+            3426.833333333333
+          ],
+          "testMinusControlMs": [
+            20.04166666666663,
+            20.041666666666515,
+            20.041666666666742,
+            20.041666666666515,
+            20.041666666666515,
+            20.041666666666515,
+            20.04166666666697
+          ],
+          "medianMs": 20.041666666666515
+        }
+      },
+      "captured": {
+        "sourceMarkerAudioSec": [
+          3.4225625,
+          3.8725625,
+          4.3225625,
+          4.7725625,
+          5.2225625,
+          5.6725625,
+          6.122583333333333
+        ],
+        "referenceMarkerAudioSec": [
+          10.180666666666667,
+          10.630666666666666,
+          11.080666666666668,
+          11.530666666666667,
+          11.980666666666668,
+          12.430666666666667,
+          12.880666666666666
+        ],
+        "outputClockStart": {
+          "contextTime": 2.610478,
+          "wallMs": 1794999659457.4,
+          "baseLatencyMs": 10,
+          "outputLatencyMs": 40,
+          "sampleRate": 48000,
+          "state": "running"
+        },
+        "outputClockEnd": {
+          "contextTime": 6.538111,
+          "wallMs": 1794999663385,
+          "baseLatencyMs": 10,
+          "outputLatencyMs": 40,
+          "sampleRate": 48000,
+          "state": "running"
+        },
+        "referenceClockStart": {
+          "contextTime": 9.47486,
+          "wallMs": 1794999659465,
+          "baseLatencyMs": 10,
+          "outputLatencyMs": 48,
+          "sampleRate": 48000,
+          "state": "running"
+        },
+        "referenceClockEnd": {
+          "contextTime": 13.395036000000001,
+          "wallMs": 1794999663385.0999,
+          "baseLatencyMs": 10,
+          "outputLatencyMs": 48,
+          "sampleRate": 48000,
+          "state": "running"
+        },
+        "markerMinusReferenceMs": [
+          98.7209,
+          98.7209,
+          98.7209,
+          98.7209,
+          98.7209,
+          98.7209,
+          98.7419
+        ],
+        "medianMs": 98.720947265625,
+        "wasapi": {
+          "sampleRate": 48000,
+          "testOnsetsMs": [
+            715.8958333333333,
+            845.9375,
+            1165.8958333333333,
+            1295.9583333333333,
+            1615.8958333333333,
+            1745.9583333333333,
+            2065.8958333333335,
+            2195.9583333333335,
+            2515.8958333333335,
+            2645.958333333333,
+            2965.895833333333,
+            3095.9583333333335,
+            3415.8958333333335,
+            3545.9583333333335
+          ],
+          "controlOnsetsMs": [
+            715.5,
+            1165.5,
+            1615.5,
+            2065.5,
+            2515.5,
+            2965.5,
+            3415.5
+          ],
+          "testMinusControlMs": [],
+          "medianMs": null
+        }
+      },
+      "addedBrowserMs": 81.714111328125,
+      "addedWasapiMs": null
+    },
+    {
+      "chromium": "157.0.8103.79",
+      "settings": {
+        "preset": "startle",
+        "rules": {
+          "scream": {
+            "enabled": true,
+            "action": "reduce",
+            "level": 0.15,
+            "threshold": 0.05,
+            "sensitivity": "med"
+          },
+          "gunshot": {
+            "enabled": true,
+            "action": "reduce",
+            "level": 0.15,
+            "threshold": 0.26171875000000006,
+            "sensitivity": "med"
+          },
+          "explosion": {
+            "enabled": true,
+            "action": "reduce",
+            "level": 0.15,
+            "threshold": 0.19921875000000003,
+            "sensitivity": "med"
+          },
+          "chewing": {
+            "enabled": false,
+            "action": "reduce",
+            "level": 0.15,
+            "threshold": 0.14843750000000003,
+            "sensitivity": "med"
+          },
+          "dog_bark": {
+            "enabled": false,
+            "action": "reduce",
+            "level": 0.15,
+            "threshold": 0.14843750000000003,
+            "sensitivity": "med"
+          },
+          "siren": {
+            "enabled": false,
+            "action": "reduce",
+            "level": 0.15,
+            "threshold": 0.10937500000000001,
+            "sensitivity": "med"
+          },
+          "baby_cry": {
+            "enabled": false,
+            "action": "reduce",
+            "level": 0.15,
+            "threshold": 0.05,
+            "sensitivity": "med"
+          },
+          "glass_break": {
+            "enabled": true,
+            "action": "reduce",
+            "level": 0.15,
+            "threshold": 0.14843750000000003,
+            "sensitivity": "med"
+          }
+        },
+        "preDelayMs": 0,
+        "guard": true,
+        "overlay": true
+      },
+      "targetGain": null,
+      "dspDelaySamples": 512,
+      "direct": {
+        "sourceMarkerAudioSec": [
+          1.9120208333333333,
+          2.3620208333333332,
+          2.8120208333333334,
+          3.262020833333333,
+          3.7120208333333333,
+          4.162020833333333,
+          4.612020833333333
+        ],
+        "referenceMarkerAudioSec": [
+          2.0020000000000002,
+          2.4520000000000004,
+          2.902,
+          3.3520000000000003,
+          3.8020000000000005,
+          4.252000000000001,
+          4.702
+        ],
+        "outputClockStart": {
+          "contextTime": 1.177968,
+          "wallMs": 1794999668231.7002,
+          "baseLatencyMs": 10,
+          "outputLatencyMs": 40,
+          "sampleRate": 48000,
+          "state": "running"
+        },
+        "outputClockEnd": {
+          "contextTime": 5.108388000000001,
+          "wallMs": 1794999672162.1,
+          "baseLatencyMs": 10,
+          "outputLatencyMs": 40,
+          "sampleRate": 48000,
+          "state": "running"
+        },
+        "referenceClockStart": {
+          "contextTime": 1.29465,
+          "wallMs": 1794999668241.8,
+          "baseLatencyMs": 10,
+          "outputLatencyMs": 48,
+          "sampleRate": 48000,
+          "state": "running"
+        },
+        "referenceClockEnd": {
+          "contextTime": 5.21486,
+          "wallMs": 1794999672162.1,
+          "baseLatencyMs": 10,
+          "outputLatencyMs": 48,
+          "sampleRate": 48000,
+          "state": "running"
+        },
+        "markerMinusReferenceMs": [
+          16.4929,
+          16.4929,
+          16.4929,
+          16.4929,
+          16.4929,
+          16.4929,
+          16.4929
+        ],
+        "medianMs": 16.492919921875,
+        "wasapi": {
+          "sampleRate": 48000,
+          "testOnsetsMs": [
+            746.875,
+            1196.875,
+            1646.875,
+            2096.875,
+            2546.875,
+            2996.875,
+            3446.875
+          ],
+          "controlOnsetsMs": [
+            726.8333333333334,
+            1176.8333333333335,
+            1626.8333333333333,
+            2076.8333333333335,
+            2526.8333333333335,
+            2976.8333333333335,
+            3426.833333333333
+          ],
+          "testMinusControlMs": [
+            20.04166666666663,
+            20.041666666666515,
+            20.041666666666742,
+            20.041666666666515,
+            20.041666666666515,
+            20.041666666666515,
+            20.04166666666697
+          ],
+          "medianMs": 20.041666666666515
+        }
+      },
+      "captured": {
+        "sourceMarkerAudioSec": [
+          3.4431458333333333,
+          3.8931458333333335,
+          4.343145833333334,
+          4.793166666666667,
+          5.2431875,
+          5.6931875,
+          6.143208333333333
+        ],
+        "referenceMarkerAudioSec": [
+          10.351333333333333,
+          10.801333333333332,
+          11.251333333333333,
+          11.701333333333332,
+          12.151333333333334,
+          12.601333333333333,
+          13.051333333333332
+        ],
+        "outputClockStart": {
+          "contextTime": 2.628882,
+          "wallMs": 1794999676582.9001,
+          "baseLatencyMs": 10,
+          "outputLatencyMs": 40,
+          "sampleRate": 48000,
+          "state": "running"
+        },
+        "outputClockEnd": {
+          "contextTime": 6.560975,
+          "wallMs": 1794999680515.1,
+          "baseLatencyMs": 10,
+          "outputLatencyMs": 40,
+          "sampleRate": 48000,
+          "state": "running"
+        },
+        "referenceClockStart": {
+          "contextTime": 9.634585999999999,
+          "wallMs": 1794999676581.8,
+          "baseLatencyMs": 10,
+          "outputLatencyMs": 48,
+          "sampleRate": 48000,
+          "state": "running"
+        },
+        "referenceClockEnd": {
+          "contextTime": 13.564772000000001,
+          "wallMs": 1794999680511.9,
+          "baseLatencyMs": 10,
+          "outputLatencyMs": 48,
+          "sampleRate": 48000,
+          "state": "running"
+        },
+        "markerMinusReferenceMs": [
+          98.8098,
+          98.8098,
+          98.8098,
+          98.8306,
+          98.8513,
+          98.8513,
+          98.8723
+        ],
+        "medianMs": 98.83056640625,
+        "wasapi": {
+          "sampleRate": 48000,
+          "testOnsetsMs": [
+            725.8958333333333,
+            856.5,
+            1175.8958333333333,
+            1306.5,
+            1625.8958333333333,
+            1756.5,
+            2075.8958333333335,
+            2205.9166666666665,
+            2525.895833333333,
+            2655.9375,
+            2975.8958333333335,
+            3105.9375,
+            3425.895833333333,
+            3555.9375
+          ],
+          "controlOnsetsMs": [
+            726.1666666666666,
+            1176.1666666666665,
+            1626.1666666666667,
+            2076.1666666666665,
+            2526.1666666666665,
+            2976.166666666667,
+            3426.1666666666665
+          ],
+          "testMinusControlMs": [],
+          "medianMs": null
+        }
+      },
+      "addedBrowserMs": 82.337646484375,
+      "addedWasapiMs": null
+    }
+  ],
+  "medianAddedBrowserMs": 81.714111328125,
+  "medianAddedWasapiMs": null,
+  "completeWasapiProfiles": 0,
+  "gates": {
+    "pairedThreeProfiles": false,
+    "medianAtMost100Ms": false
+  }
+}

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'">
+<title>원본과 비교 듣기 · Selective Hush</title>
+<style>
+:root { color-scheme:light; font:16px/1.55 "Malgun Gothic", "DM Sans", sans-serif; color:#173029; background:#f6f7f3 }
+* { box-sizing:border-box }
+body { margin:0 }
+main { max-width:49rem; margin:clamp(1rem,6vh,4rem) auto; padding:0 1.3rem 2rem }
+h1 { font-size:clamp(1.65rem,5vw,2.5rem); margin:0 }
+h2 { font-size:1.02rem; margin:1.4rem 0 .45rem }
+p { color:#3e534b; margin:.6rem 0 1rem }
+.controls { display:flex; flex-wrap:wrap; gap:.45rem; align-items:center }
+button { font:inherit; border:1px solid #8b9d93; background:white; color:inherit; border-radius:.45rem; padding:.38rem .78rem; cursor:pointer }
+button[aria-pressed=true], #play { background:#164e3b; color:#fff; border-color:#164e3b }
+button:focus-visible,input:focus-visible { outline:3px solid #cf791d; outline-offset:2px }
+canvas { width:100%; height:5.2rem; display:block; margin-top:1.5rem; background:#e1e8df; border-radius:.4rem }
+input[type=range] { accent-color:#225e48 }
+#seek { width:100%; display:block; margin:.4rem 0 }
+.time { margin-bottom:.8rem; color:#405348; font-variant-numeric:tabular-nums }
+small,a { color:#466154 }
+</style>
+<main>
+<h1>원본과 비교 듣기</h1>
+<p>재생 중 아래 버튼을 누르면 같은 시점의 소리로 전환됩니다. 목표음이 헷갈리면 먼저 ‘효과음만’을 들어 보세요.</p>
+<h2>장면</h2><div class="controls" id="scenes" role="group" aria-label="장면 선택"></div>
+<canvas id="wave" width="900" height="94" aria-label="세 효과음 원본의 시간별 최대 진폭"></canvas>
+<input id="seek" type="range" min="0" max="3.999" step=".01" value="0" aria-label="재생 위치">
+<div class="time"><output id="clock">0.00 / 4.00초</output> · 효과음 위치</div>
+<div class="controls"><button type="button" id="play">반복 재생</button><button type="button" id="attack">첫 소리 직전으로</button>
+<label>음량 <input id="vol" type="range" min="0" max="1" step=".01" value=".55"></label></div>
+<h2>실제 Chrome 출력</h2><div class="controls" id="outputs" role="group" aria-label="Chrome 출력"></div>
+<h2>녹음할 때 사용한 개별 음원</h2><div class="controls" id="stems" role="group" aria-label="원본 성분"></div>
+<p id="note" aria-live="polite"></p>
+<small>각 장면은 4초입니다. 모든 음원에 같은 재생 음량을 적용합니다. 실제 출력은 같은 입력을 재생한 별도 Chrome 녹음입니다. <a href="SOURCES.md">음원 출처</a> · <a href="report.md">실측 보고서</a></small>
+</main>
+<script>
+const cases=__AUDIO_DATA__;
+const $=id=>document.getElementById(id);
+let scene=0, track='원본', ctx, master, bank, epoch=0, position=0, session=0, pending=false;
+const players=new Map(), cached=new Map();
+const lastTime=()=>players.size ? (ctx.currentTime-epoch+4)%4 : position;
+function choice(parent,label,active,handler){
+  const b=document.createElement('button');b.type='button';b.textContent=label;b.setAttribute('aria-pressed',String(active));
+  b.onclick=handler;parent.append(b);
+}
+function labels(){
+  $('scenes').replaceChildren();$('outputs').replaceChildren();$('stems').replaceChildren();
+  cases.forEach((s,i)=>choice($('scenes'),s.title,i===scene,async()=>{
+    if(i===scene)return;const running=players.size>0||pending;stop();scene=i;bank=null;position=0;track='원본';labels();draw();if(running)await start();
+  }));
+  for(const name of Object.keys(cases[scene].tracks))choice($(name==='효과음만'||name==='대사·음악만'?'stems':'outputs'),name,name===track,()=>{
+    track=name;
+    if(ctx)for(const [key,{gain}] of players){gain.gain.cancelScheduledValues(ctx.currentTime);gain.gain.setTargetAtTime(key===track?1:0,ctx.currentTime,.003);}
+    labels();
+  });
+  $('note').textContent=track.startsWith('등록한')?'다른 효과음도 그대로 재생됩니다. 이 녹음에서는 해당 효과음의 단독 WAV 한 개를 등록했습니다.':
+    track==='대사·음악만'?'세 효과음이 완전히 빠졌을 때 원하는 배경을 들을 수 있습니다.':
+    track==='효과음만'?'같은 장면의 총성·포격·탄피 원본을 함께 듣습니다.':'총성·폭음·파편 세 항목을 동시에 조절한 출력과 원본을 비교할 수 있습니다.';
+}
+function draw(){
+  const canvas=$('wave'), g=canvas.getContext('2d'), bins=cases[scene].effectsEnvelope, t=lastTime();
+  g.clearRect(0,0,canvas.width,canvas.height);g.fillStyle='#48735d';
+  bins.forEach((v,i)=>{const h=Math.max(1,v*.86);g.fillRect(i*3,(94-h)/2,2.5,h);});
+  g.fillStyle='#954213';g.fillRect(t/4*canvas.width,0,3,94);
+  $('clock').value=t.toFixed(2)+' / 4.00초';$('seek').value=String(t);
+}
+function stop(){
+  position=lastTime();session++;pending=false;
+  for(const {src,gain} of players.values()){src.stop();src.disconnect();gain.disconnect();}
+  players.clear();$('play').textContent='반복 재생';draw();
+}
+async function start(){
+  const token=++session,current=scene;pending=true;$('play').textContent='준비 중…';
+  try {
+    ctx??=new AudioContext({latencyHint:'interactive'});await ctx.resume();
+    if(!master){master=ctx.createGain();master.gain.value=Number($('vol').value);master.connect(ctx.destination);}
+    if(!cached.has(current))cached.set(current,Promise.all(Object.entries(cases[current].tracks).map(async([name,data])=>{
+      const bytes=Uint8Array.from(atob(data),c=>c.charCodeAt(0));
+      return [name,await ctx.decodeAudioData(bytes.buffer)];
+    })));
+    const decoded=await cached.get(current);if(token!==session)return;
+    bank=decoded;const when=ctx.currentTime+.02;epoch=when-position;
+    for(const [name,buf] of bank){
+      const src=ctx.createBufferSource(), gain=ctx.createGain();src.buffer=buf;src.loop=true;src.loopEnd=4;
+      gain.gain.value=name===track?1:0;src.connect(gain).connect(master);src.start(when,position);players.set(name,{src,gain});
+    }
+    pending=false;$('play').textContent='일시 정지';
+  } catch(e){if(token!==session)return;stop();cached.delete(current);$('note').textContent='음원을 열 수 없습니다. Chrome에서 이 HTML 파일을 다시 열어 주세요.';}
+}
+function seek(t){const running=players.size>0||pending;stop();position=t;draw();if(running)void start();}
+$('play').onclick=()=>{if(players.size||pending)stop();else void start()};
+$('attack').onclick=()=>seek(Math.max(0,cases[scene].first-.14));
+$('seek').oninput=e=>seek(Number(e.target.value));
+$('vol').oninput=e=>{if(master)master.gain.setTargetAtTime(Number(e.target.value),ctx.currentTime,.008)};
+labels();draw();setInterval(()=>{if(players.size)draw()},70);
+</script>
+</html>

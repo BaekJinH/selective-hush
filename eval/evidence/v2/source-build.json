@@ -1,0 +1,8 @@
+{
+  "sourceCommit": "d9b5bdbb90ccd45ae2cd94b9e5393d7a01c206a7",
+  "method": "Git archive of frozen extension/build sources; offline frozen-lockfile install; full build with TypeScript checks; no fixture files exported",
+  "packageBytes": 7381622,
+  "archiveSha256": "d1dfb455ad2b9cb3f446d57cdc2fc38b22db5dfcb9a230a85ce29607656a0fff",
+  "deliveredSha256": "d1dfb455ad2b9cb3f446d57cdc2fc38b22db5dfcb9a230a85ce29607656a0fff",
+  "byteIdentical": true
+}

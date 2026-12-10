@@ -1,0 +1,2307 @@
+{
+  "inputs": "all feasible preregistered r5 supplemental gunshots over conversation, development only",
+  "sha256": {
+    "default_ckpt.pt": "e21e7db0f5667f6f8d7e6492500f11930ac53702248765ed428c33334c39bba6",
+    "default_config.json": "709884970814541886d91a0a0cbdf02b7dbcbac33b91ce246b2bb505db36d06f",
+    "src/training/dcc_tf.py": "83c70affc64904327633e9ae175d1fb1172a7f1826bba8045ee483d4784e1083",
+    "Waveformer.py": "34cc7fb3e98ce6988bb764c9405566be718148eaa3640ba1f0530df7aea4eb9a",
+    "speechbrain-transformer.py": "d2ac72bf3681180129efd475ecfcfc9315cb2787aee4716040742f9fa59a974b"
+  },
+  "manifestSha256": "ac512ef52f27604f41439aa8907573f35f41b5f4b632bae0b1da14d3a37ac9f9",
+  "backend": "PyTorch 2.13.0+cu126 CPU, 1 intra/inter-op thread",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "secondsAudio": 77.364875,
+  "secondsForward": 52.387161699996796,
+  "forwardRTF": 0.6771440101208306,
+  "stats": "unweighted per-file median unless field states Count or total",
+  "computed": {
+    "mute": {
+      "targetCoefficient": 0.5492318449765605,
+      "targetDb": -5.207858783466318,
+      "speechCoefficient": 0.8368210972545895,
+      "speechDb": -1.5493740745825257,
+      "errorRelativeToBedDb": -4.047263861312405,
+      "errorRelativeToUnprocessedDb": -3.0904667190840738,
+      "unexplainedRelativeToBedDb": -10.194429012818192,
+      "outsideEventErrorRelativeToBedDb": -32.00016941170636,
+      "overFullScaleSamples": 0.0,
+      "speechWithin1dBCount": 6,
+      "targetAtLeast6dBQuieterCount": 7,
+      "totalOverFullScaleSamples": 1,
+      "targetWithin3DbOfRequest": null
+    },
+    "reduce15": {
+      "targetCoefficient": 0.6168463650438298,
+      "targetDb": -4.198162609757004,
+      "speechCoefficient": 0.8612990653248084,
+      "speechDb": -1.2983027087425698,
+      "errorRelativeToBedDb": -5.458884946489409,
+      "errorRelativeToUnprocessedDb": -3.090467582322167,
+      "unexplainedRelativeToBedDb": -11.60604911558922,
+      "outsideEventErrorRelativeToBedDb": -33.4117908974205,
+      "overFullScaleSamples": 0.0,
+      "speechWithin1dBCount": 7,
+      "targetAtLeast6dBQuieterCount": 6,
+      "totalOverFullScaleSamples": 1,
+      "targetWithin3DbOfRequest": 0
+    },
+    "unity": {
+      "targetCoefficient": 1.0000000609744772,
+      "targetDb": 5.296175639422972e-07,
+      "speechCoefficient": 1.0000000660687345,
+      "speechDb": 5.738657124108496e-07,
+      "errorRelativeToBedDb": -77.0442318959339,
+      "errorRelativeToUnprocessedDb": null,
+      "unexplainedRelativeToBedDb": -77.04432519721321,
+      "outsideEventErrorRelativeToBedDb": -240.0,
+      "overFullScaleSamples": 0.0,
+      "speechWithin1dBCount": 16,
+      "targetAtLeast6dBQuieterCount": 0,
+      "totalOverFullScaleSamples": 0,
+      "targetWithin3DbOfRequest": 16
+    },
+    "boost150": {
+      "targetCoefficient": 1.2253770456492519,
+      "targetDb": 1.765245785268382,
+      "speechCoefficient": 1.08160077795678,
+      "speechDb": 0.6810374752294978,
+      "errorRelativeToBedDb": -10.067868525617069,
+      "errorRelativeToUnprocessedDb": -3.090443252035193,
+      "unexplainedRelativeToBedDb": -16.215043104668048,
+      "outsideEventErrorRelativeToBedDb": -38.02076932498598,
+      "overFullScaleSamples": 5.0,
+      "speechWithin1dBCount": 12,
+      "targetAtLeast6dBQuieterCount": 0,
+      "totalOverFullScaleSamples": 209,
+      "targetWithin3DbOfRequest": 12
+    },
+    "boost200": {
+      "targetCoefficient": 1.4507587792068155,
+      "targetDb": 3.2314786246698395,
+      "speechCoefficient": 1.1631940048575102,
+      "speechDb": 1.3119963651461788,
+      "errorRelativeToBedDb": -4.0472674606121455,
+      "errorRelativeToUnprocessedDb": -3.0904529195273764,
+      "unexplainedRelativeToBedDb": -10.194440423667238,
+      "outsideEventErrorRelativeToBedDb": -32.00016941170636,
+      "overFullScaleSamples": 17.0,
+      "speechWithin1dBCount": 7,
+      "targetAtLeast6dBQuieterCount": 0,
+      "totalOverFullScaleSamples": 1044,
+      "targetWithin3DbOfRequest": 9
+    }
+  },
+  "masked": {
+    "mute": {
+      "targetCoefficient": 0.54034264350524,
+      "targetDb": -5.346851867050218,
+      "speechCoefficient": 0.8927730792305222,
+      "speechDb": -0.9852020160344134,
+      "errorRelativeToBedDb": -3.9391179260328215,
+      "errorRelativeToUnprocessedDb": -3.3187083387484813,
+      "unexplainedRelativeToBedDb": -10.219675146017519,
+      "outsideEventErrorRelativeToBedDb": -35.11129496373725,
+      "overFullScaleSamples": 0.0,
+      "speechWithin1dBCount": 8,
+      "targetAtLeast6dBQuieterCount": 7,
+      "totalOverFullScaleSamples": 0,
+      "targetWithin3DbOfRequest": null
+    },
+    "reduce15": {
+      "targetCoefficient": 0.609290543793207,
+      "targetDb": -4.3036458038374885,
+      "speechCoefficient": 0.908858337860645,
+      "speechDb": -0.8300926545293789,
+      "errorRelativeToBedDb": -5.350737971991607,
+      "errorRelativeToUnprocessedDb": -3.3187106600434997,
+      "unexplainedRelativeToBedDb": -11.631293290964575,
+      "outsideEventErrorRelativeToBedDb": -36.522916449451394,
+      "overFullScaleSamples": 0.0,
+      "speechWithin1dBCount": 9,
+      "targetAtLeast6dBQuieterCount": 6,
+      "totalOverFullScaleSamples": 0,
+      "targetWithin3DbOfRequest": 0
+    },
+    "unity": {
+      "targetCoefficient": 1.0000000609744772,
+      "targetDb": 5.296175639422972e-07,
+      "speechCoefficient": 1.0000000660687345,
+      "speechDb": 5.738657124108496e-07,
+      "errorRelativeToBedDb": -77.0442318959339,
+      "errorRelativeToUnprocessedDb": null,
+      "unexplainedRelativeToBedDb": -77.04432519721321,
+      "outsideEventErrorRelativeToBedDb": -240.0,
+      "overFullScaleSamples": 0.0,
+      "speechWithin1dBCount": 16,
+      "targetAtLeast6dBQuieterCount": 0,
+      "totalOverFullScaleSamples": 0,
+      "targetWithin3DbOfRequest": 16
+    },
+    "boost150": {
+      "targetCoefficient": 1.229821646384912,
+      "targetDb": 1.7968312992765354,
+      "speechCoefficient": 1.0536256655317515,
+      "speechDb": 0.45372265934783296,
+      "errorRelativeToBedDb": -9.9597402825937,
+      "errorRelativeToUnprocessedDb": -3.31865752909955,
+      "unexplainedRelativeToBedDb": -16.240324357261187,
+      "outsideEventErrorRelativeToBedDb": -41.131894877016876,
+      "overFullScaleSamples": 1.5,
+      "speechWithin1dBCount": 12,
+      "targetAtLeast6dBQuieterCount": 0,
+      "totalOverFullScaleSamples": 252,
+      "targetWithin3DbOfRequest": 11
+    },
+    "boost200": {
+      "targetCoefficient": 1.4596479806781366,
+      "targetDb": 3.2849303002483303,
+      "speechCoefficient": 1.1072431942988281,
+      "speechDb": 0.8848451929585159,
+      "errorRelativeToBedDb": -3.9391333148096037,
+      "errorRelativeToUnprocessedDb": -3.3186768471006376,
+      "unexplainedRelativeToBedDb": -10.21970958438895,
+      "outsideEventErrorRelativeToBedDb": -35.11129496373725,
+      "overFullScaleSamples": 16.5,
+      "speechWithin1dBCount": 9,
+      "targetAtLeast6dBQuieterCount": 0,
+      "totalOverFullScaleSamples": 1188,
+      "targetWithin3DbOfRequest": 9
+    }
+  },
+  "files": [
+    {
+      "file": "audio/gunshot-329716.wav",
+      "pcmSha256": "bb240afba2de8169c06307c352178a6f01b868df96ee5baafca5c1575377213d",
+      "bed": "audio/conversation-62479.wav",
+      "seconds": 4.796,
+      "forwardSeconds": 2.9881615999984206,
+      "actions": {
+        "mute": {
+          "targetCoefficient": 0.9385173311822361,
+          "targetDb": -0.5511540609099761,
+          "speechCoefficient": 0.8846559752944873,
+          "speechDb": -1.064511695158722,
+          "errorRelativeToBedDb": 36.50125508266997,
+          "errorRelativeToUnprocessedDb": -0.3658919693280819,
+          "unexplainedRelativeToBedDb": 22.706510829056874,
+          "outsideEventErrorRelativeToBedDb": -38.6034825824403,
+          "overFullScaleSamples": 1
+        },
+        "reduce15": {
+          "targetCoefficient": 0.9477397407017791,
+          "targetDb": -0.46621816241929065,
+          "speechCoefficient": 0.9019572905251223,
+          "speechDb": -0.8962805336048772,
+          "errorRelativeToBedDb": 35.089633807372905,
+          "errorRelativeToUnprocessedDb": -0.3658918573752775,
+          "unexplainedRelativeToBedDb": 21.29489207754846,
+          "outsideEventErrorRelativeToBedDb": -40.01510406815444,
+          "overFullScaleSamples": 1
+        },
+        "unity": {
+          "targetCoefficient": 1.0000000613125226,
+          "targetDb": 5.325537885351775e-07,
+          "speechCoefficient": 0.9999980768320549,
+          "speechDb": -1.670444058947845e-05,
+          "errorRelativeToBedDb": -49.09833465934982,
+          "errorRelativeToUnprocessedDb": null,
+          "unexplainedRelativeToBedDb": -49.09834244835725,
+          "outsideEventErrorRelativeToBedDb": -240.0,
+          "overFullScaleSamples": 0
+        },
+        "boost150": {
+          "targetCoefficient": 1.0307414263776664,
+          "targetDb": 0.2629946212534149,
+          "speechCoefficient": 1.0576691276008388,
+          "speechDb": 0.48699655755299576,
+          "errorRelativeToBedDb": 30.480651706295045,
+          "errorRelativeToUnprocessedDb": -0.365893863316165,
+          "unexplainedRelativeToBedDb": 16.685867165317593,
+          "outsideEventErrorRelativeToBedDb": -44.624082495719925,
+          "overFullScaleSamples": 39
+        },
+        "boost200": {
+          "targetCoefficient": 1.0614827914428095,
+          "targetDb": 0.5182591571904389,
+          "speechCoefficient": 1.1153401783696224,
+          "speechDb": 0.9481469451103547,
+          "errorRelativeToBedDb": 36.50125275001488,
+          "errorRelativeToUnprocessedDb": -0.3658932339196832,
+          "unexplainedRelativeToBedDb": 22.706481088898762,
+          "outsideEventErrorRelativeToBedDb": -38.6034825824403,
+          "overFullScaleSamples": 64
+        }
+      },
+      "maskedActions": {
+        "mute": {
+          "targetCoefficient": 0.9503574635678613,
+          "targetDb": -0.44226020464756544,
+          "speechCoefficient": 0.9753579078899628,
+          "speechDb": -0.21671981117293126,
+          "errorRelativeToBedDb": 36.47778539673393,
+          "errorRelativeToUnprocessedDb": -0.3893616552641288,
+          "unexplainedRelativeToBedDb": 17.306326636526144,
+          "outsideEventErrorRelativeToBedDb": -37.34575997261671,
+          "overFullScaleSamples": 0
+        },
+        "reduce15": {
+          "targetCoefficient": 0.9578038532295602,
+          "targetDb": -0.37446840260304376,
+          "speechCoefficient": 0.9790539332312764,
+          "speechDb": -0.18386767038110666,
+          "errorRelativeToBedDb": 35.06616406210239,
+          "errorRelativeToUnprocessedDb": -0.38936160264579955,
+          "unexplainedRelativeToBedDb": 15.894709538787515,
+          "outsideEventErrorRelativeToBedDb": -38.75738145833086,
+          "overFullScaleSamples": 0
+        },
+        "unity": {
+          "targetCoefficient": 1.0000000613125226,
+          "targetDb": 5.325537885351775e-07,
+          "speechCoefficient": 0.9999980768320549,
+          "speechDb": -1.670444058947845e-05,
+          "errorRelativeToBedDb": -49.09833465934982,
+          "errorRelativeToUnprocessedDb": null,
+          "unexplainedRelativeToBedDb": -49.09834244835725,
+          "outsideEventErrorRelativeToBedDb": -240.0,
+          "overFullScaleSamples": 0
+        },
+        "boost150": {
+          "targetCoefficient": 1.0248213601848535,
+          "targetDb": 0.2129633752036787,
+          "speechCoefficient": 1.0123181613031005,
+          "speechDb": 0.10634056593347498,
+          "errorRelativeToBedDb": 30.457183029663515,
+          "errorRelativeToUnprocessedDb": -0.389362539947695,
+          "unexplainedRelativeToBedDb": 11.285661597867684,
+          "outsideEventErrorRelativeToBedDb": -43.36635988589634,
+          "overFullScaleSamples": 55
+        },
+        "boost200": {
+          "targetCoefficient": 1.0496426590571846,
+          "targetDb": 0.42082945543084443,
+          "speechCoefficient": 1.024638245774147,
+          "speechDb": 0.21141124745044673,
+          "errorRelativeToBedDb": 36.477783736818715,
+          "errorRelativeToUnprocessedDb": -0.3893622471158458,
+          "unexplainedRelativeToBedDb": 17.306281232010846,
+          "outsideEventErrorRelativeToBedDb": -37.34575997261671,
+          "overFullScaleSamples": 88
+        }
+      },
+      "lag": {
+        "lagMs": 0.0,
+        "atZero": 0.2994331430735732,
+        "atBestLag": 0.2994331430735732
+      }
+    },
+    {
+      "file": "audio/gunshot-343680.wav",
+      "pcmSha256": "c7a72ec7f26f75e840e2606b266f290fbffe47517d6b72212bc86a92f065f25e",
+      "bed": "audio/conversation-233514.wav",
+      "seconds": 8.3,
+      "forwardSeconds": 6.393208499997854,
+      "actions": {
+        "mute": {
+          "targetCoefficient": 0.8931666987568351,
+          "targetDb": -0.9813495547293654,
+          "speechCoefficient": 0.8003453402225733,
+          "speechDb": -1.9344515853819724,
+          "errorRelativeToBedDb": 0.8734497431998928,
+          "errorRelativeToUnprocessedDb": -0.5358938518945455,
+          "unexplainedRelativeToBedDb": -11.092736027009746,
+          "outsideEventErrorRelativeToBedDb": -8.982442640596503,
+          "overFullScaleSamples": 0
+        },
+        "reduce15": {
+          "targetCoefficient": 0.9091917769549621,
+          "targetDb": -0.8268900167775441,
+          "speechCoefficient": 0.8302936501003713,
+          "speechDb": -1.615365669016969,
+          "errorRelativeToBedDb": -0.5381709743821008,
+          "errorRelativeToUnprocessedDb": -0.5358939623857931,
+          "unexplainedRelativeToBedDb": -12.504355954163051,
+          "outsideEventErrorRelativeToBedDb": -10.394064126310647,
+          "overFullScaleSamples": 0
+        },
+        "unity": {
+          "targetCoefficient": 1.0000005534110152,
+          "targetDb": 4.806865672744155e-06,
+          "speechCoefficient": 1.0000007394078958,
+          "speechDb": 6.422413006042154e-06,
+          "errorRelativeToBedDb": -75.49821089821604,
+          "errorRelativeToUnprocessedDb": null,
+          "unexplainedRelativeToBedDb": -75.49835981014336,
+          "outsideEventErrorRelativeToBedDb": -240.0,
+          "overFullScaleSamples": 0
+        },
+        "boost150": {
+          "targetCoefficient": 1.0534174807381063,
+          "targetDb": 0.4520104179858874,
+          "speechCoefficient": 1.0998284390005562,
+          "speechDb": 0.8264989066867687,
+          "errorRelativeToBedDb": -5.147162274045622,
+          "errorRelativeToUnprocessedDb": -0.535891862757438,
+          "unexplainedRelativeToBedDb": -17.113347429046,
+          "outsideEventErrorRelativeToBedDb": -15.003042553876128,
+          "overFullScaleSamples": 0
+        },
+        "boost200": {
+          "targetCoefficient": 1.1068344080651964,
+          "targetDb": 0.8816530310728278,
+          "speechCoefficient": 1.1996561385932178,
+          "speechDb": 1.5811356124199052,
+          "errorRelativeToBedDb": 0.8734414736077561,
+          "errorRelativeToUnprocessedDb": -0.5358925490544929,
+          "unexplainedRelativeToBedDb": -11.092746835758966,
+          "outsideEventErrorRelativeToBedDb": -8.982442640596503,
+          "overFullScaleSamples": 0
+        }
+      },
+      "maskedActions": {
+        "mute": {
+          "targetCoefficient": 0.9306913936350928,
+          "targetDb": -0.6238860422342972,
+          "speechCoefficient": 0.8663709843515196,
+          "speechDb": -1.2459220220923326,
+          "errorRelativeToBedDb": 1.108068707890533,
+          "errorRelativeToUnprocessedDb": -0.3012748872039055,
+          "unexplainedRelativeToBedDb": -11.340785928970224,
+          "outsideEventErrorRelativeToBedDb": -9.301775934975783,
+          "overFullScaleSamples": 0
+        },
+        "reduce15": {
+          "targetCoefficient": 0.9410877676014806,
+          "targetDb": -0.5273974314011514,
+          "speechCoefficient": 0.8864154476099764,
+          "speechDb": -1.0472536815251483,
+          "errorRelativeToBedDb": -0.30355206116886185,
+          "errorRelativeToUnprocessedDb": -0.30127504917255427,
+          "unexplainedRelativeToBedDb": -12.752407571874418,
+          "outsideEventErrorRelativeToBedDb": -10.713397420689928,
+          "overFullScaleSamples": 0
+        },
+        "unity": {
+          "targetCoefficient": 1.0000005534110152,
+          "targetDb": 4.806865672744155e-06,
+          "speechCoefficient": 1.0000007394078958,
+          "speechDb": 6.422413006042154e-06,
+          "errorRelativeToBedDb": -75.49821089821604,
+          "errorRelativeToUnprocessedDb": null,
+          "unexplainedRelativeToBedDb": -75.49835981014336,
+          "outsideEventErrorRelativeToBedDb": -240.0,
+          "overFullScaleSamples": 0
+        },
+        "boost150": {
+          "targetCoefficient": 1.0346551332989773,
+          "targetDb": 0.29591233569583164,
+          "speechCoefficient": 1.066815616936083,
+          "speechDb": 0.5617872925787799,
+          "errorRelativeToBedDb": -4.912542484423111,
+          "errorRelativeToUnprocessedDb": -0.3012720731349262,
+          "unexplainedRelativeToBedDb": -17.36136728118859,
+          "outsideEventErrorRelativeToBedDb": -15.322375848255405,
+          "overFullScaleSamples": 0
+        },
+        "boost200": {
+          "targetCoefficient": 1.0693097131869393,
+          "targetDb": 0.5820702360187918,
+          "speechCoefficient": 1.133630494464271,
+          "speechDb": 1.0894303968599732,
+          "errorRelativeToBedDb": 1.1080609987854475,
+          "errorRelativeToUnprocessedDb": -0.30127302387680005,
+          "unexplainedRelativeToBedDb": -11.340776889613498,
+          "outsideEventErrorRelativeToBedDb": -9.301775934975783,
+          "overFullScaleSamples": 0
+        }
+      },
+      "lag": {
+        "lagMs": 0.0,
+        "atZero": 0.34220011978303877,
+        "atBestLag": 0.34220011978303877
+      }
+    },
+    {
+      "file": "audio/gunshot-149177.wav",
+      "pcmSha256": "792f26d2a93009d8db5ec95be84ff65dd3e4f4ebfd3b22be296fc2cfd79c7cfb",
+      "bed": "audio/conversation-67308.wav",
+      "seconds": 4.857,
+      "forwardSeconds": 3.719369699996605,
+      "actions": {
+        "mute": {
+          "targetCoefficient": 0.13919969564534704,
+          "targetDb": -17.127234285844022,
+          "speechCoefficient": 0.899787162121298,
+          "speechDb": -0.917204150051707,
+          "errorRelativeToBedDb": -9.524572920592341,
+          "errorRelativeToUnprocessedDb": -10.24771156288294,
+          "unexplainedRelativeToBedDb": -11.04477431153465,
+          "outsideEventErrorRelativeToBedDb": -44.42080816783178,
+          "overFullScaleSamples": 0
+        },
+        "reduce15": {
+          "targetCoefficient": 0.26831977950006947,
+          "targetDb": -11.42694623265055,
+          "speechCoefficient": 0.9148191191007612,
+          "speechDb": -0.7732953501909585,
+          "errorRelativeToBedDb": -10.936194425325706,
+          "errorRelativeToUnprocessedDb": -10.247711991605398,
+          "unexplainedRelativeToBedDb": -12.456396232923254,
+          "outsideEventErrorRelativeToBedDb": -45.83242965354592,
+          "overFullScaleSamples": 0
+        },
+        "unity": {
+          "targetCoefficient": 1.0000002546768303,
+          "targetDb": 2.212094559598237e-06,
+          "speechCoefficient": 1.0000002086510515,
+          "speechDb": 1.812319817537011e-06,
+          "errorRelativeToBedDb": -78.59025289365178,
+          "errorRelativeToUnprocessedDb": null,
+          "unexplainedRelativeToBedDb": -78.59029058428307,
+          "outsideEventErrorRelativeToBedDb": -240.0,
+          "overFullScaleSamples": 0
+        },
+        "boost150": {
+          "targetCoefficient": 1.4304005341925712,
+          "targetDb": 3.109153272840577,
+          "speechCoefficient": 1.0501067319159283,
+          "speechDb": 0.4246688523779567,
+          "errorRelativeToBedDb": -15.545167378598784,
+          "errorRelativeToUnprocessedDb": -10.247699627392247,
+          "unexplainedRelativeToBedDb": -17.065359535567108,
+          "outsideEventErrorRelativeToBedDb": -50.441408081111405,
+          "overFullScaleSamples": 2
+        },
+        "boost200": {
+          "targetCoefficient": 1.8608008137083116,
+          "targetDb": 5.3939977459350175,
+          "speechCoefficient": 1.1002132551808046,
+          "speechDb": 0.8295374590155785,
+          "errorRelativeToBedDb": -9.524570360817927,
+          "errorRelativeToUnprocessedDb": -10.247704581228376,
+          "unexplainedRelativeToBedDb": -11.044766047184783,
+          "outsideEventErrorRelativeToBedDb": -44.42080816783178,
+          "overFullScaleSamples": 22
+        }
+      },
+      "maskedActions": {
+        "mute": {
+          "targetCoefficient": 0.07635304355136818,
+          "targetDb": -22.343472932146014,
+          "speechCoefficient": 0.9091954679541524,
+          "speechDb": -0.826854755188781,
+          "errorRelativeToBedDb": -10.343340014974153,
+          "errorRelativeToUnprocessedDb": -11.066478657264751,
+          "unexplainedRelativeToBedDb": -11.12063056981942,
+          "outsideEventErrorRelativeToBedDb": -55.924956473587606,
+          "overFullScaleSamples": 0
+        },
+        "reduce15": {
+          "targetCoefficient": 0.21490012522018742,
+          "targetDb": -13.355266628987275,
+          "speechCoefficient": 0.9228161790586873,
+          "speechDb": -0.6976959983566612,
+          "errorRelativeToBedDb": -11.754964384763547,
+          "errorRelativeToUnprocessedDb": -11.066481951043237,
+          "unexplainedRelativeToBedDb": -12.532255584774,
+          "outsideEventErrorRelativeToBedDb": -57.33657795930174,
+          "overFullScaleSamples": 0
+        },
+        "unity": {
+          "targetCoefficient": 1.0000002546768303,
+          "targetDb": 2.212094559598237e-06,
+          "speechCoefficient": 1.0000002086510515,
+          "speechDb": 1.812319817537011e-06,
+          "errorRelativeToBedDb": -78.59025289365178,
+          "errorRelativeToUnprocessedDb": null,
+          "unexplainedRelativeToBedDb": -78.59029058428307,
+          "outsideEventErrorRelativeToBedDb": -240.0,
+          "overFullScaleSamples": 0
+        },
+        "boost150": {
+          "targetCoefficient": 1.4618238602395606,
+          "targetDb": 3.297900925289485,
+          "speechCoefficient": 1.0454025789995014,
+          "speechDb": 0.3856713432788425,
+          "errorRelativeToBedDb": -16.363884702661345,
+          "errorRelativeToUnprocessedDb": -11.066416951454809,
+          "unexplainedRelativeToBedDb": -17.14116307542968,
+          "outsideEventErrorRelativeToBedDb": -61.94555638686723,
+          "overFullScaleSamples": 3
+        },
+        "boost200": {
+          "targetCoefficient": 1.923647465802291,
+          "targetDb": 5.682509694108237,
+          "speechCoefficient": 1.090804949347951,
+          "speechDb": 0.7549419962761084,
+          "errorRelativeToBedDb": -10.343304498361592,
+          "errorRelativeToUnprocessedDb": -11.06643871877204,
+          "unexplainedRelativeToBedDb": -11.120587186663357,
+          "outsideEventErrorRelativeToBedDb": -55.924956473587606,
+          "overFullScaleSamples": 33
+        }
+      },
+      "lag": {
+        "lagMs": 0.0,
+        "atZero": 0.9528928167897573,
+        "atBestLag": 0.9528928167897573
+      }
+    },
+    {
+      "file": "audio/gunshot-404816.wav",
+      "pcmSha256": "6949d5b60ae1f83e287b19f4a0c62792a74ad1aebb30b64c2e27776354f33621",
+      "bed": "audio/conversation-233261.wav",
+      "seconds": 6.108875,
+      "forwardSeconds": 4.921704599997611,
+      "actions": {
+        "mute": {
+          "targetCoefficient": 0.8787779185699676,
+          "targetDb": -1.1224172863664281,
+          "speechCoefficient": 0.8548954175461577,
+          "speechDb": -1.3617402167971406,
+          "errorRelativeToBedDb": 15.480070632159864,
+          "errorRelativeToUnprocessedDb": -0.9378369867183866,
+          "unexplainedRelativeToBedDb": 1.5710822065795509,
+          "outsideEventErrorRelativeToBedDb": -40.63682850870108,
+          "overFullScaleSamples": 0
+        },
+        "reduce15": {
+          "targetCoefficient": 0.8969609903843995,
+          "targetDb": -0.9445288878181569,
+          "speechCoefficient": 0.8766635141232139,
+          "speechDb": -1.143341359609968,
+          "errorRelativeToBedDb": 14.068447039147408,
+          "errorRelativeToUnprocessedDb": -0.9378372339086978,
+          "unexplainedRelativeToBedDb": 0.15947803397088264,
+          "outsideEventErrorRelativeToBedDb": -42.04844999441522,
+          "overFullScaleSamples": 0
+        },
+        "unity": {
+          "targetCoefficient": 0.9999983973328526,
+          "targetDb": -1.3920601124245626e-05,
+          "speechCoefficient": 1.0000160613931999,
+          "speechDb": 0.00013950636843734727,
+          "errorRelativeToBedDb": -47.850122025080935,
+          "errorRelativeToUnprocessedDb": null,
+          "unexplainedRelativeToBedDb": -47.850220796807534,
+          "outsideEventErrorRelativeToBedDb": -240.0,
+          "overFullScaleSamples": 0
+        },
+        "boost150": {
+          "targetCoefficient": 1.0606086367142948,
+          "targetDb": 0.5111031865972846,
+          "speechCoefficient": 1.072576383316721,
+          "speechDb": 0.6085646030883234,
+          "errorRelativeToBedDb": 9.45952576603545,
+          "errorRelativeToUnprocessedDb": -0.9378290509949672,
+          "unexplainedRelativeToBedDb": -4.449339187330212,
+          "outsideEventErrorRelativeToBedDb": -46.657428421980704,
+          "overFullScaleSamples": 0
+        },
+        "boost200": {
+          "targetCoefficient": 1.1212188760957371,
+          "targetDb": 0.9938080128604376,
+          "speechCoefficient": 1.145136705240242,
+          "speechDb": 1.1771467079733113,
+          "errorRelativeToBedDb": 15.480103295823644,
+          "errorRelativeToUnprocessedDb": -0.9378324797969984,
+          "unexplainedRelativeToBedDb": 1.5711019825220094,
+          "outsideEventErrorRelativeToBedDb": -40.63682850870108,
+          "overFullScaleSamples": 0
+        }
+      },
+      "maskedActions": {
+        "mute": {
+          "targetCoefficient": 0.9459576087730868,
+          "targetDb": -0.48256650427774916,
+          "speechCoefficient": 0.8948602508054279,
+          "speechDb": -0.9648956521829144,
+          "errorRelativeToBedDb": 16.056248205181685,
+          "errorRelativeToUnprocessedDb": -0.36165941369656485,
+          "unexplainedRelativeToBedDb": 0.3593410463914427,
+          "outsideEventErrorRelativeToBedDb": -54.27245588937373,
+          "overFullScaleSamples": 0
+        },
+        "reduce15": {
+          "targetCoefficient": 0.9540637270570513,
+          "targetDb": -0.4084523091700927,
+          "speechCoefficient": 0.9106336223935937,
+          "speechDb": -0.8131263744191959,
+          "errorRelativeToBedDb": 14.644624395672752,
+          "errorRelativeToUnprocessedDb": -0.3616598773833543,
+          "unexplainedRelativeToBedDb": -1.052269488481683,
+          "outsideEventErrorRelativeToBedDb": -55.68407737508787,
+          "overFullScaleSamples": 0
+        },
+        "unity": {
+          "targetCoefficient": 0.9999983973328526,
+          "targetDb": -1.3920601124245626e-05,
+          "speechCoefficient": 1.0000160613931999,
+          "speechDb": 0.00013950636843734727,
+          "errorRelativeToBedDb": -47.850122025080935,
+          "errorRelativeToUnprocessedDb": null,
+          "unexplainedRelativeToBedDb": -47.850220796807534,
+          "outsideEventErrorRelativeToBedDb": -240.0,
+          "overFullScaleSamples": 0
+        },
+        "boost150": {
+          "targetCoefficient": 1.0270187916127351,
+          "targetDb": 0.23156780123580178,
+          "speechCoefficient": 1.0525939666870854,
+          "speechDb": 0.44521752753329125,
+          "errorRelativeToBedDb": 10.035704631047562,
+          "errorRelativeToUnprocessedDb": -0.36165018598285503,
+          "unexplainedRelativeToBedDb": -5.660820033152189,
+          "outsideEventErrorRelativeToBedDb": -60.293055802653356,
+          "overFullScaleSamples": 0
+        },
+        "boost200": {
+          "targetCoefficient": 1.054039185892619,
+          "targetDb": 0.4571351378452968,
+          "speechCoefficient": 1.1051718719809716,
+          "speechDb": 0.8685964608485064,
+          "errorRelativeToBedDb": 16.05628223144862,
+          "errorRelativeToUnprocessedDb": -0.36165354417202433,
+          "unexplainedRelativeToBedDb": 0.3595024368684779,
+          "outsideEventErrorRelativeToBedDb": -54.27245588937373,
+          "overFullScaleSamples": 0
+        }
+      },
+      "lag": {
+        "lagMs": 0.0,
+        "atZero": 0.5531627392775371,
+        "atBestLag": 0.5531627392775371
+      }
+    },
+    {
+      "file": "audio/gunshot-386758.wav",
+      "pcmSha256": "44c0e5fb7c248a0803da5c22b27bb23acb35da151954030a4c173f82ef362b2a",
+      "bed": "audio/conversation-389993.wav",
+      "seconds": 4.288,
+      "forwardSeconds": 2.7757196000020485,
+      "actions": {
+        "mute": {
+          "targetCoefficient": 0.9830938528670132,
+          "targetDb": -0.14810038930664965,
+          "speechCoefficient": 0.988183706128635,
+          "speechDb": -0.10324622683858074,
+          "errorRelativeToBedDb": 3.110241373771545,
+          "errorRelativeToUnprocessedDb": -0.14319807511598964,
+          "unexplainedRelativeToBedDb": -24.561963759242897,
+          "outsideEventErrorRelativeToBedDb": -44.00019907974862,
+          "overFullScaleSamples": 0
+        },
+        "reduce15": {
+          "targetCoefficient": 0.9856384163379475,
+          "targetDb": -0.12564755492329913,
+          "speechCoefficient": 0.9899599241191724,
+          "speechDb": -0.08764772595179214,
+          "errorRelativeToBedDb": 1.6987983806975684,
+          "errorRelativeToUnprocessedDb": -0.143197155966591,
+          "unexplainedRelativeToBedDb": -25.922255452096522,
+          "outsideEventErrorRelativeToBedDb": -45.41182056546276,
+          "overFullScaleSamples": 0
+        },
+        "unity": {
+          "targetCoefficient": 1.000057609339908,
+          "targetDb": 0.0005003739555949261,
+          "speechCoefficient": 1.0000251593988836,
+          "speechDb": 0.0002185290130451401,
+          "errorRelativeToBedDb": -39.49838199691933,
+          "errorRelativeToUnprocessedDb": null,
+          "unexplainedRelativeToBedDb": -39.49868281109498,
+          "outsideEventErrorRelativeToBedDb": -240.0,
+          "overFullScaleSamples": 0
+        },
+        "boost150": {
+          "targetCoefficient": 1.0085394875763554,
+          "targetDb": 0.07385813824958673,
+          "speechCoefficient": 1.0059458860340076,
+          "speechDb": 0.05149237724247678,
+          "errorRelativeToBedDb": -2.9111232415811243,
+          "errorRelativeToUnprocessedDb": -0.14314006986700087,
+          "unexplainedRelativeToBedDb": -30.154240631297675,
+          "outsideEventErrorRelativeToBedDb": -50.020798993028244,
+          "overFullScaleSamples": 0
+        },
+        "boost200": {
+          "targetCoefficient": 1.017021365812803,
+          "targetDb": 0.1466015354879846,
+          "speechCoefficient": 1.0118666126691318,
+          "speechDb": 0.10246532517841965,
+          "errorRelativeToBedDb": 3.109255126994225,
+          "errorRelativeToUnprocessedDb": -0.1431748579679151,
+          "unexplainedRelativeToBedDb": -24.540615424785166,
+          "outsideEventErrorRelativeToBedDb": -44.00019907974862,
+          "overFullScaleSamples": 0
+        }
+      },
+      "maskedActions": {
+        "mute": {
+          "targetCoefficient": 0.9972783018614951,
+          "targetDb": -0.0236725991267653,
+          "speechCoefficient": 0.9997142970923831,
+          "speechDb": -0.002481938490241015,
+          "errorRelativeToBedDb": 3.23019862810729,
+          "errorRelativeToUnprocessedDb": -0.023240820780244687,
+          "unexplainedRelativeToBedDb": -32.29686974306708,
+          "outsideEventErrorRelativeToBedDb": -56.52497214253954,
+          "overFullScaleSamples": 0
+        },
+        "reduce15": {
+          "targetCoefficient": 0.997695197983257,
+          "targetDb": -0.02004236167533657,
+          "speechCoefficient": 0.9997609264383581,
+          "speechDb": -0.0020768148374536036,
+          "errorRelativeToBedDb": 1.818753946517207,
+          "errorRelativeToUnprocessedDb": -0.023241590146952117,
+          "unexplainedRelativeToBedDb": -33.40675060590377,
+          "outsideEventErrorRelativeToBedDb": -57.936593628253675,
+          "overFullScaleSamples": 0
+        },
+        "unity": {
+          "targetCoefficient": 1.000057609339908,
+          "targetDb": 0.0005003739555949261,
+          "speechCoefficient": 1.0000251593988836,
+          "speechDb": 0.0002185290130451401,
+          "errorRelativeToBedDb": -39.49838199691933,
+          "errorRelativeToUnprocessedDb": null,
+          "unexplainedRelativeToBedDb": -39.49868281109498,
+          "outsideEventErrorRelativeToBedDb": -240.0,
+          "overFullScaleSamples": 0
+        },
+        "boost150": {
+          "targetCoefficient": 1.0014472630791138,
+          "targetDb": 0.01256167954594444,
+          "speechCoefficient": 1.0001805905521337,
+          "speechDb": 0.0015684479863289546,
+          "errorRelativeToBedDb": -2.791199123945345,
+          "errorRelativeToUnprocessedDb": -0.023215952231220187,
+          "unexplainedRelativeToBedDb": -36.29830185193893,
+          "outsideEventErrorRelativeToBedDb": -62.545572055819164,
+          "overFullScaleSamples": 0
+        },
+        "boost200": {
+          "targetCoefficient": 1.002836916818321,
+          "targetDb": 0.02460625991943769,
+          "speechCoefficient": 1.0003360217053838,
+          "speechDb": 0.0029181571943327706,
+          "errorRelativeToBedDb": 3.229203270162156,
+          "errorRelativeToUnprocessedDb": -0.023226714799985167,
+          "unexplainedRelativeToBedDb": -32.23790656053828,
+          "outsideEventErrorRelativeToBedDb": -56.52497214253954,
+          "overFullScaleSamples": 0
+        }
+      },
+      "lag": {
+        "lagMs": 0.0,
+        "atZero": 0.38781927212462897,
+        "atBestLag": 0.38781927212462897
+      }
+    },
+    {
+      "file": "audio/gunshot-204010.wav",
+      "pcmSha256": "a378a52f25b20248c2d3eb83201b53d923fb13a0b4c4f15e274ca483a139e41d",
+      "bed": "audio/conversation-188058.wav",
+      "seconds": 3.87,
+      "forwardSeconds": 2.6742274000062025,
+      "actions": {
+        "mute": {
+          "targetCoefficient": 0.3534451047562995,
+          "targetDb": -9.03356057950472,
+          "speechCoefficient": 0.8187467769630212,
+          "speechDb": -1.737007932367911,
+          "errorRelativeToBedDb": -5.902298446391371,
+          "errorRelativeToUnprocessedDb": -5.338494779897242,
+          "unexplainedRelativeToBedDb": -9.578457172631925,
+          "outsideEventErrorRelativeToBedDb": -27.18660161851584,
+          "overFullScaleSamples": 0
+        },
+        "reduce15": {
+          "targetCoefficient": 0.45042830185619115,
+          "targetDb": -6.927486583657686,
+          "speechCoefficient": 0.8459346165264029,
+          "speechDb": -1.4532640578751717,
+          "errorRelativeToBedDb": -7.313919637850763,
+          "errorRelativeToUnprocessedDb": -5.338494166597871,
+          "unexplainedRelativeToBedDb": -10.990079452766288,
+          "outsideEventErrorRelativeToBedDb": -28.598223104229987,
+          "overFullScaleSamples": 0
+        },
+        "unity": {
+          "targetCoefficient": 0.99999975208891,
+          "targetDb": -2.1533286346226286e-06,
+          "speechCoefficient": 0.9999990407188997,
+          "speechDb": -8.332213765835981e-06,
+          "errorRelativeToBedDb": -84.4520985897777,
+          "errorRelativeToUnprocessedDb": null,
+          "unexplainedRelativeToBedDb": -84.4532594708864,
+          "outsideEventErrorRelativeToBedDb": -240.0,
+          "overFullScaleSamples": 0
+        },
+        "boost150": {
+          "targetCoefficient": 1.323277075755214,
+          "targetDb": 2.4330157782732087,
+          "speechCoefficient": 1.090625172596839,
+          "speechDb": 0.7535103473706721,
+          "errorRelativeToBedDb": -11.922902784080666,
+          "errorRelativeToUnprocessedDb": -5.338504797113845,
+          "unexplainedRelativeToBedDb": -15.599042233786482,
+          "outsideEventErrorRelativeToBedDb": -33.20720153179546,
+          "overFullScaleSamples": 57
+        },
+        "boost200": {
+          "targetCoefficient": 1.6465543994215206,
+          "targetDb": 4.3315216730606805,
+          "speechCoefficient": 1.1812513044747783,
+          "speechDb": 1.4468460223190465,
+          "errorRelativeToBedDb": -5.90230151729,
+          "errorRelativeToUnprocessedDb": -5.338501543854557,
+          "unexplainedRelativeToBedDb": -9.578447553914316,
+          "outsideEventErrorRelativeToBedDb": -27.18660161851584,
+          "overFullScaleSamples": 166
+        }
+      },
+      "maskedActions": {
+        "mute": {
+          "targetCoefficient": 0.3183543324476234,
+          "targetDb": -9.941784709921874,
+          "speechCoefficient": 0.8400435565416305,
+          "speechDb": -1.5139639007799266,
+          "errorRelativeToBedDb": -6.3097504751667755,
+          "errorRelativeToUnprocessedDb": -5.745946808672649,
+          "unexplainedRelativeToBedDb": -9.355154713860928,
+          "outsideEventErrorRelativeToBedDb": -30.04293327086384,
+          "overFullScaleSamples": 0
+        },
+        "reduce15": {
+          "targetCoefficient": 0.42060114539381654,
+          "targetDb": -7.522590979283217,
+          "speechCoefficient": 0.8640368791682214,
+          "speechDb": -1.2693544078887722,
+          "errorRelativeToBedDb": -7.721371593815885,
+          "errorRelativeToUnprocessedDb": -5.745946122562993,
+          "unexplainedRelativeToBedDb": -10.766776684621695,
+          "outsideEventErrorRelativeToBedDb": -31.45455475657799,
+          "overFullScaleSamples": 0
+        },
+        "unity": {
+          "targetCoefficient": 0.99999975208891,
+          "targetDb": -2.1533286346226286e-06,
+          "speechCoefficient": 0.9999990407188997,
+          "speechDb": -8.332213765835981e-06,
+          "errorRelativeToBedDb": -84.4520985897777,
+          "errorRelativeToUnprocessedDb": null,
+          "unexplainedRelativeToBedDb": -84.4532594708864,
+          "outsideEventErrorRelativeToBedDb": -240.0,
+          "overFullScaleSamples": 0
+        },
+        "boost150": {
+          "targetCoefficient": 1.3408224619095523,
+          "targetDb": 2.547425535891999,
+          "speechCoefficient": 1.0799767828075342,
+          "speechDb": 0.6682883836842728,
+          "errorRelativeToBedDb": -12.330355993787043,
+          "errorRelativeToUnprocessedDb": -5.745958006820221,
+          "unexplainedRelativeToBedDb": -15.375745101859994,
+          "outsideEventErrorRelativeToBedDb": -36.063533184143466,
+          "overFullScaleSamples": 60
+        },
+        "boost200": {
+          "targetCoefficient": 1.6816451717301943,
+          "targetDb": 4.514687293969681,
+          "speechCoefficient": 1.1599545248961691,
+          "speechDb": 1.288819267748953,
+          "errorRelativeToBedDb": -6.30975434528294,
+          "errorRelativeToUnprocessedDb": -5.745954371847494,
+          "unexplainedRelativeToBedDb": -9.355148632208001,
+          "outsideEventErrorRelativeToBedDb": -30.04293327086384,
+          "overFullScaleSamples": 172
+        }
+      },
+      "lag": {
+        "lagMs": 0.0,
+        "atZero": 0.8458543073818919,
+        "atBestLag": 0.8458543073818919
+      }
+    },
+    {
+      "file": "audio/gunshot-52357.wav",
+      "pcmSha256": "2d8c56e458bb7a2294a41cedd02850928d8267cb41257c368cf411cd86637541",
+      "bed": "audio/conversation-62333.wav",
+      "seconds": 5.127,
+      "forwardSeconds": 3.6535413000019616,
+      "actions": {
+        "mute": {
+          "targetCoefficient": 0.534864198930941,
+          "targetDb": -5.435129411592485,
+          "speechCoefficient": 0.9274037403465926,
+          "speechDb": -0.6546231373483933,
+          "errorRelativeToBedDb": -10.674388322787872,
+          "errorRelativeToUnprocessedDb": -2.9719330665333903,
+          "unexplainedRelativeToBedDb": -15.181070274291521,
+          "outsideEventErrorRelativeToBedDb": -38.168378726011895,
+          "overFullScaleSamples": 0
+        },
+        "reduce15": {
+          "targetCoefficient": 0.6046332905915184,
+          "targetDb": -4.370158892348021,
+          "speechCoefficient": 0.9382934239198588,
+          "speechDb": -0.5532265487983905,
+          "errorRelativeToBedDb": -12.08602460832564,
+          "errorRelativeToUnprocessedDb": -2.9719351814317103,
+          "unexplainedRelativeToBedDb": -16.592687034426937,
+          "outsideEventErrorRelativeToBedDb": -39.58000021172604,
+          "overFullScaleSamples": 0
+        },
+        "unity": {
+          "targetCoefficient": 0.9999914766681228,
+          "targetDb": -7.403303553825706e-05,
+          "speechCoefficient": 1.0000016308350366,
+          "speechDb": 1.4165241594954924e-05,
+          "errorRelativeToBedDb": -71.75157326040991,
+          "errorRelativeToUnprocessedDb": null,
+          "unexplainedRelativeToBedDb": -71.75258174809811,
+          "outsideEventErrorRelativeToBedDb": -240.0,
+          "overFullScaleSamples": 0
+        },
+        "boost150": {
+          "targetCoefficient": 1.2325551155367134,
+          "targetDb": 1.8161269701541718,
+          "speechCoefficient": 1.036300576079258,
+          "speechDb": 0.3097147915745441,
+          "errorRelativeToBedDb": -16.694704354024104,
+          "errorRelativeToUnprocessedDb": -2.971881112369461,
+          "unexplainedRelativeToBedDb": -21.201659384516386,
+          "outsideEventErrorRelativeToBedDb": -44.188978639291506,
+          "overFullScaleSamples": 8
+        },
+        "boost200": {
+          "targetCoefficient": 1.4651187544053046,
+          "targetDb": 3.3174565524060085,
+          "speechCoefficient": 1.0725995213234805,
+          "speechDb": 0.6087519762288949,
+          "errorRelativeToBedDb": -10.674205843650649,
+          "errorRelativeToUnprocessedDb": -2.9719017884522287,
+          "unexplainedRelativeToBedDb": -15.181082199980398,
+          "outsideEventErrorRelativeToBedDb": -38.168378726011895,
+          "overFullScaleSamples": 12
+        }
+      },
+      "maskedActions": {
+        "mute": {
+          "targetCoefficient": 0.536353334125843,
+          "targetDb": -5.410980306687524,
+          "speechCoefficient": 0.9738468721423672,
+          "speechDb": -0.2301865259135351,
+          "errorRelativeToBedDb": -11.328550815841316,
+          "errorRelativeToUnprocessedDb": -3.626095559586836,
+          "unexplainedRelativeToBedDb": -16.26962361678221,
+          "outsideEventErrorRelativeToBedDb": -52.36532624125105,
+          "overFullScaleSamples": 0
+        },
+        "reduce15": {
+          "targetCoefficient": 0.6058990555071848,
+          "targetDb": -4.35199448987259,
+          "speechCoefficient": 0.9777700859462676,
+          "speechDb": -0.1952650748696709,
+          "errorRelativeToBedDb": -12.740189769766317,
+          "errorRelativeToUnprocessedDb": -3.626100342872389,
+          "unexplainedRelativeToBedDb": -17.68124510758897,
+          "outsideEventErrorRelativeToBedDb": -53.77694772696519,
+          "overFullScaleSamples": 0
+        },
+        "unity": {
+          "targetCoefficient": 0.9999914766681228,
+          "targetDb": -7.403303553825706e-05,
+          "speechCoefficient": 1.0000016308350366,
+          "speechDb": 1.4165241594954924e-05,
+          "errorRelativeToBedDb": -71.75157326040991,
+          "errorRelativeToUnprocessedDb": null,
+          "unexplainedRelativeToBedDb": -71.75258174809811,
+          "outsideEventErrorRelativeToBedDb": -240.0,
+          "overFullScaleSamples": 0
+        },
+        "boost150": {
+          "targetCoefficient": 1.2318105479392625,
+          "targetDb": 1.8108783722921142,
+          "speechCoefficient": 1.013079010181371,
+          "speechDb": 0.11286634743629115,
+          "errorRelativeToBedDb": -17.348816238356402,
+          "errorRelativeToUnprocessedDb": -3.6259929967017572,
+          "unexplainedRelativeToBedDb": -22.290106345689487,
+          "outsideEventErrorRelativeToBedDb": -58.38592615453067,
+          "overFullScaleSamples": 0
+        },
+        "boost200": {
+          "targetCoefficient": 1.463629619210403,
+          "targetDb": 3.3086237928625604,
+          "speechCoefficient": 1.0261563895277055,
+          "speechDb": 0.22427107386101564,
+          "errorRelativeToBedDb": -11.328335698481569,
+          "errorRelativeToUnprocessedDb": -3.626031643283149,
+          "unexplainedRelativeToBedDb": -16.269570069556273,
+          "outsideEventErrorRelativeToBedDb": -52.36532624125105,
+          "overFullScaleSamples": 0
+        }
+      },
+      "lag": {
+        "lagMs": 0.0,
+        "atZero": 0.7064678761434319,
+        "atBestLag": 0.7064678761434319
+      }
+    },
+    {
+      "file": "audio/gunshot-132551.wav",
+      "pcmSha256": "6a68f019ebb77539ae70bb9990ccc2ef1ffe3e4fa218106aa5bed4b06d22190e",
+      "bed": "audio/conversation-238211.wav",
+      "seconds": 3.921,
+      "forwardSeconds": 2.4662836999996216,
+      "actions": {
+        "mute": {
+          "targetCoefficient": 0.4283452223519639,
+          "targetDb": -7.364121454812125,
+          "speechCoefficient": 0.770718324095379,
+          "speechDb": -2.2620863077871465,
+          "errorRelativeToBedDb": -4.550538200648536,
+          "errorRelativeToUnprocessedDb": -3.946674750490373,
+          "unexplainedRelativeToBedDb": -8.72011443694728,
+          "outsideEventErrorRelativeToBedDb": -26.25028300688114,
+          "overFullScaleSamples": 0
+        },
+        "reduce15": {
+          "targetCoefficient": 0.5140935204669288,
+          "targetDb": -5.779157397204811,
+          "speechCoefficient": 0.8051105656925898,
+          "speechDb": -1.8828894790309023,
+          "errorRelativeToBedDb": -5.962159154711179,
+          "errorRelativeToUnprocessedDb": -3.946675060380314,
+          "unexplainedRelativeToBedDb": -10.131737053088514,
+          "outsideEventErrorRelativeToBedDb": -27.661904492595287,
+          "overFullScaleSamples": 0
+        },
+        "unity": {
+          "targetCoefficient": 1.0000005431183991,
+          "targetDb": 4.717465194290639e-06,
+          "speechCoefficient": 0.9999999347434523,
+          "speechDb": -5.668111901602246e-07,
+          "errorRelativeToBedDb": -84.6381382915363,
+          "errorRelativeToUnprocessedDb": null,
+          "unexplainedRelativeToBedDb": -84.63846994164766,
+          "outsideEventErrorRelativeToBedDb": -240.0,
+          "overFullScaleSamples": 0
+        },
+        "boost150": {
+          "targetCoefficient": 1.2858282035016169,
+          "targetDb": 2.183658947887113,
+          "speechCoefficient": 1.1146407400674891,
+          "speechDb": 0.9426982490699907,
+          "errorRelativeToBedDb": -10.571146746419945,
+          "errorRelativeToUnprocessedDb": -3.946669240217477,
+          "unexplainedRelativeToBedDb": -14.74069407372629,
+          "outsideEventErrorRelativeToBedDb": -32.270882920160766,
+          "overFullScaleSamples": 24
+        },
+        "boost200": {
+          "targetCoefficient": 1.5716558638848337,
+          "targetDb": 3.9271491447874207,
+          "speechCoefficient": 1.229281545391526,
+          "speechDb": 1.7930272363549942,
+          "errorRelativeToBedDb": -4.550544040765712,
+          "errorRelativeToUnprocessedDb": -3.946671127795484,
+          "unexplainedRelativeToBedDb": -8.720101141589115,
+          "outsideEventErrorRelativeToBedDb": -26.25028300688114,
+          "overFullScaleSamples": 111
+        }
+      },
+      "maskedActions": {
+        "mute": {
+          "targetCoefficient": 0.41564536110145256,
+          "targetDb": -7.625541243421395,
+          "speechCoefficient": 0.7923008955139691,
+          "speechDb": -2.022197064061847,
+          "errorRelativeToBedDb": -4.634104881025011,
+          "errorRelativeToUnprocessedDb": -4.030241430866846,
+          "unexplainedRelativeToBedDb": -8.331080697121674,
+          "outsideEventErrorRelativeToBedDb": -32.87682995485778,
+          "overFullScaleSamples": 0
+        },
+        "reduce15": {
+          "targetCoefficient": 0.5032986384039946,
+          "targetDb": -5.963484890345772,
+          "speechCoefficient": 0.8234557513983918,
+          "speechDb": -1.6871946558059514,
+          "errorRelativeToBedDb": -6.045726088737876,
+          "errorRelativeToUnprocessedDb": -4.030241994407013,
+          "unexplainedRelativeToBedDb": -9.742703754650702,
+          "outsideEventErrorRelativeToBedDb": -34.288451440571926,
+          "overFullScaleSamples": 0
+        },
+        "unity": {
+          "targetCoefficient": 1.0000005431183991,
+          "targetDb": 4.717465194290639e-06,
+          "speechCoefficient": 0.9999999347434523,
+          "speechDb": -5.668111901602246e-07,
+          "errorRelativeToBedDb": -84.6381382915363,
+          "errorRelativeToUnprocessedDb": null,
+          "unexplainedRelativeToBedDb": -84.63846994164766,
+          "outsideEventErrorRelativeToBedDb": -240.0,
+          "overFullScaleSamples": 0
+        },
+        "boost150": {
+          "targetCoefficient": 1.2921781341268725,
+          "targetDb": 2.2264477551573396,
+          "speechCoefficient": 1.1038494543581943,
+          "speechDb": 0.8581969461294214,
+          "errorRelativeToBedDb": -10.65470910685578,
+          "errorRelativeToUnprocessedDb": -4.030231600653311,
+          "unexplainedRelativeToBedDb": -14.351652921114958,
+          "outsideEventErrorRelativeToBedDb": -38.89742986813741,
+          "overFullScaleSamples": 29
+        },
+        "boost200": {
+          "targetCoefficient": 1.5843557251353444,
+          "targetDb": 3.997053950609855,
+          "speechCoefficient": 1.2076989739729358,
+          "speechDb": 1.6391739467252855,
+          "errorRelativeToBedDb": -4.634107842836953,
+          "errorRelativeToUnprocessedDb": -4.030234929866725,
+          "unexplainedRelativeToBedDb": -8.331062440847951,
+          "outsideEventErrorRelativeToBedDb": -32.87682995485778,
+          "overFullScaleSamples": 121
+        }
+      },
+      "lag": {
+        "lagMs": 0.0,
+        "atZero": 0.7737993949973431,
+        "atBestLag": 0.7737993949973431
+      }
+    },
+    {
+      "file": "audio/gunshot-221640.wav",
+      "pcmSha256": "3048b9f1489032e62ddac12b218acf7a6016c80deb4742f0da7e37b5e29eb977",
+      "bed": "audio/conversation-62479.wav",
+      "seconds": 5.63,
+      "forwardSeconds": 3.7513342999955057,
+      "actions": {
+        "mute": {
+          "targetCoefficient": 0.5635994910221802,
+          "targetDb": -4.980588155340151,
+          "speechCoefficient": 0.18322028737967833,
+          "speechDb": -14.74052880012769,
+          "errorRelativeToBedDb": 12.67255117995891,
+          "errorRelativeToUnprocessedDb": -3.2090003716347573,
+          "unexplainedRelativeToBedDb": 7.437597866587464,
+          "outsideEventErrorRelativeToBedDb": -16.286322131092604,
+          "overFullScaleSamples": 0
+        },
+        "reduce15": {
+          "targetCoefficient": 0.6290594394961412,
+          "targetDb": -4.026166327165987,
+          "speechCoefficient": 0.30573575738339065,
+          "speechDb": -10.293075306201406,
+          "errorRelativeToBedDb": 11.26092882911676,
+          "errorRelativeToUnprocessedDb": -3.2089999832126237,
+          "unexplainedRelativeToBedDb": 6.025976418951271,
+          "outsideEventErrorRelativeToBedDb": -17.697943616806754,
+          "overFullScaleSamples": 0
+        },
+        "unity": {
+          "targetCoefficient": 0.9999991475152537,
+          "targetDb": -7.404591581079383e-06,
+          "speechCoefficient": 0.9999900874044267,
+          "speechDb": -8.610013791472062e-05,
+          "errorRelativeToBedDb": -58.680616085284385,
+          "errorRelativeToUnprocessedDb": null,
+          "unexplainedRelativeToBedDb": -58.6810219921602,
+          "outsideEventErrorRelativeToBedDb": -240.0,
+          "overFullScaleSamples": 0
+        },
+        "boost150": {
+          "targetCoefficient": 1.2181989757617904,
+          "targetDb": 1.714364600382592,
+          "speechCoefficient": 1.4083749874168012,
+          "speechDb": 2.9743660688984326,
+          "errorRelativeToBedDb": 6.651969004452981,
+          "errorRelativeToUnprocessedDb": -3.209005391700925,
+          "unexplainedRelativeToBedDb": 1.4170074214970239,
+          "outsideEventErrorRelativeToBedDb": -22.30692204437223,
+          "overFullScaleSamples": 0
+        },
+        "boost200": {
+          "targetCoefficient": 1.4363988040083266,
+          "targetDb": 3.14550069693367,
+          "speechCoefficient": 1.816759887429176,
+          "speechDb": 5.185950649019139,
+          "errorRelativeToBedDb": 12.672562369091846,
+          "errorRelativeToUnprocessedDb": -3.209004050602524,
+          "unexplainedRelativeToBedDb": 7.437602055707071,
+          "outsideEventErrorRelativeToBedDb": -16.286322131092604,
+          "overFullScaleSamples": 0
+        }
+      },
+      "maskedActions": {
+        "mute": {
+          "targetCoefficient": 0.544331952884637,
+          "targetDb": -5.282723427412913,
+          "speechCoefficient": 0.07972104328743217,
+          "speechDb": -21.96854052883139,
+          "errorRelativeToBedDb": 12.87023043368354,
+          "errorRelativeToUnprocessedDb": -3.0113211179101267,
+          "unexplainedRelativeToBedDb": 8.483835500251297,
+          "outsideEventErrorRelativeToBedDb": -18.646064999291163,
+          "overFullScaleSamples": 0
+        },
+        "reduce15": {
+          "targetCoefficient": 0.6126820320792292,
+          "targetDb": -4.255297117802387,
+          "speechCoefficient": 0.21776139990498145,
+          "speechDb": -13.240382004363818,
+          "errorRelativeToBedDb": 11.458607835114773,
+          "errorRelativeToUnprocessedDb": -3.0113209772146106,
+          "unexplainedRelativeToBedDb": 7.072212896558881,
+          "outsideEventErrorRelativeToBedDb": -20.05768648500531,
+          "overFullScaleSamples": 0
+        },
+        "unity": {
+          "targetCoefficient": 0.9999991475152537,
+          "targetDb": -7.404591581079383e-06,
+          "speechCoefficient": 0.9999900874044267,
+          "speechDb": -8.610013791472062e-05,
+          "errorRelativeToBedDb": -58.680616085284385,
+          "errorRelativeToUnprocessedDb": null,
+          "unexplainedRelativeToBedDb": -58.6810219921602,
+          "outsideEventErrorRelativeToBedDb": -240.0,
+          "overFullScaleSamples": 0
+        },
+        "boost150": {
+          "targetCoefficient": 1.2278327448305617,
+          "targetDb": 1.7827842262609566,
+          "speechCoefficient": 1.4601246094629243,
+          "speechDb": 3.2877984155907862,
+          "errorRelativeToBedDb": 6.849652334656562,
+          "errorRelativeToUnprocessedDb": -3.011322061497342,
+          "unexplainedRelativeToBedDb": 2.463262542470931,
+          "outsideEventErrorRelativeToBedDb": -24.666664912570788,
+          "overFullScaleSamples": 0
+        },
+        "boost200": {
+          "targetCoefficient": 1.4556663421458702,
+          "targetDb": 3.2612368076341003,
+          "speechCoefficient": 1.9202591315214217,
+          "speechDb": 5.667196780280595,
+          "errorRelativeToBedDb": 12.870244368776245,
+          "errorRelativeToUnprocessedDb": -3.0113220509181255,
+          "unexplainedRelativeToBedDb": 8.483851802100292,
+          "outsideEventErrorRelativeToBedDb": -18.646064999291163,
+          "overFullScaleSamples": 0
+        }
+      },
+      "lag": {
+        "lagMs": 0.0,
+        "atZero": 0.7370731353885086,
+        "atBestLag": 0.7370731353885086
+      }
+    },
+    {
+      "file": "audio/gunshot-234305.wav",
+      "pcmSha256": "0156c5b52db56a15ce5704069f25fbc2088447525ecdcd6d482fb2886c24492f",
+      "bed": "audio/conversation-330847.wav",
+      "seconds": 4.005,
+      "forwardSeconds": 2.2777749999950174,
+      "actions": {
+        "mute": {
+          "targetCoefficient": 0.8757219142000662,
+          "targetDb": -1.1526756460866623,
+          "speechCoefficient": 0.9812169361838873,
+          "speechDb": -0.16469928620401236,
+          "errorRelativeToBedDb": 3.2481000842535224,
+          "errorRelativeToUnprocessedDb": -0.9153961321700644,
+          "unexplainedRelativeToBedDb": -9.517538006488142,
+          "outsideEventErrorRelativeToBedDb": -36.16475826488689,
+          "overFullScaleSamples": 0
+        },
+        "reduce15": {
+          "targetCoefficient": 0.8943637015745904,
+          "targetDb": -0.9697167053818827,
+          "speechCoefficient": 0.9840344101710882,
+          "speechDb": -0.1397942938501014,
+          "errorRelativeToBedDb": 1.8364794437309475,
+          "errorRelativeToUnprocessedDb": -0.9153960552601624,
+          "unexplainedRelativeToBedDb": -10.929159043919228,
+          "outsideEventErrorRelativeToBedDb": -37.576379750601035,
+          "overFullScaleSamples": 0
+        },
+        "unity": {
+          "targetCoefficient": 1.000000496696894,
+          "targetDb": 4.314253333927752e-06,
+          "speechCoefficient": 1.0000000960985607,
+          "speechDb": 8.347014522029382e-07,
+          "errorRelativeToBedDb": -79.40830348619353,
+          "errorRelativeToUnprocessedDb": null,
+          "unexplainedRelativeToBedDb": -79.40855060972463,
+          "outsideEventErrorRelativeToBedDb": -240.0,
+          "overFullScaleSamples": 0
+        },
+        "boost150": {
+          "targetCoefficient": 1.0621397879453092,
+          "targetDb": 0.5236335578497275,
+          "speechCoefficient": 1.0093916760558976,
+          "speechDb": 0.0811943800972484,
+          "errorRelativeToBedDb": -2.772513972810471,
+          "errorRelativeToUnprocessedDb": -0.9153973969778799,
+          "unexplainedRelativeToBedDb": -15.538141296837827,
+          "outsideEventErrorRelativeToBedDb": -42.18535817816652,
+          "overFullScaleSamples": 0
+        },
+        "boost200": {
+          "targetCoefficient": 1.124279079193723,
+          "targetDb": 1.0174825860412817,
+          "speechCoefficient": 1.018783256013235,
+          "speechDb": 0.16163597198753835,
+          "errorRelativeToBedDb": 3.2480906079523573,
+          "errorRelativeToUnprocessedDb": -0.915396984328747,
+          "unexplainedRelativeToBedDb": -9.517541148530693,
+          "outsideEventErrorRelativeToBedDb": -36.16475826488689,
+          "overFullScaleSamples": 0
+        }
+      },
+      "maskedActions": {
+        "mute": {
+          "targetCoefficient": 0.9159198379057697,
+          "targetDb": -0.7628506899314481,
+          "speechCoefficient": 0.9934583393785851,
+          "speechDb": -0.05700680575572921,
+          "errorRelativeToBedDb": 3.514657061701385,
+          "errorRelativeToUnprocessedDb": -0.6488391547222025,
+          "unexplainedRelativeToBedDb": -12.35971887505412,
+          "outsideEventErrorRelativeToBedDb": -47.426930725352534,
+          "overFullScaleSamples": 0
+        },
+        "reduce15": {
+          "targetCoefficient": 0.9285319367244383,
+          "targetDb": -0.6440630834024101,
+          "speechCoefficient": 0.994439602886581,
+          "speechDb": -0.04843177074276562,
+          "errorRelativeToBedDb": 2.1030365075146356,
+          "errorRelativeToUnprocessedDb": -0.6488389914764738,
+          "unexplainedRelativeToBedDb": -13.771335616794678,
+          "outsideEventErrorRelativeToBedDb": -48.83855221106668,
+          "overFullScaleSamples": 0
+        },
+        "unity": {
+          "targetCoefficient": 1.000000496696894,
+          "targetDb": 4.314253333927752e-06,
+          "speechCoefficient": 1.0000000960985607,
+          "speechDb": 8.347014522029382e-07,
+          "errorRelativeToBedDb": -79.40830348619353,
+          "errorRelativeToUnprocessedDb": null,
+          "unexplainedRelativeToBedDb": -79.40855060972463,
+          "outsideEventErrorRelativeToBedDb": -240.0,
+          "overFullScaleSamples": 0
+        },
+        "boost150": {
+          "targetCoefficient": 1.0420408260924567,
+          "targetDb": 0.357694690197844,
+          "speechCoefficient": 1.0032709744585493,
+          "speechDb": 0.028364957878613855,
+          "errorRelativeToBedDb": -2.505958476441632,
+          "errorRelativeToUnprocessedDb": -0.6488419006090401,
+          "unexplainedRelativeToBedDb": -18.380391271326044,
+          "outsideEventErrorRelativeToBedDb": -53.44753063863216,
+          "overFullScaleSamples": 0
+        },
+        "boost200": {
+          "targetCoefficient": 1.0840811554880194,
+          "targetDb": 0.7012359034816136,
+          "speechCoefficient": 1.0065418528185375,
+          "speechDb": 0.05663675826876748,
+          "errorRelativeToBedDb": 3.514646600820246,
+          "errorRelativeToUnprocessedDb": -0.6488409914608596,
+          "unexplainedRelativeToBedDb": -12.359768910619522,
+          "outsideEventErrorRelativeToBedDb": -47.426930725352534,
+          "overFullScaleSamples": 0
+        }
+      },
+      "lag": {
+        "lagMs": 0.0,
+        "atZero": 0.5140084158608441,
+        "atBestLag": 0.5140084158608441
+      }
+    },
+    {
+      "file": "audio/gunshot-155654.wav",
+      "pcmSha256": "87a74100b3b287885c8b958189648a828c78e25e59af1fe223a02886a8c773aa",
+      "bed": "audio/conversation-233514.wav",
+      "seconds": 5.644,
+      "forwardSeconds": 3.6870087000061176,
+      "actions": {
+        "mute": {
+          "targetCoefficient": 0.7458510373541493,
+          "targetDb": -2.5469580380811117,
+          "speechCoefficient": 0.6801543701968363,
+          "speechDb": -3.347850142462802,
+          "errorRelativeToBedDb": -3.9118865005295063,
+          "errorRelativeToUnprocessedDb": 0.08432517937834964,
+          "unexplainedRelativeToBedDb": -10.81040085300446,
+          "outsideEventErrorRelativeToBedDb": -12.054764655948023,
+          "overFullScaleSamples": 0
+        },
+        "reduce15": {
+          "targetCoefficient": 0.7839736735107201,
+          "targetDb": -2.1139704208263423,
+          "speechCoefficient": 0.7281313635051184,
+          "speechDb": -2.755805235200808,
+          "errorRelativeToBedDb": -5.323506274930974,
+          "errorRelativeToUnprocessedDb": 0.08432375859806338,
+          "unexplainedRelativeToBedDb": -12.222018778412153,
+          "outsideEventErrorRelativeToBedDb": -13.466386141662168,
+          "overFullScaleSamples": 0
+        },
+        "unity": {
+          "targetCoefficient": 1.0000019450646196,
+          "targetDb": 1.6894600194130142e-05,
+          "speechCoefficient": 1.0000009922520512,
+          "speechDb": 8.618587533881116e-06,
+          "errorRelativeToBedDb": -74.59407060842847,
+          "errorRelativeToUnprocessedDb": null,
+          "unexplainedRelativeToBedDb": -74.59438300101357,
+          "outsideEventErrorRelativeToBedDb": -240.0,
+          "overFullScaleSamples": 0
+        },
+        "boost150": {
+          "targetCoefficient": 1.1270773989198561,
+          "targetDb": 1.0390748208263154,
+          "speechCoefficient": 1.1599243032796593,
+          "speechDb": 1.2885929614242306,
+          "errorRelativeToBedDb": -9.932511969230562,
+          "errorRelativeToUnprocessedDb": 0.08434926351811436,
+          "unexplainedRelativeToBedDb": -16.831043975549616,
+          "outsideEventErrorRelativeToBedDb": -18.07536456922765,
+          "overFullScaleSamples": 0
+        },
+        "boost200": {
+          "targetCoefficient": 1.2541528527750916,
+          "targetDb": 1.9670094072672173,
+          "speechCoefficient": 1.3198476143072673,
+          "speechDb": 2.4104758349379605,
+          "errorRelativeToBedDb": -3.9119042797914867,
+          "errorRelativeToUnprocessedDb": 0.08434124998237084,
+          "unexplainedRelativeToBedDb": -10.81043329342016,
+          "outsideEventErrorRelativeToBedDb": -12.054764655948025,
+          "overFullScaleSamples": 0
+        }
+      },
+      "maskedActions": {
+        "mute": {
+          "targetCoefficient": 0.7694855763540769,
+          "targetDb": -2.275990328048149,
+          "speechCoefficient": 0.7315064072980949,
+          "speechDb": -2.7156373103354086,
+          "errorRelativeToBedDb": -3.878483456741871,
+          "errorRelativeToUnprocessedDb": 0.11772822316598443,
+          "unexplainedRelativeToBedDb": -9.91541516122021,
+          "outsideEventErrorRelativeToBedDb": -13.459261519350347,
+          "overFullScaleSamples": 0
+        },
+        "reduce15": {
+          "targetCoefficient": 0.8040630316606586,
+          "targetDb": -1.8941980989258584,
+          "speechCoefficient": 0.7717805950411881,
+          "speechDb": -2.250122902762746,
+          "errorRelativeToBedDb": -5.290102287443922,
+          "errorRelativeToUnprocessedDb": 0.11772774608511458,
+          "unexplainedRelativeToBedDb": -11.327030951914242,
+          "outsideEventErrorRelativeToBedDb": -14.870883005064492,
+          "overFullScaleSamples": 0
+        },
+        "unity": {
+          "targetCoefficient": 1.0000019450646196,
+          "targetDb": 1.6894600194130142e-05,
+          "speechCoefficient": 1.0000009922520512,
+          "speechDb": 8.618587533881116e-06,
+          "errorRelativeToBedDb": -74.59407060842847,
+          "errorRelativeToUnprocessedDb": null,
+          "unexplainedRelativeToBedDb": -74.59438300101357,
+          "outsideEventErrorRelativeToBedDb": -240.0,
+          "overFullScaleSamples": 0
+        },
+        "boost150": {
+          "targetCoefficient": 1.115260129419892,
+          "targetDb": 0.9475235287673449,
+          "speechCoefficient": 1.1342482847290303,
+          "speechDb": 1.094162623503772,
+          "errorRelativeToBedDb": -9.899124995565101,
+          "errorRelativeToUnprocessedDb": 0.11773623718357443,
+          "unexplainedRelativeToBedDb": -15.93609779931002,
+          "outsideEventErrorRelativeToBedDb": -19.479861432629974,
+          "overFullScaleSamples": 0
+        },
+        "boost200": {
+          "targetCoefficient": 1.2305183137751636,
+          "targetDb": 1.8017616336298956,
+          "speechCoefficient": 1.2684955772060085,
+          "speechDb": 2.065779146592536,
+          "errorRelativeToBedDb": -3.878511943705214,
+          "errorRelativeToUnprocessedDb": 0.1177335860686444,
+          "unexplainedRelativeToBedDb": -9.915473268407906,
+          "outsideEventErrorRelativeToBedDb": -13.459261519350347,
+          "overFullScaleSamples": 0
+        }
+      },
+      "lag": {
+        "lagMs": 0.0,
+        "atZero": 0.35059560275573404,
+        "atBestLag": 0.35059560275573404
+      }
+    },
+    {
+      "file": "audio/gunshot-238675.wav",
+      "pcmSha256": "c26177b8c9366ccc1270d657599e2d8946d41c1c159a21e23a6690be2526878e",
+      "bed": "audio/conversation-67307.wav",
+      "seconds": 4.965,
+      "forwardSeconds": 3.348979499998677,
+      "actions": {
+        "mute": {
+          "targetCoefficient": 0.8352211591188908,
+          "targetDb": -1.5639702396098107,
+          "speechCoefficient": 0.997376344684622,
+          "speechDb": -0.022818727862740047,
+          "errorRelativeToBedDb": -24.66379824797599,
+          "errorRelativeToUnprocessedDb": -0.2641148236294134,
+          "unexplainedRelativeToBedDb": -30.57893664626537,
+          "outsideEventErrorRelativeToBedDb": -48.70708032860456,
+          "overFullScaleSamples": 0
+        },
+        "reduce15": {
+          "targetCoefficient": 0.8599368154587567,
+          "targetDb": -1.3106691543307947,
+          "speechCoefficient": 0.9977698983877649,
+          "speechDb": -0.019392047649842342,
+          "errorRelativeToBedDb": -26.075431388777464,
+          "errorRelativeToUnprocessedDb": -0.2641152770899808,
+          "unexplainedRelativeToBedDb": -31.99056201151326,
+          "outsideEventErrorRelativeToBedDb": -50.11870181431871,
+          "overFullScaleSamples": 0
+        },
+        "unity": {
+          "targetCoefficient": 0.9999922013846644,
+          "targetDb": -6.773817626724243e-05,
+          "speechCoefficient": 1.000000036038908,
+          "speechDb": 3.1302997261876085e-07,
+          "errorRelativeToBedDb": -87.82406670919266,
+          "errorRelativeToUnprocessedDb": null,
+          "unexplainedRelativeToBedDb": -87.82465185390268,
+          "outsideEventErrorRelativeToBedDb": -240.0,
+          "overFullScaleSamples": 0
+        },
+        "boost150": {
+          "targetCoefficient": 1.0823777225175513,
+          "targetDb": 0.6875769007776076,
+          "speechCoefficient": 1.0013118817160511,
+          "speechDb": 0.011387391980252563,
+          "errorRelativeToBedDb": -30.68418004001902,
+          "errorRelativeToUnprocessedDb": -0.2641059357702206,
+          "unexplainedRelativeToBedDb": -36.59939257678332,
+          "outsideEventErrorRelativeToBedDb": -54.72768024188419,
+          "overFullScaleSamples": 0
+        },
+        "boost200": {
+          "targetCoefficient": 1.1647632436504378,
+          "targetDb": 1.3247531437120006,
+          "speechCoefficient": 1.002623727393194,
+          "speechDb": 0.022759562173483815,
+          "errorRelativeToBedDb": -24.66365702799868,
+          "errorRelativeToUnprocessedDb": -0.26410914582601663,
+          "unexplainedRelativeToBedDb": -30.57885703421427,
+          "outsideEventErrorRelativeToBedDb": -48.70708032860456,
+          "overFullScaleSamples": 1
+        }
+      },
+      "maskedActions": {
+        "mute": {
+          "targetCoefficient": 0.8388440955096091,
+          "targetDb": -1.5263749610544586,
+          "speechCoefficient": 0.9989058050773543,
+          "speechDb": -0.009509259781793726,
+          "errorRelativeToBedDb": -24.644124176121917,
+          "errorRelativeToUnprocessedDb": -0.24444075177533925,
+          "unexplainedRelativeToBedDb": -30.57815141192457,
+          "outsideEventErrorRelativeToBedDb": -59.408657493000476,
+          "overFullScaleSamples": 0
+        },
+        "reduce15": {
+          "targetCoefficient": 0.8630163113908674,
+          "targetDb": -1.2796199169796876,
+          "speechCoefficient": 0.9990699397215876,
+          "speechDb": -0.008082159965880091,
+          "errorRelativeToBedDb": -26.055757137587303,
+          "errorRelativeToUnprocessedDb": -0.24444102589982142,
+          "unexplainedRelativeToBedDb": -31.98977620467455,
+          "outsideEventErrorRelativeToBedDb": -60.82027897871462,
+          "overFullScaleSamples": 0
+        },
+        "unity": {
+          "targetCoefficient": 0.9999922013846644,
+          "targetDb": -6.773817626724243e-05,
+          "speechCoefficient": 1.000000036038908,
+          "speechDb": 3.1302997261876085e-07,
+          "errorRelativeToBedDb": -87.82406670919266,
+          "errorRelativeToUnprocessedDb": null,
+          "unexplainedRelativeToBedDb": -87.82465185390268,
+          "outsideEventErrorRelativeToBedDb": -240.0,
+          "overFullScaleSamples": 0
+        },
+        "boost150": {
+          "targetCoefficient": 1.0805662543221923,
+          "targetDb": 0.6730280112317528,
+          "speechCoefficient": 1.0005471515196842,
+          "speechDb": 0.0047511980211677905,
+          "errorRelativeToBedDb": -30.66450910706834,
+          "errorRelativeToUnprocessedDb": -0.24443500281954508,
+          "unexplainedRelativeToBedDb": -36.59861708869455,
+          "outsideEventErrorRelativeToBedDb": -65.4292574062801,
+          "overFullScaleSamples": 0
+        },
+        "boost200": {
+          "targetCoefficient": 1.1611403072597197,
+          "targetDb": 1.297694024176744,
+          "speechCoefficient": 1.0010942670004617,
+          "speechDb": 0.009499485861025114,
+          "errorRelativeToBedDb": -24.64398502982098,
+          "errorRelativeToUnprocessedDb": -0.24443714764831037,
+          "unexplainedRelativeToBedDb": -30.57807829450789,
+          "outsideEventErrorRelativeToBedDb": -59.408657493000476,
+          "overFullScaleSamples": 0
+        }
+      },
+      "lag": {
+        "lagMs": 0.0,
+        "atZero": 0.3165759876200764,
+        "atBestLag": 0.3165759876200764
+      }
+    },
+    {
+      "file": "audio/gunshot-382735.wav",
+      "pcmSha256": "e35218ba15721c1935f5c09226c205ce183a5b29298fa4e7c004233561dd56cc",
+      "bed": "audio/conversation-233261.wav",
+      "seconds": 4.295,
+      "forwardSeconds": 2.616196700000728,
+      "actions": {
+        "mute": {
+          "targetCoefficient": 0.18861822191613126,
+          "targetDb": -14.488327070218423,
+          "speechCoefficient": 0.8065581360612608,
+          "speechDb": -1.8672864710019585,
+          "errorRelativeToBedDb": -8.76313469861849,
+          "errorRelativeToUnprocessedDb": -8.842333191529962,
+          "unexplainedRelativeToBedDb": -12.241328672696444,
+          "outsideEventErrorRelativeToBedDb": -11.33612892864685,
+          "overFullScaleSamples": 0
+        },
+        "reduce15": {
+          "targetCoefficient": 0.3103254235088938,
+          "targetDb": -10.163652864898685,
+          "speechCoefficient": 0.8355744474724947,
+          "speechDb": -1.560296991148486,
+          "errorRelativeToBedDb": -10.174756800176393,
+          "errorRelativeToUnprocessedDb": -8.842333151903658,
+          "unexplainedRelativeToBedDb": -13.652948351605236,
+          "outsideEventErrorRelativeToBedDb": -12.747750414360997,
+          "overFullScaleSamples": 0
+        },
+        "unity": {
+          "targetCoefficient": 0.9999995658678803,
+          "targetDb": -3.7708244985512966e-06,
+          "speechCoefficient": 1.0000002121361504,
+          "speechDb": 1.842590995384174e-06,
+          "errorRelativeToBedDb": -82.96469912037858,
+          "errorRelativeToUnprocessedDb": null,
+          "unexplainedRelativeToBedDb": -82.96490193994032,
+          "outsideEventErrorRelativeToBedDb": -240.0,
+          "overFullScaleSamples": 0
+        },
+        "boost150": {
+          "targetCoefficient": 1.4056902378437552,
+          "targetDb": 2.957792575602575,
+          "speechCoefficient": 1.096721250173595,
+          "speechDb": 0.801925169638736,
+          "errorRelativeToBedDb": -14.78372256969762,
+          "errorRelativeToUnprocessedDb": -8.842332497638715,
+          "unexplainedRelativeToBedDb": -18.26195579833174,
+          "outsideEventErrorRelativeToBedDb": -17.356728841926476,
+          "overFullScaleSamples": 17
+        },
+        "boost200": {
+          "targetCoefficient": 1.8113809098196296,
+          "targetDb": 5.160195727849065,
+          "speechCoefficient": 1.1934422882110398,
+          "speechDb": 1.5360284498049528,
+          "errorRelativeToBedDb": -8.7631270005899,
+          "errorRelativeToUnprocessedDb": -8.842333015949471,
+          "unexplainedRelativeToBedDb": -12.241347549538236,
+          "outsideEventErrorRelativeToBedDb": -11.33612892864685,
+          "overFullScaleSamples": 147
+        }
+      },
+      "maskedActions": {
+        "mute": {
+          "targetCoefficient": 0.10273385885662943,
+          "targetDb": -19.765727974957336,
+          "speechCoefficient": 0.8906859076556165,
+          "speechDb": -1.0055083798859124,
+          "errorRelativeToBedDb": -10.967897702468951,
+          "errorRelativeToUnprocessedDb": -11.047096195380421,
+          "unexplainedRelativeToBedDb": -12.407609089293853,
+          "outsideEventErrorRelativeToBedDb": -13.657300876426067,
+          "overFullScaleSamples": 0
+        },
+        "reduce15": {
+          "targetCoefficient": 0.23732371490831708,
+          "targetDb": -12.493177242461474,
+          "speechCoefficient": 0.9070830533276963,
+          "speechDb": -0.8470589346395618,
+          "errorRelativeToBedDb": -12.379520951648551,
+          "errorRelativeToUnprocessedDb": -11.047097303375818,
+          "unexplainedRelativeToBedDb": -13.819231210648068,
+          "outsideEventErrorRelativeToBedDb": -15.068922362140212,
+          "overFullScaleSamples": 0
+        },
+        "unity": {
+          "targetCoefficient": 0.9999995658678803,
+          "targetDb": -3.7708244985512966e-06,
+          "speechCoefficient": 1.0000002121361504,
+          "speechDb": 1.842590995384174e-06,
+          "errorRelativeToBedDb": -82.96469912037858,
+          "errorRelativeToUnprocessedDb": null,
+          "unexplainedRelativeToBedDb": -82.96490193994032,
+          "outsideEventErrorRelativeToBedDb": -240.0,
+          "overFullScaleSamples": 0
+        },
+        "boost150": {
+          "targetCoefficient": 1.4486324193735054,
+          "targetDb": 3.219164003563078,
+          "speechCoefficient": 1.0546573643764177,
+          "speechDb": 0.4622277911623746,
+          "errorRelativeToBedDb": -16.98846502377862,
+          "errorRelativeToUnprocessedDb": -11.047074951719715,
+          "unexplainedRelativeToBedDb": -18.428194556551688,
+          "outsideEventErrorRelativeToBedDb": -19.677900789705692,
+          "overFullScaleSamples": 24
+        },
+        "boost200": {
+          "targetCoefficient": 1.8972652728791315,
+          "targetDb": 5.562561151175716,
+          "speechCoefficient": 1.1093145166166847,
+          "speechDb": 0.9010939250685256,
+          "errorRelativeToBedDb": -10.967876522905462,
+          "errorRelativeToUnprocessedDb": -11.047082538265034,
+          "unexplainedRelativeToBedDb": -12.407600222591029,
+          "outsideEventErrorRelativeToBedDb": -13.657300876426067,
+          "overFullScaleSamples": 195
+        }
+      },
+      "lag": {
+        "lagMs": 0.0,
+        "atZero": 0.9347535385632594,
+        "atBestLag": 0.9347535385632594
+      }
+    },
+    {
+      "file": "audio/gunshot-204009.wav",
+      "pcmSha256": "56fc8c6100b35a5fa077effc7e8cf1e480be27e89f0f1a7dc3ab1ca499b454a6",
+      "bed": "audio/conversation-62478.wav",
+      "seconds": 3.809,
+      "forwardSeconds": 2.4578693000003113,
+      "actions": {
+        "mute": {
+          "targetCoefficient": 0.19403591504043352,
+          "targetDb": -14.242357539512847,
+          "speechCoefficient": 0.6055495383180316,
+          "speechDb": -4.357006452957611,
+          "errorRelativeToBedDb": -4.182641222095303,
+          "errorRelativeToUnprocessedDb": -6.37845497970515,
+          "unexplainedRelativeToBedDb": -7.720045093961305,
+          "outsideEventErrorRelativeToBedDb": -11.783305258172277,
+          "overFullScaleSamples": 0
+        },
+        "reduce15": {
+          "targetCoefficient": 0.31493044826329347,
+          "targetDb": -10.035706973139547,
+          "speechCoefficient": 0.6647170761999558,
+          "speechDb": -3.54726328613433,
+          "errorRelativeToBedDb": -5.594263618047845,
+          "errorRelativeToUnprocessedDb": -6.378455075966334,
+          "unexplainedRelativeToBedDb": -9.13166788996097,
+          "outsideEventErrorRelativeToBedDb": -13.194926743886423,
+          "overFullScaleSamples": 0
+        },
+        "unity": {
+          "targetCoefficient": 0.9999994698595002,
+          "targetDb": -4.6047430947949065e-06,
+          "speechCoefficient": 0.9999997908641935,
+          "speechDb": -1.81653072414701e-06,
+          "errorRelativeToBedDb": -82.7217357615187,
+          "errorRelativeToUnprocessedDb": null,
+          "unexplainedRelativeToBedDb": -82.72215634534483,
+          "outsideEventErrorRelativeToBedDb": -240.0,
+          "overFullScaleSamples": 0
+        },
+        "boost150": {
+          "targetCoefficient": 1.4029812472690326,
+          "targetDb": 2.941037322748116,
+          "speechCoefficient": 1.197224917137274,
+          "speechDb": 1.5635149395510588,
+          "errorRelativeToBedDb": -10.203225082003577,
+          "errorRelativeToUnprocessedDb": -6.378452897304083,
+          "unexplainedRelativeToBedDb": -13.7406214243595,
+          "outsideEventErrorRelativeToBedDb": -17.803905171451902,
+          "overFullScaleSamples": 35
+        },
+        "boost200": {
+          "targetCoefficient": 1.8059630246785663,
+          "targetDb": 5.134177086299996,
+          "speechCoefficient": 1.394450043410355,
+          "speechDb": 2.8880592030224648,
+          "errorRelativeToBedDb": -4.182630641432804,
+          "errorRelativeToUnprocessedDb": -6.378453685034256,
+          "unexplainedRelativeToBedDb": -7.720029646563592,
+          "outsideEventErrorRelativeToBedDb": -11.783305258172277,
+          "overFullScaleSamples": 177
+        }
+      },
+      "maskedActions": {
+        "mute": {
+          "targetCoefficient": 0.16103537162751988,
+          "targetDb": -15.861574402913892,
+          "speechCoefficient": 0.6289593881215547,
+          "speechDb": -4.027547920478501,
+          "errorRelativeToBedDb": -3.9997523953237724,
+          "errorRelativeToUnprocessedDb": -6.195566152933619,
+          "unexplainedRelativeToBedDb": -6.543606494816688,
+          "outsideEventErrorRelativeToBedDb": -12.451951219150434,
+          "overFullScaleSamples": 0
+        },
+        "reduce15": {
+          "targetCoefficient": 0.28687998636231693,
+          "targetDb": -10.845994968547124,
+          "speechCoefficient": 0.6846154485329503,
+          "speechDb": -3.2910661023000927,
+          "errorRelativeToBedDb": -5.411373656539292,
+          "errorRelativeToUnprocessedDb": -6.1955651144577795,
+          "unexplainedRelativeToBedDb": -7.955227174374441,
+          "outsideEventErrorRelativeToBedDb": -13.863572704864577,
+          "overFullScaleSamples": 0
+        },
+        "unity": {
+          "targetCoefficient": 0.9999994698595002,
+          "targetDb": -4.6047430947949065e-06,
+          "speechCoefficient": 0.9999997908641935,
+          "speechDb": -1.81653072414701e-06,
+          "errorRelativeToBedDb": -82.7217357615187,
+          "errorRelativeToUnprocessedDb": null,
+          "unexplainedRelativeToBedDb": -82.72215634534483,
+          "outsideEventErrorRelativeToBedDb": -240.0,
+          "overFullScaleSamples": 0
+        },
+        "boost150": {
+          "targetCoefficient": 1.4194815189754897,
+          "targetDb": 3.04259485151419,
+          "speechCoefficient": 1.185519992235513,
+          "speechDb": 1.4781776436245728,
+          "errorRelativeToBedDb": -10.020355569622296,
+          "errorRelativeToUnprocessedDb": -6.195583384922802,
+          "unexplainedRelativeToBedDb": -12.564219115085253,
+          "outsideEventErrorRelativeToBedDb": -18.472551132430056,
+          "overFullScaleSamples": 46
+        },
+        "boost200": {
+          "targetCoefficient": 1.8389635680914802,
+          "targetDb": 5.291462509355767,
+          "speechCoefficient": 1.3710401936068317,
+          "speechDb": 2.741003736283077,
+          "errorRelativeToBedDb": -3.9997546859139934,
+          "errorRelativeToUnprocessedDb": -6.1955777295154455,
+          "unexplainedRelativeToBedDb": -6.5436151755305625,
+          "outsideEventErrorRelativeToBedDb": -12.451951219150434,
+          "overFullScaleSamples": 210
+        }
+      },
+      "lag": {
+        "lagMs": 0.0,
+        "atZero": 0.8786805093354585,
+        "atBestLag": 0.8786805093354585
+      }
+    },
+    {
+      "file": "audio/gunshot-161195.wav",
+      "pcmSha256": "ffc5c1bb3c03fea3151f7bd2e6c9ab17b7c2586888804129e16a7ff545c31a03",
+      "bed": "audio/conversation-90421.wav",
+      "seconds": 3.925,
+      "forwardSeconds": 2.3287202999999863,
+      "actions": {
+        "mute": {
+          "targetCoefficient": 0.19201602180939414,
+          "targetDb": -14.333250645397067,
+          "speechCoefficient": 0.9330102809769396,
+          "speechDb": -0.6022714134525677,
+          "errorRelativeToBedDb": -9.271035326785439,
+          "errorRelativeToUnprocessedDb": -8.985316766421475,
+          "unexplainedRelativeToBedDb": -10.997800635336485,
+          "outsideEventErrorRelativeToBedDb": -37.96534839307648,
+          "overFullScaleSamples": 0
+        },
+        "reduce15": {
+          "targetCoefficient": 0.31321362763345,
+          "targetDb": -10.083187009085544,
+          "speechCoefficient": 0.9430587015665883,
+          "speechDb": -0.5092254671412307,
+          "errorRelativeToBedDb": -10.682655639552731,
+          "errorRelativeToUnprocessedDb": -8.98531568657416,
+          "unexplainedRelativeToBedDb": -12.409420898604782,
+          "outsideEventErrorRelativeToBedDb": -39.37696987879063,
+          "overFullScaleSamples": 0
+        },
+        "unity": {
+          "targetCoefficient": 1.0000000606364319,
+          "targetDb": 5.266813393494169e-07,
+          "speechCoefficient": 0.9999997515745968,
+          "speechDb": -2.1577959039352755e-06,
+          "errorRelativeToBedDb": -87.15154668902395,
+          "errorRelativeToUnprocessedDb": null,
+          "unexplainedRelativeToBedDb": -87.15169300509248,
+          "outsideEventErrorRelativeToBedDb": -240.0,
+          "overFullScaleSamples": 0
+        },
+        "boost150": {
+          "targetCoefficient": 1.4039920800499506,
+          "targetDb": 2.9472931587203903,
+          "speechCoefficient": 1.033494486873426,
+          "speechDb": 0.2861632849297051,
+          "errorRelativeToBedDb": -15.291654505990632,
+          "errorRelativeToUnprocessedDb": -8.985334534820888,
+          "unexplainedRelativeToBedDb": -17.018420326873397,
+          "outsideEventErrorRelativeToBedDb": -43.98594830635611,
+          "overFullScaleSamples": 8
+        },
+        "boost200": {
+          "targetCoefficient": 1.807984099463469,
+          "targetDb": 5.143892134007684,
+          "speechCoefficient": 1.0669892221722548,
+          "speechDb": 0.5632006513805492,
+          "errorRelativeToBedDb": -9.271048312228935,
+          "errorRelativeToUnprocessedDb": -8.985328735639852,
+          "unexplainedRelativeToBedDb": -10.997814031415833,
+          "outsideEventErrorRelativeToBedDb": -37.96534839307648,
+          "overFullScaleSamples": 274
+        }
+      },
+      "maskedActions": {
+        "mute": {
+          "targetCoefficient": 0.16324028861045448,
+          "targetDb": -15.743452921222456,
+          "speechCoefficient": 0.9605795573835224,
+          "speechDb": -0.34933320112000454,
+          "errorRelativeToBedDb": -9.391653695155268,
+          "errorRelativeToUnprocessedDb": -9.105935134791304,
+          "unexplainedRelativeToBedDb": -10.523935130814825,
+          "outsideEventErrorRelativeToBedDb": -46.333244674056324,
+          "overFullScaleSamples": 0
+        },
+        "reduce15": {
+          "targetCoefficient": 0.288754254414351,
+          "targetDb": -10.7894321658876,
+          "speechCoefficient": 0.9664925865121833,
+          "speechDb": -0.29602945762731275,
+          "errorRelativeToBedDb": -10.803274171391843,
+          "errorRelativeToUnprocessedDb": -9.105934218413273,
+          "unexplainedRelativeToBedDb": -11.935555630014907,
+          "outsideEventErrorRelativeToBedDb": -47.744866159770474,
+          "overFullScaleSamples": 0
+        },
+        "unity": {
+          "targetCoefficient": 1.0000000606364319,
+          "targetDb": 5.266813393494169e-07,
+          "speechCoefficient": 0.9999997515745968,
+          "speechDb": -2.1577959039352755e-06,
+          "errorRelativeToBedDb": -87.15154668902395,
+          "errorRelativeToUnprocessedDb": null,
+          "unexplainedRelativeToBedDb": -87.15169300509248,
+          "outsideEventErrorRelativeToBedDb": -240.0,
+          "overFullScaleSamples": 0
+        },
+        "boost150": {
+          "targetCoefficient": 1.4183799466494207,
+          "targetDb": 3.035851649811751,
+          "speechCoefficient": 1.0197098486701346,
+          "speechDb": 0.16953227744285285,
+          "errorRelativeToBedDb": -15.412270076382681,
+          "errorRelativeToUnprocessedDb": -9.105950105212935,
+          "unexplainedRelativeToBedDb": -16.54455091521235,
+          "outsideEventErrorRelativeToBedDb": -52.35384458733595,
+          "overFullScaleSamples": 14
+        },
+        "boost200": {
+          "targetCoefficient": 1.836759832662409,
+          "targetDb": 5.281047468323075,
+          "speechCoefficient": 1.0394199457656716,
+          "speechDb": 0.3358209276828563,
+          "errorRelativeToBedDb": -9.391664819267833,
+          "errorRelativeToUnprocessedDb": -9.105945242678748,
+          "unexplainedRelativeToBedDb": -10.523945900369993,
+          "outsideEventErrorRelativeToBedDb": -46.333244674056324,
+          "overFullScaleSamples": 290
+        }
+      },
+      "lag": {
+        "lagMs": 0.0,
+        "atZero": 0.9377555435109146,
+        "atBestLag": 0.9377555435109146
+      }
+    },
+    {
+      "file": "audio/gunshot-369124.wav",
+      "pcmSha256": "a83f570236f4ed1c69511471789c89320a685ed91ece3bef28bf3680f4e38387",
+      "bed": "audio/conversation-67308.wav",
+      "seconds": 3.824,
+      "forwardSeconds": 2.327061500000127,
+      "actions": {
+        "mute": {
+          "targetCoefficient": 0.32732199488208386,
+          "targetDb": -9.700496213120513,
+          "speechCoefficient": 0.45615888926890136,
+          "speechDb": -6.817677150507032,
+          "errorRelativeToBedDb": 3.458199303244873,
+          "errorRelativeToUnprocessedDb": -7.521871813542179,
+          "unexplainedRelativeToBedDb": -2.378004603537107,
+          "outsideEventErrorRelativeToBedDb": -27.835580558525823,
+          "overFullScaleSamples": 0
+        },
+        "reduce15": {
+          "targetCoefficient": 0.4282238232206211,
+          "targetDb": -7.366583508442269,
+          "speechCoefficient": 0.5377349660316436,
+          "speechDb": -5.388634455100783,
+          "errorRelativeToBedDb": 2.0465773406119356,
+          "errorRelativeToUnprocessedDb": -7.521873602686279,
+          "unexplainedRelativeToBedDb": -3.7896380289814946,
+          "outsideEventErrorRelativeToBedDb": -29.24720204423997,
+          "overFullScaleSamples": 0
+        },
+        "unity": {
+          "targetCoefficient": 1.0000008504723308,
+          "targetDb": 7.3871056641387975e-06,
+          "speechCoefficient": 0.9999994010205173,
+          "speechDb": -5.202671240170162e-06,
+          "errorRelativeToBedDb": -71.94113553481048,
+          "errorRelativeToUnprocessedDb": null,
+          "unexplainedRelativeToBedDb": -71.94177554078011,
+          "outsideEventErrorRelativeToBedDb": -240.0,
+          "overFullScaleSamples": 0
+        },
+        "boost150": {
+          "targetCoefficient": 1.3363402782674538,
+          "targetDb": 2.51834117113195,
+          "speechCoefficient": 1.2719196568963251,
+          "speechDb": 2.0891935836600433,
+          "errorRelativeToBedDb": -2.5623913086659704,
+          "errorRelativeToUnprocessedDb": -7.521840415501066,
+          "unexplainedRelativeToBedDb": -8.398396970774801,
+          "outsideEventErrorRelativeToBedDb": -33.856180471805445,
+          "overFullScaleSamples": 19
+        },
+        "boost200": {
+          "targetCoefficient": 1.6726797060625782,
+          "targetDb": 4.468255756405596,
+          "speechCoefficient": 1.5438399127721347,
+          "speechDb": 3.7720452904058788,
+          "errorRelativeToBedDb": 3.4582052536177947,
+          "errorRelativeToUnprocessedDb": -7.521851087737127,
+          "unexplainedRelativeToBedDb": -2.3778671987435844,
+          "outsideEventErrorRelativeToBedDb": -27.835580558525823,
+          "overFullScaleSamples": 70
+        }
+      },
+      "maskedActions": {
+        "mute": {
+          "targetCoefficient": 0.24534787786053716,
+          "targetDb": -12.204353882044796,
+          "speechCoefficient": 0.36587914425385165,
+          "speechDb": -8.73324690693967,
+          "errorRelativeToBedDb": 2.1977481241587493,
+          "errorRelativeToUnprocessedDb": -8.782322992628304,
+          "unexplainedRelativeToBedDb": -2.994559082746374,
+          "outsideEventErrorRelativeToBedDb": -31.908311569654867,
+          "overFullScaleSamples": 0
+        },
+        "reduce15": {
+          "targetCoefficient": 0.35854582375230615,
+          "targetDb": -8.909106633619906,
+          "speechCoefficient": 0.4609971827688514,
+          "speechDb": -6.7260345729740925,
+          "errorRelativeToBedDb": 0.7861243157420106,
+          "errorRelativeToUnprocessedDb": -8.782326627556202,
+          "unexplainedRelativeToBedDb": -4.406197396464645,
+          "outsideEventErrorRelativeToBedDb": -33.31993305536901,
+          "overFullScaleSamples": 0
+        },
+        "unity": {
+          "targetCoefficient": 1.0000008504723308,
+          "targetDb": 7.3871056641387975e-06,
+          "speechCoefficient": 0.9999994010205173,
+          "speechDb": -5.202671240170162e-06,
+          "errorRelativeToBedDb": -71.94113553481048,
+          "errorRelativeToUnprocessedDb": null,
+          "unexplainedRelativeToBedDb": -71.94177554078011,
+          "outsideEventErrorRelativeToBedDb": -240.0,
+          "overFullScaleSamples": 0
+        },
+        "boost150": {
+          "targetCoefficient": 1.3773273367782273,
+          "targetDb": 2.780743346346472,
+          "speechCoefficient": 1.3170595294038507,
+          "speechDb": 2.3921080991950796,
+          "errorRelativeToBedDb": -3.822810707642004,
+          "errorRelativeToUnprocessedDb": -8.7822598144771,
+          "unexplainedRelativeToBedDb": -9.014867656420417,
+          "outsideEventErrorRelativeToBedDb": -37.92891148293449,
+          "overFullScaleSamples": 21
+        },
+        "boost200": {
+          "targetCoefficient": 1.754653823084124,
+          "targetDb": 4.883828939638406,
+          "speechCoefficient": 1.6341196577871826,
+          "speechDb": 4.265677088163212,
+          "errorRelativeToBedDb": 2.197775176948285,
+          "errorRelativeToUnprocessedDb": -8.782281164406635,
+          "unexplainedRelativeToBedDb": -2.994365960981668,
+          "outsideEventErrorRelativeToBedDb": -31.908311569654867,
+          "overFullScaleSamples": 79
+        }
+      },
+      "lag": {
+        "lagMs": 0.0,
+        "atZero": 0.9308133067945952,
+        "atBestLag": 0.9308133067945952
+      }
+    }
+  ],
+  "rapidFire": {
+    "exampleSha256": "108b6c6ee44efc04b9826173febb1004043f44c5f2819630b84a06f5c9a8e2ed",
+    "commonListeningGain": 0.6025255772003669,
+    "actions": {
+      "mute": {
+        "targetCoefficient": 0.376743498971832,
+        "targetDb": -8.47908466135591,
+        "speechCoefficient": 0.6358423648386698,
+        "speechDb": -3.9330107865969772,
+        "errorRelativeToBedDb": 15.044279621513297,
+        "errorRelativeToUnprocessedDb": -5.900430082054191,
+        "unexplainedRelativeToBedDb": 11.50304447820206,
+        "outsideEventErrorRelativeToBedDb": -43.1290231388541,
+        "overFullScaleSamples": 0
+      },
+      "reduce15": {
+        "targetCoefficient": 0.4702273906827496,
+        "targetDb": -6.553841537573023,
+        "speechCoefficient": 0.6904610697056937,
+        "speechDb": -3.217216064766438,
+        "errorRelativeToBedDb": 13.632589886071537,
+        "errorRelativeToUnprocessedDb": -5.900451547353613,
+        "unexplainedRelativeToBedDb": 10.091422600916564,
+        "outsideEventErrorRelativeToBedDb": -44.540644624568245,
+        "overFullScaleSamples": 0
+      },
+      "unity": {
+        "targetCoefficient": 0.9999694437112822,
+        "targetDb": -0.00026541260658479967,
+        "speechCoefficient": 0.999967063952162,
+        "speechDb": -0.0002860835878925654,
+        "errorRelativeToBedDb": -66.13642398838047,
+        "errorRelativeToUnprocessedDb": null,
+        "unexplainedRelativeToBedDb": -68.97804944238456,
+        "outsideEventErrorRelativeToBedDb": -240.0,
+        "overFullScaleSamples": 0
+      },
+      "boost150": {
+        "targetCoefficient": 1.3115824160810077,
+        "targetDb": 2.3559117120938695,
+        "speechCoefficient": 1.1820294135089082,
+        "speechDb": 1.4525656724559304,
+        "errorRelativeToBedDb": 9.024840104789465,
+        "errorRelativeToUnprocessedDb": -5.900065024709637,
+        "unexplainedRelativeToBedDb": 5.482451592089149,
+        "outsideEventErrorRelativeToBedDb": -49.14962305213373,
+        "overFullScaleSamples": 398
+      },
+      "boost200": {
+        "targetCoefficient": 1.6231953884507322,
+        "targetDb": 4.207416003654572,
+        "speechCoefficient": 1.3640917630656546,
+        "speechDb": 2.696871729760944,
+        "errorRelativeToBedDb": 15.045053187495052,
+        "errorRelativeToUnprocessedDb": -5.900186741388845,
+        "unexplainedRelativeToBedDb": 11.503049085230405,
+        "outsideEventErrorRelativeToBedDb": -43.1290231388541,
+        "overFullScaleSamples": 4201
+      }
+    },
+    "maskedActions": {
+      "mute": {
+        "targetCoefficient": 0.3725921760025005,
+        "targetDb": -8.575325380347662,
+        "speechCoefficient": 0.6049396544341794,
+        "speechDb": -4.365758921938143,
+        "errorRelativeToBedDb": 15.240973265123154,
+        "errorRelativeToUnprocessedDb": -5.7037364384443325,
+        "unexplainedRelativeToBedDb": 12.034703627670908,
+        "outsideEventErrorRelativeToBedDb": -36.99967788771558,
+        "overFullScaleSamples": 0
+      },
+      "reduce15": {
+        "targetCoefficient": 0.4666987661588177,
+        "targetDb": -6.619266945704867,
+        "speechCoefficient": 0.664193765861877,
+        "speechDb": -3.554104100332085,
+        "errorRelativeToBedDb": 13.829287482498065,
+        "errorRelativeToUnprocessedDb": -5.703753950927089,
+        "unexplainedRelativeToBedDb": 10.623082145585494,
+        "outsideEventErrorRelativeToBedDb": -38.41129937342971,
+        "overFullScaleSamples": 0
+      },
+      "unity": {
+        "targetCoefficient": 0.9999694437112822,
+        "targetDb": -0.00026541260658479967,
+        "speechCoefficient": 0.999967063952162,
+        "speechDb": -0.0002860835878925654,
+        "errorRelativeToBedDb": -66.13642398838047,
+        "errorRelativeToUnprocessedDb": null,
+        "unexplainedRelativeToBedDb": -68.97804944238456,
+        "outsideEventErrorRelativeToBedDb": -240.0,
+        "overFullScaleSamples": 0
+      },
+      "boost150": {
+        "targetCoefficient": 1.3136580775656732,
+        "targetDb": 2.3696468120835847,
+        "speechCoefficient": 1.1974807687111537,
+        "speechDb": 1.5653709492945804,
+        "errorRelativeToBedDb": 9.221466555014047,
+        "errorRelativeToUnprocessedDb": -5.703438574485057,
+        "unexplainedRelativeToBedDb": 6.014103980477329,
+        "outsideEventErrorRelativeToBedDb": -43.0202778009952,
+        "overFullScaleSamples": 626
+      },
+      "boost200": {
+        "targetCoefficient": 1.6273467114200642,
+        "targetDb": 4.22960181245789,
+        "speechCoefficient": 1.394994473470145,
+        "speechDb": 2.891449741494486,
+        "errorRelativeToBedDb": 15.241702034570139,
+        "errorRelativeToUnprocessedDb": -5.703537894313758,
+        "unexplainedRelativeToBedDb": 12.034703736269439,
+        "outsideEventErrorRelativeToBedDb": -36.99967788771558,
+        "overFullScaleSamples": 4439
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "baseline": "8fec8e8fcca6eb5195ad4b22803d05121f1a0b8b",
+  "sourceIds": [
+    "383796",
+    "259758",
+    "340534",
+    "240273",
+    "277596",
+    "411542",
+    "54253",
+    "151178",
+    "125348"
+  ],
+  "authorCount": 9,
+  "priorIdOverlap": 0,
+  "priorAuthorOverlap": 0,
+  "historicalDigestsScanned": 3028,
+  "priorDigestOverlap": 0,
+  "protectedAudioOpened": 0,
+  "scope": "Prior fixture text, original credits, 0.8 model ledger, 0.8.0 and 0.8.1 native sources. Source IDs, declared authors and digital digests only."
+}

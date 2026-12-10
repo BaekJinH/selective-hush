@@ -1,0 +1,206 @@
+{
+  "archiveSha256": "de17f9d9504091d4cad2809ba443e46b3eca3a4124589840d4536ddaf1ee8fba",
+  "sourceCommit": "70be5e6c7492b172bf045535ae8f0569038c4828",
+  "sampleRate": 48000,
+  "method": "Post-freeze diagnostic. Per scene, replay the same dry Chrome PCM and preroll at the previously waveform-verified hop phase. For class c set its level to zero and leave all other levels at one; estimate s_c = dry - output. Unassigned is the output when all nine levels are zero. Signed projection = dot(s_c,dry) / dot(dry,dry) on the registered placement intervals. Pre-refinement is a read-only observation of the base nine-class spectral ownership, just before the dedicated impact estimator adjusts it, reconstructed with the native WOLA window. These coefficients measure target-aligned mixture amplitude, not energy fractions, reference stems, or independent class probability. Only the registered default was recorded live for this audit; the nine single-class outputs are exact frozen-model replays. Each example is one associated labeled source with no added bed; source recordings can contain incidental sounds.",
+  "cases": [
+    {
+      "scene": "quiet-gunshot-alone",
+      "sourceId": "855654",
+      "capture": "reduce-quiet-gunshot-alone-1.npz",
+      "captureSha256": "cb6fb6b5728ec9333e1657af6771e203c7709ef6d8b0c6d0911b5664b89ce656",
+      "registeredEvent": {
+        "class": "gunshot",
+        "start": 0.72,
+        "end": 0.94,
+        "sourceId": "855654"
+      },
+      "dryPrerollSamples": 16000,
+      "hop": 256,
+      "quantumPhase": 190,
+      "registeredSourceCorrelation": 0.9999999887753591,
+      "defaultReplayErrorVsNativeWetDb": -303.41340776370805,
+      "sumOfThreeVsNativeWetDb": -142.5650721295549,
+      "allNinePlusResidualErrorVsDryDb": -141.36102542363724,
+      "windows": {
+        "first20ms": {
+          "startSample": 34560,
+          "endSampleExclusive": 35520,
+          "inputRms": 0.04925590789177033,
+          "inputPeak": 0.08491554856300354,
+          "fractionOfEventInputEnergy": 0.3406112449669523,
+          "signedProjection": {
+            "gunshot": 0.574377366550357,
+            "explosion": 0.14476398447990538,
+            "fragment": 1.2791796671403745e-05,
+            "glass_break": 0.02234322137379269,
+            "dog_bark": 0.01656406062015342,
+            "scream": 0.004255603279252734,
+            "chewing": 0.06375262890421131,
+            "siren": 0.006912744073409996,
+            "baby_cry": 0.0110970153256663,
+            "unassigned": 0.15592059020322815
+          },
+          "impactGroup": 0.7191541428269337,
+          "preRefinementImpactGroupProjection": 0.8668038330343988,
+          "otherSixClasses": 0.12492527357648646,
+          "sumIncludingUnassigned": 1.0000000066066486,
+          "chromeOutputSignedProjection15pct": 0.3887189607922814,
+          "predictedOutputSignedProjection15pct": 0.38871897859710636,
+          "chromeRmsChangeDb15pct": -6.986686980889603
+        },
+        "first50ms": {
+          "startSample": 34560,
+          "endSampleExclusive": 36960,
+          "inputRms": 0.04432825404289688,
+          "inputPeak": 0.08491554856300354,
+          "fractionOfEventInputEnergy": 0.6896735740399549,
+          "signedProjection": {
+            "gunshot": 0.5922841061971247,
+            "explosion": 0.13202759107190848,
+            "fragment": 1.0418763588399656e-05,
+            "glass_break": 0.019590657097403902,
+            "dog_bark": 0.00900086688248031,
+            "scream": 0.002555108940953788,
+            "chewing": 0.05621300892544045,
+            "siren": 0.003964323052441749,
+            "baby_cry": 0.006181957193981293,
+            "unassigned": 0.17817196764703075
+          },
+          "impactGroup": 0.7243221160326215,
+          "preRefinementImpactGroupProjection": 0.8105829398946537,
+          "otherSixClasses": 0.0975059220927015,
+          "sumIncludingUnassigned": 1.000000005772354,
+          "chromeOutputSignedProjection15pct": 0.38432618542012204,
+          "predictedOutputSignedProjection15pct": 0.3843262013722717,
+          "chromeRmsChangeDb15pct": -6.907457366389242
+        },
+        "event": {
+          "startSample": 34560,
+          "endSampleExclusive": 45120,
+          "inputRms": 0.025446760072216353,
+          "inputPeak": 0.08491554856300354,
+          "fractionOfEventInputEnergy": 1.0,
+          "signedProjection": {
+            "gunshot": 0.48873225878404497,
+            "explosion": 0.11432111104972016,
+            "fragment": 1.738686607713623e-05,
+            "glass_break": 0.04740143898689792,
+            "dog_bark": 0.006515418183223639,
+            "scream": 0.002448603186885258,
+            "chewing": 0.08133793929893533,
+            "siren": 0.0031248645555992213,
+            "baby_cry": 0.007919180247536631,
+            "unassigned": 0.24818180255641317
+          },
+          "impactGroup": 0.6030707566998422,
+          "preRefinementImpactGroupProjection": 0.680767049171041,
+          "otherSixClasses": 0.14874744445907798,
+          "sumIncludingUnassigned": 1.0000000037153334,
+          "chromeOutputSignedProjection15pct": 0.4873898433851302,
+          "predictedOutputSignedProjection15pct": 0.48738985680513414,
+          "chromeRmsChangeDb15pct": -4.94348705139554
+        }
+      }
+    },
+    {
+      "scene": "quiet-cannon-alone",
+      "sourceId": "351963",
+      "capture": "reduce-quiet-cannon-alone-1.npz",
+      "captureSha256": "4620066ae26371ee8dde23bb9ae1b90ec901a85ef29ed2b305c1b69bc0d001e8",
+      "registeredEvent": {
+        "class": "explosion",
+        "start": 0.72,
+        "end": 1.23,
+        "sourceId": "351963"
+      },
+      "dryPrerollSamples": 16000,
+      "hop": 256,
+      "quantumPhase": 195,
+      "registeredSourceCorrelation": 0.9999999351933256,
+      "defaultReplayErrorVsNativeWetDb": -305.57372782915786,
+      "sumOfThreeVsNativeWetDb": -147.49020315976185,
+      "allNinePlusResidualErrorVsDryDb": -141.9556339845225,
+      "windows": {
+        "first20ms": {
+          "startSample": 34560,
+          "endSampleExclusive": 35520,
+          "inputRms": 0.025955360845688072,
+          "inputPeak": 0.08688430488109589,
+          "fractionOfEventInputEnergy": 0.17920358807440898,
+          "signedProjection": {
+            "gunshot": 5.799123699480916e-07,
+            "explosion": 9.401848108946447e-07,
+            "fragment": 9.085770159217077e-08,
+            "glass_break": 6.725620607374561e-05,
+            "dog_bark": 8.394986461279376e-05,
+            "scream": 0.0005678621024556166,
+            "chewing": 0.0018081957853453132,
+            "siren": 0.00034407548086928883,
+            "baby_cry": 0.0035947279135660395,
+            "unassigned": 0.9935323192993967
+          },
+          "impactGroup": 1.610954882434907e-06,
+          "preRefinementImpactGroupProjection": 0.0023833413786323973,
+          "otherSixClasses": 0.006466067352922798,
+          "sumIncludingUnassigned": 0.9999999976072019,
+          "chromeOutputSignedProjection15pct": 0.9999986271711969,
+          "predictedOutputSignedProjection15pct": 0.9999986306883499,
+          "chromeRmsChangeDb15pct": -1.1919133221253592e-05
+        },
+        "first50ms": {
+          "startSample": 34560,
+          "endSampleExclusive": 36960,
+          "inputRms": 0.017160705401580916,
+          "inputPeak": 0.08688430488109589,
+          "fractionOfEventInputEnergy": 0.19584064878824126,
+          "signedProjection": {
+            "gunshot": 1.175802292593062e-06,
+            "explosion": 2.151874442838816e-06,
+            "fragment": 1.1580879874726782e-07,
+            "glass_break": 6.87488725509913e-05,
+            "dog_bark": 9.6121496693082e-05,
+            "scream": 0.0006036901362976797,
+            "chewing": 0.0017415449417549807,
+            "siren": 0.0003365816868609535,
+            "baby_cry": 0.0033350232911843044,
+            "unassigned": 0.9938148436418859
+          },
+          "impactGroup": 3.4434855341791458e-06,
+          "preRefinementImpactGroupProjection": 0.0025279026649491295,
+          "otherSixClasses": 0.006181710425341992,
+          "sumIncludingUnassigned": 0.999999997552762,
+          "chromeOutputSignedProjection15pct": 0.9999970695937667,
+          "predictedOutputSignedProjection15pct": 0.9999970730372959,
+          "chromeRmsChangeDb15pct": -2.544829475975898e-05
+        },
+        "event": {
+          "startSample": 34560,
+          "endSampleExclusive": 59040,
+          "inputRms": 0.012141815529056764,
+          "inputPeak": 0.08688430488109589,
+          "fractionOfEventInputEnergy": 1.0,
+          "signedProjection": {
+            "gunshot": 5.402226998458204e-07,
+            "explosion": 7.3753163181235275e-06,
+            "fragment": 6.178751794407368e-08,
+            "glass_break": 3.125443346676142e-05,
+            "dog_bark": 0.00022681625564393974,
+            "scream": 0.0018370505038300402,
+            "chewing": 0.000514602824428184,
+            "siren": 0.0005174161164486926,
+            "baby_cry": 0.0008186695646467454,
+            "unassigned": 0.9960462106773769
+          },
+          "impactGroup": 7.977326535913421e-06,
+          "preRefinementImpactGroupProjection": 0.007456720291855725,
+          "otherSixClasses": 0.003945809698464363,
+          "sumIncludingUnassigned": 0.9999999977023771,
+          "chromeOutputSignedProjection15pct": 0.9999932168684412,
+          "predictedOutputSignedProjection15pct": 0.9999932192724444,
+          "chromeRmsChangeDb15pct": -5.891334440320902e-05
+        }
+      }
+    }
+  ]
+}

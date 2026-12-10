@@ -1,0 +1,12 @@
+{
+  "fastName":{"message":"Selective Hush · 빠른 소리 조절"},
+  "peakTitle":{"message":"큰 소리 즉시 줄이기"},
+  "peakHelp":{"message":"소리가 상한을 넘으면 대사와 음악을 포함한 탭 전체 음량을 함께 줄입니다."},
+  "peakCeiling":{"message":"피크 상한"},
+  "peakMute":{"message":"소리가 상한을 넘을 때 탭 음소거"},
+  "peakGain":{"message":"최근 피크 감쇠"},
+  "peakMuted":{"message":"최근 피크 감쇠 · 음소거"},
+  "peakStarting":{"message":"피크 조절 준비 중"},
+  "peakFaultMuted":{"message":"피크 조절 오류 · 탭 음소거 중"},
+  "peakFallback":{"message":"피크 조절 오류 · 고정 음량으로 재생 중"}
+}

@@ -1,0 +1,15 @@
+{
+  "selectiveName":{"message":"Selective Hush · Gunshot component"},
+  "description":{"message":"Adjust the estimated gunshot component locally."},
+  "selectiveTitle":{"message":"Gunshot component control"},
+  "componentGain":{"message":"Estimated gunshot gain"},
+  "componentHelp":{"message":"Estimates the gunshot and its impact and blast tails. 0% mutes the estimate and 100% plays the original. Overlapping speech or music can also change."},
+  "reduce15":{"message":"Reduce 15%"},
+  "original100":{"message":"Original 100%"},
+  "boost150":{"message":"Boost 150%"},
+  "waiting":{"message":"Preparing audio"},
+  "listening":{"message":"Listening"},
+  "changing":{"message":"Adjusting component"},
+  "editedRuns":{"message":"{n} adjusted intervals"},
+  "fault":{"message":"Processing error · playing original"}
+}

@@ -1,0 +1,997 @@
+[
+  {
+    "id": "9199",
+    "rawTags": [
+      "Conversation",
+      "Engine",
+      "Motorcycle",
+      "Truck"
+    ],
+    "status": "unknown",
+    "positiveClasses": [],
+    "uncertainTags": [
+      "Engine",
+      "Motorcycle",
+      "Truck"
+    ],
+    "author": "Heigh-hoo",
+    "title": "parking3.aif",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/s/9199/",
+    "datasetPath": "clips/eval/9199.wav",
+    "gitOid": "e8840effe5a6cb773ee089caad9ff03edb573d2c",
+    "lfsSha256": "516af00c8f3c1017165ad1a8ffc357e1819fa36ccc0050978bcbee49bab069d3",
+    "exclusion": "prior uploader"
+  },
+  {
+    "id": "26285",
+    "rawTags": [
+      "Chatter",
+      "Conversation",
+      "Female_speech_and_woman_speaking",
+      "Male_speech_and_man_speaking",
+      "Train"
+    ],
+    "status": "unknown",
+    "positiveClasses": [],
+    "uncertainTags": [
+      "Train"
+    ],
+    "author": "Walter_Odington",
+    "title": "loud train passengers busy 1.wav",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/s/26285/",
+    "datasetPath": "clips/eval/26285.wav",
+    "gitOid": "c84a95f280bac18336f1ba90c238cfb1aa124c03",
+    "lfsSha256": "7786eba3e874afe3e60db6a90a53940fbe06af0114a58c7d216b916141b83b19",
+    "exclusion": "prior uploader"
+  },
+  {
+    "id": "31490",
+    "rawTags": [
+      "Child_speech_and_kid_speaking",
+      "Conversation",
+      "Female_speech_and_woman_speaking",
+      "Telephone"
+    ],
+    "status": "unknown",
+    "positiveClasses": [],
+    "uncertainTags": [
+      "Telephone"
+    ],
+    "author": "daveincamas",
+    "title": "HiDaddy.wav",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "source": "https://freesound.org/s/31490/",
+    "datasetPath": "clips/eval/31490.wav",
+    "gitOid": "308eec447bed71666b1bc7eda6ba3e0c7480d42b",
+    "lfsSha256": "5253b82333c66517cace1d02a7da85808da1f1a98e3c1b31c558a2f18425aa65",
+    "exclusion": "prior uploader"
+  },
+  {
+    "id": "49520",
+    "rawTags": [
+      "Chirp_and_tweet",
+      "Conversation",
+      "Crow",
+      "Dog",
+      "Female_speech_and_woman_speaking",
+      "Male_speech_and_man_speaking",
+      "Wind_noise_(microphone)"
+    ],
+    "status": "unknown",
+    "positiveClasses": [],
+    "uncertainTags": [
+      "Crow",
+      "Dog",
+      "Wind_noise_(microphone)"
+    ],
+    "author": "BoilingSand",
+    "title": "'I wasn't gonna catch him' and dog panting june 02 24 bit.wav",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "source": "https://freesound.org/s/49520/",
+    "datasetPath": "clips/eval/49520.wav",
+    "gitOid": "83b3f9143adf02dc65c038fe70ea53697842cb80",
+    "lfsSha256": "2cb44781b3a51d4969033e18fac612556d7e70abeaf0d8661fb600c42edf775f",
+    "exclusion": "prior uploader"
+  },
+  {
+    "id": "59586",
+    "rawTags": [
+      "Baby_cry_and_infant_cry",
+      "Bus",
+      "Conversation",
+      "Engine",
+      "Female_speech_and_woman_speaking",
+      "Screaming"
+    ],
+    "status": "present",
+    "positiveClasses": [
+      "baby_cry",
+      "scream"
+    ],
+    "uncertainTags": [
+      "Bus",
+      "Engine"
+    ],
+    "author": "morgantj",
+    "title": "busridetoairportscream.mp3",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "source": "https://freesound.org/s/59586/",
+    "datasetPath": "clips/eval/59586.wav",
+    "gitOid": "48e23d220311ef410564c5fc9dbf2837f48a480c",
+    "lfsSha256": "d144e4cffe68c1d5ac4184fbfc4ed67b689c68ed1e3490ee794614eca454bbba",
+    "exclusion": "prior uploader"
+  },
+  {
+    "id": "60164",
+    "rawTags": [
+      "Applause",
+      "Child_speech_and_kid_speaking",
+      "Children_playing",
+      "Chuckle_and_chortle",
+      "Clapping",
+      "Conversation",
+      "Male_speech_and_man_speaking"
+    ],
+    "status": "unknown",
+    "positiveClasses": [],
+    "uncertainTags": [
+      "Applause",
+      "Children_playing",
+      "Chuckle_and_chortle",
+      "Clapping"
+    ],
+    "author": "morgantj",
+    "title": "kids_soccer_practice_coach.mp3",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "source": "https://freesound.org/s/60164/",
+    "datasetPath": "clips/eval/60164.wav",
+    "gitOid": "0d3b378c84f4cb5e42960dac5e61feb7d10f3e2b",
+    "lfsSha256": "8eaebfb2af9b71cffe75939440d49b852b9f8f1cdf5d2232965650f98b88c243",
+    "exclusion": "prior uploader"
+  },
+  {
+    "id": "62333",
+    "rawTags": [
+      "Chatter",
+      "Conversation",
+      "Female_speech_and_woman_speaking",
+      "Male_speech_and_man_speaking"
+    ],
+    "status": "clean",
+    "positiveClasses": [],
+    "uncertainTags": [],
+    "author": "bsumusictech",
+    "title": "Shelby talk.wav",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/s/62333/",
+    "datasetPath": "clips/eval/62333.wav",
+    "gitOid": "4e65a34c2f2f36d47ccbefa9bbba4946f8e48336",
+    "lfsSha256": "44400cb2e17a73e2336ed790f5acd8aaf7b27f2c4ba80a3d41410b7d85899a6f",
+    "exclusion": "one recording per uploader, fixed digest order"
+  },
+  {
+    "id": "62457",
+    "rawTags": [
+      "Conversation",
+      "Female_speech_and_woman_speaking",
+      "Male_speech_and_man_speaking",
+      "Slam"
+    ],
+    "status": "unknown",
+    "positiveClasses": [],
+    "uncertainTags": [
+      "Slam"
+    ],
+    "author": "bsumusictech",
+    "title": "good luck.wav",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/s/62457/",
+    "datasetPath": "clips/eval/62457.wav",
+    "gitOid": "36f537ebc3c7c1e51df3c257549e160711f5374d",
+    "lfsSha256": "bba0cb3a7a5d61721946412b2b11efa35b04937cec36a1f8da2941f2879a5a09",
+    "exclusion": "one recording per uploader, fixed digest order"
+  },
+  {
+    "id": "62478",
+    "rawTags": [
+      "Conversation",
+      "Cough",
+      "Female_speech_and_woman_speaking",
+      "Male_speech_and_man_speaking"
+    ],
+    "status": "clean",
+    "positiveClasses": [],
+    "uncertainTags": [],
+    "author": "bsumusictech",
+    "title": "uchor.wav",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/s/62478/",
+    "datasetPath": "clips/eval/62478.wav",
+    "gitOid": "dbdeecba0266bc73c12537ebbaf9dda3b0df1ebc",
+    "lfsSha256": "10dcd23d4f31921b23b3b0094ff04cecb057bd97f079061f38c4821d3ab80480",
+    "exclusion": null
+  },
+  {
+    "id": "62479",
+    "rawTags": [
+      "Conversation",
+      "Female_speech_and_woman_speaking",
+      "Male_speech_and_man_speaking"
+    ],
+    "status": "clean",
+    "positiveClasses": [],
+    "uncertainTags": [],
+    "author": "bsumusictech",
+    "title": "uchor_alittlelouder.wav",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/s/62479/",
+    "datasetPath": "clips/eval/62479.wav",
+    "gitOid": "4de62f1c5c9db49f0ee8efccc20d7a8faed4177e",
+    "lfsSha256": "fe4276776ea9739455e22260e3f19d0482c5a2d6cb759bfa1ec2d2ff241ea068",
+    "exclusion": "one recording per uploader, fixed digest order"
+  },
+  {
+    "id": "64557",
+    "rawTags": [
+      "Bell",
+      "Child_speech_and_kid_speaking",
+      "Conversation",
+      "Male_speech_and_man_speaking"
+    ],
+    "status": "unknown",
+    "positiveClasses": [],
+    "uncertainTags": [
+      "Bell"
+    ],
+    "author": "nicStage",
+    "title": "azraDoesTheFerretHearThat.wav",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "source": "https://freesound.org/s/64557/",
+    "datasetPath": "clips/eval/64557.wav",
+    "gitOid": "e9c7289a8e55cacaf942347be1a6a06787e68194",
+    "lfsSha256": "89ced57323acf752eff500d3edbd66e50df608044dc34a4be7c79483cf8d4b7a",
+    "exclusion": "prior uploader"
+  },
+  {
+    "id": "67307",
+    "rawTags": [
+      "Child_speech_and_kid_speaking",
+      "Conversation",
+      "Male_speech_and_man_speaking"
+    ],
+    "status": "clean",
+    "positiveClasses": [],
+    "uncertainTags": [],
+    "author": "nicStage",
+    "title": "azraLightOfWisconsin.WAV",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "source": "https://freesound.org/s/67307/",
+    "datasetPath": "clips/eval/67307.wav",
+    "gitOid": "1efc032f5954f2ee0994c2f64ffd2ded78be8f93",
+    "lfsSha256": "b5156445d116bcbb75ee2b8651ef4817d3208389448c4664c588795dfee95a13",
+    "exclusion": "prior uploader"
+  },
+  {
+    "id": "67308",
+    "rawTags": [
+      "Child_speech_and_kid_speaking",
+      "Conversation",
+      "Male_speech_and_man_speaking"
+    ],
+    "status": "clean",
+    "positiveClasses": [],
+    "uncertainTags": [],
+    "author": "nicStage",
+    "title": "azraYouHadToBeQuiet.WAV",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "source": "https://freesound.org/s/67308/",
+    "datasetPath": "clips/eval/67308.wav",
+    "gitOid": "0f2ff23c8e29421d4a3e1642ac9bfc9e4330853b",
+    "lfsSha256": "d9d6fe5c3105b1021fad2dac9ff63fe5fb2a494b4cb1dddf749cbb8f472886c8",
+    "exclusion": "prior uploader"
+  },
+  {
+    "id": "82322",
+    "rawTags": [
+      "Conversation",
+      "Crowd",
+      "Female_speech_and_woman_speaking"
+    ],
+    "status": "unknown",
+    "positiveClasses": [],
+    "uncertainTags": [
+      "Crowd"
+    ],
+    "author": "IEDlabs",
+    "title": "women speaking slavic hall verb.wav",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "source": "https://freesound.org/s/82322/",
+    "datasetPath": "clips/eval/82322.wav",
+    "gitOid": "3261f23dec5252ea304757c237a4af655c974775",
+    "lfsSha256": "9a10a0c7e3546de7b19381628d1ba010a6901252a9db0ef655727402f30e250e",
+    "exclusion": null
+  },
+  {
+    "id": "83521",
+    "rawTags": [
+      "Conversation",
+      "Male_speech_and_man_speaking"
+    ],
+    "status": "clean",
+    "positiveClasses": [],
+    "uncertainTags": [],
+    "author": "bsumusictech",
+    "title": "chatter 4PFS.wav",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/s/83521/",
+    "datasetPath": "clips/eval/83521.wav",
+    "gitOid": "0512551b7666f85bca768302e40895b009bc41f5",
+    "lfsSha256": "73dcf9b6a23800ab5139a0e980898b50f08204bb02e21d67d134e1c92a428c71",
+    "exclusion": "one recording per uploader, fixed digest order"
+  },
+  {
+    "id": "90421",
+    "rawTags": [
+      "Conversation",
+      "Female_speech_and_woman_speaking"
+    ],
+    "status": "clean",
+    "positiveClasses": [],
+    "uncertainTags": [],
+    "author": "uair01",
+    "title": "train phonecall dumped boyfriend.wav",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "source": "https://freesound.org/s/90421/",
+    "datasetPath": "clips/eval/90421.wav",
+    "gitOid": "f60cb917b4dc20b052147a54f7a4bd22623c6cc8",
+    "lfsSha256": "bd22bf4bbd1763cad09e3aa7cc08656c072f41c0c33215cf71cb51668d471380",
+    "exclusion": "prior uploader"
+  },
+  {
+    "id": "125717",
+    "rawTags": [
+      "Children_playing",
+      "Conversation",
+      "Laughter",
+      "Male_speech_and_man_speaking"
+    ],
+    "status": "unknown",
+    "positiveClasses": [],
+    "uncertainTags": [
+      "Children_playing",
+      "Laughter"
+    ],
+    "author": "origin35",
+    "title": "Chinatown - Open Air Market - Conversation 1 (Radiation).aif",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "source": "https://freesound.org/s/125717/",
+    "datasetPath": "clips/eval/125717.wav",
+    "gitOid": "8f19b4ba93ee2311a954aa780622b60d1c27c6c7",
+    "lfsSha256": "5714e47a23ebad1b9040fea7847d91437f57240abe1b5a01100d05bb17c8896d",
+    "exclusion": null
+  },
+  {
+    "id": "155639",
+    "rawTags": [
+      "Cheering",
+      "Conversation",
+      "Crowd",
+      "Whistle"
+    ],
+    "status": "unknown",
+    "positiveClasses": [],
+    "uncertainTags": [
+      "Cheering",
+      "Crowd",
+      "Whistle"
+    ],
+    "author": "poorenglishjuggler",
+    "title": "Demonstration 2",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/s/155639/",
+    "datasetPath": "clips/eval/155639.wav",
+    "gitOid": "d7857e87fc790a8d10cd5516dde45b68db6fb8e4",
+    "lfsSha256": "55344e602aacf54364444cd64b55f9ed2ebf354740e680be249572d3615e3ed5",
+    "exclusion": null
+  },
+  {
+    "id": "161686",
+    "rawTags": [
+      "Child_speech_and_kid_speaking",
+      "Conversation",
+      "Fireworks",
+      "Laughter",
+      "Male_speech_and_man_speaking"
+    ],
+    "status": "unknown",
+    "positiveClasses": [],
+    "uncertainTags": [
+      "Fireworks",
+      "Laughter"
+    ],
+    "author": "jppi_Stu",
+    "title": "sw_Fireworks_KidMonkeySounds.wav",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "source": "https://freesound.org/s/161686/",
+    "datasetPath": "clips/eval/161686.wav",
+    "gitOid": "29adc905c1e646d8c3e29b18e20d36b61606966b",
+    "lfsSha256": "d69e750fea11cfdd3d6427513f9897a9dcd8b631afafc820c4210046d83ba378",
+    "exclusion": "prior uploader"
+  },
+  {
+    "id": "162043",
+    "rawTags": [
+      "Conversation",
+      "Male_singing"
+    ],
+    "status": "unknown",
+    "positiveClasses": [],
+    "uncertainTags": [
+      "Male_singing"
+    ],
+    "author": "xserra",
+    "title": "beijing-opera-12.wav",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "source": "https://freesound.org/s/162043/",
+    "datasetPath": "clips/eval/162043.wav",
+    "gitOid": "9f841fd2225229650ed486a247f9120697ff518f",
+    "lfsSha256": "7888be2f246be323883a2fb4e8ac9cfc731b56acdb53dc9c91e4f67a5076b25f",
+    "exclusion": "prior uploader"
+  },
+  {
+    "id": "166416",
+    "rawTags": [
+      "Chatter",
+      "Conversation",
+      "Engine",
+      "Female_speech_and_woman_speaking",
+      "Fixed-wing_aircraft_and_airplane",
+      "Male_speech_and_man_speaking"
+    ],
+    "status": "unknown",
+    "positiveClasses": [],
+    "uncertainTags": [
+      "Engine",
+      "Fixed-wing_aircraft_and_airplane"
+    ],
+    "author": "pmedig",
+    "title": "Landing_Airbus_319_1.WAV",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "source": "https://freesound.org/s/166416/",
+    "datasetPath": "clips/eval/166416.wav",
+    "gitOid": "f4c3e111becb0224ec1677b13bd7d83358980c46",
+    "lfsSha256": "f29b7fa93f5b20e79c237c9f140cb7fd87ad15db00438d716b2c209d61ec7161",
+    "exclusion": null
+  },
+  {
+    "id": "173946",
+    "rawTags": [
+      "Chink_and_clink",
+      "Conversation",
+      "Laughter",
+      "Male_speech_and_man_speaking"
+    ],
+    "status": "unknown",
+    "positiveClasses": [],
+    "uncertainTags": [
+      "Chink_and_clink",
+      "Laughter"
+    ],
+    "author": "JohnsonBrandEditing",
+    "title": "shot glasses clinking together",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/s/173946/",
+    "datasetPath": "clips/eval/173946.wav",
+    "gitOid": "8f44d85eba4cd7583bce76a45cdd248279062832",
+    "lfsSha256": "1e9ec3d274ea26633e3d283bb0263250782bfb66193b4df755c4d654b74ccf97",
+    "exclusion": "prior uploader"
+  },
+  {
+    "id": "188058",
+    "rawTags": [
+      "Chirp_and_tweet",
+      "Conversation",
+      "Female_speech_and_woman_speaking",
+      "Walk_and_footsteps"
+    ],
+    "status": "clean",
+    "positiveClasses": [],
+    "uncertainTags": [],
+    "author": "Calcuttan",
+    "title": "Lady Morning Walkers",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "source": "https://freesound.org/s/188058/",
+    "datasetPath": "clips/eval/188058.wav",
+    "gitOid": "0f313e35f4c729c5b012b92d614fd6d18d87ff4f",
+    "lfsSha256": "9e2a16437bd309166bf4fa5cb4011ea871f0854bdd068d7fe50e8f0155d32a6b",
+    "exclusion": null
+  },
+  {
+    "id": "209965",
+    "rawTags": [
+      "Car_passing_by",
+      "Conversation",
+      "Cough",
+      "Engine",
+      "Male_speech_and_man_speaking",
+      "Race_car_and_auto_racing"
+    ],
+    "status": "unknown",
+    "positiveClasses": [],
+    "uncertainTags": [
+      "Car_passing_by",
+      "Engine",
+      "Race_car_and_auto_racing"
+    ],
+    "author": "jrosin",
+    "title": "Car out of the track.flac",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/s/209965/",
+    "datasetPath": "clips/eval/209965.wav",
+    "gitOid": "67ea42390488f84dbec38872e00f348b23f0f320",
+    "lfsSha256": "fc9c38afbdf716548307c856c0c995e238fd48cca0cf4caedf4775def2aab310",
+    "exclusion": null
+  },
+  {
+    "id": "217806",
+    "rawTags": [
+      "Chirp_and_tweet",
+      "Conversation",
+      "Crow",
+      "Engine",
+      "Traffic_noise_and_roadway_noise",
+      "Vehicle_horn_and_car_horn_and_honking"
+    ],
+    "status": "unknown",
+    "positiveClasses": [],
+    "uncertainTags": [
+      "Crow",
+      "Engine",
+      "Traffic_noise_and_roadway_noise",
+      "Vehicle_horn_and_car_horn_and_honking"
+    ],
+    "author": "eaglechopper",
+    "title": "Park-Melbourne traffic",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/s/217806/",
+    "datasetPath": "clips/eval/217806.wav",
+    "gitOid": "b8e61765b59e1cf71923fd0c7bf9dab9f4737c30",
+    "lfsSha256": "d7d7b9c0f85c336cee97832663dd5d3c442f918f792dfb194c320d2fb4ae3e87",
+    "exclusion": "prior uploader"
+  },
+  {
+    "id": "220458",
+    "rawTags": [
+      "Conversation",
+      "Female_speech_and_woman_speaking",
+      "Male_speech_and_man_speaking"
+    ],
+    "status": "clean",
+    "positiveClasses": [],
+    "uncertainTags": [],
+    "author": "kokopetiyot",
+    "title": "TASCAM_0008.wav",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "source": "https://freesound.org/s/220458/",
+    "datasetPath": "clips/eval/220458.wav",
+    "gitOid": "e8cc7ed49827a49fa6b7adbb0dc558f05920461d",
+    "lfsSha256": "8b23761c195e1071064358ac871efc233fe11502ace3c50582998a42084f4dd4",
+    "exclusion": null
+  },
+  {
+    "id": "233261",
+    "rawTags": [
+      "Conversation",
+      "Male_speech_and_man_speaking",
+      "Walk_and_footsteps"
+    ],
+    "status": "clean",
+    "positiveClasses": [],
+    "uncertainTags": [],
+    "author": "xavimuse",
+    "title": "Ambient noise",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/s/233261/",
+    "datasetPath": "clips/eval/233261.wav",
+    "gitOid": "44535acd0b7258ad0e0c590f03d525818e890a69",
+    "lfsSha256": "96f7b849ffdc291ebf1d36c724f1960525aebbee6397d009853b196c6aa3208c",
+    "exclusion": null
+  },
+  {
+    "id": "233514",
+    "rawTags": [
+      "Chirp_and_tweet",
+      "Conversation",
+      "Female_speech_and_woman_speaking",
+      "Male_speech_and_man_speaking"
+    ],
+    "status": "clean",
+    "positiveClasses": [],
+    "uncertainTags": [],
+    "author": "ggc9",
+    "title": "Tanger_park_chatting.wav",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/s/233514/",
+    "datasetPath": "clips/eval/233514.wav",
+    "gitOid": "983e73b17cecdc1845c79071688a1364c4ffd40e",
+    "lfsSha256": "b0371961cdcc2f85689d16e08555850220c9fb45fb5a3835155c4326aca891c7",
+    "exclusion": null
+  },
+  {
+    "id": "238204",
+    "rawTags": [
+      "Children_playing",
+      "Conversation",
+      "Male_speech_and_man_speaking",
+      "Yell"
+    ],
+    "status": "present",
+    "positiveClasses": [
+      "scream"
+    ],
+    "uncertainTags": [
+      "Children_playing"
+    ],
+    "author": "IESPAUCLARIS",
+    "title": "Hablando con mis amigos chinos.",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "source": "https://freesound.org/s/238204/",
+    "datasetPath": "clips/eval/238204.wav",
+    "gitOid": "d2dd0b862b8d2d43cb527ec22b1cabdcbb0ffda8",
+    "lfsSha256": "bd52098e6ca3685436e289e61411bbd357bb6db04d1d20c2864fc60529255058",
+    "exclusion": "one recording per uploader, fixed digest order"
+  },
+  {
+    "id": "238211",
+    "rawTags": [
+      "Chatter",
+      "Conversation",
+      "Female_speech_and_woman_speaking"
+    ],
+    "status": "clean",
+    "positiveClasses": [],
+    "uncertainTags": [],
+    "author": "IESPAUCLARIS",
+    "title": "Mi compañera, la profesora y la directora.",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "source": "https://freesound.org/s/238211/",
+    "datasetPath": "clips/eval/238211.wav",
+    "gitOid": "7db60dfbf61be23cbefc545c0f05679cda7310fa",
+    "lfsSha256": "0076a72deaa7b1321ed425efaa0bdda3706f589e26523d833a9afd8e2830da2a",
+    "exclusion": "one recording per uploader, fixed digest order"
+  },
+  {
+    "id": "238223",
+    "rawTags": [
+      "Child_speech_and_kid_speaking",
+      "Conversation",
+      "Dishes_and_pots_and_pans",
+      "Female_speech_and_woman_speaking"
+    ],
+    "status": "unknown",
+    "positiveClasses": [],
+    "uncertainTags": [
+      "Dishes_and_pots_and_pans"
+    ],
+    "author": "IESPAUCLARIS",
+    "title": "Niños y monitores en el comedor, catalán/castellano.",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "source": "https://freesound.org/s/238223/",
+    "datasetPath": "clips/eval/238223.wav",
+    "gitOid": "825f4998e122dab2a1524f49f92ef44cce8a88ec",
+    "lfsSha256": "bc50a22fba0a7de184cb2f2c668a8f06bc8c2b67d6eda17a12a04b70c8df9134",
+    "exclusion": null
+  },
+  {
+    "id": "250383",
+    "rawTags": [
+      "Conversation",
+      "Female_speech_and_woman_speaking",
+      "Screech",
+      "Stream"
+    ],
+    "status": "unknown",
+    "positiveClasses": [],
+    "uncertainTags": [
+      "Screech",
+      "Stream"
+    ],
+    "author": "lostphosphene",
+    "title": "Small Stream Water 1.wav",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "source": "https://freesound.org/s/250383/",
+    "datasetPath": "clips/eval/250383.wav",
+    "gitOid": "09aaecab8226b5e7bfd2f23a85d77193fcabb4f7",
+    "lfsSha256": "ed12c46130dd2f6433fce3d4034e3525f2d579a8b37137b12652612a7bf51319",
+    "exclusion": null
+  },
+  {
+    "id": "266184",
+    "rawTags": [
+      "Applause",
+      "Cheering",
+      "Clapping",
+      "Conversation",
+      "Male_speech_and_man_speaking",
+      "Whoop"
+    ],
+    "status": "unknown",
+    "positiveClasses": [],
+    "uncertainTags": [
+      "Applause",
+      "Cheering",
+      "Clapping",
+      "Whoop"
+    ],
+    "author": "pan14",
+    "title": "cheering church 4.wav",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/s/266184/",
+    "datasetPath": "clips/eval/266184.wav",
+    "gitOid": "fa5c6d622819e9f2d13f0f6d84cd52856f494acd",
+    "lfsSha256": "631b1384c0f60b7695547360f59567775f8868755d2b254918d3caab25f8bf01",
+    "exclusion": null
+  },
+  {
+    "id": "330846",
+    "rawTags": [
+      "Child_speech_and_kid_speaking",
+      "Conversation",
+      "Male_speech_and_man_speaking"
+    ],
+    "status": "clean",
+    "positiveClasses": [],
+    "uncertainTags": [],
+    "author": "thatjeffcarter",
+    "title": "do you have candy.wav",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "source": "https://freesound.org/s/330846/",
+    "datasetPath": "clips/eval/330846.wav",
+    "gitOid": "eb29376bfa1c108b0e686d4dcf26142cd4b34c7d",
+    "lfsSha256": "9618ffa8aaabbd4f9fe47c360ecace7ae0ee2da77e4096917dd5e0c0e03a5263",
+    "exclusion": null
+  },
+  {
+    "id": "330847",
+    "rawTags": [
+      "Child_speech_and_kid_speaking",
+      "Conversation",
+      "Male_speech_and_man_speaking"
+    ],
+    "status": "clean",
+    "positiveClasses": [],
+    "uncertainTags": [],
+    "author": "thatjeffcarter",
+    "title": "chatter.wav",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "source": "https://freesound.org/s/330847/",
+    "datasetPath": "clips/eval/330847.wav",
+    "gitOid": "1f541d2c25242abbca22d0a149adbd1b390065e7",
+    "lfsSha256": "9cf59e094c0b6be673b3f608a015afebf71c972ea285dd0aadd497ce705e835d",
+    "exclusion": "one recording per uploader, fixed digest order"
+  },
+  {
+    "id": "334980",
+    "rawTags": [
+      "Conversation",
+      "Female_speech_and_woman_speaking",
+      "Music"
+    ],
+    "status": "unknown",
+    "positiveClasses": [],
+    "uncertainTags": [
+      "Music"
+    ],
+    "author": "paulocorona",
+    "title": "Office Ambient Sound",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/s/334980/",
+    "datasetPath": "clips/eval/334980.wav",
+    "gitOid": "19f31bb3467cb53fca749b7a1fb2dbb6f7b7e57e",
+    "lfsSha256": "b58b13275b8ca6d3ccfedd195b28be96ebdb1668808c0afb74a570a88f2cc92e",
+    "exclusion": null
+  },
+  {
+    "id": "338329",
+    "rawTags": [
+      "Car",
+      "Conversation",
+      "Engine",
+      "Traffic_noise_and_roadway_noise"
+    ],
+    "status": "unknown",
+    "positiveClasses": [],
+    "uncertainTags": [
+      "Car",
+      "Engine",
+      "Traffic_noise_and_roadway_noise"
+    ],
+    "author": "Wanderklasse",
+    "title": "autoverkehr, menschen.mp3",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/s/338329/",
+    "datasetPath": "clips/eval/338329.wav",
+    "gitOid": "de2a8f1da314e9f27ccdf28dea96c05a7271aac2",
+    "lfsSha256": "fbe8ccf9ce4b9e842b48914022b270bf8afdf34a30021ededcff83bc9717c22c",
+    "exclusion": "prior uploader"
+  },
+  {
+    "id": "339990",
+    "rawTags": [
+      "Conversation",
+      "Female_speech_and_woman_speaking",
+      "Keys_jangling",
+      "Male_speech_and_man_speaking"
+    ],
+    "status": "unknown",
+    "positiveClasses": [],
+    "uncertainTags": [
+      "Keys_jangling"
+    ],
+    "author": "IESP",
+    "title": "Conversation in Uhall",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "source": "https://freesound.org/s/339990/",
+    "datasetPath": "clips/eval/339990.wav",
+    "gitOid": "87cf03187d9fcd3439418625ef1c6d85af37d356",
+    "lfsSha256": "4a91c1569db0619c14de044b076ced2a784c17fee056f4af2df4be124d78d760",
+    "exclusion": "one recording per uploader, fixed digest order"
+  },
+  {
+    "id": "340038",
+    "rawTags": [
+      "Conversation",
+      "Door",
+      "Laughter",
+      "Male_speech_and_man_speaking",
+      "Wind_noise_(microphone)"
+    ],
+    "status": "unknown",
+    "positiveClasses": [],
+    "uncertainTags": [
+      "Door",
+      "Laughter",
+      "Wind_noise_(microphone)"
+    ],
+    "author": "IESP",
+    "title": "Laughing and Talking ",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "source": "https://freesound.org/s/340038/",
+    "datasetPath": "clips/eval/340038.wav",
+    "gitOid": "801b9b8d40b5d25e6be348fafa5b7326e6ff44c6",
+    "lfsSha256": "5504264363e607da0626f0b7767a8112a5a374c061fb44ac950e24543498f203",
+    "exclusion": null
+  },
+  {
+    "id": "340048",
+    "rawTags": [
+      "Conversation",
+      "Gurgling",
+      "Male_speech_and_man_speaking",
+      "Tap",
+      "Toilet_flush"
+    ],
+    "status": "unknown",
+    "positiveClasses": [],
+    "uncertainTags": [
+      "Gurgling",
+      "Tap",
+      "Toilet_flush"
+    ],
+    "author": "IESP",
+    "title": "Talking about Toilets | Toilets Flushing ",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "source": "https://freesound.org/s/340048/",
+    "datasetPath": "clips/eval/340048.wav",
+    "gitOid": "433a0ce25e3d6684d7bd5a9e38ead1360092b534",
+    "lfsSha256": "886bb5a85b38223168144bb71d23743789a8de58a957cefdc69d1f2f639f7eec",
+    "exclusion": "one recording per uploader, fixed digest order"
+  },
+  {
+    "id": "346960",
+    "rawTags": [
+      "Conversation",
+      "Laughter",
+      "Male_speech_and_man_speaking"
+    ],
+    "status": "unknown",
+    "positiveClasses": [],
+    "uncertainTags": [
+      "Laughter"
+    ],
+    "author": "andrebola",
+    "title": "people talking at street market",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/s/346960/",
+    "datasetPath": "clips/eval/346960.wav",
+    "gitOid": "721a62c63e13221b60e3488fc5df0c4392d12d41",
+    "lfsSha256": "d1fe1110a38ab0dfc0561ffd2e97eea4c6e12aa271379d32305225305877a0d0",
+    "exclusion": null
+  },
+  {
+    "id": "348324",
+    "rawTags": [
+      "Conversation",
+      "Female_speech_and_woman_speaking",
+      "Laughter",
+      "Male_speech_and_man_speaking",
+      "Walk_and_footsteps"
+    ],
+    "status": "unknown",
+    "positiveClasses": [],
+    "uncertainTags": [
+      "Laughter"
+    ],
+    "author": "BlackNeon1234",
+    "title": "GroupOfPeople.wav",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/s/348324/",
+    "datasetPath": "clips/eval/348324.wav",
+    "gitOid": "531cf3a0cfff3a6413f95ddc1c1d62598705be04",
+    "lfsSha256": "a56683ff2a1f2e920f544eae299f55d46da52bbd80672818f0609e668d63fcfd",
+    "exclusion": "prior uploader"
+  },
+  {
+    "id": "378252",
+    "rawTags": [
+      "Child_speech_and_kid_speaking",
+      "Conversation",
+      "Siren"
+    ],
+    "status": "present",
+    "positiveClasses": [
+      "siren"
+    ],
+    "uncertainTags": [],
+    "author": "13GPanska_Kubinova_Karolina",
+    "title": "people leaving tour boat.wav",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/s/378252/",
+    "datasetPath": "clips/eval/378252.wav",
+    "gitOid": "1532184a950aba0fe61f89074afda38426248efc",
+    "lfsSha256": "0eaa6bebe44109c5a04e6a9b4798268a5e7a8d3a71171229336ed747e3ce298f",
+    "exclusion": "prior uploader"
+  },
+  {
+    "id": "382575",
+    "rawTags": [
+      "Conversation",
+      "Male_speech_and_man_speaking",
+      "Traffic_noise_and_roadway_noise"
+    ],
+    "status": "unknown",
+    "positiveClasses": [],
+    "uncertainTags": [
+      "Traffic_noise_and_roadway_noise"
+    ],
+    "author": "macdaddyno1",
+    "title": "A new jersey bloke talking to a welsh bloke.MP3",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/s/382575/",
+    "datasetPath": "clips/eval/382575.wav",
+    "gitOid": "6f571e819077665b6c35694b6466524661782ff7",
+    "lfsSha256": "8cf02e8674bf4c1dc551cf85478976f3911fae4fd427cab571ca071195cd1552",
+    "exclusion": null
+  },
+  {
+    "id": "389993",
+    "rawTags": [
+      "Conversation",
+      "Female_speech_and_woman_speaking",
+      "Male_speech_and_man_speaking"
+    ],
+    "status": "clean",
+    "positiveClasses": [],
+    "uncertainTags": [],
+    "author": "morganveilleux",
+    "title": "distant conversation- dance studio",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/s/389993/",
+    "datasetPath": "clips/eval/389993.wav",
+    "gitOid": "cc51c906a44b3e350425ec8a54ea806682f0ede8",
+    "lfsSha256": "b074d6392a4ea0510bd576e820029e6fcb2893898788bd350940a9bbeeedc1fe",
+    "exclusion": null
+  }
+]

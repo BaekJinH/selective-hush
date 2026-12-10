@@ -1,0 +1,24 @@
+[
+  {
+    "file": "comparison-burst.wav",
+    "durationSeconds": 26.25,
+    "sourceCaptures": [
+      "chrome/compound-default-original",
+      "compound-paths/compound-peak-only-output",
+      "chrome/compound-default-output",
+      "chrome/compound-mute-output"
+    ],
+    "gapSeconds": 0.75,
+    "sha256": "6964143755462f11f6c21831ed6b515006760f94e7cf5c3aeb7dfbb88366e264"
+  },
+  {
+    "file": "comparison-cannon.wav",
+    "durationSeconds": 12.75,
+    "sourceCaptures": [
+      "chrome/cannon-default-original",
+      "chrome/cannon-default-output"
+    ],
+    "gapSeconds": 0.75,
+    "sha256": "87a178f6d6cb5d6950123a921a38cd1840362dd3788862684d1bc0342dc15f8d"
+  }
+]

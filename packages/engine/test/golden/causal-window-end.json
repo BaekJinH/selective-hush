@@ -1,0 +1,147 @@
+{
+  "formatVersion": 2,
+  "description": "Two consecutive positives hold the live target. The next negative releases immediately using the offset-corrected end of the last positive window.",
+  "sampleRate": 16000,
+  "blockMs": 10,
+  "config": {
+    "rules": {
+      "scream": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "gunshot": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "explosion": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "chewing": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "dog_bark": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "siren": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "baby_cry": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "glass_break": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      }
+    },
+    "transientGuard": {
+      "enabled": true,
+      "riseDb": 12,
+      "hfRatio": 0.35,
+      "minDbfs": -30,
+      "holdUntilClassifiedMs": 1100
+    },
+    "attackMs": 15,
+    "holdMs": 250,
+    "releaseMs": 300,
+    "safeLevel": 0.2,
+    "detectionEndOffsetMs": 500
+  },
+  "framesRle": [
+    {
+      "count": 23200,
+      "value": 0
+    }
+  ],
+  "events": [
+    {
+      "atMs": 1000,
+      "detection": {
+        "tStartMs": 25,
+        "tEndMs": 1000,
+        "topFamily": "other",
+        "scores": {
+          "scream": 0.8
+        }
+      }
+    },
+    {
+      "atMs": 1100,
+      "detection": {
+        "tStartMs": 125,
+        "tEndMs": 1100,
+        "topFamily": "other",
+        "scores": {
+          "scream": 0.7
+        }
+      }
+    },
+    {
+      "atMs": 1200,
+      "detection": {
+        "tStartMs": 225,
+        "tEndMs": 1200,
+        "topFamily": "other",
+        "scores": {}
+      }
+    }
+  ],
+  "expectedCommands": [
+    {
+      "atMs": 0,
+      "value": 1,
+      "timeConstantMs": 300,
+      "reason": "pass"
+    },
+    {
+      "atMs": 1000,
+      "value": 0.15,
+      "timeConstantMs": 15,
+      "reason": "rule:scream"
+    },
+    {
+      "atMs": 1200,
+      "value": 1,
+      "timeConstantMs": 300,
+      "reason": "pass"
+    }
+  ],
+  "expectedGainEvery10Ms": [
+    1, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 0.586405, 0.374058, 0.265035, 0.209061, 0.180323, 0.165568, 0.157993, 0.154104, 0.152107,
+    0.151082, 0.150555, 0.150285, 0.150146, 0.150075, 0.150039, 0.15002, 0.15001, 0.150005, 0.150003,
+    0.150001, 0.177868, 0.20482, 0.230889, 0.256104, 0.280492, 0.30408, 0.326895, 0.348962, 0.370306,
+    0.390949, 0.410916, 0.430229, 0.448908, 0.466975, 0.48445, 0.501352, 0.517699, 0.533511, 0.548804,
+    0.563596, 0.577903, 0.591741, 0.605125, 0.618071, 0.630592
+  ],
+  "tolerance": 0.02
+}

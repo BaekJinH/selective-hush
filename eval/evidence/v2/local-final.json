@@ -1,0 +1,982 @@
+{
+  "method": "Isolated Chromium, shipped unpacked extension, genuine tab capture. QA observes a parallel post-gain tap using DevTools.",
+  "attempts": [
+    {
+      "activation": {
+        "ok": true,
+        "value": {
+          "active": true,
+          "reason": "pass",
+          "last": null,
+          "bypassed": false,
+          "counts": {},
+          "guardCount": 0,
+          "events": [],
+          "currentEvent": null,
+          "recoveryUntil": 0,
+          "sessionId": "85ce3acc-c2c3-41dc-ad6d-aa2c7a59624e"
+        }
+      }
+    }
+  ],
+  "version": {
+    "protocolVersion": "1.3",
+    "product": "Chrome/156.0.8078.4",
+    "revision": "@f842f52ef39fd97b449eb27cff414bf05a98ddce",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+    "jsVersion": "15.6.75"
+  },
+  "guardOn": true,
+  "workerKill": {
+    "method": "Worker.terminate() from DevTools without signaling the engine. Production heartbeat handles the failure.",
+    "baselineRms": 0.19999966025352348,
+    "safeTargetCommandMs": 952.9000000003725,
+    "withinToleranceMs": 1011.6000000005588,
+    "tolerance": 0.02,
+    "status": {
+      "ok": true,
+      "value": {
+        "settings": {
+          "preset": "startle",
+          "rules": {
+            "scream": {
+              "enabled": true,
+              "action": "reduce",
+              "level": 0.15,
+              "threshold": 0.05,
+              "sensitivity": "med"
+            },
+            "gunshot": {
+              "enabled": true,
+              "action": "reduce",
+              "level": 0.15,
+              "threshold": 0.26171875000000006,
+              "sensitivity": "med"
+            },
+            "explosion": {
+              "enabled": true,
+              "action": "reduce",
+              "level": 0.15,
+              "threshold": 0.19921875000000003,
+              "sensitivity": "med"
+            },
+            "chewing": {
+              "enabled": false,
+              "action": "reduce",
+              "level": 0.15,
+              "threshold": 0.14843750000000003,
+              "sensitivity": "med"
+            },
+            "dog_bark": {
+              "enabled": false,
+              "action": "reduce",
+              "level": 0.15,
+              "threshold": 0.14843750000000003,
+              "sensitivity": "med"
+            },
+            "siren": {
+              "enabled": false,
+              "action": "reduce",
+              "level": 0.15,
+              "threshold": 0.10937500000000001,
+              "sensitivity": "med"
+            },
+            "baby_cry": {
+              "enabled": false,
+              "action": "reduce",
+              "level": 0.15,
+              "threshold": 0.05,
+              "sensitivity": "med"
+            },
+            "glass_break": {
+              "enabled": true,
+              "action": "reduce",
+              "level": 0.15,
+              "threshold": 0.14843750000000003,
+              "sensitivity": "med"
+            }
+          },
+          "preDelayMs": 0,
+          "guard": true,
+          "overlay": true
+        },
+        "status": {
+          "active": true,
+          "reason": "fault",
+          "last": {
+            "reason": "fault",
+            "level": 0.2,
+            "at": 1793934688916
+          },
+          "bypassed": false,
+          "counts": {},
+          "guardCount": 0,
+          "events": [],
+          "currentEvent": null,
+          "recoveryUntil": 0,
+          "sessionId": "85ce3acc-c2c3-41dc-ad6d-aa2c7a59624e",
+          "error": "workerTimeout"
+        }
+      }
+    },
+    "rmsAfter": [
+      {
+        "rms": 0.19999966025352348,
+        "ms": 3972.7999999998137
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 3982.5
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4002.699999999255
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4012.899999999441
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4013.2999999998137
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4022.5999999996275
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4043.0999999996275
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4054.0999999996275
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4054.5
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4062.699999999255
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4101.199999999255
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4101.699999999255
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4101.799999999814
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4102.5999999996275
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4122.399999999441
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4132.5
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4132.899999999441
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4142.5
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4162.699999999255
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4172.5999999996275
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4172.899999999441
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4182.699999999255
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4202.199999999255
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4212.5
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4212.899999999441
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4222.5999999996275
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4242.5999999996275
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4252.399999999441
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4253.199999999255
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4262.5
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4282.199999999255
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4292.5
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4292.899999999441
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4302.699999999255
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4322.399999999441
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4332.5
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4332.899999999441
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4342.699999999255
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4362.299999999814
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4372.299999999814
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4372.699999999255
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4382.5999999996275
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4402.299999999814
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4412.5999999996275
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4413.0999999996275
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4422.5999999996275
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4443.799999999814
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4452.5
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4452.899999999441
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4462.5999999996275
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4482.699999999255
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4492.299999999814
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4492.5999999996275
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4503.699999999255
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4522.899999999441
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4532.799999999814
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4533
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4542.399999999441
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4562.699999999255
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4572.199999999255
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4572.5
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4582.5999999996275
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4603.5
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4612.399999999441
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4612.799999999814
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4622.5999999996275
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4642.799999999814
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4652.399999999441
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4652.699999999255
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4663.0999999996275
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4686.5
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4694.899999999441
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4695.199999999255
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4704.299999999814
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4729
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4734.0999999996275
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4734.399999999441
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4742.399999999441
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4770.699999999255
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4772.299999999814
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4772.5999999996275
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4783.199999999255
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4802.799999999814
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4812.799999999814
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4813.299999999814
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4822.399999999441
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4846.199999999255
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4852.399999999441
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4853
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4862.5999999996275
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4882.899999999441
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4893.399999999441
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4893.699999999255
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4905
+      },
+      {
+        "rms": 0.19999966025352348,
+        "ms": 4924.799999999814
+      },
+      {
+        "rms": 0.1997758105688223,
+        "ms": 4932.899999999441
+      },
+      {
+        "rms": 0.15328648097628372,
+        "ms": 4933.5999999996275
+      },
+      {
+        "rms": 0.09800977655872668,
+        "ms": 4944
+      },
+      {
+        "rms": 0.06969439885571428,
+        "ms": 4962.899999999441
+      },
+      {
+        "rms": 0.055204079649212784,
+        "ms": 4972.399999999441
+      },
+      {
+        "rms": 0.04779006157530127,
+        "ms": 4973.899999999441
+      },
+      {
+        "rms": 0.04399424543039922,
+        "ms": 4984.299999999814
+      },
+      {
+        "rms": 0.0420491046343283,
+        "ms": 5009.799999999814
+      },
+      {
+        "rms": 0.04105156977699011,
+        "ms": 5013.0999999996275
+      },
+      {
+        "rms": 0.040539737660101355,
+        "ms": 5013.5999999996275
+      },
+      {
+        "rms": 0.04027704872524589,
+        "ms": 5023.299999999814
+      },
+      {
+        "rms": 0.04014220628912349,
+        "ms": 5043.5999999996275
+      },
+      {
+        "rms": 0.04007297572184617,
+        "ms": 5052.699999999255
+      },
+      {
+        "rms": 0.040037430491434205,
+        "ms": 5053.0999999996275
+      },
+      {
+        "rms": 0.040019179088389915,
+        "ms": 5087.0999999996275
+      },
+      {
+        "rms": 0.040009813187546206,
+        "ms": 5087.399999999441
+      },
+      {
+        "rms": 0.040000818625042886,
+        "ms": 5105.5999999996275
+      },
+      {
+        "rms": 0.039999932050704956,
+        "ms": 5105.799999999814
+      },
+      {
+        "rms": 0.039999932050704956,
+        "ms": 5105.899999999441
+      },
+      {
+        "rms": 0.039999932050704956,
+        "ms": 5123.0999999996275
+      },
+      {
+        "rms": 0.039999932050704956,
+        "ms": 5135.0999999996275
+      },
+      {
+        "rms": 0.039999932050704956,
+        "ms": 5135.399999999441
+      },
+      {
+        "rms": 0.039999932050704956,
+        "ms": 5152
+      },
+      {
+        "rms": 0.039999932050704956,
+        "ms": 5167.899999999441
+      },
+      {
+        "rms": 0.039999932050704956,
+        "ms": 5175.0999999996275
+      },
+      {
+        "rms": 0.039999932050704956,
+        "ms": 5175.5999999996275
+      },
+      {
+        "rms": 0.039999932050704956,
+        "ms": 5184
+      },
+      {
+        "rms": 0.039999932050704956,
+        "ms": 5202.899999999441
+      },
+      {
+        "rms": 0.039999932050704956,
+        "ms": 5212.799999999814
+      },
+      {
+        "rms": 0.039999932050704956,
+        "ms": 5213.0999999996275
+      },
+      {
+        "rms": 0.039999932050704956,
+        "ms": 5224.399999999441
+      },
+      {
+        "rms": 0.039999932050704956,
+        "ms": 5244.899999999441
+      },
+      {
+        "rms": 0.039999932050704956,
+        "ms": 5252.399999999441
+      },
+      {
+        "rms": 0.039999932050704956,
+        "ms": 5252.899999999441
+      },
+      {
+        "rms": 0.039999932050704956,
+        "ms": 5264
+      },
+      {
+        "rms": 0.039999932050704956,
+        "ms": 5282.5999999996275
+      },
+      {
+        "rms": 0.039999932050704956,
+        "ms": 5292.699999999255
+      },
+      {
+        "rms": 0.039999932050704956,
+        "ms": 5293
+      },
+      {
+        "rms": 0.039999932050704956,
+        "ms": 5303
+      },
+      {
+        "rms": 0.039999932050704956,
+        "ms": 5328.0999999996275
+      },
+      {
+        "rms": 0.039999932050704956,
+        "ms": 5333.699999999255
+      },
+      {
+        "rms": 0.039999932050704956,
+        "ms": 5333.899999999441
+      },
+      {
+        "rms": 0.039999932050704956,
+        "ms": 5342.799999999814
+      },
+      {
+        "rms": 0.039999932050704956,
+        "ms": 5362.299999999814
+      },
+      {
+        "rms": 0.039999932050704956,
+        "ms": 5375.5
+      },
+      {
+        "rms": 0.039999932050704956,
+        "ms": 5376
+      },
+      {
+        "rms": 0.039999932050704956,
+        "ms": 5382.699999999255
+      },
+      {
+        "rms": 0.039999932050704956,
+        "ms": 5403.0999999996275
+      }
+    ]
+  },
+  "recovery": {
+    "ok": true,
+    "value": {
+      "settings": {
+        "preset": "startle",
+        "rules": {
+          "scream": {
+            "enabled": true,
+            "action": "reduce",
+            "level": 0.15,
+            "threshold": 0.05,
+            "sensitivity": "med"
+          },
+          "gunshot": {
+            "enabled": true,
+            "action": "reduce",
+            "level": 0.15,
+            "threshold": 0.26171875000000006,
+            "sensitivity": "med"
+          },
+          "explosion": {
+            "enabled": true,
+            "action": "reduce",
+            "level": 0.15,
+            "threshold": 0.19921875000000003,
+            "sensitivity": "med"
+          },
+          "chewing": {
+            "enabled": false,
+            "action": "reduce",
+            "level": 0.15,
+            "threshold": 0.14843750000000003,
+            "sensitivity": "med"
+          },
+          "dog_bark": {
+            "enabled": false,
+            "action": "reduce",
+            "level": 0.15,
+            "threshold": 0.14843750000000003,
+            "sensitivity": "med"
+          },
+          "siren": {
+            "enabled": false,
+            "action": "reduce",
+            "level": 0.15,
+            "threshold": 0.10937500000000001,
+            "sensitivity": "med"
+          },
+          "baby_cry": {
+            "enabled": false,
+            "action": "reduce",
+            "level": 0.15,
+            "threshold": 0.05,
+            "sensitivity": "med"
+          },
+          "glass_break": {
+            "enabled": true,
+            "action": "reduce",
+            "level": 0.15,
+            "threshold": 0.14843750000000003,
+            "sensitivity": "med"
+          }
+        },
+        "preDelayMs": 0,
+        "guard": true,
+        "overlay": true
+      },
+      "status": {
+        "active": true,
+        "reason": "pass",
+        "last": {
+          "reason": "fault",
+          "level": 0.2,
+          "at": 1793934688916
+        },
+        "bypassed": false,
+        "counts": {},
+        "guardCount": 0,
+        "events": [],
+        "currentEvent": null,
+        "recoveryUntil": 1793934692424,
+        "sessionId": "85ce3acc-c2c3-41dc-ad6d-aa2c7a59624e"
+      }
+    }
+  },
+  "classifier": {
+    "detections": 44,
+    "last": {
+      "tStartMs": 8111.333333333332,
+      "tEndMs": 9086.333333333332,
+      "scores": {
+        "scream": 0,
+        "gunshot": 0,
+        "explosion": 0,
+        "chewing": 0,
+        "dog_bark": 0,
+        "siren": 0,
+        "baby_cry": 0,
+        "glass_break": 0
+      },
+      "topFamily": "other"
+    },
+    "error": null
+  },
+  "tapFault": {
+    "method": "Closed the real tap port and directly invoked its production onprocessorerror callback with an injected ErrorEvent. Replayed two genuine delayed classifier messages after the transition. Native delivery is exercised separately through a real rejected worklet module load.",
+    "interrupted": {
+      "at": 10302.299999999814,
+      "deliveredQueued": [
+        9286.333333333334,
+        9386.333333333334,
+        9486.333333333334
+      ]
+    },
+    "measures": {
+      "target": {
+        "value": 0.2,
+        "time": 9.552,
+        "tau": 0.015,
+        "ms": 10304.5
+      },
+      "rms": [
+        0.039999932050704956,
+        0.039999932050704956,
+        0.039999932050704956,
+        0.039999932050704956,
+        0.039999932050704956,
+        0.039999932050704956,
+        0.039999932050704956
+      ],
+      "gainChangesAfterFault": [
+        0.2
+      ]
+    },
+    "status": {
+      "active": true,
+      "reason": "fault",
+      "last": {
+        "reason": "fault",
+        "level": 0.2,
+        "at": 1793934694295
+      },
+      "bypassed": false,
+      "counts": {},
+      "guardCount": 0,
+      "events": [],
+      "currentEvent": null,
+      "recoveryUntil": 0,
+      "sessionId": "85ce3acc-c2c3-41dc-ad6d-aa2c7a59624e",
+      "error": "tapProcessorError"
+    }
+  },
+  "stop": {
+    "before": [
+      {
+        "fullscreen": false,
+        "status": "active",
+        "tabId": 2042011598
+      }
+    ],
+    "after": [
+      {
+        "fullscreen": false,
+        "status": "stopped",
+        "tabId": 2042011598
+      }
+    ],
+    "offscreenCount": 0,
+    "trackStops": [
+      {
+        "kind": "audio",
+        "state": "ended"
+      }
+    ],
+    "sourceStillRunning": true
+  },
+  "moduleFault": {
+    "method": "Test-only DevTools substitution of the local module URL with a missing packaged resource. Native audioWorklet.addModule rejected during actual tab capture.",
+    "activation": {
+      "ok": true,
+      "value": {
+        "active": true,
+        "reason": "fault",
+        "last": {
+          "reason": "fault",
+          "level": 0.2,
+          "at": 1793934696666
+        },
+        "bypassed": false,
+        "counts": {},
+        "guardCount": 0,
+        "events": [],
+        "currentEvent": null,
+        "recoveryUntil": 0,
+        "sessionId": "25837a99-9e83-44e9-9e37-71474303ef68",
+        "error": "AbortError: Failed to load worklet module script: chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/hush-qa-intentionally-missing.js (Network error)"
+      }
+    },
+    "status": {
+      "active": true,
+      "reason": "fault",
+      "last": {
+        "reason": "fault",
+        "level": 0.2,
+        "at": 1793934696666
+      },
+      "bypassed": false,
+      "counts": {},
+      "guardCount": 0,
+      "events": [],
+      "currentEvent": null,
+      "recoveryUntil": 0,
+      "sessionId": "25837a99-9e83-44e9-9e37-71474303ef68",
+      "error": "AbortError: Failed to load worklet module script: chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/hush-qa-intentionally-missing.js (Network error)"
+    },
+    "observation": {
+      "state": "running",
+      "gain": 0.20000000298023224,
+      "rms": 0.039999980479479634,
+      "command": {
+        "value": 0.2,
+        "time": 0,
+        "tau": 0.015,
+        "ms": 371.29999999981374
+      }
+    },
+    "stopped": [
+      {
+        "fullscreen": false,
+        "status": "stopped",
+        "tabId": 2042011598
+      }
+    ]
+  },
+  "offscreenSha256": "672d691c56fd12cc9df5f930ce7318af19b02da608799ef07a772f9b32566f14",
+  "zipSha256": "d1dfb455ad2b9cb3f446d57cdc2fc38b22db5dfcb9a230a85ce29607656a0fff",
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Graph successfully started running.",
+    "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.",
+    "W1106 03:11:26.122000  659936 inference_feedback_manager.cc:121] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Graph successfully started running.",
+    "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.",
+    "W1106 03:11:31.518000  659936 inference_feedback_manager.cc:121] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.",
+    "Failed to load worklet module script: chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/hush-qa-intentionally-missing.js (Network error)"
+  ],
+  "network": {
+    "netLogRequestJobs": 7,
+    "extensionRequests": [],
+    "external": [],
+    "cdpExtension": [
+      {
+        "url": "chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/detector-worker.js"
+      },
+      {
+        "url": "chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/assets/models/wasm/audio_wasm_internal.js",
+        "initiator": "chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/detector-worker.js"
+      },
+      {
+        "url": "chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/assets/models/wasm/audio_wasm_internal.wasm",
+        "initiator": "chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/assets/models/wasm/audio_wasm_internal.js"
+      },
+      {
+        "url": "chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/assets/models/yamnet.tflite",
+        "initiator": "chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/detector-worker.js"
+      },
+      {
+        "url": "chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/detector-worker.js"
+      },
+      {
+        "url": "chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/assets/models/wasm/audio_wasm_internal.js",
+        "initiator": "chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/detector-worker.js"
+      },
+      {
+        "url": "chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/assets/models/wasm/audio_wasm_internal.wasm",
+        "initiator": "chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/assets/models/wasm/audio_wasm_internal.js"
+      },
+      {
+        "url": "chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/assets/models/yamnet.tflite",
+        "initiator": "chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/detector-worker.js"
+      }
+    ],
+    "cdpExternal": []
+  }
+}

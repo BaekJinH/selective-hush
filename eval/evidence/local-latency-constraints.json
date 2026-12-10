@@ -1,0 +1,166 @@
+{
+  "method": "Isolated Chromium, shipped unpacked extension, genuine tab capture. QA observes a parallel post-gain tap using DevTools.",
+  "attempts": [],
+  "version": {
+    "protocolVersion": "1.3",
+    "product": "Chrome/156.0.8078.4",
+    "revision": "@f842f52ef39fd97b449eb27cff414bf05a98ddce",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+    "jsVersion": "15.6.75"
+  },
+  "loopback": {
+    "method": "Windows WASAPI process-tree include mode, isolated Chromium only, no headless flag. Each phase plays seven synchronized pairs. 800 Hz travels via the test tab, 2200 Hz via the uncaptured control. Subtract the median direct tone offset from the median captured offset.",
+    "mode": "constraints",
+    "direct": {
+      "schedules": [
+        {
+          "base": 2.563900048828218,
+          "rate": 48000,
+          "leadMs": 10
+        },
+        {
+          "base": 1.6797332845053945,
+          "rate": 48000,
+          "leadMs": 10
+        }
+      ],
+      "clockDiff": {
+        "offsets": [
+          4.48291015625,
+          4.48291015625,
+          4.48291015625,
+          4.48291015625,
+          4.48291015625,
+          4.48291015625,
+          4.48291015625
+        ],
+        "medianMs": 4.48291015625
+      },
+      "sampleRate": 48000,
+      "testOnsetsMs": [],
+      "controlOnsetsMs": [],
+      "testMinusControlMs": [],
+      "medianMs": null
+    },
+    "captured": {
+      "schedules": [
+        {
+          "base": 16.328700048828033,
+          "rate": 48000,
+          "leadMs": 10
+        },
+        {
+          "base": 15.438133284505302,
+          "rate": 48000,
+          "leadMs": 10
+        }
+      ],
+      "clockDiff": {
+        "offsets": [
+          72.505859375,
+          72.52001953125,
+          72.445068359375,
+          72.440185546875,
+          72.427978515625,
+          72.487060546875,
+          72.493896484375
+        ],
+        "medianMs": 72.487060546875
+      },
+      "sampleRate": 48000,
+      "testOnsetsMs": [],
+      "controlOnsetsMs": [],
+      "testMinusControlMs": [],
+      "medianMs": null
+    },
+    "track": {
+      "settings": {
+        "autoGainControl": false,
+        "channelCount": 2,
+        "deviceId": "web-contents-media-stream://6:1?local_echo=false",
+        "echoCancellation": false,
+        "latency": 0.009187,
+        "noiseSuppression": false,
+        "sampleRate": 48000,
+        "sampleSize": 16,
+        "voiceIsolation": false
+      },
+      "constraints": {
+        "autoGainControl": false,
+        "echoCancellation": false,
+        "latency": 0,
+        "noiseSuppression": false
+      },
+      "supported": {
+        "aspectRatio": true,
+        "autoGainControl": true,
+        "brightness": true,
+        "channelCount": true,
+        "colorTemperature": true,
+        "contrast": true,
+        "deviceId": true,
+        "displaySurface": true,
+        "echoCancellation": true,
+        "exposureCompensation": true,
+        "exposureMode": true,
+        "exposureTime": true,
+        "facingMode": true,
+        "focusDistance": true,
+        "focusMode": true,
+        "frameRate": true,
+        "groupId": true,
+        "height": true,
+        "iso": true,
+        "latency": true,
+        "noiseSuppression": true,
+        "pan": true,
+        "pointsOfInterest": true,
+        "resizeMode": true,
+        "restrictOwnAudio": true,
+        "sampleRate": true,
+        "sampleSize": true,
+        "saturation": true,
+        "sharpness": true,
+        "suppressLocalAudioPlayback": true,
+        "tilt": true,
+        "torch": true,
+        "voiceIsolation": true,
+        "whiteBalanceMode": true,
+        "width": true,
+        "zoom": true
+      }
+    },
+    "addedMs": null,
+    "directCalibratedBrowserMs": 68.004150390625
+  },
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Graph successfully started running.",
+    "INFO: Created TensorFlow Lite XNNPACK delegate for CPU.",
+    "W1106 01:56:46.091000  659936 inference_feedback_manager.cc:121] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors."
+  ],
+  "network": {
+    "netLogRequestJobs": 6,
+    "extensionRequests": [],
+    "external": [],
+    "cdpExtension": [
+      {
+        "url": "chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/detector-worker.js"
+      },
+      {
+        "url": "chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/assets/models/wasm/audio_wasm_internal.js",
+        "initiator": "chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/detector-worker.js"
+      },
+      {
+        "url": "chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/assets/models/wasm/audio_wasm_internal.wasm",
+        "initiator": "chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/assets/models/wasm/audio_wasm_internal.js"
+      },
+      {
+        "url": "chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/assets/models/yamnet.tflite",
+        "initiator": "chrome-extension://imihekibalgbinbdpnagoepdfhlmlljd/detector-worker.js"
+      }
+    ],
+    "cdpExternal": []
+  }
+}

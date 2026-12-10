@@ -1,0 +1,1310 @@
+{
+  "clips/dev/338973.wav": {
+    "gitOid": "5077eeb8d750c901454df1f34e75473c8ebb1cf3",
+    "lfsSha256": "7e845d9a4c1cbdca3e671c15db34029dcc4c5dcc037715f8234c719bbf29ebe9"
+  },
+  "clips/dev/223824.wav": {
+    "gitOid": "8d20664e01bb812578a7d1f21863a4e09d101dd8",
+    "lfsSha256": "7f9e382d8a292d5ce8fcb0418213382c163c6c692f9b3efe8abb1d2e18f89fb0"
+  },
+  "clips/dev/89682.wav": {
+    "gitOid": "52434934116acc0f1e10cce31d02d7a380f4349c",
+    "lfsSha256": "dcce197c2068fdd382ee4a2233185a3bea236b12d0ccc947bd72a270d954fb7a"
+  },
+  "clips/dev/392801.wav": {
+    "gitOid": "49deda50fd0b7541022beae7b0a44af1c08ff082",
+    "lfsSha256": "dc2f76b43c3854b0f543f483dda69a6981f5ad8f94c3fcfa193ecdd99d9d70ab"
+  },
+  "clips/dev/421017.wav": {
+    "gitOid": "2dbd75b4ad23d8437b20038602b6a81aedfaef61",
+    "lfsSha256": "88fd01ef843a3af8c5528f4272844f77241b7295714b7c5f2471426d7caba91f"
+  },
+  "clips/dev/322205.wav": {
+    "gitOid": "f5f3a34032cd1a8bb43c9711b14b92ab14bf1c54",
+    "lfsSha256": "e2cc0c6051a53a6018f392a3a928c7c462a1e8f72bfab35f827a53d7f8c3b3d4"
+  },
+  "clips/dev/108192.wav": {
+    "gitOid": "bec5167999fe21b57ad8ace889111b6afc2792e2",
+    "lfsSha256": "d001159e22abf4a1cf2552e0019608aaf708e228b156504d6faea65a8aa2a7dd"
+  },
+  "clips/dev/168621.wav": {
+    "gitOid": "16042138061e582855029b6467d56ce53892b918",
+    "lfsSha256": "fa30d421873f5bc01f79c10641aaebfd12126d9fb0b322828d99b0d2d5bc53d5"
+  },
+  "clips/dev/320767.wav": {
+    "gitOid": "039c305407ed895e52e9a4eae1c392f27388371f",
+    "lfsSha256": "a8c276c982aeeb1043347b5a48e18378fee74078c1692d6ebebb9c0a6c545d3b"
+  },
+  "clips/dev/319751.wav": {
+    "gitOid": "99410a6032ce62953eb6351ce14563b4e891f2aa",
+    "lfsSha256": "0b73f375c8ad05b2b716aef1827ca87ee008d6252f8caa70859c53f4052fcc85"
+  },
+  "clips/dev/165166.wav": {
+    "gitOid": "c974e58379d236cd985ab665c9b49792275c852e",
+    "lfsSha256": "a737765dd4664be81663e1736e05ac4ac16f78a4f9ce3a88816029128656c2ac"
+  },
+  "clips/dev/181601.wav": {
+    "gitOid": "6e6f62f4cbdf77b7f388138f1f26b153f9333c70",
+    "lfsSha256": "5a2e07126e9d5100ee470a6051d3d259fe31605be9ca90c452099fc4475d54b7"
+  },
+  "clips/dev/388972.wav": {
+    "gitOid": "e2a3fbaa0167285d01a614332cf00f87fcf34bdd",
+    "lfsSha256": "c1fb5d29fc203cd5e8004641d9e499da64ca47e638d1758d49ad6fe253617665"
+  },
+  "clips/dev/159743.wav": {
+    "gitOid": "13b781071a2d7485e47c5deb1dad63644e0b9fc2",
+    "lfsSha256": "661b761989e75a2aed2da5f1d3217fe406030ea4628f06329119e46cd629960d"
+  },
+  "clips/dev/162719.wav": {
+    "gitOid": "dd2751733985a466c9f378d75e91f6512d13c903",
+    "lfsSha256": "0956c9c96adbeec0ae3b9f2fad2bd3bf0964913cf87753b08138927591f6e321"
+  },
+  "clips/dev/116664.wav": {
+    "gitOid": "bdc04a001fceee8734ff17e3ac9356ea1f4ce5ac",
+    "lfsSha256": "58e2d8708cba3a78fc59dda325a646722a0f22a36dc538a6491ad6869ea57819"
+  },
+  "clips/dev/393665.wav": {
+    "gitOid": "7b21dd42990ba4ad6f93831fabf595c5fa00e02d",
+    "lfsSha256": "34f8d2366bb16624255d423c91780ffcc88ce9433d090b1be2fcbf815ee282e0"
+  },
+  "clips/dev/203720.wav": {
+    "gitOid": "772ca8475f7cb3c09ac21196dc2f658f73e0adf7",
+    "lfsSha256": "218f43cbe37dd1dbf086a367716e22829d918fd1746433be8e6962f4a2d2d3cd"
+  },
+  "clips/dev/128459.wav": {
+    "gitOid": "207d8ce54b6fead0697927bd9deb9a9d158cc7fc",
+    "lfsSha256": "484c19921105d931f72894e76093b5e2ffc43df07a481d933a8fd4ef3aed622a"
+  },
+  "clips/dev/34280.wav": {
+    "gitOid": "5d317cd54c002def15d5f317fdf8a2010849e67a",
+    "lfsSha256": "fb7ef13b0cae22111a65cc99affbd5fbe1b5872dbf39ab5bf1b75dbe1df42ffe"
+  },
+  "clips/dev/277508.wav": {
+    "gitOid": "15d671d476ce2db086059531ae7500bd5817576a",
+    "lfsSha256": "202f330c455cfe7fc8334dbf4d80c804ab5d85b7b9a1c4873b8ee9cda90820f5"
+  },
+  "clips/dev/249874.wav": {
+    "gitOid": "831aedcd98be39d1588e8730fba7827b622d7473",
+    "lfsSha256": "f002847e5a0feeea5d91b488746fb1389724c492a72637a6a66860304673f999"
+  },
+  "clips/dev/322602.wav": {
+    "gitOid": "b8c95b0b58f84ad69ff6ae0ca46b9c0b2b3cb86e",
+    "lfsSha256": "1df16d652399f0d4b760bb6dea575fec1c218c6b18303fd71cadd0bcc1585777"
+  },
+  "clips/dev/194683.wav": {
+    "gitOid": "7a164925ce5d17f6d5a0225a46423a59a900b1d2",
+    "lfsSha256": "4a106219e492cc116b328c025f6669f8071c08bcd0cbc5ffa59683d3f0846d44"
+  },
+  "clips/dev/145562.wav": {
+    "gitOid": "3db79221c7e6aa0fcd9a9b5eab64d09bc80c0361",
+    "lfsSha256": "6c1ffa0c1dc9d101fd331b632846c99a6ea6e607fd627cd3c413c7f6b0a96b0d"
+  },
+  "clips/dev/344270.wav": {
+    "gitOid": "a043cc51831b27f051d7bc806c5a01f1911af1cc",
+    "lfsSha256": "2609a2ad5751c688b49e084dacd4c47dc5d083abe1bb5aa5e48b5d18fc3281a9"
+  },
+  "clips/dev/115916.wav": {
+    "gitOid": "f86084a3c98564b347066ec877c618992390aefd",
+    "lfsSha256": "30849bcb6f53741cc9c60a2feaf09148badf4d281131b0c9d300dfcb2bcab9b0"
+  },
+  "clips/dev/368905.wav": {
+    "gitOid": "2e31a0e129a87fca37302f7a929c99b669513d76",
+    "lfsSha256": "b3645d3f8d54b92ec5029fd9ec75799be12b9896f86471703ee59e9ee0c50a05"
+  },
+  "clips/dev/204121.wav": {
+    "gitOid": "fa28c5c2d73e2bbb6f1951f262f15f0d86db9712",
+    "lfsSha256": "5d64f598f65fa204f8a1aefd483a188541f595ec3fc66a583115106c22318997"
+  },
+  "clips/dev/221531.wav": {
+    "gitOid": "0897334708c1b7510405a139af86be7f2e198d92",
+    "lfsSha256": "4b608566017f89049351085f75f1bfa21eb3f18381a1755e08903a8c6a4f824f"
+  },
+  "clips/dev/376197.wav": {
+    "gitOid": "edb24451989bfb01349d3c5957df0175cb8ae95a",
+    "lfsSha256": "14404d3cd70f9ffcd41a503c314ab57144ef31dfaf80c6b5143c777738500eb9"
+  },
+  "clips/dev/378285.wav": {
+    "gitOid": "9e4d1fbcd4459d2b93b93dd4e4a2f7b1f1edf9f8",
+    "lfsSha256": "740b5356c1c435f987cc072c7751d54b832155a2e686a3da4b73990a90f30aa3"
+  },
+  "clips/dev/118198.wav": {
+    "gitOid": "5922e64fd6cd4b0ebe53a8e08939273dc99ae447",
+    "lfsSha256": "a7ef01c64dc5de8649fcd9be712e7549376221d08381ae4d0e7da2c810efc46b"
+  },
+  "clips/dev/164330.wav": {
+    "gitOid": "ceb31e4ff0787536806fbb6a2696704b718c9fa3",
+    "lfsSha256": "2518a46355eedcd338ee3db97b81a2766a5d292ce080eaf3c5e0ed13cb95048d"
+  },
+  "clips/dev/246273.wav": {
+    "gitOid": "418132245d84b01fe4167355dc1d8e94968d8c7a",
+    "lfsSha256": "a40682ea0591cb0655351276468dfef3dfb5cb05116422886015afc5309f81a0"
+  },
+  "clips/dev/126465.wav": {
+    "gitOid": "d1b4118223789351443eeb3c118db80c2eed0f9d",
+    "lfsSha256": "d0a30e40427e5d00f50b635edb1414414413417e9ca265b3f2d03cda5a3e20fb"
+  },
+  "clips/dev/173576.wav": {
+    "gitOid": "7c22bc559d83a6a55c4b5e9d02a350cc0b6530ac",
+    "lfsSha256": "266ab1d1fcb8db411c8d0da52e26b6cf75feb6c9697849bc0fe7e72da5ca30e4"
+  },
+  "clips/dev/244238.wav": {
+    "gitOid": "7228aa1e45317bacdcc307d5d065a38969d99f72",
+    "lfsSha256": "f57f96e602c78ad59bbac0ab9ec8a66c62780ffb991a992466ce2e557316de30"
+  },
+  "clips/dev/163364.wav": {
+    "gitOid": "f2effaca0825e4bb8230220d43016eb66c8c0775",
+    "lfsSha256": "91736b3688c9b454e4ac4e82d20a3fe6d9be89cb038e94a28912426705086234"
+  },
+  "clips/dev/390729.wav": {
+    "gitOid": "84366d2771b2271e9e6f9fac3d9ca5631bdd1c0e",
+    "lfsSha256": "68fd1ca0e4f424966c7c0281587ab11c6eba5070b302b6e18657e1b34e81426e"
+  },
+  "clips/dev/430702.wav": {
+    "gitOid": "d65e7075c83edbc6a2d4e2c9a7e8cd7bee7fafb6",
+    "lfsSha256": "30ab6a14d46514cf40a24c463e75d69cdaa3429ea05dbdf256d65adf7835d3d4"
+  },
+  "clips/dev/389804.wav": {
+    "gitOid": "303211be7dc088bab77fcb9db6400a4b71c743ea",
+    "lfsSha256": "3d7efb0ea4e19f5d380ccc0b332876e695af6ab002d5ab0d1878d3c039d10550"
+  },
+  "clips/dev/368328.wav": {
+    "gitOid": "8e0e8bff580da5ebb8b7ccba803d2ae4e5517ec6",
+    "lfsSha256": "145d99869bf8e7e8f3ee535634e984dab89aa9b66f67b87d96748512d0d8ee8c"
+  },
+  "clips/dev/118515.wav": {
+    "gitOid": "24ee56149ca10149da504cfe85c944008e666663",
+    "lfsSha256": "70be742bc72c33127f257cd3c76d91144fcfc47cbde7732f99c419b6bcf4d079"
+  },
+  "clips/dev/88944.wav": {
+    "gitOid": "6ef9ce2dff38b236cf0cfa0489f4501462f4cb2a",
+    "lfsSha256": "ec7470a3ba04097cdd6877dddc5f86d0c44fa590a4d0b67d644451112dfb8999"
+  },
+  "clips/dev/92019.wav": {
+    "gitOid": "f547075ddd8c8fac98cf5a8bfa2221404e203016",
+    "lfsSha256": "8586a83cbabf092ef294874c3d934d1c53421c03735b9d1fe51c431dae4b751e"
+  },
+  "clips/dev/42906.wav": {
+    "gitOid": "f2903cbebece21fecaff3bc5a1e3d49364c395a9",
+    "lfsSha256": "7ea5d22883c76090dfa215057150e13cff78def6eee5a8861ffdb68557da210b"
+  },
+  "clips/dev/156578.wav": {
+    "gitOid": "ad8bc215bca2c91345d488577b542fe9d3242f76",
+    "lfsSha256": "dc9a4d58173f633d58d8b2fddb60e85fa1cf7aebf670f4b779ba095dd00b11b9"
+  },
+  "clips/dev/41348.wav": {
+    "gitOid": "899e3bfaa4895731ba35693b292c24edcdd8fcf7",
+    "lfsSha256": "0d104b59d34bd2a4044e6f818274b914e6dbc73c94d805845d8b3cbb817698f2"
+  },
+  "clips/dev/202093.wav": {
+    "gitOid": "059cc0b9e6a1caeebf676616ef214e7de9eb9e07",
+    "lfsSha256": "816df303fa3a9936e3a64ae2006bc74c27ce3f0ac537180a25211025e6f098ae"
+  },
+  "clips/dev/221207.wav": {
+    "gitOid": "ea4df67eacb0e1f02172e928fce443a83e2f1a1d",
+    "lfsSha256": "7330cfc7df3dbc33b962f27d5fd7a202903f21296beab807bc0fae5109dc3f47"
+  },
+  "clips/dev/370714.wav": {
+    "gitOid": "fc43f2797cb2e884d403811de0ac246e083384a8",
+    "lfsSha256": "7fa756a12029d4a1b195241fe1f37f9f6e887219391a624018f9641925ed6824"
+  },
+  "clips/dev/348247.wav": {
+    "gitOid": "4a5d22f6b08c87b4f46257a5f942fd25264afa92",
+    "lfsSha256": "5cac7f9705b7cec2c05576ddbbc24594a7535d38b2ca5dd9581a5a205900bdb4"
+  },
+  "clips/dev/182395.wav": {
+    "gitOid": "906980c7e8083205905d303964edb40c1bfe38ec",
+    "lfsSha256": "68602bdf243f72f5cd9aa6e6e66a1379d77d9a5345d1f5204ffa933a51a9fcfa"
+  },
+  "clips/dev/348332.wav": {
+    "gitOid": "0ffec4f78f1a0e8c354aa280afb452e48a8681bc",
+    "lfsSha256": "4add0024b1d38b190a81df6c2dda4b330d24a8771b88d84a956458276b72c55c"
+  },
+  "clips/dev/147672.wav": {
+    "gitOid": "7d62c37670a2759cbac0e1b500d6a0ba31a262f2",
+    "lfsSha256": "b2681aa50b616bc6718d7264eb21819eb4e0df22447b95578154e28f4196eb11"
+  },
+  "clips/dev/160092.wav": {
+    "gitOid": "3bd2ab70da78c0b5a112a91695628b1c48d162db",
+    "lfsSha256": "f2d1b7630210ef30df47144303f194bc04899c296914df830970f40bd28f07fa"
+  },
+  "clips/dev/398724.wav": {
+    "gitOid": "2f8e537cd159cb3348ec2622bbaebde3a73043d2",
+    "lfsSha256": "1efd5e2af25b2abb35a9622366a952a6e386e10f90cc2a16803f537946a39414"
+  },
+  "clips/dev/332176.wav": {
+    "gitOid": "33e5d707c89d1cdc3a38fbe90fdfc701d55e3463",
+    "lfsSha256": "0e8f23b77c8a2bd203a332f45820a0c642b6180c09de6bd58f71e8ab726dded0"
+  },
+  "clips/dev/35296.wav": {
+    "gitOid": "fc81b1c3ed5cb6599a02c6703dbf39024859d6bf",
+    "lfsSha256": "d79cebe20c4ba539a88155f69553b68776fecc59f850f84e91487d4aa06c2108"
+  },
+  "clips/dev/54823.wav": {
+    "gitOid": "eda6a46ba09e4445913f7a436c3964d85d4036a3",
+    "lfsSha256": "a45a5be9e3dc9e5cdd8f815a4fc2cd50be02f7385c680ac783843a8540081e85"
+  },
+  "clips/dev/387686.wav": {
+    "gitOid": "2029e33bdf8040705a0c1c0a339eb1a796524fa8",
+    "lfsSha256": "92e927ecf58e67b38de48157b85f89b4d7bfbd57fedf03a4885ce27e47c377e4"
+  },
+  "clips/dev/119420.wav": {
+    "gitOid": "a91ae0c2cc23c2b4051a6f38c3115236b1a09c01",
+    "lfsSha256": "183fd05ebff2877e5505cb19792dab5f7688ed73c23c02777494a9fc396e6c2a"
+  },
+  "clips/dev/390805.wav": {
+    "gitOid": "8ba8d60bfbe59997888b4dbcfb7c9cacb6533225",
+    "lfsSha256": "d94e53f518cc3db6df8a275ebfe0f9b1b5661b768d8dc562a4ab63b458ee1a4a"
+  },
+  "clips/dev/85664.wav": {
+    "gitOid": "0bddceb7da27938116a10f251ae203777aca5c8e",
+    "lfsSha256": "f7d32c8061c658934ad4be956425afd04d2f9cdfd9bd6922de0824d1733bf7de"
+  },
+  "clips/dev/155311.wav": {
+    "gitOid": "6784a5c58afbc0d18814333d5d40b582747081ba",
+    "lfsSha256": "5354b347a0477702605817309eb29fe7d75e1aa85cf088f2bf77115f791ede15"
+  },
+  "clips/dev/220901.wav": {
+    "gitOid": "5c0443db15a81be6103ac6ba805d8889e06159ca",
+    "lfsSha256": "c142d55e2cd98bc812ab6d691c94b6ef64679328e682be58f5b4e1fa15044db2"
+  },
+  "clips/dev/86774.wav": {
+    "gitOid": "11bc0e9df38affe9fb5fe7e803422c157d11d2e0",
+    "lfsSha256": "392b682422b763d82b39c52ca9c13542d749c56c1791fb09c9820a9b015c60f3"
+  },
+  "clips/dev/404233.wav": {
+    "gitOid": "5a4d0baec3ab7def952ac05e95b818fdf7ffdbaa",
+    "lfsSha256": "6f8e76d173cfedd3737514f3276f29621e1ab19a7858f8ac413a15404f857820"
+  },
+  "clips/dev/180052.wav": {
+    "gitOid": "aec0f5e24c7e79036d238143c18361374ddd6a6b",
+    "lfsSha256": "47afde26d17cd3793e76c5ca6b47259d42d94c3ee8dd43f51c4080038a350c46"
+  },
+  "clips/dev/372571.wav": {
+    "gitOid": "f975a0a46b5893ec33a5b500f57e7dae07af69cf",
+    "lfsSha256": "122bd6b798f5fb8a398ae4139a393a921ae9f6fe9e0208401efbda0b5f45a4ed"
+  },
+  "clips/dev/381799.wav": {
+    "gitOid": "841862517ef73776732a5bde67a1f6f0e84493d6",
+    "lfsSha256": "d5f3babb9b91ba7b286a3c53151f3a0d8ce0a808dc8223353f757784315bf47e"
+  },
+  "clips/dev/325481.wav": {
+    "gitOid": "f9acaf7429b4b5523c5bdb1e918078b37874ab60",
+    "lfsSha256": "1e465d231489071d94b70deebe34a25da73d278425adc72c6f1a12ee04739f35"
+  },
+  "clips/dev/193394.wav": {
+    "gitOid": "d7d43e5cd335687b8ad2d34637c156a1c1dba510",
+    "lfsSha256": "c0fc5f2a192b4bc692d3b3ce945e4f650bf1c15cfb1bccc3ace6440a2180db46"
+  },
+  "clips/dev/351876.wav": {
+    "gitOid": "343b60b4cde09327494478cd44e2a8527ed10688",
+    "lfsSha256": "cb20f33c10176eaab522d144bc844189cf4edd214c80c3777c5c45456368b5e8"
+  },
+  "clips/dev/116400.wav": {
+    "gitOid": "a7f6d3edfe2edc600b97c6ae214fc7994c12fe8d",
+    "lfsSha256": "bafd9bba1ae82c2a569de5a6f3c16436a39b5d8d97f2d3be5062f5e61421a54a"
+  },
+  "clips/dev/410555.wav": {
+    "gitOid": "80407f92878218d6d4b5a20d1ea9cb907d39007b",
+    "lfsSha256": "4edb85fb0df204fd446fae1f351ee0c9710661cdc58bfd34736a1c5951c339e7"
+  },
+  "clips/dev/368805.wav": {
+    "gitOid": "696fd6611c9b11093eab22d8606ec8000137e196",
+    "lfsSha256": "56f0530a9da15841adc2d38fd392a5301bde36de0906dd5ab42c2a9e60b9322e"
+  },
+  "clips/dev/164020.wav": {
+    "gitOid": "96baba861de3628b29e975d91a5459c7a586c154",
+    "lfsSha256": "907b9b1388517b539f6472c05eb2f6388c924fe97de6324b6972cc0d5744ac03"
+  },
+  "clips/dev/51470.wav": {
+    "gitOid": "3f31c31b32acc508c9838d0ed4e8b1d6f703ccb9",
+    "lfsSha256": "6d7aca9c30e8ea4b5510fb0a811407cf948260bceffd7bacc35d3fdb28e2cbd7"
+  },
+  "clips/dev/51749.wav": {
+    "gitOid": "e646f97987c519c6a79778bf00145a04395ed5ff",
+    "lfsSha256": "6b272b5b52c6766f76c4ee879f1dabc191f3ca698b00de3cc5279033c9051d5f"
+  },
+  "clips/dev/238159.wav": {
+    "gitOid": "a6279194041c0a866eaaaf48dd0da6c6633a0ef8",
+    "lfsSha256": "43f40fa51068d76e437dcb43968d22ddec2ac4956c4528deda96ebf1062d164f"
+  },
+  "clips/dev/180961.wav": {
+    "gitOid": "7f3b420ab17ae7815eeb89ef4c5df21a17bdf879",
+    "lfsSha256": "b82986bfbaa4000445fb5171f89db67e2529a88d5774380b840d3283d7605b4d"
+  },
+  "clips/dev/369395.wav": {
+    "gitOid": "6993b517c9a0da876ce4d6174dc98793124d3634",
+    "lfsSha256": "474f6480000cd7d4af96f3c7007869e489a32385914ac99b36f911fe702122ec"
+  },
+  "clips/dev/160590.wav": {
+    "gitOid": "b25072f3031f5440acaf44a154aba1404b418910",
+    "lfsSha256": "b8b005f0e7555d28157f8b0368115ed094c36c41488538950e7bf27a2c86fe9e"
+  },
+  "clips/dev/371548.wav": {
+    "gitOid": "485e8c08fc753c2ad66219aadfad33d3832aef95",
+    "lfsSha256": "4fef606e621135893b25a4740fd7682742e1ad7dd25d9ef6f3ae8b2bb4e61c4a"
+  },
+  "clips/dev/273303.wav": {
+    "gitOid": "dca15c014f62b5d80250ed52aa3167d47c7f05be",
+    "lfsSha256": "7a2405ee4edb3ac8836c33a0e434f37908fd6729f9719abf42944a61bc1981a8"
+  },
+  "clips/dev/396276.wav": {
+    "gitOid": "6d7ceec62611e9578b35e6250c3724526695c066",
+    "lfsSha256": "3ad92abe5ac7d28c8b99e35061c4fed95ccefbaccc424531644ba1e5ecc6674f"
+  },
+  "clips/dev/414827.wav": {
+    "gitOid": "628b3e7008bd5ef4d927989ba3561cd84f6b3a98",
+    "lfsSha256": "d19ed6538c30986649f7541c0396b19f4fdea86041eef5e7643c2a498f758183"
+  },
+  "clips/dev/255216.wav": {
+    "gitOid": "3ba0377cfdfb96b24821ca94a79d5d6f73ea8651",
+    "lfsSha256": "d967061edff6270cec51114abb5a61ee87ec1bb1c1321faefd3e1609add65a4f"
+  },
+  "clips/dev/216315.wav": {
+    "gitOid": "c1617d189099cbb16477ca612d530a91c8346238",
+    "lfsSha256": "6c1d142922ef309dd6c356eeb0a00d772062eca08d25d0250778a31d639a2587"
+  },
+  "clips/dev/228611.wav": {
+    "gitOid": "a0d23d9a325c0e4146016b423d415d7bcba7e33d",
+    "lfsSha256": "03e9b9f59fbca9ae01cdf02eb00ff07887f052d5c4402858d0846886720725ff"
+  },
+  "clips/dev/337166.wav": {
+    "gitOid": "97d71d588d0d0b050159f503b8a72cd5b5b2b824",
+    "lfsSha256": "5f3ec1346ae8cb8ebf68f099e91efe1e7728dfa4f0ad11691b4dc7ff4aab6b96"
+  },
+  "clips/dev/128293.wav": {
+    "gitOid": "80e4ddb2cb4d25627221eb33741b11b37a492fe3",
+    "lfsSha256": "f3cb1817cf02f3fa71603f54a0fd005885a501d7fdb96c13d188d807ccb694d7"
+  },
+  "clips/dev/257364.wav": {
+    "gitOid": "435e57c8e7e88a94794bec4c3bb934b598786d84",
+    "lfsSha256": "a4d6d26e437adca0ad1985d21a0cdd0e8329d8cfd25753dafd0962220b3671b5"
+  },
+  "clips/dev/108045.wav": {
+    "gitOid": "d136211895db6a52c1154714f64339a590d069c8",
+    "lfsSha256": "a413956061341b6eec9a07aaa132f1e1d89daf92c47ceb8d3b19d8b7e2a10830"
+  },
+  "clips/dev/151075.wav": {
+    "gitOid": "8e1aa4ad96130643cd587185f3fa16c8a158387d",
+    "lfsSha256": "02d85695963d0d135e4984ce7e53eceb6f37446db72a4b4208849077d25e6f54"
+  },
+  "clips/dev/136766.wav": {
+    "gitOid": "8f2e38a5864eb918aaa9dfc5186107482623f6ad",
+    "lfsSha256": "d73214c6ebc92f1d253465c65c58b38b7f5f7b9afdd81f6fc9498b455d17c9f4"
+  },
+  "clips/dev/427592.wav": {
+    "gitOid": "e63694f29356bbf11aa70b8ee3057787a8f9c5e7",
+    "lfsSha256": "afee039a95b3cc79dc2ad0df531922aacaee3867f627ed4c0edb5c35f3299670"
+  },
+  "clips/dev/378563.wav": {
+    "gitOid": "a326f2480ce5ced39b2ef732f7782ccce398fca2",
+    "lfsSha256": "9f85eb20bd93453c196e0f9f9ab7387c3dc7f1710532fa6cbfa3fdd8cfa4bea4"
+  },
+  "clips/dev/386842.wav": {
+    "gitOid": "a93a4d6836f5fa920b9885de440e398095d5ef31",
+    "lfsSha256": "3c3a3c8ef3ce427fa3b1a3482e04fc4202c980ff11fb0cc0f6feb4734be9abae"
+  },
+  "clips/dev/231248.wav": {
+    "gitOid": "f0154b91f353635050fc30f1a6007fcaa8c8a660",
+    "lfsSha256": "5a3be12459264ca3cc30f5903188296612bbe86f6a1e4be5e542ff9369fb7f9d"
+  },
+  "clips/dev/266105.wav": {
+    "gitOid": "c08eaa7f326bb8f9a37655a3b1cf488e77f0e202",
+    "lfsSha256": "967b47fb33aae4771d527cd1808b8a139b314f606d9d7ccf2b85f9716299f682"
+  },
+  "clips/dev/184275.wav": {
+    "gitOid": "adc685e40ace2c15189bad89ab0737e2df41b754",
+    "lfsSha256": "6efc093fca06ce7289b08caa05a51111bfa5232cc7db09c626d9829e247a74a1"
+  },
+  "clips/dev/159706.wav": {
+    "gitOid": "e6f6e6b03cec00eeaabdadc3c15a94f1ded9214b",
+    "lfsSha256": "743f5d451ca6aa215620d9f63a18d23ce96191df7a212d0c7238422bddce6a8a"
+  },
+  "clips/dev/362486.wav": {
+    "gitOid": "3aa9c0f7272a74a05e842771e8d9204492944fab",
+    "lfsSha256": "86a18b1ecc5b30328eb3985bb049c0f386c3aa8a911dab3198d38bbd08e24680"
+  },
+  "clips/dev/80401.wav": {
+    "gitOid": "85e6ab294a39841257e7b3cf066f117b8500fa4d",
+    "lfsSha256": "d8aa447bbc43510cac99f3946c1389fa7b4e9b66edd01f8db46c383c48a07b53"
+  },
+  "clips/dev/396327.wav": {
+    "gitOid": "730509520d1e6ec5e3ffa08da809fc7e872c8564",
+    "lfsSha256": "03e699d10ec57e56d9655bde1c11ac589438348225b759539538afb28f692274"
+  },
+  "clips/dev/183870.wav": {
+    "gitOid": "0a0a75a8e9af881201548728e2118092cdc5603c",
+    "lfsSha256": "04e4c0109dfec29fa13d61557305d20b81fbf52c3c164052394a0c79acb74652"
+  },
+  "clips/dev/331369.wav": {
+    "gitOid": "7c6f3ee66eb8466b93deb04716162833489b59f4",
+    "lfsSha256": "f4f8698bfe52790e039435e1309d3a35b1892277fe23e068992ca07973903f95"
+  },
+  "clips/dev/80498.wav": {
+    "gitOid": "2e9b11c98aafabd9c26f69ef3cb3af078fae846f",
+    "lfsSha256": "b43595628ba597cbe31212f658ea3a788154901d33573f92e5526f63d925bf80"
+  },
+  "clips/dev/181377.wav": {
+    "gitOid": "b4a565ad772921e8663df20093409c95931daa2b",
+    "lfsSha256": "171b43e9a716f5846480df5abe59ead7f5f0daa116c6d6ed2e9ce5212551ba5f"
+  },
+  "clips/dev/175271.wav": {
+    "gitOid": "eba46e4e8b423a613734b848de86744e5c6f3685",
+    "lfsSha256": "8b6c6ce54d697c3277cdb0491e4fb436eb412d21aa63bf851da5823e32122cc1"
+  },
+  "clips/dev/426163.wav": {
+    "gitOid": "223ba693638e6d867b929f6bc289cb7af20830e4",
+    "lfsSha256": "b01ad10105f04c71d59da17aac80853fb90f267a6a9037462ad104de27346935"
+  },
+  "clips/dev/51429.wav": {
+    "gitOid": "78f8ae53707b81863f6a386ca31a956e20e22059",
+    "lfsSha256": "cf63ff1b56acf619135b1abbcc020b051d60b4118f1aa57d114b32f63dc1719e"
+  },
+  "clips/dev/388329.wav": {
+    "gitOid": "04e091d95cda5daf4a92844e4a2d2c10e3d7a5c8",
+    "lfsSha256": "3dbf6b2741c268d322c13439f68af64dce1298aa8122bdacda40935d9a273789"
+  },
+  "clips/dev/383220.wav": {
+    "gitOid": "cdf87ef56fe2e46f2d30c81a4f27d58b06cc0613",
+    "lfsSha256": "a50d2db71ac64b5d5d0a9aae8e57aca10d28dcfc2ef4f89b3a161917a41f6bfa"
+  },
+  "clips/dev/268557.wav": {
+    "gitOid": "490439660b9f98a55c8284a652c45d333b115aa5",
+    "lfsSha256": "0649f349768fcfd1de1e4b7c7f28e98526f4ec77eac83303c54c75371a8cca46"
+  },
+  "clips/dev/392997.wav": {
+    "gitOid": "7ebc11c95507c3fa2240ea7842736c59461810e9",
+    "lfsSha256": "9de65e467dee154e4f71574c46ee0ccccb24263bb46b952db96a0dafb2b24dc2"
+  },
+  "clips/dev/109355.wav": {
+    "gitOid": "7e1278159e3d696a077fe36bf9a2fb882a3eaf00",
+    "lfsSha256": "44d5cfbf69e169f0fac1a82f5f32687d3b9ab0377d1acf5529c4f891b4745ca0"
+  },
+  "clips/dev/364516.wav": {
+    "gitOid": "2f4cf9ebe2dc4a9bd1c50b14a09f2b3fc1941ad0",
+    "lfsSha256": "07cb369f0333dbc65584135e6757b74b88ac83753ff136951e10d57a36a40681"
+  },
+  "clips/dev/390658.wav": {
+    "gitOid": "bac900b80c4433a9fc6d243dc35cfdc3e2b96ec9",
+    "lfsSha256": "52334d2f30c0a1505f087798d3172292e072cae03dea348ba126bc368eab1ff9"
+  },
+  "clips/dev/254475.wav": {
+    "gitOid": "d8031125e0420b07092f37bffea8f9222fab7b98",
+    "lfsSha256": "8cc9d840d19f5530349c79d2e44ba18d460411bc1ed843ea32f2611cd344bc59"
+  },
+  "clips/dev/391181.wav": {
+    "gitOid": "e4b7d4944e07e813f163820ca6ba417b2180ba52",
+    "lfsSha256": "aba1f851ed34e96c863db7cc73125c439e8f4412f4e58e2c66fc194e02dd35e5"
+  },
+  "clips/dev/390156.wav": {
+    "gitOid": "f82068aefae470f496c5477b121be458bd6484a8",
+    "lfsSha256": "d358de4f4e917b9a17f447d140becd8f250d175b0dbcfad022b707ca2426f83d"
+  },
+  "clips/dev/259610.wav": {
+    "gitOid": "46e47f0f35441a06abeee5c36dab8151dcd3e446",
+    "lfsSha256": "21ebdb24ee493cae629f0e6e0d33b0711a8afc11377d05215a92902e1a725a7c"
+  },
+  "clips/dev/26147.wav": {
+    "gitOid": "55ebc049cd2060a923a5774f1c6613a8f5c64ea3",
+    "lfsSha256": "eebab989a7fc69b911934703557f60ca2fc33fb4a01c653adb9dbfde792bfbf8"
+  },
+  "clips/dev/346663.wav": {
+    "gitOid": "e6b94140fc44da76852836e8db2f46a7ce7f6e3c",
+    "lfsSha256": "5134efd2034a279f953ec3e158611e77c0d08ef54bbf68e4a0982abc50c848d0"
+  },
+  "clips/dev/151081.wav": {
+    "gitOid": "42704b55dc1330a2d9ea85a265c85f7e57637e2d",
+    "lfsSha256": "35662de221471debcb30889690a340bd57215b13eb806bd2d69c86a98f792265"
+  },
+  "clips/dev/393769.wav": {
+    "gitOid": "d838e06fba9871090acc6c94c0123e40b3198ce3",
+    "lfsSha256": "bc2ce60ac27b858e7b9ac6e58622566abd656553d25b41826da6091eb8cea6d6"
+  },
+  "clips/dev/425002.wav": {
+    "gitOid": "6b0b8e10f76743ccc788b13356d6b7c7b6a0cd84",
+    "lfsSha256": "7d15c654ff5dba5bdc6b56abf47ef32365287c21fb687f9ca065eb8bb00423f1"
+  },
+  "clips/dev/151085.wav": {
+    "gitOid": "269498b6eaea136c7738d23b3c0b5808eb660a78",
+    "lfsSha256": "cd822dd494984fa02d25f7993badb5a99230878638d240e1e19b7c8b14ea616a"
+  },
+  "clips/dev/143919.wav": {
+    "gitOid": "5100fea6bf7060c39cc2f42a344bf08d9a2cafc1",
+    "lfsSha256": "7731402a6ec365de48f71c056ccc46b7147cf9674fea5b617b13d892ad9e7761"
+  },
+  "clips/dev/197718.wav": {
+    "gitOid": "582843abd84620687f34190813c2c1c660ea500a",
+    "lfsSha256": "6e3954af85ac5b939fc55bee3247ba8f9b80d44a094bea3dd4c91a1e5762b2b0"
+  },
+  "clips/dev/80482.wav": {
+    "gitOid": "a53beca6c2d02f560ba71de6c29122dde4c2ef49",
+    "lfsSha256": "f2bf475c436f4a37ffdda0e04af2d4c7909195201073089eb7e8dfbdf427cee9"
+  },
+  "clips/dev/371303.wav": {
+    "gitOid": "29e21162de51bcf9fe3e08b15f335f99df55f0bb",
+    "lfsSha256": "54fd72d8e49f478ddb71cc67ce02d3821677162175d0d76d740d05c0e3691d17"
+  },
+  "clips/dev/389774.wav": {
+    "gitOid": "3a553a82a2a161d37d626884b13d9c43c9b75208",
+    "lfsSha256": "1f9e6d4bd4c21d20dad74d4e6abbd03b1125ec785b3d40f491ee2baa00d338d4"
+  },
+  "clips/dev/179393.wav": {
+    "gitOid": "d2a9da4dcdd2e920dc90545a5fe83f54820201b6",
+    "lfsSha256": "2625b96328f14b19aa805554b2c90f2bfa1020a972a39c6c653e09df5ef0fcab"
+  },
+  "clips/dev/240372.wav": {
+    "gitOid": "797446eb2f5a60535f140999ee3935862e967639",
+    "lfsSha256": "f94152a2bb1e8ef3e4d2156e2121ddd8a828a2311a5d5bda5472eb2fee2851df"
+  },
+  "clips/dev/107351.wav": {
+    "gitOid": "9ed5c097eee94c68154ce662e8cfd5dc88071989",
+    "lfsSha256": "6c01371ade47c69a29c65a1aba2eaf8a35b4810a36d2c38412f736b2fc10c8b2"
+  },
+  "clips/dev/18284.wav": {
+    "gitOid": "449fb336c4d69d9bc7af43c10881e8ebb0843b9f",
+    "lfsSha256": "752bb234d2139ba23dc138b994bc9a9a29170f4edbd1bd4a00b507def3f83b37"
+  },
+  "clips/dev/402814.wav": {
+    "gitOid": "4b60c47067429a0546df8acbf374519b951c92c8",
+    "lfsSha256": "3c47e81669b5f10d902585e19de00de09544cf11095f22b05c14375550fd17f1"
+  },
+  "clips/dev/335233.wav": {
+    "gitOid": "69fc57abdee28ecb4ba5a89231ffe9209cc8953b",
+    "lfsSha256": "377187d76d3bdc20ef3e72da8bdaa9fc3a5a91db79d318823e42139866ad033a"
+  },
+  "clips/dev/33670.wav": {
+    "gitOid": "a77067aab5664a39f77a1097fdb315730545d4ab",
+    "lfsSha256": "fc861ea8d4d68676832e694a5222bc81297df1117492552aedc67ac1567c3762"
+  },
+  "clips/dev/402835.wav": {
+    "gitOid": "12fdf933c0b33f15b68599e3c0e56118bfde523c",
+    "lfsSha256": "31520230dea5a463626ee83216088fa2f5abe349277aa31f5a9391197a236958"
+  },
+  "clips/dev/202730.wav": {
+    "gitOid": "5edf2baaf45da64777573c42dee423a51feeca6b",
+    "lfsSha256": "59ff811e89c7574b1059c02ec72a37fb463f6dfbf2d83aee3bf67721f93b5da8"
+  },
+  "clips/dev/46092.wav": {
+    "gitOid": "53853e9a6614e8f283fe7523e1c6798219f37420",
+    "lfsSha256": "dbba2caff278be10dac6c4e1c97733fae90eb2510426c103366463017a7809f5"
+  },
+  "clips/dev/258169.wav": {
+    "gitOid": "809b38b78c22df568216e32ad95f04fcfc9b3d7a",
+    "lfsSha256": "4fd910aaa64fa75aff3ec30c1e7ec4f72417012f8fddeca5f8b4c8a58816b8c9"
+  },
+  "clips/dev/262278.wav": {
+    "gitOid": "f26c997b21f8be6e05c905ec9dd58f34cc859531",
+    "lfsSha256": "80f07477401598d5ea7aef17ac30b2173016b5d3cbba56fce0015941a8e662d6"
+  },
+  "clips/dev/353956.wav": {
+    "gitOid": "fe7bba500f7792541f02e1b60efebff06a0e4d67",
+    "lfsSha256": "33a1c6cbe7e7b7d527aebc8ee404be16c5a6be7d94a7c459a756f430661abc94"
+  },
+  "clips/dev/324275.wav": {
+    "gitOid": "5057f64a53295beba576155646fe6b87ad19f257",
+    "lfsSha256": "9955d8e616e815ac1626b5caefc902a225e9fa6564da8e57954faefd19f0544f"
+  },
+  "clips/dev/67359.wav": {
+    "gitOid": "f584e6d8153c836dfae65aa28369c07ee723a9d0",
+    "lfsSha256": "b4c5f71ec7d7b9bdbd857a7d10230460d491488cc86969e8125c771ed33f2319"
+  },
+  "clips/dev/377125.wav": {
+    "gitOid": "94aed4ed92d4fd50492234b2cdb1348b8e85bf41",
+    "lfsSha256": "d05f5975803cca7b9db90ad91f00353da25f7934423e32d7e7e1b681e03058e4"
+  },
+  "clips/dev/273750.wav": {
+    "gitOid": "85ad3455667e76f6dad6580ed6f849be7e884de8",
+    "lfsSha256": "6c3933bda3b6e1ca08cbe2ca1de79bf232c2aa8a4d689b456dd27f2ff5ab36be"
+  },
+  "clips/dev/324579.wav": {
+    "gitOid": "d23c71b15475519219eee3244b82c15bc25e60f4",
+    "lfsSha256": "bb332adce73099d22e83105e6447476283932be1dfd72023bf801a353d68026b"
+  },
+  "clips/dev/316416.wav": {
+    "gitOid": "3ac4407ed4ef86b655bef836297d0024fe814355",
+    "lfsSha256": "7b49874e5a643dde9f9335b1ae0557dd0f6ed6afce48e71741b467e99be3c660"
+  },
+  "clips/dev/353287.wav": {
+    "gitOid": "d593894205259e5007dc13253cd6a9bd1c7b19ec",
+    "lfsSha256": "1ddf006e14f8fd22a280acca5f654693844ed155ac3b7e30027690277edb7cba"
+  },
+  "clips/dev/85554.wav": {
+    "gitOid": "ce5ad1caa52376b6dd044195fc5ed5ad431df0d9",
+    "lfsSha256": "91d89324f21715b6f45b5d5ce8982a1a71cde7da6b8ccda032beeb7eb6b83a7c"
+  },
+  "clips/dev/110142.wav": {
+    "gitOid": "c84412c56721bfe267a8ac521be6d8bb99e90492",
+    "lfsSha256": "2dbd68f0c70fe59b7000f1f2c40d8a749142f4fd9aa685090e5857aa3c130e09"
+  },
+  "clips/dev/180309.wav": {
+    "gitOid": "982df30f163a0ba9780a72ea8b45eedfae29c1f6",
+    "lfsSha256": "57659403e06cdbab68b95e26afa8e5da1dab2a432cfb2bd70ed818fe90db710d"
+  },
+  "clips/dev/104035.wav": {
+    "gitOid": "4a030fc149038216972acfc8a1b7f66ffe54a39e",
+    "lfsSha256": "583cea083b7aea40b9e78ec02e2a039e93952cfaaea0940c3dbd78f5b9445122"
+  },
+  "clips/dev/351335.wav": {
+    "gitOid": "305c1357cb6a6c389c6105e751f5f0775d58ed2e",
+    "lfsSha256": "537c4b1e5c341240fd223ec8699fc01c30f5f110f954ef73385e5e7c6b930e0b"
+  },
+  "clips/dev/131709.wav": {
+    "gitOid": "e0c7706c2219fe03563aa4853fb90a7336bd631f",
+    "lfsSha256": "682e5e240c7d01317cd9d471dd8424a2e621d97caf93430e07820f0891857833"
+  },
+  "clips/dev/220289.wav": {
+    "gitOid": "4adf87afe60682094388f455f90ea624a439d842",
+    "lfsSha256": "43e9952b326fe82953e9810d678397a4ea5056c2ea025b338f44c1e8c6ccfac4"
+  },
+  "clips/dev/220815.wav": {
+    "gitOid": "d3d336f96fb4acfa3b722e53f2bba4cfec26d813",
+    "lfsSha256": "0239401656388d2d555bd3c2ad9807bf9441109102064f3bd24288fb94e2b14d"
+  },
+  "clips/dev/336537.wav": {
+    "gitOid": "d685134d0d56955c6b29f9cd885dbbe8f68c81ee",
+    "lfsSha256": "308be5904c698d098080ff75a1402a9ac38545c353a483fec2c18a274c98c06f"
+  },
+  "clips/dev/220368.wav": {
+    "gitOid": "b6cef826ac00639e1a2ee985cbf448c890debc6a",
+    "lfsSha256": "aee772b6eb969793c5a75b3b460d521dad076cf1b433f41859fde21b6baff0c2"
+  },
+  "clips/dev/9434.wav": {
+    "gitOid": "3dc5750bca0e43259e2945e6e7b1c51581db6396",
+    "lfsSha256": "8d401c1194de0c5f464cad25667eedbcfce00f4f8e25a77d1b9ad30911c29c7d"
+  },
+  "clips/dev/209164.wav": {
+    "gitOid": "05777d6892c59a026a68a2d8fe6d5aceee998a2c",
+    "lfsSha256": "fd9a08b647f9fb6ebb45dcd61ea0c126ff0207808d7b7dde767c746d6bb48f37"
+  },
+  "clips/dev/222530.wav": {
+    "gitOid": "2606d6bbc38a52a63f3caf39c2ff61d3528a507b",
+    "lfsSha256": "ae9080530c6914403d05a0dacbfbe971ec755f829eb916d02c55fd1693a988ac"
+  },
+  "clips/dev/21324.wav": {
+    "gitOid": "7b9f9fa534e8c8757b4e9689d66d13afdc6071f3",
+    "lfsSha256": "c31844268d0d80b67abee9619d9a716b4ab3166cc2dde3d874c96f722bdf46c6"
+  },
+  "clips/dev/139087.wav": {
+    "gitOid": "5b281d659e85c7d10a170b3c0dd32f6f71eca1dd",
+    "lfsSha256": "ac2541747f25dc8491f64f4d3e8439b1a49609cbf5e7ffe36a61a05899ee816e"
+  },
+  "clips/dev/343897.wav": {
+    "gitOid": "2e2b64d7f66966bfe494ede56a06937f9ff1f8ae",
+    "lfsSha256": "f29154f80fd3ccfa03cac957099c6cdce5c3d611577681f68a5cc50d721fe3ce"
+  },
+  "clips/dev/163729.wav": {
+    "gitOid": "2598dad73d8a32675e2c9f37fbb86291bcc1b416",
+    "lfsSha256": "77074668cf858f041c77c80b55615273f97bbe504549a627977bd7cf710351dc"
+  },
+  "clips/dev/178105.wav": {
+    "gitOid": "038632c7d517f58fdc5d438298bca62906d50063",
+    "lfsSha256": "36e954113d2e79a6f051bfbe570c8bda7eabffff85b5dba56095cfb45a29f898"
+  },
+  "clips/dev/220663.wav": {
+    "gitOid": "05557be3bc34c3318ea06f9377be3471ef5d9bc5",
+    "lfsSha256": "2260f9fe433ca74d34c69fadabde655f6de900cc3ddd0a31ef639ae5a525b550"
+  },
+  "clips/dev/145801.wav": {
+    "gitOid": "b085d384bb46fc22b196b305c80f57928c5bbc81",
+    "lfsSha256": "bcbe8dff165901d643a2c27007221e2e7f2b3042d2273403f9cd3f0e270d04d5"
+  },
+  "clips/dev/169628.wav": {
+    "gitOid": "e481b80c71b31090b5cf7443010febc7cd4063a6",
+    "lfsSha256": "61046ca1a632fff807d27d28c6447e1edaab64e23660d81d376e396b861dbaee"
+  },
+  "clips/dev/389654.wav": {
+    "gitOid": "4ec6325197881f6086a2cbf3a82daece4fc2f03b",
+    "lfsSha256": "cda6c580a1622f1097255b6ec5352159e7cf7e094c1ea55b7adabbf600bfdb5a"
+  },
+  "clips/dev/393755.wav": {
+    "gitOid": "1dddf8204ecfe08e56690cdc35fbee509481a02e",
+    "lfsSha256": "f8eaadfcf1a9f4426ccce0cc0f3d087971823d272a53de1b316c53f1e3c57e68"
+  },
+  "clips/dev/400926.wav": {
+    "gitOid": "a36a54da496bcb749fcac64a59328a5c451a1822",
+    "lfsSha256": "caf86f12f57844894ec233efbc9de6a88d1366a7eb4b4f6468fcc7afea853125"
+  },
+  "clips/dev/393774.wav": {
+    "gitOid": "a243bbe7f917b7145d8a742449be588cbc432e30",
+    "lfsSha256": "514904da01754a358792f38a63ff3418ce3c57be691480cbcf3029a2873a8999"
+  },
+  "clips/dev/272440.wav": {
+    "gitOid": "43de8a22f94540519892748be91034faa82f5dd9",
+    "lfsSha256": "b3292f72f4b9f305fe119cb3cbf1efdc92bb40693457cffc5ecc70b7fae15088"
+  },
+  "clips/dev/275015.wav": {
+    "gitOid": "4e64569c91b8c3905e505d49214b8b14f46a1d91",
+    "lfsSha256": "83fb5a37cdc8fcd6f4131269cce5e04b32633ee3b0e39a13e0fc83c007b962e3"
+  },
+  "clips/dev/251484.wav": {
+    "gitOid": "063c7e8023d7667b6d98d41ee1c3a5a569d1787e",
+    "lfsSha256": "7b637ba903ddf0fea976c7758680f6c8a0a75a3b2e3276ccfa9be9f696041ec2"
+  },
+  "clips/dev/420463.wav": {
+    "gitOid": "9ea7f993f50f605f32228502cc9bf9654cca8ddd",
+    "lfsSha256": "bf7c39231ba990b84ab96f31cfabf47e9e3c7f0d098274b1500e84ad3c4e561e"
+  },
+  "clips/dev/324240.wav": {
+    "gitOid": "6b625b932692d2d0a016e3d68c7cb8892495292f",
+    "lfsSha256": "77007d46344b29773906e0da109f9c419b9e6bc5164d9f67cffa5058e734bc3a"
+  },
+  "clips/dev/324767.wav": {
+    "gitOid": "67a9b7a9ff8f331d953fec961cd9609c947f52cf",
+    "lfsSha256": "33b2b1d255004a61af998418886380fece26d3d1fe2f7852b171f09528257550"
+  },
+  "clips/dev/334512.wav": {
+    "gitOid": "70f8d30fbfa4084929a985d78fa514013580bcc5",
+    "lfsSha256": "8af202480f4fff67f85b5a8bff359663fd678572de26ed4090a0860b3112ccb4"
+  },
+  "clips/dev/414416.wav": {
+    "gitOid": "4241b073f1b40884ddb94670478dbdc7e862324a",
+    "lfsSha256": "994edc5b861a7c9a98de7e5617d0d0eda9f8518cd3715f5ab5f967ee8994e3b0"
+  },
+  "clips/dev/345304.wav": {
+    "gitOid": "42f46c5024e60ae82026ae438b5fc6de574fbd45",
+    "lfsSha256": "55be2fc88601725b8fc28ef9c6bfbcd5bfe483de4045b4f8b23597f7317a6641"
+  },
+  "clips/dev/237310.wav": {
+    "gitOid": "4dc9d5d9f61806876422d2d3061eb75808e991ea",
+    "lfsSha256": "de20a4dcec10f24feb78c66542322067cee4835a420fbe92be0b01742bc3bb81"
+  },
+  "clips/dev/406796.wav": {
+    "gitOid": "2664e4a705e73cf13e88da89c16639cda246a184",
+    "lfsSha256": "f6f4c28fd480ab673043e6a3982609ea618bca8b1f6d73af98d1bbd195da7cc8"
+  },
+  "clips/dev/79133.wav": {
+    "gitOid": "2ba2a02d459b8f669f1e05c6cac5a769d8365baa",
+    "lfsSha256": "45013d805fbbadb6184060e6f883267724be8c8b8d8353b4bb9c9632b0a61607"
+  },
+  "clips/dev/166692.wav": {
+    "gitOid": "02f09fabe0fbe3ad7990faca21e0f0ecb38d8f6f",
+    "lfsSha256": "540c514718de49fa3318e027cd750a76420acc4008b12cedd9951e3d7a87f597"
+  },
+  "clips/dev/400174.wav": {
+    "gitOid": "8e54b27c3859548ac4d6afd2a9f50a0a154d47d1",
+    "lfsSha256": "7034c588f9b9a596aacb4fad3df41c62a6a93ec7cab59a1bb7657c4fcc981caa"
+  },
+  "clips/dev/256311.wav": {
+    "gitOid": "91387558cab572e0a47b94e73b9f53ee22d4d9ae",
+    "lfsSha256": "69f9f5265fab5ab74082a7f85cf9b8ce52b34acc732fffe62882f208e929fb06"
+  },
+  "clips/dev/91980.wav": {
+    "gitOid": "0e77d44c6b30fe6a17088409216661a0b586a111",
+    "lfsSha256": "bfd27c543cc70adf90f71cf2510a83ffc056aed16c2e769fa9bc80f08a448c88"
+  },
+  "clips/dev/216919.wav": {
+    "gitOid": "f354d4ea3fe76a0ce9875b58fb2659b319af325d",
+    "lfsSha256": "f106b41fc268e54dd0f84055228e9e1393092c44820005aa599301cf3e271f26"
+  },
+  "clips/dev/428933.wav": {
+    "gitOid": "7210bb86f5fecb2ec3c35d5311d0bfd37aca6376",
+    "lfsSha256": "99c352b10c82e61c9ae552727d04851d37281cb9bd53387e01fc10e423d7b29f"
+  },
+  "clips/dev/18322.wav": {
+    "gitOid": "0a724abc9a831373b097fef16e22b6b67e552d6c",
+    "lfsSha256": "677416319a2d179918113c93e17dff68827ab02045bc6c252ecc63e06dc09a77"
+  },
+  "clips/dev/194463.wav": {
+    "gitOid": "f47dafb0e7a93600047385c34fc0c53c2dc23685",
+    "lfsSha256": "f901adacf555bbc02be9709158f68c6ab9c47ce12ef7f8f806f535c7cb8cdf9c"
+  },
+  "clips/dev/116169.wav": {
+    "gitOid": "b83810be403e61033a4caf35b70b38ff5e787781",
+    "lfsSha256": "757651d61c0644c81a080dd91ab0f6765d2bf4308cac0546f7992fc8aeaabbb1"
+  },
+  "clips/dev/411597.wav": {
+    "gitOid": "8920aa1948b6bededc13d1309bfad1bd95a6e371",
+    "lfsSha256": "9bea20d93915671933505347921714d0bad625070262a4c36d3994510814223b"
+  },
+  "clips/dev/178149.wav": {
+    "gitOid": "1b7ce96d1226636e7dd9f2c168c57a442a234009",
+    "lfsSha256": "4380c5511a72d4aaafa7087b111d41812ea01ae14f9449cea43807f200e21a65"
+  },
+  "clips/dev/316926.wav": {
+    "gitOid": "22cbf3fee5193f3e61b779bfdace91d57b42c701",
+    "lfsSha256": "601258c0d7a779293d031b874f4f6c9a5c04520051f8edbbb508363093662f2d"
+  },
+  "clips/dev/366088.wav": {
+    "gitOid": "cc7d7d002fdd5b4e15a42da26d0b0266197a48fb",
+    "lfsSha256": "533e5215c1994e8c6a822ea6fa87f27a03211eb11f42f801d79ab26af7091d92"
+  },
+  "clips/dev/165910.wav": {
+    "gitOid": "12f60d735dc39e712e632dd74f53d56a55d43e1d",
+    "lfsSha256": "8d9c16b0953c6a8e6674dcf3699427174c201c9414a1a4f87a42a05e20dcdc6f"
+  },
+  "clips/dev/268828.wav": {
+    "gitOid": "a02230e9867b7db76b3b1db9a48967eb084421f2",
+    "lfsSha256": "9b68d0e765fd060725b59db34baa317840b824fe8e494f2287337d846f00f51d"
+  },
+  "clips/dev/75328.wav": {
+    "gitOid": "a55ffe9802b2063360d2d37667662c50ffa5a3a3",
+    "lfsSha256": "7745bf97b8c026ca4831312191408910ad900213ca62762ac4255e7868e80a45"
+  },
+  "clips/dev/186951.wav": {
+    "gitOid": "e8dcb6b8f8318f0a656d4f84240bf95988589fad",
+    "lfsSha256": "5829f8b8c82e9f49ebf92cb29740ea08ce0d423c82331f39b89fab1208ded78c"
+  },
+  "clips/dev/344686.wav": {
+    "gitOid": "ddc0764d982bef57ca018958c379bf795d4fe490",
+    "lfsSha256": "d4c7af7469723fcd7461cce135fedc1b83f2ee90732fbf1f98c24c55175e136b"
+  },
+  "clips/dev/120955.wav": {
+    "gitOid": "9ab8131d7169e06129c5e5361e092b78644c262e",
+    "lfsSha256": "73e3581ba5b3642e1ccc6f8da6727d60a3579ca387c26d0968e13d370df116a0"
+  },
+  "clips/dev/47252.wav": {
+    "gitOid": "9f6fe1a13234218ad1ef1eecc152431a8030c9df",
+    "lfsSha256": "cd7c6761ec9b795b754b0f22b03e21f6e059cd440cc40a3964d789130534d4bd"
+  },
+  "clips/dev/418970.wav": {
+    "gitOid": "5d7082681fc0466d263528749cd2e842d9ad5f20",
+    "lfsSha256": "5589fc8b0f9897dc3268387045d874d294d8c19507d126c7e1546b165ab9201e"
+  },
+  "clips/dev/323316.wav": {
+    "gitOid": "5064371ee598ce6f0ca261ee1ba6cef7ebfa55d9",
+    "lfsSha256": "776627416f6d75b4d044a243c23f018496a2373aa40d8381952172fde2f5e996"
+  },
+  "clips/dev/102719.wav": {
+    "gitOid": "02245ed5d0c49f53fb1827e8be99c415eccdd568",
+    "lfsSha256": "1d0d1af29a9936939007137ce86f33844b88815afeb45fe8e45b1bde6d2f80d9"
+  },
+  "clips/dev/114048.wav": {
+    "gitOid": "d3b52a38a090d9f6e3b06b1db4dbcb56e40d6c14",
+    "lfsSha256": "6af06147322987c523be0875aa96db7f527800750cd910ed1576d7ea4c05cf53"
+  },
+  "clips/dev/430977.wav": {
+    "gitOid": "666d859d5c825887273dd954bef0e41bfbf61b8c",
+    "lfsSha256": "1f695290a213b6e9b681fe0161c61193acea68fb3aabb048e40dcdc680b47d37"
+  },
+  "clips/dev/396795.wav": {
+    "gitOid": "f7101ae72dd0749ef315e61eea487674dacd1fa4",
+    "lfsSha256": "8a8f464eabdbaaf9dad7901659e6206d1e317251225d8cf793f4dee33d8aba32"
+  },
+  "clips/eval/58368.wav": {
+    "gitOid": "28f5d011c2109638272928fa6adaef9cf7b70600",
+    "lfsSha256": "d93b8eb5e5b8bbc5a3dd7ae6c513a6b75ff326ce38fb36d0066c6de2d4120ac1"
+  },
+  "clips/eval/70938.wav": {
+    "gitOid": "ec7d6ce9a74ea59255321bdad6661f4c9df6e46d",
+    "lfsSha256": "44668741b53e7c805e8dc5de2a6b9d5e53f1c9416b859813686f29de05ce1641"
+  },
+  "clips/eval/431651.wav": {
+    "gitOid": "d928291b2019d87aa32460186b60da90294919c3",
+    "lfsSha256": "1ff961c627ae0795ba961d34fadff6d26f8feeb5280b4ab6889687c81ffd7430"
+  },
+  "clips/eval/242101.wav": {
+    "gitOid": "280e5b7cf950f654b7a0292e9338f4208518526a",
+    "lfsSha256": "c9879d3228757d3106bbc298904234568e435c1ef7fd60c21d603c8be2d3f215"
+  },
+  "clips/eval/153108.wav": {
+    "gitOid": "7ca35c4e89490552cb15538981e755fd3c20bb89",
+    "lfsSha256": "bb360102ddd610793c724dd6d21d97b2878258761d0019369a2a456fdb759e23"
+  },
+  "clips/eval/90422.wav": {
+    "gitOid": "b2c0f1faab6a93065618636e92ab5f8bb155feec",
+    "lfsSha256": "84d090246d8a3ec9c85e99d24f41d1b412d82ffdf91faeec60c8ca3157b27e3e"
+  },
+  "clips/eval/156098.wav": {
+    "gitOid": "42e60b5076133da8b4b3d269c5d9531be9cf603d",
+    "lfsSha256": "a0c4e4518e28fa1c8ca940bbb3001974628545bcdcbb92ac8640b23de2d2c233"
+  },
+  "clips/eval/79598.wav": {
+    "gitOid": "ae22e1fa20f1f37405c6259b41458247f4a50026",
+    "lfsSha256": "5c3cba2cec88c14cc248c094b8546e602666af4a588bce0ac14ae9f0160650a4"
+  },
+  "clips/eval/59512.wav": {
+    "gitOid": "21b33940e638d0e5a6f87d9d07757f1e0bc62df4",
+    "lfsSha256": "891d78df73ff44f83c486da942fc2595c2c13f278b728d9bc32deca407b43101"
+  },
+  "clips/eval/356312.wav": {
+    "gitOid": "6743a57f6d9cebe1ba518b6e50898da5e3da6cac",
+    "lfsSha256": "2b983643e67dc7fedeaaf8f2bbedb4f5a74b7dc7fd666c9bdd8450bdc75ebd8a"
+  },
+  "clips/eval/386906.wav": {
+    "gitOid": "9b88f1c5fd8a4d403be6ae2b06740fd6fac145ac",
+    "lfsSha256": "40d7716ce9942efbc6e8b73cd937a76939c91cefbe8a6200c4081e4fcadc817a"
+  },
+  "clips/eval/341070.wav": {
+    "gitOid": "5d6f62df1d597cf5365e103b452511f771978304",
+    "lfsSha256": "12dbdbad5d9cc1bd2fab72b6bb3c6a2001e7e5154bfd4d7525fa9b73b54ae269"
+  },
+  "clips/eval/978.wav": {
+    "gitOid": "20bdc05e2a85da81746b52914b75ccdb50b1a102",
+    "lfsSha256": "8be801d5b79b9835c9521397ce7a6e2ea425a68f9089eeda7d7ac8ec7f5001b3"
+  },
+  "clips/eval/33629.wav": {
+    "gitOid": "79030ae0dabf7b62e10255b96617dcfa132cf896",
+    "lfsSha256": "ace9d482d77558dddc9b0e4db1afa27751db070c4f82b07b53260da13eb33d05"
+  },
+  "clips/eval/171994.wav": {
+    "gitOid": "5e402c65c9e2c0841cf973740a732869478c28da",
+    "lfsSha256": "cf314697e8b1528ee20ff6c60989bc2991fae58abc2eb3ed240c22867cb8e6fc"
+  },
+  "clips/eval/369070.wav": {
+    "gitOid": "4a7329e328c2b376c2a0423ec8b14c36c595667f",
+    "lfsSha256": "d9266c4defc874678d5f5033243ae57dad646245ce4c6999b566f223ee12177a"
+  },
+  "clips/eval/391327.wav": {
+    "gitOid": "abe5fc35b2b3b8bba0693eb2db2958fd32e8b663",
+    "lfsSha256": "798a474db47aa2d2913ca959e90c25309668836f6b3191c416e69f14b429c19d"
+  },
+  "clips/eval/97669.wav": {
+    "gitOid": "c4dc6092e926051baa08082ea470fcf9ecf508e4",
+    "lfsSha256": "1d2180ea24b0618cea340221497da9820d07d1e2eb8c0d3d9f6b46a2550219ba"
+  },
+  "clips/eval/159462.wav": {
+    "gitOid": "984cb1c049f8437e01403795a65cd1ca0a97f84e",
+    "lfsSha256": "f41f37ce94525706e3ae260cee8a85fc6f64f889c092a309dc41a7c4b1a8d0f3"
+  },
+  "clips/eval/315646.wav": {
+    "gitOid": "beab3f0d158d2f68f05ad7d907e664533b0e9bd4",
+    "lfsSha256": "76501d7af5ea950e3c362236c058b20f35bfcacac23fd01a4a5f53ca9e8c4a54"
+  },
+  "clips/eval/361333.wav": {
+    "gitOid": "a98509590bd1895cd44eb2b0a7e615efced36b80",
+    "lfsSha256": "8c5b2c0f5a481530d6d37b556dd17919a5b25981edb33a9223f2ec40b2345676"
+  },
+  "clips/eval/211528.wav": {
+    "gitOid": "eb7341406e324983354a07132e0a41a6b6be2953",
+    "lfsSha256": "e0fd573bd023f600ed4d0e673623ff18a745d292216bb5c81d02ba3dc876d280"
+  },
+  "clips/eval/146926.wav": {
+    "gitOid": "9fbdf42a3e92af563f9a26c789adc4dbc00d41a6",
+    "lfsSha256": "699964716a68cd51a1511e95f5c090fd5a02aa662cdf10aa05ee207adcf2718b"
+  },
+  "clips/eval/31840.wav": {
+    "gitOid": "6233d9d9aa82946726e8de969736292c18677fd7",
+    "lfsSha256": "7cc608942df7886d02d6c7d1c5451ff6d283f909dee6d179a419071b59803f57"
+  },
+  "clips/eval/115535.wav": {
+    "gitOid": "202bab66ec9f46be16b9b171542bf502cc829ff0",
+    "lfsSha256": "a94c713fe7a1e96a1016e46d153ae41a899919b04687d0e3087bb7075dfa4817"
+  },
+  "clips/eval/166489.wav": {
+    "gitOid": "82ff2eea4b70ab74324880afbc120770d63bfd51",
+    "lfsSha256": "e83b1a5e52db34752286466587b090204a77a9878b7623cd3233cce33bbd2288"
+  },
+  "clips/eval/379170.wav": {
+    "gitOid": "3519ea7c7401b875d00cf9926e6cf08336172236",
+    "lfsSha256": "31b5f1bc48da3daaecb7f3768b810288820c34bec327b88d3657d8cbb411684f"
+  },
+  "clips/eval/338322.wav": {
+    "gitOid": "a9e2406d726062be42a834ee767efe8cdcb69f8c",
+    "lfsSha256": "75af9bdcd179354c5573f4b7f078d4ef892d3ffaf24c931fff965a1dbcfc5588"
+  },
+  "clips/eval/348129.wav": {
+    "gitOid": "fecabf47fdebe38d4ac0763812b1fc770d004628",
+    "lfsSha256": "1ed7b0dc11a7485ee57480d6fa76e1cf8cea84de21b6198f33e3371e930b12a3"
+  },
+  "clips/eval/424593.wav": {
+    "gitOid": "ebb8dc79201f7ea0db2d2220aa3790ef18b782ee",
+    "lfsSha256": "0907879885a54d12e2f6c93a8516a8257f374c3d801db46e1653bc15e3aa04e4"
+  },
+  "clips/eval/361544.wav": {
+    "gitOid": "2eca642fada09086e637802255dd91c9a65de94c",
+    "lfsSha256": "7bc6b4b93efa755b0fd6c05dd3f71d2098eaae46620a2cd3030e82de30c62f85"
+  },
+  "clips/eval/154757.wav": {
+    "gitOid": "46312c0e5c2290e6d6c42e5cc146608f4dc43ba1",
+    "lfsSha256": "042ba5a4462ed758d2e458f93b11e39449bfd6f403342bfecdce7b35a4d7b881"
+  },
+  "clips/eval/274471.wav": {
+    "gitOid": "c7ee65c166f745eb0a2a774537ce2a53ddfba405",
+    "lfsSha256": "fe099e663e209feea36f0f77ab2dc684888088d465b70b85a0a25d7dcc0af3b7"
+  },
+  "clips/eval/207962.wav": {
+    "gitOid": "462bc80d31e958fc91f31189b474097a13ee1e88",
+    "lfsSha256": "dfe5ee7bedd14b14348b700ec1f8706551fa70b5c2275c7246bb059db76b42e0"
+  },
+  "clips/eval/344955.wav": {
+    "gitOid": "ceaaf97c6428e3b06a0387deeaa78af0fa8eeb64",
+    "lfsSha256": "cd08ea19477a69a3a88276cf4b2130b3e7f39a47570c5fe02713e764975435bc"
+  },
+  "clips/eval/328055.wav": {
+    "gitOid": "eebc756dd601daba468196c39e79fb26d70591e7",
+    "lfsSha256": "be7afc49a28033fb157b4478ea45c49a9678e35dea351f4c9f3dffb75c5877ab"
+  },
+  "clips/eval/370220.wav": {
+    "gitOid": "356456b5bfa4d45eb89e96a3d377ec89200ecd93",
+    "lfsSha256": "d6cc2448df16068b4bf3d42ba3c1c354eb1d86e6d69095c99ec44dcce082525a"
+  },
+  "clips/eval/192104.wav": {
+    "gitOid": "2214104ea2a7474e5f235d33efc16a8b8892ba84",
+    "lfsSha256": "3c815a72a0a75372b236c09f27aef9e15f291917061846c793d3874ee87d3bfd"
+  },
+  "clips/eval/423109.wav": {
+    "gitOid": "8a2b35e92f53536f276d35dbd0817a4d8d414ba0",
+    "lfsSha256": "72967f735bef9488ea5bf474b0f305b5fc545cb8450ee23d6f8522628eae82ec"
+  },
+  "clips/eval/185034.wav": {
+    "gitOid": "969aee0dfbd30383adc1548192fef99c8c0fb473",
+    "lfsSha256": "f621347eb16863f1bd7ddabe6e97b2bb4d37ee54190c9bcfedaec7c16e75b314"
+  },
+  "clips/eval/174290.wav": {
+    "gitOid": "ba4fdc6b2cf6c1f4d268ce62c040eea63eade1f8",
+    "lfsSha256": "9d05d759f5b7615af7a286347e9e8fa6289d07f09a042c008e0542f4b2df50be"
+  },
+  "clips/eval/255716.wav": {
+    "gitOid": "40aedc68f2640aac413d5ef5ec93e9879598d73b",
+    "lfsSha256": "3b0b35989b52cb648d3646b6155c4c23f3e6d12a11840a8bd96d021b6cdf3fd7"
+  },
+  "clips/eval/171236.wav": {
+    "gitOid": "4a68a8f9a3d07c696c9e8e561f3264237b7e1cf5",
+    "lfsSha256": "9b826f350eb7f7824576888410da463cd942fa9eadcca421fd8cec87d8bf0ae2"
+  },
+  "clips/eval/232868.wav": {
+    "gitOid": "5746fb805705af2dc6fde0075533d25f620ed27c",
+    "lfsSha256": "19042f4f3dd9bf3c89e0f9a22a2dcce5341599afe8dd0d5e95183f865eb1cace"
+  },
+  "clips/eval/67020.wav": {
+    "gitOid": "aa64515a2e2d01dae8da4dacc96dfbe3a3defb8a",
+    "lfsSha256": "43a1a2e2e3e32a4bf5a5c951d2adf417208c62ca4f0cb85a168c99b754c5c823"
+  },
+  "clips/eval/131571.wav": {
+    "gitOid": "bbfab480ccdc48e1c13167c5f69eb02aa7edb7a9",
+    "lfsSha256": "4314333b9345e25d402946f9b1af09d8015b33fafb0f570ea914abd70388c776"
+  },
+  "clips/eval/318973.wav": {
+    "gitOid": "6fc8cb11ca9f7d1ce98f95172d4bf07fe3dde755",
+    "lfsSha256": "f8fe70ada4b6e01e0b81f2cf40606b263fb2f7e8f85ba32f0b0a8eea34060208"
+  },
+  "clips/eval/380447.wav": {
+    "gitOid": "35b83fabf3e14a1144c94beab56379ee57116870",
+    "lfsSha256": "a8ec6695038d46f09f9cd07d58e7c6741e42a7f3afda0d6127ea128c9aa5ce71"
+  },
+  "clips/eval/86320.wav": {
+    "gitOid": "4f833fef5e808d2637090284cb3bc9792f7d184c",
+    "lfsSha256": "46dede1108f30628f5c7971bb17f9ca6d6035363f473cbcd63a6a5d18e939f35"
+  },
+  "clips/eval/210613.wav": {
+    "gitOid": "c77a36e20307acba51876ad9d43a3ef28b03544c",
+    "lfsSha256": "3ea869f3b2b64b48cc6ec8de3cd1cb2493b5efe21208571ab0466bf116d738d4"
+  },
+  "clips/eval/332162.wav": {
+    "gitOid": "0a31461102b7d1d8b8ac9197c69d371517695c9e",
+    "lfsSha256": "612536bdf00a2eb0423537973c42ced468db5ffcfa47965f9e38fd48ecf7dae0"
+  },
+  "clips/eval/189843.wav": {
+    "gitOid": "d9dded765562006cca103583c20f87e713137e60",
+    "lfsSha256": "e94a34cee42e260c329da31b634f0cf4bfcc7888ca52fcbf59c19cb256218e96"
+  },
+  "clips/eval/351770.wav": {
+    "gitOid": "450a379b92d7eb2f412a27b3b1abb181eabd7e2c",
+    "lfsSha256": "6757f3356b61ddb93b488960b6cb528b750823a707e62320d3f9d0b9582fb009"
+  },
+  "clips/eval/402729.wav": {
+    "gitOid": "51ec54f43f47f29912c1bb660db94ed854fba1ef",
+    "lfsSha256": "f55ac11d8f97e5d5a2b465803a55ce44a81c420222cc3f5edac55d5d74fb8c74"
+  },
+  "clips/eval/59578.wav": {
+    "gitOid": "53855b9975a310ce9eff7c3e98d3da20f5939193",
+    "lfsSha256": "83bbea133c07ed5ed7731b0cfa86b82c9185834a8b31bdb6f2b2aa53d4752c51"
+  },
+  "clips/eval/59454.wav": {
+    "gitOid": "e76f571956b68e190f1049265b0f1cb7ae6e57e9",
+    "lfsSha256": "69afc71a6d8309e4aee2ffbcff5c422a19390e29560bd2ea18e3b0134c20fad6"
+  },
+  "clips/eval/154834.wav": {
+    "gitOid": "f04e7dfed259ee7cc4880cd02434fd9985d16847",
+    "lfsSha256": "23fbe2284ed8923a74a69e54d3177ca58a77a0c485d4a5b68aa901d4e14dc7c3"
+  },
+  "clips/eval/180180.wav": {
+    "gitOid": "64e562b197bc5b2d94bd9979b68f0ceeb1e4cd61",
+    "lfsSha256": "887325990cd36633a87b3f0403c213dfd2cffce95961250a0ba35d778d406b7a"
+  },
+  "clips/eval/244456.wav": {
+    "gitOid": "189a5853a1efa0fc23f82d8d491eb58c6fa57f4e",
+    "lfsSha256": "ae174d053eb8b8eb3e778963446985cd71835947cb37cc848725c074f4f0e620"
+  },
+  "clips/eval/50666.wav": {
+    "gitOid": "5036078858229539183a93b208a0996cc812c6ce",
+    "lfsSha256": "220483bbf1159557a21aae12e5395cebcd0f7f615ddbef6599cccef42d8df028"
+  },
+  "clips/eval/414494.wav": {
+    "gitOid": "ebf45d4d2782a377c25ddcdd9b41b7f458bab3a7",
+    "lfsSha256": "70d4b450e4543b6d77b2a9b249e98de2013e04941d47fdae0c44d952e8015262"
+  },
+  "clips/eval/369202.wav": {
+    "gitOid": "2e9bc06a7ef2bc12ed99e3111792959feb5e44c2",
+    "lfsSha256": "b8b58a32162720145ac194c76d4ecdcc30b636902f2279521f8c8d12b3c0a463"
+  },
+  "clips/eval/345813.wav": {
+    "gitOid": "119356157747b01e5fb442e1c76686cd5a339aeb",
+    "lfsSha256": "64be35800bda829e8da84c2b64b19b1ac99c4d0198614a7a4a9733842701ef18"
+  },
+  "clips/eval/371179.wav": {
+    "gitOid": "b8d758501dbdcca58e01ad05ed108e2af5343d57",
+    "lfsSha256": "9dcf05f91097d5442d554f1150bdded3651d9de268d612d2e20657b5673cd029"
+  },
+  "clips/eval/243376.wav": {
+    "gitOid": "4e0809aa8b8847a520ddbda907f472b963f42d9a",
+    "lfsSha256": "5066831a02384b55e921741b294210d82bfa7846e5b59189def6437e8350531f"
+  },
+  "clips/eval/220045.wav": {
+    "gitOid": "a11c19d64aacbc8615aac00deb7679ae7e71ab2d",
+    "lfsSha256": "6533a9516f9c27da182d29b869e3450dd353a51ab1ae337adceaea81827fbd9f"
+  },
+  "clips/eval/398007.wav": {
+    "gitOid": "914a1553a2170eaf8ee6b69ae807db99b99df6b1",
+    "lfsSha256": "df35af87def95eda9d2a3c73f2132b28ecb7f5db69210a60c839c9b2ca15222d"
+  },
+  "clips/eval/84353.wav": {
+    "gitOid": "c1ef252d87d3de8832ae728493787852ef4c9d70",
+    "lfsSha256": "ebf4f5b7934a2c08aac25876db093a72fa33566bc99c726c5135c215614d5b75"
+  },
+  "clips/eval/50156.wav": {
+    "gitOid": "253c2897a56b54670884dcc23136da0f2564cd85",
+    "lfsSha256": "c454d2fcca218b91536bbf05c175b09f7adb396b8421c058d94190e304864631"
+  },
+  "clips/eval/159460.wav": {
+    "gitOid": "e7c9d2be4d4947aeb5e35afcf57cc3705e3c6acb",
+    "lfsSha256": "7034f0370e64b77ee52c51a72f7cadf6022a435bf251d00166b064df41faf5d5"
+  },
+  "clips/eval/219867.wav": {
+    "gitOid": "da1615e8820686b267154c9af13274e2b54173e4",
+    "lfsSha256": "fa0900c494a80f955649bcf5278b7eb7e2ed5118866ed105fb373e0ac96b2979"
+  },
+  "clips/eval/382991.wav": {
+    "gitOid": "71a270087a9d8acdd16dbb335fe6c931c91d82f3",
+    "lfsSha256": "454fa11c5f8a1354c7dde661d1c8441d33d3cd151cdab7523e925737eec6e8f7"
+  },
+  "clips/eval/90790.wav": {
+    "gitOid": "4ecdaaf4f7a4909c5e4ea3d142bbb566085ad392",
+    "lfsSha256": "630a14620b00a79dbfab58bb50e0cf9c0c8912ca31547fa71aa9f1b54da19082"
+  },
+  "clips/eval/219647.wav": {
+    "gitOid": "d3ac340371f1910c1d4926732c83dbd13015118b",
+    "lfsSha256": "a0d94abdf9433461fc18d5995e863fec8d7098890eb41bca791c27b0a94273ad"
+  },
+  "clips/eval/219685.wav": {
+    "gitOid": "4f51dcea202ebd1dd4da596853e61a5865e53490",
+    "lfsSha256": "1e21defc02993f7181e5f7378bafb1b5c11864bf74dbec749793f7dfb5180edd"
+  },
+  "clips/eval/328003.wav": {
+    "gitOid": "960ae6a11a7d7081f8d7b131c786eef8d7310c52",
+    "lfsSha256": "de28069129416287fb20d4472cbd5a4d158e016a7d42c78249dd39a145e9a063"
+  },
+  "clips/eval/415353.wav": {
+    "gitOid": "9523d66f019186498a7a3715dbe92a85ca96e918",
+    "lfsSha256": "a9f2ef469f1eb8d9f76eff448915017ba5c60912bbb489d25b60b8295a22ec93"
+  },
+  "clips/eval/328814.wav": {
+    "gitOid": "3fd50d1a3edcb302309a9e046086a51714322d87",
+    "lfsSha256": "49163f1fc630ca3909464522eb1b48412c1aca9777c4dcb5e35c4f0671777512"
+  },
+  "clips/eval/416840.wav": {
+    "gitOid": "eeb3c46053f25d3eb64e23c265e3638cc4f8b9ea",
+    "lfsSha256": "a59a13a2cfc7b9e2f7c49e419561d342f112005d5b87a6543ee4981fad95018c"
+  },
+  "clips/eval/345933.wav": {
+    "gitOid": "234eaf57da9188c5ca260acacea8d849e5253fa2",
+    "lfsSha256": "38af39732dcf2bfc9a7880bec74cae554cff1d7d5368a443eb89094c36fe0952"
+  },
+  "clips/eval/400182.wav": {
+    "gitOid": "dc8c30c0b6b76e489e0ea69f6de6e056c01d2eb1",
+    "lfsSha256": "294d281e1e4a42cf12a7db8b370c4840649591fef007a417b72f6811a070af3e"
+  },
+  "clips/eval/164351.wav": {
+    "gitOid": "b9d6aaa8f2bb4e78b34c524dc8a784e59d066c97",
+    "lfsSha256": "126e758db6ca08ce72a8529649e2878dd321f833696e04da6d79cc5cb0ed57a3"
+  },
+  "clips/eval/369676.wav": {
+    "gitOid": "2accf02694df30f47c9bf5e70d5f16ecd5f3e545",
+    "lfsSha256": "9417b9f868a48a2cd001ed35100acbbc8c4328e2aae81172a4d34bf0b0ec6122"
+  },
+  "clips/eval/121008.wav": {
+    "gitOid": "79573403772340ee6a89189a05c0bf7889011b1a",
+    "lfsSha256": "2827798427072ef7771558a4f39966029a402fb4333d130cb55b3a8fe0f41938"
+  },
+  "clips/eval/74201.wav": {
+    "gitOid": "bff05c3be564e95db53a3b19327fb183ae9dd011",
+    "lfsSha256": "33c6a52a1ec6ea9c61efe2467ebfbe4abfa2c72e086a62682233b1a002a32bdd"
+  },
+  "clips/eval/344575.wav": {
+    "gitOid": "86e99c19c3087f7f1d3ffc4f11ef6f74abd9dee4",
+    "lfsSha256": "4dbd1bed0d188ff9b16ce4072f0601453693c7daef15e3410cc0f7ffa688d315"
+  },
+  "clips/eval/369265.wav": {
+    "gitOid": "84c3f59608569a8dc9bd5ba353abfa678a47ed96",
+    "lfsSha256": "4888bd294ad005fe2a5b216e0da4b1eacf9bc946c4f308527e5fe5e34c13f694"
+  },
+  "clips/eval/35697.wav": {
+    "gitOid": "641eca53248bacc1f49406a702374baf90668d31",
+    "lfsSha256": "8877873c39ef0313439f4bfdfb0191e53be53d3194d039097e6c63c8f451e48d"
+  },
+  "clips/eval/144172.wav": {
+    "gitOid": "bd8c14c6a9614a115e3858e5dad9b0549af1cada",
+    "lfsSha256": "15c088ad2dcdd1451f29353d42ac6609de2c6781f343fa73325bad8bf6546ca0"
+  },
+  "clips/eval/412768.wav": {
+    "gitOid": "84eb51ea4d8705f6b92520dbecaf66282c3bd055",
+    "lfsSha256": "07ce91e583ff633a43ba6607d8d4d79205a49e47ad6783b5d487c84418653813"
+  },
+  "clips/eval/187331.wav": {
+    "gitOid": "9b62eaf97dd9d809da1a6d636f3e11939659f0b5",
+    "lfsSha256": "b1144c731acd203ae7356a362f83db287164a98f26904dfacc7672d5e6049652"
+  },
+  "clips/eval/349096.wav": {
+    "gitOid": "5323123d9f1ac36b2234f6ab1620c8ed9d70ff7b",
+    "lfsSha256": "41c61a69858a73f69c6f916bf4ce6e114b8afa824055aa49919c72c3e8a35b3d"
+  },
+  "clips/eval/246206.wav": {
+    "gitOid": "2252b227849e065859cb405babc932ad90ef01a6",
+    "lfsSha256": "d1a991c17daf421e112281cc16896300da88798b8b1bed7963308c3ec0c5dc1b"
+  },
+  "clips/eval/405327.wav": {
+    "gitOid": "354317ccbe5a48281c0665d7364245bae004a55c",
+    "lfsSha256": "afadc462c41bc89f4ce98d8f670794da540f1f25fe5714053c8560684ef05201"
+  },
+  "clips/eval/326464.wav": {
+    "gitOid": "ddc9b338012e9afd858dc391ff2bf94468bac0fa",
+    "lfsSha256": "60541cbe5f1b78444822cc714d94f4c44194b29cb4ba4970cae5cb5f5cbd434f"
+  },
+  "clips/eval/403191.wav": {
+    "gitOid": "b37a17299f27a680acef291974a853a5fd6cfd67",
+    "lfsSha256": "7fabe8aaa4a4ccd3ca7a958d75fddb4d493cbe311acfdadfa021db71fce11c54"
+  },
+  "clips/eval/430011.wav": {
+    "gitOid": "de515f3af0c974abfc3564671a7a615109a93e70",
+    "lfsSha256": "d52033bf89da834b3d0b711d9cb63f2dd5ba525611343372025d40623f6e000a"
+  },
+  "clips/eval/197341.wav": {
+    "gitOid": "928947be422d7664f76056cca9361a5064ace4ef",
+    "lfsSha256": "7045c65d9dab77fb829e4f2f75c529ab775fc978137d8bbb689dea5dd5bc169c"
+  },
+  "clips/eval/353421.wav": {
+    "gitOid": "934e19c3187b1d4371dd3ed29dc48960c44cb70e",
+    "lfsSha256": "39c623b7ec5497578be6636950a0f0027d24e37d5d263433e9ad5d17df5f3d17"
+  },
+  "clips/eval/55830.wav": {
+    "gitOid": "3c4de80b7cd8f4b50aa7175eb1eca646c981f2ae",
+    "lfsSha256": "696125ffb77a8b252e661619568b3b2ca8488d6f7bcede8a2ef7450468ef0ea3"
+  },
+  "clips/eval/14615.wav": {
+    "gitOid": "25b3f6a08982cffca29f12f791dacebb99dcb4e4",
+    "lfsSha256": "99b4c03303ef9dc876898a00a39c0b2fd73ded5fe44da8c93ca68e8120f39e15"
+  },
+  "clips/eval/95812.wav": {
+    "gitOid": "dfe90751a63169ddc23bd07d3aeb8b1f0270eb6c",
+    "lfsSha256": "999773dc79fe083635147bad094b0ea660b036445dd4e18b3c73c89acf0a3b6d"
+  },
+  "clips/eval/399303.wav": {
+    "gitOid": "01be5beeab38cae16d3e60aa32437f099ffabcdd",
+    "lfsSha256": "d2deef4d4a93c48430845517ea4ce8381d0f4cc6a38213263cab808582305605"
+  },
+  "clips/eval/398283.wav": {
+    "gitOid": "dcbf606666b2b435d64afef6eaea2691fb132bc0",
+    "lfsSha256": "d88686637a03a87492f852aebe4a8eba8772a274b2b37ca0848cb646f2aa2de5"
+  },
+  "clips/eval/108640.wav": {
+    "gitOid": "63b0c92c28cfd8e503cb3219f2a70684cb6702a5",
+    "lfsSha256": "3252ead124545d8a318cc8e39bebbcd85318852ee6e5097ca1a34a11c461dd7c"
+  },
+  "clips/eval/151402.wav": {
+    "gitOid": "b697cc0f3ce1ed45629c0ce55cdd1cf1add449cf",
+    "lfsSha256": "4eb4b48fa256d4c7d3b87209ef6a3325b19961a6ca04736f089b392e0a3ae61f"
+  },
+  "clips/eval/132902.wav": {
+    "gitOid": "713e902369b0b3fb0326d4816f8f2adaca905574",
+    "lfsSha256": "ff0baca99c2afa099da685c220d6c2d2bca22be7a7b41b62b782201558634a3a"
+  }
+}

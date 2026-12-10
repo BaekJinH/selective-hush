@@ -1,0 +1,220 @@
+{
+  "method": "40 minutes of original r4 development negatives plus 80 prior development mixes. FFmpeg sample-rate conversion. Amplitude sweeps hard clip at ±1. The original identical 16 kHz classifier scores and arrivals are deliberately fixed to isolate acoustic-guard transport sensitivity.",
+  "experiments": [
+    {
+      "rate": 16000,
+      "scale": 1,
+      "clipped": 0,
+      "testedSamples": 0,
+      "initial": {
+        "falseEpisodes": 5,
+        "negativeReasons": {
+          "transient": 2,
+          "rule:baby_cry": 1,
+          "rule:scream": 1,
+          "rule:glass_break": 1
+        },
+        "negativeWetMs": 9717.213019297455,
+        "mixedNew": 33,
+        "mixedTimely": 1,
+        "atTargetMs": 53528.133649149706
+      },
+      "preview": {
+        "falseEpisodes": 7,
+        "negativeReasons": {
+          "transient": 4,
+          "rule:baby_cry": 1,
+          "rule:scream": 1,
+          "rule:glass_break": 1
+        },
+        "negativeWetMs": 14516.292281025755,
+        "mixedNew": 40,
+        "mixedTimely": 8,
+        "atTargetMs": 70053.68160304388
+      },
+      "previewC": {
+        "falseEpisodes": 5,
+        "negativeReasons": {
+          "transient": 4,
+          "rule:baby_cry": 1
+        },
+        "negativeWetMs": 11817.69815431996,
+        "mixedNew": 39,
+        "mixedTimely": 10,
+        "atTargetMs": 73373.03886424788
+      }
+    },
+    {
+      "rate": 44100,
+      "scale": 1,
+      "clipped": 0,
+      "testedSamples": 0,
+      "initial": {
+        "falseEpisodes": 5,
+        "negativeReasons": {
+          "transient": 2,
+          "rule:baby_cry": 1,
+          "rule:scream": 1,
+          "rule:glass_break": 1
+        },
+        "negativeWetMs": 9717.213019297455,
+        "mixedNew": 33,
+        "mixedTimely": 1,
+        "atTargetMs": 53528.133649149706
+      },
+      "preview": {
+        "falseEpisodes": 7,
+        "negativeReasons": {
+          "transient": 4,
+          "rule:baby_cry": 1,
+          "rule:scream": 1,
+          "rule:glass_break": 1
+        },
+        "negativeWetMs": 14516.292281025755,
+        "mixedNew": 41,
+        "mixedTimely": 9,
+        "atTargetMs": 71341.83658281722
+      },
+      "previewC": {
+        "falseEpisodes": 5,
+        "negativeReasons": {
+          "transient": 4,
+          "rule:baby_cry": 1
+        },
+        "negativeWetMs": 11817.69815431996,
+        "mixedNew": 39,
+        "mixedTimely": 11,
+        "atTargetMs": 74004.85707321097
+      }
+    },
+    {
+      "rate": 48000,
+      "scale": 1,
+      "clipped": 0,
+      "testedSamples": 0,
+      "initial": {
+        "falseEpisodes": 5,
+        "negativeReasons": {
+          "transient": 2,
+          "rule:baby_cry": 1,
+          "rule:scream": 1,
+          "rule:glass_break": 1
+        },
+        "negativeWetMs": 9717.213019297455,
+        "mixedNew": 33,
+        "mixedTimely": 1,
+        "atTargetMs": 53528.133649149706
+      },
+      "preview": {
+        "falseEpisodes": 8,
+        "negativeReasons": {
+          "transient": 5,
+          "rule:baby_cry": 1,
+          "rule:scream": 1,
+          "rule:glass_break": 1
+        },
+        "negativeWetMs": 15875.831911889905,
+        "mixedNew": 41,
+        "mixedTimely": 9,
+        "atTargetMs": 71517.05455694627
+      },
+      "previewC": {
+        "falseEpisodes": 5,
+        "negativeReasons": {
+          "transient": 4,
+          "rule:baby_cry": 1
+        },
+        "negativeWetMs": 11817.69815431996,
+        "mixedNew": 39,
+        "mixedTimely": 10,
+        "atTargetMs": 74329.88569807471
+      }
+    },
+    {
+      "rate": 16000,
+      "scale": 0.5,
+      "clipped": 0,
+      "testedSamples": 48116731,
+      "initial": {
+        "falseEpisodes": 4,
+        "negativeReasons": {
+          "transient": 1,
+          "rule:baby_cry": 1,
+          "rule:scream": 1,
+          "rule:glass_break": 1
+        },
+        "negativeWetMs": 6827.673388433306,
+        "mixedNew": 32,
+        "mixedTimely": 0,
+        "atTargetMs": 50518.660047396
+      },
+      "preview": {
+        "falseEpisodes": 5,
+        "negativeReasons": {
+          "transient": 2,
+          "rule:baby_cry": 1,
+          "rule:scream": 1,
+          "rule:glass_break": 1
+        },
+        "negativeWetMs": 8787.213019297456,
+        "mixedNew": 39,
+        "mixedTimely": 6,
+        "atTargetMs": 63963.64074013062
+      },
+      "previewC": {
+        "falseEpisodes": 3,
+        "negativeReasons": {
+          "transient": 2,
+          "rule:baby_cry": 1
+        },
+        "negativeWetMs": 5818.376394104396,
+        "mixedNew": 33,
+        "mixedTimely": 6,
+        "atTargetMs": 60961.41336204079
+      }
+    },
+    {
+      "rate": 16000,
+      "scale": 2,
+      "clipped": 236673,
+      "testedSamples": 48116731,
+      "initial": {
+        "falseEpisodes": 9,
+        "negativeReasons": {
+          "transient": 6,
+          "rule:baby_cry": 1,
+          "rule:scream": 1,
+          "rule:glass_break": 1
+        },
+        "negativeWetMs": 18595.371542754056,
+        "mixedNew": 32,
+        "mixedTimely": 0,
+        "atTargetMs": 54377.33498864664
+      },
+      "preview": {
+        "falseEpisodes": 18,
+        "negativeReasons": {
+          "transient": 15,
+          "rule:baby_cry": 1,
+          "rule:scream": 1,
+          "rule:glass_break": 1
+        },
+        "negativeWetMs": 38231.228220531404,
+        "mixedNew": 40,
+        "mixedTimely": 8,
+        "atTargetMs": 74115.40678812267
+      },
+      "previewC": {
+        "falseEpisodes": 24,
+        "negativeReasons": {
+          "transient": 23,
+          "rule:baby_cry": 1
+        },
+        "negativeWetMs": 50731.2624050483,
+        "mixedNew": 37,
+        "mixedTimely": 9,
+        "atTargetMs": 75650.23025208629
+      }
+    }
+  ]
+}

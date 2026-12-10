@@ -1,0 +1,18 @@
+{
+  "priorSourceCommit": "d67838b2dffbe91cbb99af8403f5c5034e75bdcf",
+  "candidateBuilderSha256": "b6d7af44c8e37b3f5d7790f34a2a8922e4d2bb4c1b9b43d98c2f6b91a6abf774",
+  "method": "Same archived preceding product sources and offline frozen packages. Compare previous and revised build scripts for the default and r5 preview flags.",
+  "archives": {
+    "default": {
+      "withSelectiveBuildOptionSha256": "92d4b097c91af4f555c33066cc5ac0f6144b40142617a673511e3b6722547c3a",
+      "originalBuilderSha256": "92d4b097c91af4f555c33066cc5ac0f6144b40142617a673511e3b6722547c3a",
+      "byteIdentical": true
+    },
+    "r5-preview-c": {
+      "withSelectiveBuildOptionSha256": "a8e5aecf68eb0d8171dc9054488247c9aa60e11c6baef94d22cb425e1681b87a",
+      "originalBuilderSha256": "a8e5aecf68eb0d8171dc9054488247c9aa60e11c6baef94d22cb425e1681b87a",
+      "byteIdentical": true,
+      "deliveredZipSha256": "a8e5aecf68eb0d8171dc9054488247c9aa60e11c6baef94d22cb425e1681b87a"
+    }
+  }
+}

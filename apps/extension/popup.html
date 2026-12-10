@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Selective Hush</title><link rel="stylesheet" href="popup.css"><script defer src="popup.js"></script></head>
+<body><main>
+<header><div class="brand"><img src="icons/48.png" width="29" height="29" alt=""><h1>Selective Hush</h1></div><select id="lang" aria-label="언어 / Language"><option value="ko">한국어</option><option value="en">English</option></select></header>
+<section class="master"><div><h2 data-t="thisTab"></h2><p id="state" role="status"></p></div><button id="toggle" type="button" role="switch" aria-checked="false" disabled><span></span></button></section>
+<section class="session" aria-labelledby="session-title">
+  <div class="session-head"><h2 id="session-title" data-t="sessionTitle"></h2><button type="button" id="compare" aria-pressed="false" disabled data-t="compare"></button></div>
+  <p id="compare-help" data-t="compareHelp"></p>
+  <dl id="session-counts"></dl>
+  <h3 data-t="recentEvents"></h3>
+  <ol id="recent-events"></ol>
+</section>
+<div class="presets"><label for="preset" data-t="preset"></label><select id="preset"></select></div>
+<div class="columns" aria-hidden="true"><span data-t="sound"></span><span data-t="action"></span><span data-t="sensitivity"></span></div>
+<section id="rules" aria-label="소리"></section>
+<details><summary data-t="advanced"></summary><label class="advancedRow"><span data-t="overlay"></span><input type="checkbox" id="overlay"></label><label class="advancedRow"><span data-t="guard"></span><input type="checkbox" id="guard"></label><label class="advancedRow"><span data-t="delay"></span><output id="delayValue"></output></label><input id="delay" type="range" min="0" max="250" step="5"><p data-t="delayHelp"></p></details>
+<footer aria-live="polite"><span class="lamp"></span><span id="last"></span></footer><p id="error" role="alert" hidden></p>
+</main></body></html>

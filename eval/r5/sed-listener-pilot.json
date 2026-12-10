@@ -1,0 +1,58 @@
+{
+  "model": "EfficientSED fmn10+tf256, ONNX CPU",
+  "modelSha256": "109c26bab55dc45779250b0e2a02610d3c9cf6aad2e0a3791faad5eaa27b11f3",
+  "labelsSha256": "c52b619fa6181103e20f2751af1d5c63861a1433f8e303a5ff4b04bf2df30f85",
+  "revision": "9f91b4e82dfef2e9908a433e8c2cefb77d95c363",
+  "threshold": 0.5,
+  "mapping": {
+    "scream": [
+      "Screaming",
+      "Yell"
+    ],
+    "gunshot": [
+      "Gunshot, gunfire",
+      "Machine gun",
+      "Cap gun",
+      "Fusillade",
+      "Artillery fire"
+    ],
+    "explosion": [
+      "Explosion",
+      "Boom"
+    ],
+    "chewing": [
+      "Chewing, mastication",
+      "Biting"
+    ],
+    "dog_bark": [
+      "Bark",
+      "Bow-wow"
+    ],
+    "siren": [
+      "Siren",
+      "Ambulance (siren)",
+      "Police car (siren)",
+      "Civil defense siren",
+      "Fire engine, fire truck (siren)"
+    ],
+    "baby_cry": [
+      "Baby cry, infant cry"
+    ],
+    "glass_break": [
+      "Glass shatter"
+    ]
+  },
+  "positivesHitOf3": {
+    "scream": 1,
+    "gunshot": 1,
+    "explosion": 2,
+    "chewing": 0,
+    "dog_bark": 3,
+    "siren": 0,
+    "baby_cry": 0,
+    "glass_break": 2
+  },
+  "negativesClearOf8": 8,
+  "passedPilot": false,
+  "predictionsSha256": "d97f310945424424137b8c2865960125cb3d2916fe67136f45ec001eb040d609"
+}

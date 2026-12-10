@@ -1,0 +1,40 @@
+{
+  "archive": "selective-hush.zip",
+  "bytes": 7369604,
+  "sha256": "658f93328d8cbf11baaaac9b6efbc65d4cd5599d40ec72eac81c2c32df3ec221",
+  "fileCount": 22,
+  "allEntriesMatchUnpacked": true,
+  "fixtureWavCount": 0,
+  "manifestVersion": 3,
+  "requiredPermissions": [
+    "tabCapture",
+    "offscreen",
+    "storage",
+    "activeTab"
+  ],
+  "localizedMessageCountPerLanguage": 42,
+  "files": [
+    "_locales/en/messages.json",
+    "_locales/ko/messages.json",
+    "assets/models/LICENSE-Apache-2.0.txt",
+    "assets/models/NOTICE.txt",
+    "assets/models/wasm/audio_wasm_internal.js",
+    "assets/models/wasm/audio_wasm_internal.wasm",
+    "assets/models/wasm/audio_wasm_nosimd_internal.js",
+    "assets/models/wasm/audio_wasm_nosimd_internal.wasm",
+    "assets/models/yamnet.tflite",
+    "detector-worker.js",
+    "icons/128.png",
+    "icons/16.png",
+    "icons/32.png",
+    "icons/48.png",
+    "manifest.json",
+    "offscreen.html",
+    "offscreen.js",
+    "popup.css",
+    "popup.html",
+    "popup.js",
+    "sw.js",
+    "tap.js"
+  ]
+}

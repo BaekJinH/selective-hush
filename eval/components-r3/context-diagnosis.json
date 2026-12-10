@@ -1,0 +1,374 @@
+{
+  "previousModel": "0.8.1.0",
+  "pairedSeed": 817229,
+  "method": "Keep the exact following validation waveform and first-20ms source interval. Precede it by digital silence, or by unrelated licensed audio at the validation source peak until its first nonzero sample. Compute the conditional mask on that mix, then reapply it only to the identical following reference PCM. This isolates context response from overlap-added pre-onset sound energy.",
+  "summary": {
+    "speech-start": {
+      "afterSilenceFirstDb": -16.478135509181755,
+      "afterAudioFirstDb": -0.05089395466765087,
+      "pairedMedianSilenceMinusAudioDb": -16.427196700144787
+    },
+    "music-start": {
+      "afterSilenceFirstDb": -16.478165411324795,
+      "afterAudioFirstDb": -0.006500797295758208,
+      "pairedMedianSilenceMinusAudioDb": -16.468688735470884
+    }
+  },
+  "individual": [
+    {
+      "category": "speech-start",
+      "afterSilenceFirstDb": -16.478160192912586,
+      "afterAudioFirstDb": -1.0747773075831972
+    },
+    {
+      "category": "speech-start",
+      "afterSilenceFirstDb": -16.478022051845716,
+      "afterAudioFirstDb": -0.0006768932874605235
+    },
+    {
+      "category": "speech-start",
+      "afterSilenceFirstDb": -16.478135068988422,
+      "afterAudioFirstDb": -0.002083301279005272
+    },
+    {
+      "category": "speech-start",
+      "afterSilenceFirstDb": -16.476605986359484,
+      "afterAudioFirstDb": -16.465981883716935
+    },
+    {
+      "category": "speech-start",
+      "afterSilenceFirstDb": -16.478176512072125,
+      "afterAudioFirstDb": -1.4912735815935476
+    },
+    {
+      "category": "speech-start",
+      "afterSilenceFirstDb": -16.47817691668335,
+      "afterAudioFirstDb": -0.3030257962655691
+    },
+    {
+      "category": "speech-start",
+      "afterSilenceFirstDb": -16.47809950901773,
+      "afterAudioFirstDb": -0.001072162909643699
+    },
+    {
+      "category": "speech-start",
+      "afterSilenceFirstDb": -16.477333895531103,
+      "afterAudioFirstDb": -1.0965545062037383
+    },
+    {
+      "category": "speech-start",
+      "afterSilenceFirstDb": -16.478176029168896,
+      "afterAudioFirstDb": -0.0007903175783023427
+    },
+    {
+      "category": "speech-start",
+      "afterSilenceFirstDb": -16.4781136503417,
+      "afterAudioFirstDb": -0.004403023059402763
+    },
+    {
+      "category": "speech-start",
+      "afterSilenceFirstDb": -16.47811713484628,
+      "afterAudioFirstDb": -0.01472879635343554
+    },
+    {
+      "category": "speech-start",
+      "afterSilenceFirstDb": -16.47817601100489,
+      "afterAudioFirstDb": -4.231680146936581
+    },
+    {
+      "category": "speech-start",
+      "afterSilenceFirstDb": -16.478177189558195,
+      "afterAudioFirstDb": -0.015647368601344257
+    },
+    {
+      "category": "speech-start",
+      "afterSilenceFirstDb": -16.477672825850675,
+      "afterAudioFirstDb": -0.12636603382800624
+    },
+    {
+      "category": "speech-start",
+      "afterSilenceFirstDb": -16.4781767901828,
+      "afterAudioFirstDb": -7.101441383772319
+    },
+    {
+      "category": "speech-start",
+      "afterSilenceFirstDb": -16.47638436731111,
+      "afterAudioFirstDb": -0.007097123262135079
+    },
+    {
+      "category": "speech-start",
+      "afterSilenceFirstDb": -16.47806649082613,
+      "afterAudioFirstDb": -6.968720129159866
+    },
+    {
+      "category": "speech-start",
+      "afterSilenceFirstDb": -16.478175772670195,
+      "afterAudioFirstDb": -0.04938283747118918
+    },
+    {
+      "category": "speech-start",
+      "afterSilenceFirstDb": -16.47800553695468,
+      "afterAudioFirstDb": -0.05240507186411257
+    },
+    {
+      "category": "speech-start",
+      "afterSilenceFirstDb": -16.478173239931206,
+      "afterAudioFirstDb": -0.01332379088064689
+    },
+    {
+      "category": "speech-start",
+      "afterSilenceFirstDb": -16.4781770094841,
+      "afterAudioFirstDb": -0.03190849181857121
+    },
+    {
+      "category": "speech-start",
+      "afterSilenceFirstDb": -16.47817572537321,
+      "afterAudioFirstDb": -0.0005906849131905387
+    },
+    {
+      "category": "speech-start",
+      "afterSilenceFirstDb": -16.478159080977992,
+      "afterAudioFirstDb": -1.6788629851107693
+    },
+    {
+      "category": "speech-start",
+      "afterSilenceFirstDb": -16.478130343642746,
+      "afterAudioFirstDb": -0.00072676759153079
+    },
+    {
+      "category": "speech-start",
+      "afterSilenceFirstDb": -16.477758054971748,
+      "afterAudioFirstDb": -0.5499777257147308
+    },
+    {
+      "category": "speech-start",
+      "afterSilenceFirstDb": -16.478127688166772,
+      "afterAudioFirstDb": -0.12742734146555398
+    },
+    {
+      "category": "speech-start",
+      "afterSilenceFirstDb": -16.478160435123787,
+      "afterAudioFirstDb": -0.19771167293266811
+    },
+    {
+      "category": "speech-start",
+      "afterSilenceFirstDb": -16.47816789531557,
+      "afterAudioFirstDb": -0.038784042215785394
+    },
+    {
+      "category": "speech-start",
+      "afterSilenceFirstDb": -16.478135949375087,
+      "afterAudioFirstDb": -0.005700875794611092
+    },
+    {
+      "category": "speech-start",
+      "afterSilenceFirstDb": -16.477831669033502,
+      "afterAudioFirstDb": -0.35152756681985375
+    },
+    {
+      "category": "speech-start",
+      "afterSilenceFirstDb": -16.477057528316386,
+      "afterAudioFirstDb": -0.12365744071936
+    },
+    {
+      "category": "speech-start",
+      "afterSilenceFirstDb": -16.47817595445032,
+      "afterAudioFirstDb": -0.006944619702406013
+    },
+    {
+      "category": "music-start",
+      "afterSilenceFirstDb": -16.47817545753535,
+      "afterAudioFirstDb": -0.0006987186605300117
+    },
+    {
+      "category": "music-start",
+      "afterSilenceFirstDb": -16.477416151807475,
+      "afterAudioFirstDb": -0.017454322192169934
+    },
+    {
+      "category": "music-start",
+      "afterSilenceFirstDb": -16.478164308446978,
+      "afterAudioFirstDb": -0.001069339242790616
+    },
+    {
+      "category": "music-start",
+      "afterSilenceFirstDb": -16.47808344587406,
+      "afterAudioFirstDb": -0.0004937457226521386
+    },
+    {
+      "category": "music-start",
+      "afterSilenceFirstDb": -16.478174814025216,
+      "afterAudioFirstDb": -0.015476187329689122
+    },
+    {
+      "category": "music-start",
+      "afterSilenceFirstDb": -16.478174500095285,
+      "afterAudioFirstDb": -0.7066284307580796
+    },
+    {
+      "category": "music-start",
+      "afterSilenceFirstDb": -16.478161434067516,
+      "afterAudioFirstDb": -0.0025570830740513223
+    },
+    {
+      "category": "music-start",
+      "afterSilenceFirstDb": -16.4780918890541,
+      "afterAudioFirstDb": -0.005891980081655936
+    },
+    {
+      "category": "music-start",
+      "afterSilenceFirstDb": -16.474597556867693,
+      "afterAudioFirstDb": -6.780268658118778
+    },
+    {
+      "category": "music-start",
+      "afterSilenceFirstDb": -16.478176834407893,
+      "afterAudioFirstDb": -0.016011468427437964
+    },
+    {
+      "category": "music-start",
+      "afterSilenceFirstDb": -16.478174303138285,
+      "afterAudioFirstDb": -0.0002983811394191409
+    },
+    {
+      "category": "music-start",
+      "afterSilenceFirstDb": -16.478172937286054,
+      "afterAudioFirstDb": -0.001561413885113866
+    },
+    {
+      "category": "music-start",
+      "afterSilenceFirstDb": -16.478127349418074,
+      "afterAudioFirstDb": -0.09899043318879447
+    },
+    {
+      "category": "music-start",
+      "afterSilenceFirstDb": -16.47817485637723,
+      "afterAudioFirstDb": -0.0014339473967556493
+    },
+    {
+      "category": "music-start",
+      "afterSilenceFirstDb": -16.477822050016208,
+      "afterAudioFirstDb": -9.304636333002781e-05
+    },
+    {
+      "category": "music-start",
+      "afterSilenceFirstDb": -16.478175997737424,
+      "afterAudioFirstDb": -0.4687209424860945
+    },
+    {
+      "category": "music-start",
+      "afterSilenceFirstDb": -16.477948297456628,
+      "afterAudioFirstDb": -0.004153821673260484
+    },
+    {
+      "category": "music-start",
+      "afterSilenceFirstDb": -16.478166514202616,
+      "afterAudioFirstDb": -0.7328187808714881
+    },
+    {
+      "category": "music-start",
+      "afterSilenceFirstDb": -16.478174172071128,
+      "afterAudioFirstDb": -0.06333692745080796
+    },
+    {
+      "category": "music-start",
+      "afterSilenceFirstDb": -16.478175009163,
+      "afterAudioFirstDb": -0.5126419771816468
+    },
+    {
+      "category": "music-start",
+      "afterSilenceFirstDb": -16.477884117075114,
+      "afterAudioFirstDb": -3.724982729489739e-05
+    },
+    {
+      "category": "music-start",
+      "afterSilenceFirstDb": -16.47817313562262,
+      "afterAudioFirstDb": -0.005400031407656428
+    },
+    {
+      "category": "music-start",
+      "afterSilenceFirstDb": -16.47816929729322,
+      "afterAudioFirstDb": -1.486004491974099
+    },
+    {
+      "category": "music-start",
+      "afterSilenceFirstDb": -16.478135821110563,
+      "afterAudioFirstDb": -0.04406067413719245
+    },
+    {
+      "category": "music-start",
+      "afterSilenceFirstDb": -16.478002292199147,
+      "afterAudioFirstDb": -0.0007757576787904872
+    },
+    {
+      "category": "music-start",
+      "afterSilenceFirstDb": -16.478171758430435,
+      "afterAudioFirstDb": -0.0005326879610705213
+    },
+    {
+      "category": "music-start",
+      "afterSilenceFirstDb": -16.478174812489982,
+      "afterAudioFirstDb": -0.00011433989222949592
+    },
+    {
+      "category": "music-start",
+      "afterSilenceFirstDb": -16.47810093866235,
+      "afterAudioFirstDb": -0.2525633833125879
+    },
+    {
+      "category": "music-start",
+      "afterSilenceFirstDb": -16.436206019993968,
+      "afterAudioFirstDb": -0.004742313553271957
+    },
+    {
+      "category": "music-start",
+      "afterSilenceFirstDb": -16.47817561047929,
+      "afterAudioFirstDb": -0.00710961450986048
+    },
+    {
+      "category": "music-start",
+      "afterSilenceFirstDb": -16.477814402376065,
+      "afterAudioFirstDb": -0.011502927403728633
+    },
+    {
+      "category": "music-start",
+      "afterSilenceFirstDb": -16.4781251159299,
+      "afterAudioFirstDb": -0.28019899636645035
+    }
+  ],
+  "trainingPrior": {
+    "v2/quiet-shot": {
+      "n": 96,
+      "initial25msBelowMinus75Dbfs": 88
+    },
+    "v2/quiet-boom": {
+      "n": 96,
+      "initial25msBelowMinus75Dbfs": 87
+    },
+    "v2/bed-only": {
+      "n": 96,
+      "initial25msBelowMinus75Dbfs": 1
+    },
+    "v2/non-impact": {
+      "n": 96,
+      "initial25msBelowMinus75Dbfs": 0
+    },
+    "v3/quiet-shot": {
+      "n": 96,
+      "initial25msBelowMinus75Dbfs": 84
+    },
+    "v3/quiet-boom": {
+      "n": 96,
+      "initial25msBelowMinus75Dbfs": 89
+    },
+    "v3/bed-only": {
+      "n": 96,
+      "initial25msBelowMinus75Dbfs": 96
+    },
+    "v3/non-impact": {
+      "n": 96,
+      "initial25msBelowMinus75Dbfs": 96
+    }
+  },
+  "priorSeed": 846122
+}

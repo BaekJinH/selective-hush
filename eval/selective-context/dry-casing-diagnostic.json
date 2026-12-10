@@ -1,0 +1,43 @@
+{
+  "source": "baseline unity only, no candidate output",
+  "constantDelaySamples": 0.0638209810462302,
+  "dryReferenceBandCorrelations": {
+    "below2k": 0.7771612816339012,
+    "2to8k": 0.9931708151968094,
+    "above8k": 0.9840830225479515
+  },
+  "globalReferenceRms": 0.0062967377755810145,
+  "globalDryRms": 0.006296045091028139,
+  "minimumLocal": [
+    {
+      "startSeconds": 1.5,
+      "correlation": 0.7321020960252964,
+      "referenceRms": 0.0014900673595326201,
+      "dryRms": 0.0014929885509413713
+    },
+    {
+      "startSeconds": 3.0,
+      "correlation": 0.7510613389004461,
+      "referenceRms": 0.0013938934698426494,
+      "dryRms": 0.0013943134933969423
+    },
+    {
+      "startSeconds": 0.9,
+      "correlation": 0.9622155382875035,
+      "referenceRms": 0.006820274111432335,
+      "dryRms": 0.00685178569605348
+    },
+    {
+      "startSeconds": 2.5,
+      "correlation": 0.9686219479340772,
+      "referenceRms": 0.006157134269095607,
+      "dryRms": 0.006188361060276392
+    },
+    {
+      "startSeconds": 1.3,
+      "correlation": 0.9771946935863006,
+      "referenceRms": 0.01125821128452527,
+      "dryRms": 0.011092682552925327
+    }
+  ]
+}

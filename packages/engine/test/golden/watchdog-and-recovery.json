@@ -1,0 +1,157 @@
+{
+  "formatVersion": 2,
+  "description": "Non-silent stall faults, duplicate and out-of-order windows do not count as fresh results.",
+  "sampleRate": 48000,
+  "blockMs": 10,
+  "config": {
+    "rules": {
+      "scream": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "gunshot": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "explosion": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "chewing": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "dog_bark": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "siren": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "baby_cry": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "glass_break": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      }
+    },
+    "transientGuard": {
+      "enabled": false,
+      "riseDb": 12,
+      "hfRatio": 0.35,
+      "minDbfs": -30,
+      "holdUntilClassifiedMs": 1100
+    },
+    "attackMs": 15,
+    "holdMs": 250,
+    "releaseMs": 300,
+    "safeLevel": 0.2,
+    "detectionEndOffsetMs": 0
+  },
+  "framesRle": [
+    {
+      "count": 91200,
+      "value": 0.05
+    }
+  ],
+  "events": [
+    {
+      "atMs": 1530,
+      "detection": {
+        "tStartMs": 555,
+        "tEndMs": 1530,
+        "scores": {}
+      }
+    },
+    {
+      "atMs": 1540,
+      "detection": {
+        "tStartMs": 555,
+        "tEndMs": 1530,
+        "scores": {
+          "scream": 1
+        }
+      }
+    },
+    {
+      "atMs": 1560,
+      "detection": {
+        "tStartMs": 580,
+        "tEndMs": 1555,
+        "scores": {}
+      }
+    },
+    {
+      "atMs": 1830,
+      "detection": {
+        "tStartMs": 25,
+        "tEndMs": 1000,
+        "scores": {
+          "scream": 1
+        }
+      }
+    }
+  ],
+  "expectedCommands": [
+    {
+      "atMs": 0,
+      "value": 1,
+      "timeConstantMs": 300,
+      "reason": "pass"
+    },
+    {
+      "atMs": 1510,
+      "value": 0.2,
+      "timeConstantMs": 15,
+      "reason": "fault"
+    },
+    {
+      "atMs": 1560,
+      "value": 1,
+      "timeConstantMs": 300,
+      "reason": "pass"
+    }
+  ],
+  "expectedGainEvery10Ms": [
+    1, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 1.0, 0.610734, 0.410878, 0.308268, 0.255587, 0.228539, 0.253831, 0.278293, 0.301953,
+    0.324838, 0.346973, 0.368381, 0.389088, 0.409116, 0.428488, 0.447224, 0.465346, 0.482874, 0.499828,
+    0.516225, 0.532085, 0.547425, 0.562263, 0.576613, 0.590494, 0.603919, 0.616904, 0.629463, 0.641611,
+    0.65336, 0.664725, 0.675716, 0.686347, 0.69663, 0.706576, 0.716195, 0.7255, 0.734499, 0.743203,
+    0.751622
+  ],
+  "tolerance": 0.02
+}

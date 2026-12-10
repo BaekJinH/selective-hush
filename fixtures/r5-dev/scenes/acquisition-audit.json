@@ -1,0 +1,14 @@
+{
+  "split": "dev",
+  "excerpts": 36,
+  "works": 12,
+  "minutesByGenre": {
+    "conversation": 16.0,
+    "game": 16.0,
+    "vlog": 16.0
+  },
+  "queueSha256": "ac2f21fb0cd09c86c2bfd3c7d99448e91b80c3d43f41fbaebee3a85c7d3c28b4",
+  "sourceMapSha256": "916746662efd58f9e76409aa86c84aa0028158be265ab5a4cb8e65bb6ab266df",
+  "priorWorkOrWaveformMatches": 0,
+  "scope": "Source and byte audit. Acoustic review is separate."
+}

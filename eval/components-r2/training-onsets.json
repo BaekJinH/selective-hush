@@ -1,0 +1,1033 @@
+{
+  "method": "Compare data-derived energy-onset trim against peak minus 1, 7.5 and 14 ms (the 0.8 random trim limits and midpoint). Denominator is original energy from inferred onset to 220 ms after peak. This is a dev generator audit, not annotated acoustic ground truth.",
+  "train": {
+    "gunshot": {
+      "count": 63,
+      "dataDerivedMsBeforePeakMedian": 12.5,
+      "moreThan14msLead": 29,
+      "countMoreThan5percentEnergyDroppedBy7p5msCrop": 22,
+      "medianLostAt7p5msPercent": 0.05670819664373994,
+      "p90LostAt7p5msPercent": 24.204131662845622,
+      "individual": [
+        {
+          "backtrackedMs": 32.5,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.10963424295186996,
+            0.06206981837749481,
+            0.024853143841028214
+          ]
+        },
+        {
+          "backtrackedMs": 7.583333333333333,
+          "fractionDroppedAt1_7p5_14ms": [
+            2.8871440008515492e-05,
+            2.1714562592478615e-08,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 1.9375,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.051947206258773804,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 32.5,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.23173852264881134,
+            0.16132718324661255,
+            0.0723147764801979
+          ]
+        },
+        {
+          "backtrackedMs": 10.0,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.2721838653087616,
+            0.00020390201825648546,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 40.0,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.23971545696258545,
+            0.18955513834953308,
+            0.14580921828746796
+          ]
+        },
+        {
+          "backtrackedMs": 1.2083333333333333,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.002462440636008978,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 13.125,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.005809439346194267,
+            0.0003307802544441074,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 11.166666666666666,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.03839771822094917,
+            7.1941161650102e-07,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 5.333333333333333,
+          "fractionDroppedAt1_7p5_14ms": [
+            8.82274325704202e-05,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 141.125,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.4477927088737488,
+            0.4261770248413086,
+            0.40445688366889954
+          ]
+        },
+        {
+          "backtrackedMs": 22.5,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.311598002910614,
+            0.2726640999317169,
+            0.18209870159626007
+          ]
+        },
+        {
+          "backtrackedMs": 5.0,
+          "fractionDroppedAt1_7p5_14ms": [
+            2.1620709844683006e-07,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 108.83333333333333,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.27010378241539,
+            0.2473621815443039,
+            0.233974426984787
+          ]
+        },
+        {
+          "backtrackedMs": 1.9583333333333333,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.008536704815924168,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 77.5,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.23811154067516327,
+            0.220757856965065,
+            0.20729359984397888
+          ]
+        },
+        {
+          "backtrackedMs": 1.5625,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.0006599691114388406,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 3.875,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.0055919731967151165,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 10.0,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.12836851179599762,
+            5.6524539104430005e-05,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 3.0625,
+          "fractionDroppedAt1_7p5_14ms": [
+            3.867355502507053e-08,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 55.0,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.4399198293685913,
+            0.3920227587223053,
+            0.3415578007698059
+          ]
+        },
+        {
+          "backtrackedMs": 21.3125,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.2071644365787506,
+            0.0917620062828064,
+            0.014299952425062656
+          ]
+        },
+        {
+          "backtrackedMs": 28.916666666666668,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.16616195440292358,
+            0.1184912845492363,
+            0.07688267529010773
+          ]
+        },
+        {
+          "backtrackedMs": 5.0,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.1575561761856079,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 5.0,
+          "fractionDroppedAt1_7p5_14ms": [
+            9.918446721712826e-07,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 11.166666666666666,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.038397591561079025,
+            7.045219376777823e-07,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 20.0,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.21674667298793793,
+            0.12047435343265533,
+            0.013028853572905064
+          ]
+        },
+        {
+          "backtrackedMs": 157.5,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.47152745723724365,
+            0.42117276787757874,
+            0.39938226342201233
+          ]
+        },
+        {
+          "backtrackedMs": 21.645833333333332,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.20328105986118317,
+            0.12515394389629364,
+            0.03680768236517906
+          ]
+        },
+        {
+          "backtrackedMs": 30.0,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.17729255557060242,
+            0.08165159821510315,
+            0.07775185257196426
+          ]
+        },
+        {
+          "backtrackedMs": 5.708333333333333,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.024885624647140503,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 10.0,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.03775003179907799,
+            6.508920250780648e-06,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 8.020833333333334,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.06581093370914459,
+            3.935885615646839e-05,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 9.270833333333334,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.1257481426000595,
+            0.010500039905309677,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 18.125,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.0815032497048378,
+            0.0249624140560627,
+            0.006511506158858538
+          ]
+        },
+        {
+          "backtrackedMs": 152.5,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.11709851026535034,
+            0.09241415560245514,
+            0.08906104415655136
+          ]
+        },
+        {
+          "backtrackedMs": 42.645833333333336,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.17728884518146515,
+            0.1510239690542221,
+            0.11969561129808426
+          ]
+        },
+        {
+          "backtrackedMs": 42.770833333333336,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.3373417854309082,
+            0.27730587124824524,
+            0.24145500361919403
+          ]
+        },
+        {
+          "backtrackedMs": 0.8541666666666666,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 12.4375,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.021257907152175903,
+            4.7321860620286316e-05,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 22.458333333333332,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.06376027315855026,
+            0.007383869960904121,
+            0.0033801414538174868
+          ]
+        },
+        {
+          "backtrackedMs": 5.0,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.1320602297782898,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 7.5,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.014022031798958778,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 19.604166666666668,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.13456708192825317,
+            0.07155801355838776,
+            0.0033266416285187006
+          ]
+        },
+        {
+          "backtrackedMs": 5.0,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.0066358656622469425,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 50.0,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.16356685757637024,
+            0.10569928586483002,
+            0.053732581436634064
+          ]
+        },
+        {
+          "backtrackedMs": 0.4791666666666667,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 12.5,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.043433405458927155,
+            0.0017251772806048393,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 0.6041666666666666,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 15.0,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.09013333171606064,
+            0.01150425523519516,
+            4.3485201786097605e-06
+          ]
+        },
+        {
+          "backtrackedMs": 5.0,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.016116566956043243,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 4.4375,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.036853570491075516,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 15.083333333333334,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.06956420838832855,
+            0.016022879630327225,
+            4.946873104927363e-06
+          ]
+        },
+        {
+          "backtrackedMs": 92.625,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.6480947732925415,
+            0.6251643896102905,
+            0.5935741662979126
+          ]
+        },
+        {
+          "backtrackedMs": 12.5,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.49019569158554077,
+            0.0005670819664373994,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 7.5,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.13797971606254578,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 11.166666666666666,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.03839840367436409,
+            7.125193519641471e-07,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 20.0,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.10476145148277283,
+            0.022836854681372643,
+            0.0023319993633776903
+          ]
+        },
+        {
+          "backtrackedMs": 32.5,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.18461209535598755,
+            0.14126814901828766,
+            0.08409172296524048
+          ]
+        },
+        {
+          "backtrackedMs": 20.0,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.19695836305618286,
+            0.1008986160159111,
+            0.017809957265853882
+          ]
+        },
+        {
+          "backtrackedMs": 37.5,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.05979068949818611,
+            0.005707419477403164,
+            0.004390146117657423
+          ]
+        },
+        {
+          "backtrackedMs": 15.0,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.043078552931547165,
+            0.0009091570973396301,
+            1.1234508292545797e-06
+          ]
+        },
+        {
+          "backtrackedMs": 5.0,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.001161655760370195,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    "explosion": {
+      "count": 63,
+      "dataDerivedMsBeforePeakMedian": 12.5,
+      "moreThan14msLead": 29,
+      "countMoreThan5percentEnergyDroppedBy7p5msCrop": 21,
+      "medianLostAt7p5msPercent": 0.13519482454285026,
+      "p90LostAt7p5msPercent": 27.801836133003242,
+      "individual": [
+        {
+          "backtrackedMs": 6.104166666666667,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.02760487236082554,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 45.0,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.17010436952114105,
+            0.15199387073516846,
+            0.04396137595176697
+          ]
+        },
+        {
+          "backtrackedMs": 1.4583333333333333,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.000920852879062295,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 5.0,
+          "fractionDroppedAt1_7p5_14ms": [
+            7.647023267054465e-06,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 9.75,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.09204839915037155,
+            0.003134815488010645,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 4.8125,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.022647077217698097,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 0.625,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 27.5,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.43245139718055725,
+            0.1644580364227295,
+            0.022512957453727722
+          ]
+        },
+        {
+          "backtrackedMs": 0.5,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 125.77083333333333,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.2848309874534607,
+            0.252173513174057,
+            0.23142239451408386
+          ]
+        },
+        {
+          "backtrackedMs": 27.5,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.06631046533584595,
+            0.050821978598833084,
+            0.03275272250175476
+          ]
+        },
+        {
+          "backtrackedMs": 170.0,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.47648167610168457,
+            0.46411454677581787,
+            0.4450383186340332
+          ]
+        },
+        {
+          "backtrackedMs": 0.75,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 125.95833333333333,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.06801323592662811,
+            0.04660451039671898,
+            0.01903250254690647
+          ]
+        },
+        {
+          "backtrackedMs": 32.666666666666664,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.2871793508529663,
+            0.23802557587623596,
+            0.16490109264850616
+          ]
+        },
+        {
+          "backtrackedMs": 4.354166666666667,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.0158144049346447,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 25.0,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.4896027147769928,
+            0.31780341267585754,
+            0.12119434773921967
+          ]
+        },
+        {
+          "backtrackedMs": 12.5,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.050139170140028,
+            0.0013519482454285026,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 85.8125,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.5341227054595947,
+            0.48640263080596924,
+            0.41291728615760803
+          ]
+        },
+        {
+          "backtrackedMs": 22.5,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.1825782209634781,
+            0.09632670879364014,
+            0.06597395241260529
+          ]
+        },
+        {
+          "backtrackedMs": 162.27083333333334,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.5223013162612915,
+            0.50985187292099,
+            0.5005373954772949
+          ]
+        },
+        {
+          "backtrackedMs": 1.4583333333333333,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.0033673886209726334,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 66.60416666666667,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.3083171248435974,
+            0.28093549609184265,
+            0.2558518648147583
+          ]
+        },
+        {
+          "backtrackedMs": 95.0,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.38054266571998596,
+            0.2534332573413849,
+            0.1042231023311615
+          ]
+        },
+        {
+          "backtrackedMs": 7.5,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.15687327086925507,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 77.5,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.26872238516807556,
+            0.2411056011915207,
+            0.16886921226978302
+          ]
+        },
+        {
+          "backtrackedMs": 1.8125,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.006113870069384575,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 18.020833333333332,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.14313764870166779,
+            0.09234441071748734,
+            0.006511589977890253
+          ]
+        },
+        {
+          "backtrackedMs": 32.5,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.16088859736919403,
+            0.004820505157113075,
+            0.0036025894805788994
+          ]
+        },
+        {
+          "backtrackedMs": 4.75,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.010721391066908836,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 1.8541666666666667,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.01356806792318821,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 20.0,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.09341037273406982,
+            0.029762903228402138,
+            0.00696476548910141
+          ]
+        },
+        {
+          "backtrackedMs": 3.1458333333333335,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.010391018353402615,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 100.0,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.3104808032512665,
+            0.28111034631729126,
+            0.25573575496673584
+          ]
+        },
+        {
+          "backtrackedMs": 21.458333333333332,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.2597489655017853,
+            0.19704237580299377,
+            0.07686213403940201
+          ]
+        },
+        {
+          "backtrackedMs": 20.0,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.3424612581729889,
+            0.1532963663339615,
+            0.00029452668968588114
+          ]
+        },
+        {
+          "backtrackedMs": 5.0,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.010705645196139812,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 109.04166666666667,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.3558585047721863,
+            0.28155627846717834,
+            0.27823713421821594
+          ]
+        },
+        {
+          "backtrackedMs": 7.5,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.06217649579048157,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 1.2083333333333333,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.00041436112951487303,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 27.5,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.06998651474714279,
+            0.032308515161275864,
+            0.01889018714427948
+          ]
+        },
+        {
+          "backtrackedMs": 15.1875,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.052042532712221146,
+            0.0009681372903287411,
+            2.7207915991311893e-06
+          ]
+        },
+        {
+          "backtrackedMs": 20.0,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.42777547240257263,
+            0.26634982228279114,
+            0.0608614981174469
+          ]
+        },
+        {
+          "backtrackedMs": 0.0,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 0.20833333333333334,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 3.1041666666666665,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.0013013517018407583,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 5.458333333333333,
+          "fractionDroppedAt1_7p5_14ms": [
+            2.9953603188914713e-06,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 12.5,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.10877414792776108,
+            0.0075039248913526535,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 0.875,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 1.2291666666666667,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.004599890671670437,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 7.5,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.004996579606086016,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 2.3125,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.007925970479846,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 5.0,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.021274695172905922,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 44.291666666666664,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.0018750145100057125,
+            0.0014993110671639442,
+            0.0013450451660901308
+          ]
+        },
+        {
+          "backtrackedMs": 7.916666666666667,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.000847511226311326,
+            1.742400968396396e-06,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 17.5,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.09935198724269867,
+            0.06920105963945389,
+            0.00552353635430336
+          ]
+        },
+        {
+          "backtrackedMs": 3.6458333333333335,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.0009997898014262319,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 15.0,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.1665949821472168,
+            0.010357676073908806,
+            9.758703854766473e-15
+          ]
+        },
+        {
+          "backtrackedMs": 12.5,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.06797337532043457,
+            0.012822180986404419,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 17.125,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.1212463527917862,
+            0.08552313596010208,
+            0.0010956772603094578
+          ]
+        },
+        {
+          "backtrackedMs": 0.0,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "backtrackedMs": 15.0,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.08701924234628677,
+            0.022223230451345444,
+            0.00033116244594566524
+          ]
+        },
+        {
+          "backtrackedMs": 0.0625,
+          "fractionDroppedAt1_7p5_14ms": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    }
+  }
+}

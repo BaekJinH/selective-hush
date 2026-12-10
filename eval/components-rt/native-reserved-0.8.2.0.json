@@ -1,0 +1,414 @@
+{
+  "zip": "selective-hush-components-0.8.2.0.zip",
+  "sha256": "cd9aebe7b509b68608795771f0022b6cf69d96c31839711e00c34fb483fdd677",
+  "method": "Generated stereo test bed plus superimposed registered signals. Default built-in selections remain enabled. Observe process-only WASAPI output, no microphone, other-app or user audio. Numerical silence check at 5 ms; separate from audible quality, source suppression and long default-only CPU.",
+  "fixtures": {
+    "mixture-0.f32": "2ae312dd82a683a0ffe2aab5c3fe29dba5a8e028535f1f3d1d11c65c11802ea3",
+    "mixture-1.f32": "b5b7fa7e3f494f98a3e296d26ac45652f70e136ac2b801f9a826a7997070df27",
+    "mixture-4.f32": "f60bf1725bdfbd70c40bd05d265b38a79676d717f76117620a4a84b54b4d640b",
+    "mixture-8.f32": "4872851e3986653230badd42cc66d9e34253bc42ce1cbb4f4dac2199d6148d74",
+    "reference-controls.json": "d321cdef9d85c3d07ebab3e99b7061b5d19ab45baad62af8ec961ac58b9e8be0",
+    "stem-0.f32": "cfc607270a38f0a00d74098cfb0085dab0c598bd5dc65a3ca1bcbf9a89e6be91",
+    "stem-1.f32": "8fd2ba82e529d65a4bac7de0bc322ad706664b2418e47c2152add2101dd067ae",
+    "stem-2.f32": "e28761d20ab8c8473ee3b0634bdec2205138f2160c02d05485d2c04494a7d913",
+    "stem-3.f32": "dcc5978ee18a4f8da3507dde4e02f7cc412cc1c8ff4271d17ce88f48d13dfaff",
+    "stem-4.f32": "a4d5d68ef277e7f1570d03e4d228dbd091cb78ddffd335ec7ef0d2419fcd4904",
+    "stem-5.f32": "1eb7339d63413959b208e58638af9ff3a40d154902f2cb2c65e8775f7f8c72e2",
+    "stem-6.f32": "535cb38fb464990e4c02aab94ff5e62d3e2214b67a5f0581c1d24de607f1187e",
+    "stem-7.f32": "93b2fba910a4ac1e180582dcfbfab68f36cd30cfdab4f50e4d7cfc3881f53b97"
+  },
+  "cases": [
+    {
+      "exactRegistrations": 0,
+      "simultaneouslyMixedSamples": 4,
+      "before": {
+        "currentTime": 2,
+        "state": "running",
+        "stats": {
+          "underrunDuration": 0.019899999999999998,
+          "underrunEvents": 2,
+          "totalDuration": 1.0224,
+          "averageLatency": 0.0453,
+          "minimumLatency": 0,
+          "maximumLatency": 0.0514
+        }
+      },
+      "after": {
+        "currentTime": 7.016,
+        "state": "running",
+        "stats": {
+          "underrunDuration": 0.019899999999999998,
+          "underrunEvents": 2,
+          "totalDuration": 7.028899999999999,
+          "averageLatency": 0.046200000000000005,
+          "minimumLatency": 0,
+          "maximumLatency": 0.0514
+        }
+      },
+      "output": {
+        "sampleRate": 48000,
+        "blockMs": 5,
+        "blocks": 798,
+        "minRms": 0.012342267371347937,
+        "medianRms": 0.01411300096302166,
+        "quietBlocks": 0,
+        "longestQuietMs": 0
+      },
+      "ready": true
+    },
+    {
+      "exactRegistrations": 8,
+      "simultaneouslyMixedSamples": 0,
+      "before": {
+        "currentTime": 7.904,
+        "state": "running",
+        "stats": {
+          "underrunDuration": 0.019899999999999998,
+          "underrunEvents": 2,
+          "totalDuration": 7.028899999999999,
+          "averageLatency": 0.046200000000000005,
+          "minimumLatency": 0,
+          "maximumLatency": 0.0514
+        }
+      },
+      "after": {
+        "currentTime": 12.92,
+        "state": "running",
+        "stats": {
+          "underrunDuration": 0.0799,
+          "underrunEvents": 8,
+          "totalDuration": 12.1009,
+          "averageLatency": 0.046299999999999994,
+          "minimumLatency": 0,
+          "maximumLatency": 0.0514
+        }
+      },
+      "output": {
+        "sampleRate": 48000,
+        "blockMs": 5,
+        "blocks": 798,
+        "minRms": 0.012355602387505526,
+        "medianRms": 0.013928545844077586,
+        "quietBlocks": 0,
+        "longestQuietMs": 0
+      },
+      "ready": true
+    },
+    {
+      "exactRegistrations": 1,
+      "simultaneouslyMixedSamples": 1,
+      "before": {
+        "currentTime": 13.64,
+        "state": "running",
+        "stats": {
+          "underrunDuration": 0.0799,
+          "underrunEvents": 8,
+          "totalDuration": 13.1006,
+          "averageLatency": 0.046299999999999994,
+          "minimumLatency": 0,
+          "maximumLatency": 0.0514
+        }
+      },
+      "after": {
+        "currentTime": 18.661333333333335,
+        "state": "running",
+        "stats": {
+          "underrunDuration": 0.08990000000000001,
+          "underrunEvents": 9,
+          "totalDuration": 18.1174,
+          "averageLatency": 0.046299999999999994,
+          "minimumLatency": 0,
+          "maximumLatency": 0.0514
+        }
+      },
+      "output": {
+        "sampleRate": 48000,
+        "blockMs": 5,
+        "blocks": 800,
+        "minRms": 0.0,
+        "medianRms": 0.013962737306701722,
+        "quietBlocks": 1,
+        "longestQuietMs": 5
+      },
+      "ready": true
+    },
+    {
+      "exactRegistrations": 4,
+      "simultaneouslyMixedSamples": 4,
+      "before": {
+        "currentTime": 19.4,
+        "state": "running",
+        "stats": {
+          "underrunDuration": 0.08990000000000001,
+          "underrunEvents": 9,
+          "totalDuration": 19.119799999999998,
+          "averageLatency": 0.046299999999999994,
+          "minimumLatency": 0,
+          "maximumLatency": 0.0514
+        }
+      },
+      "after": {
+        "currentTime": 24.490666666666666,
+        "state": "running",
+        "stats": {
+          "underrunDuration": 2.8499,
+          "underrunEvents": 285,
+          "totalDuration": 26.886599999999998,
+          "averageLatency": 0.046299999999999994,
+          "minimumLatency": 0,
+          "maximumLatency": 0.0514
+        }
+      },
+      "output": {
+        "sampleRate": 48000,
+        "blockMs": 5,
+        "blocks": 796,
+        "minRms": 0.0,
+        "medianRms": 0.0,
+        "quietBlocks": 418,
+        "longestQuietMs": 600
+      },
+      "ready": true
+    },
+    {
+      "exactRegistrations": 8,
+      "simultaneouslyMixedSamples": 8,
+      "before": {
+        "currentTime": 25.261333333333333,
+        "state": "running",
+        "stats": {
+          "underrunDuration": 3.2999,
+          "underrunEvents": 330,
+          "totalDuration": 28.336299999999998,
+          "averageLatency": 0.046299999999999994,
+          "minimumLatency": 0,
+          "maximumLatency": 0.0514
+        }
+      },
+      "after": {
+        "currentTime": 30.28,
+        "state": "running",
+        "stats": {
+          "underrunDuration": 3.4399,
+          "underrunEvents": 344,
+          "totalDuration": 33.4883,
+          "averageLatency": 0.046299999999999994,
+          "minimumLatency": 0,
+          "maximumLatency": 0.0514
+        }
+      },
+      "output": {
+        "sampleRate": 48000,
+        "blockMs": 5,
+        "blocks": 798,
+        "minRms": 0.0,
+        "medianRms": 0.014140058926008078,
+        "quietBlocks": 26,
+        "longestQuietMs": 115
+      },
+      "ready": true
+    }
+  ],
+  "browser": "157.0.8103.79",
+  "projection": [
+    {
+      "registrations": 8,
+      "signalsPresent": 0,
+      "pairedFrames": 230912,
+      "delaySamples": 512,
+      "terminalLevelChangeDb": -1.4974569278195435e-05,
+      "correctionRelativeToDryDb": -62.45151765645584,
+      "exactWorker": null,
+      "exactWorkerError": null,
+      "statusSuppliesWorkerMode": false,
+      "captureTimestampMs": 30914.666666666668
+    },
+    {
+      "registrations": 1,
+      "signalsPresent": 1,
+      "pairedFrames": 230912,
+      "delaySamples": 512,
+      "terminalLevelChangeDb": -0.16893209610726684,
+      "correctionRelativeToDryDb": -14.845486402800411,
+      "events": [
+        {
+          "fixtureStartSample": 19031,
+          "capturedStartSample": 190079,
+          "dryCorrelation": 0.9982131392883333
+        },
+        {
+          "fixtureStartSample": 40023,
+          "capturedStartSample": 19071,
+          "dryCorrelation": 0.9982414480485405
+        },
+        {
+          "fixtureStartSample": 61015,
+          "capturedStartSample": 40063,
+          "dryCorrelation": 0.9982294438229319
+        },
+        {
+          "fixtureStartSample": 82007,
+          "capturedStartSample": 61055,
+          "dryCorrelation": 0.9982143275661999
+        },
+        {
+          "fixtureStartSample": 102999,
+          "capturedStartSample": 82047,
+          "dryCorrelation": 0.9982039871713201
+        },
+        {
+          "fixtureStartSample": 123991,
+          "capturedStartSample": 103039,
+          "dryCorrelation": 0.9982080822529092
+        },
+        {
+          "fixtureStartSample": 144983,
+          "capturedStartSample": 124031,
+          "dryCorrelation": 0.9982371706203927
+        },
+        {
+          "fixtureStartSample": 165975,
+          "capturedStartSample": 145023,
+          "dryCorrelation": 0.9982492974757171
+        }
+      ],
+      "matchedEvents": 8,
+      "bedGainDb": -0.025048257552137174,
+      "sourceGainDb": [
+        -33.571334615024625
+      ],
+      "exactWorker": null,
+      "exactWorkerError": null,
+      "statusSuppliesWorkerMode": false,
+      "captureTimestampMs": 36418.666666666664
+    },
+    {
+      "registrations": 4,
+      "signalsPresent": 4,
+      "pairedFrames": 230912,
+      "delaySamples": 512,
+      "terminalLevelChangeDb": -0.41305352573123005,
+      "correctionRelativeToDryDb": -11.108893920997048,
+      "events": [
+        {
+          "fixtureStartSample": 19031,
+          "capturedStartSample": 188799,
+          "dryCorrelation": 0.9936499920222074
+        },
+        {
+          "fixtureStartSample": 40023,
+          "capturedStartSample": 17791,
+          "dryCorrelation": 0.993702997737769
+        },
+        {
+          "fixtureStartSample": 61015,
+          "capturedStartSample": 38783,
+          "dryCorrelation": 0.9937821870566544
+        },
+        {
+          "fixtureStartSample": 82007,
+          "capturedStartSample": 59775,
+          "dryCorrelation": 0.9937432491319454
+        },
+        {
+          "fixtureStartSample": 102999,
+          "capturedStartSample": 80767,
+          "dryCorrelation": 0.9936837490379979
+        },
+        {
+          "fixtureStartSample": 123991,
+          "capturedStartSample": 101759,
+          "dryCorrelation": 0.9936434818421135
+        },
+        {
+          "fixtureStartSample": 144983,
+          "capturedStartSample": 122751,
+          "dryCorrelation": 0.9937210209319749
+        },
+        {
+          "fixtureStartSample": 165975,
+          "capturedStartSample": 143743,
+          "dryCorrelation": 0.9937848873231333
+        }
+      ],
+      "matchedEvents": 8,
+      "bedGainDb": -0.0537861253374331,
+      "sourceGainDb": [
+        -9.306697248727819,
+        -10.546836825821268,
+        -10.044709086182007,
+        -11.831073674778201
+      ],
+      "exactWorker": null,
+      "exactWorkerError": null,
+      "statusSuppliesWorkerMode": false,
+      "captureTimestampMs": 41965.333333333336
+    },
+    {
+      "registrations": 8,
+      "signalsPresent": 8,
+      "pairedFrames": 230912,
+      "delaySamples": 512,
+      "terminalLevelChangeDb": -0.6722815661430921,
+      "correctionRelativeToDryDb": -9.935295319523183,
+      "events": [
+        {
+          "fixtureStartSample": 19031,
+          "capturedStartSample": 188927,
+          "dryCorrelation": 0.989858137962856
+        },
+        {
+          "fixtureStartSample": 40023,
+          "capturedStartSample": 17919,
+          "dryCorrelation": 0.989889117640488
+        },
+        {
+          "fixtureStartSample": 61015,
+          "capturedStartSample": 38911,
+          "dryCorrelation": 0.9900036765932083
+        },
+        {
+          "fixtureStartSample": 82007,
+          "capturedStartSample": 59903,
+          "dryCorrelation": 0.9899014894345253
+        },
+        {
+          "fixtureStartSample": 102999,
+          "capturedStartSample": 80895,
+          "dryCorrelation": 0.9899208265677543
+        },
+        {
+          "fixtureStartSample": 123991,
+          "capturedStartSample": 101887,
+          "dryCorrelation": 0.9898756509229916
+        },
+        {
+          "fixtureStartSample": 144983,
+          "capturedStartSample": 122879,
+          "dryCorrelation": 0.9900140672940331
+        },
+        {
+          "fixtureStartSample": 165975,
+          "capturedStartSample": 143871,
+          "dryCorrelation": 0.989983950787676
+        }
+      ],
+      "matchedEvents": 8,
+      "bedGainDb": -0.031477228448069765,
+      "sourceGainDb": [
+        -4.001150581944238,
+        -4.73758652913106,
+        -5.424196478097064,
+        -4.809538690337041,
+        -5.2812920887672785,
+        -15.996297955692363,
+        -6.420169506326824,
+        -11.341300622968571
+      ],
+      "exactWorker": null,
+      "exactWorkerError": null,
+      "statusSuppliesWorkerMode": false,
+      "captureTimestampMs": 47512
+    }
+  ]
+}

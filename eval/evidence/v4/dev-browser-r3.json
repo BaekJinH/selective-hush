@@ -1,0 +1,61 @@
+{
+  "split": "r4-dev",
+  "revision": "r3",
+  "zipSha256": "915703f88520e8cac1347cde30777e43dc10b2cbab968919270ac3a73e8b3bef",
+  "method": "First two dev manifest entries each for gunshot and explosion. Single selected class, frozen Med, 15% target, guard ON, zero pre-delay. Marker anchors the source timeline at the dry production input. A second production tap samples the gain output; endpoint is first full matched 10 ms block at wet/dry RMS <=0.20 with nonzero dry signal. Marker crossing uncertainty <1 ms, block resolution 10 ms. Clean Chromium profile, local page and WAV bytes only.",
+  "rows": [
+    {
+      "file": "audio/gunshot-368736.wav",
+      "label": "gunshot",
+      "leakMs": 382.0,
+      "markerGain": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "observedBlocks": 59,
+      "dryMarkerMs": 5873.35
+    },
+    {
+      "file": "audio/gunshot-128979.wav",
+      "label": "gunshot",
+      "leakMs": 69.6,
+      "markerGain": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "observedBlocks": 166,
+      "dryMarkerMs": 14422.71
+    },
+    {
+      "file": "audio/explosion-97966.wav",
+      "label": "explosion",
+      "leakMs": 420.5,
+      "markerGain": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "observedBlocks": 58,
+      "dryMarkerMs": 24054.83
+    },
+    {
+      "file": "audio/explosion-378174.wav",
+      "label": "explosion",
+      "leakMs": 132.5,
+      "markerGain": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "observedBlocks": 1000,
+      "dryMarkerMs": 32614.83
+    }
+  ],
+  "chromium": "156.0.8078.4"
+}

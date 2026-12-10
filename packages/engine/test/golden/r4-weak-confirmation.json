@@ -1,0 +1,297 @@
+{
+  "formatVersion": 4,
+  "description": "Weak speech-window scores need five adjacent observations. A strong music-window score acts on its first arrival.",
+  "sampleRate": 16000,
+  "blockMs": 10,
+  "config": {
+    "rules": {
+      "scream": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.05
+      },
+      "gunshot": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.26171875000000006
+      },
+      "explosion": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.19921875000000003
+      },
+      "chewing": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.14843750000000003
+      },
+      "dog_bark": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.14843750000000003
+      },
+      "siren": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.10937500000000001
+      },
+      "baby_cry": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.05
+      },
+      "glass_break": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.14843750000000003
+      }
+    },
+    "transientGuard": {
+      "enabled": true,
+      "riseDb": 24,
+      "hfRatio": 0.55,
+      "minDbfs": -18,
+      "holdUntilClassifiedMs": 1100,
+      "impact": {
+        "minDbfs": -18,
+        "riseDb": 15,
+        "corroboration": {
+          "localRiseDb": 27,
+          "highRiseDb": 18
+        }
+      },
+      "attackMs": 7
+    },
+    "confirmation": {
+      "otherWindows": 1,
+      "familyWindows": 5,
+      "instantMargin": 0.2,
+      "maxGapMs": 150
+    },
+    "attackMs": 15,
+    "holdMs": 250,
+    "detectionEndOffsetMs": 500,
+    "releaseMs": 300,
+    "safeLevel": 0.2
+  },
+  "framesRle": [
+    {
+      "count": 12800,
+      "value": 0
+    }
+  ],
+  "events": [
+    {
+      "atMs": 100,
+      "detection": {
+        "tStartMs": 0,
+        "tEndMs": 100,
+        "scores": {
+          "scream": 0.07
+        },
+        "topFamily": "speech"
+      }
+    },
+    {
+      "atMs": 200,
+      "detection": {
+        "tStartMs": 0,
+        "tEndMs": 200,
+        "scores": {
+          "scream": 0.07
+        },
+        "topFamily": "speech"
+      }
+    },
+    {
+      "atMs": 300,
+      "detection": {
+        "tStartMs": 0,
+        "tEndMs": 300,
+        "scores": {
+          "scream": 0.07
+        },
+        "topFamily": "speech"
+      }
+    },
+    {
+      "atMs": 400,
+      "detection": {
+        "tStartMs": 0,
+        "tEndMs": 400,
+        "scores": {
+          "scream": 0.07
+        },
+        "topFamily": "speech"
+      }
+    },
+    {
+      "atMs": 500,
+      "detection": {
+        "tStartMs": 0,
+        "tEndMs": 500,
+        "scores": {
+          "scream": 0.07
+        },
+        "topFamily": "speech"
+      }
+    },
+    {
+      "atMs": 600,
+      "detection": {
+        "tStartMs": 0,
+        "tEndMs": 600,
+        "scores": {
+          "scream": 0
+        },
+        "topFamily": "speech"
+      }
+    },
+    {
+      "atMs": 700,
+      "detection": {
+        "tStartMs": 0,
+        "tEndMs": 700,
+        "scores": {
+          "scream": 0.26
+        },
+        "topFamily": "music"
+      }
+    },
+    {
+      "atMs": 800,
+      "detection": {
+        "tStartMs": 0,
+        "tEndMs": 800,
+        "scores": {
+          "scream": 0
+        },
+        "topFamily": "speech"
+      }
+    }
+  ],
+  "expectedCommands": [
+    {
+      "atMs": 0,
+      "reason": "pass",
+      "value": 1,
+      "timeConstantMs": 300
+    },
+    {
+      "atMs": 500,
+      "reason": "rule:scream",
+      "value": 0.15,
+      "timeConstantMs": 7
+    },
+    {
+      "atMs": 600,
+      "reason": "pass",
+      "value": 1,
+      "timeConstantMs": 300
+    },
+    {
+      "atMs": 700,
+      "reason": "rule:scream",
+      "value": 0.15,
+      "timeConstantMs": 7
+    },
+    {
+      "atMs": 800,
+      "reason": "pass",
+      "value": 1,
+      "timeConstantMs": 300
+    }
+  ],
+  "expectedGainEvery10Ms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0.35370338,
+    0.19881773,
+    0.16169922,
+    0.15280373,
+    0.15067192,
+    0.15016103,
+    0.15003859,
+    0.15000925,
+    0.15000222,
+    0.15000053,
+    0.17786683,
+    0.20481956,
+    0.23088868,
+    0.25610314,
+    0.28049098,
+    0.30407929,
+    0.32689429,
+    0.34896132,
+    0.37030491,
+    0.39094877,
+    0.20774362,
+    0.16383832,
+    0.15331637,
+    0.15079477,
+    0.15019047,
+    0.15004565,
+    0.15001094,
+    0.15000262,
+    0.15000063,
+    0.15000015
+  ],
+  "tolerance": 0.00001
+}

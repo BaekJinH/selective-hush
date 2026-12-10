@@ -1,0 +1,592 @@
+{
+  "archiveSha256": "0769c1083387800b366a1485144a44a266dc850db23c1e5f86017bf2a9c893ac",
+  "frozenInput": "c6b4816bf28a2be6e43fd23a6147a3ce2292cc09ff3fc3f739f56c439bbeacf4",
+  "rows": [
+    {
+      "profile": "original",
+      "scene": "mix",
+      "accepted": true,
+      "dryCorrelation": 0.9997905182240184,
+      "attempts": 1,
+      "dryClock": "48k mono",
+      "latencySamples": 512,
+      "dryStemReconstructionDb": -33.77770675908892,
+      "wetMinusDryDb": -327.61171492218233,
+      "wetGainDb": 0.0,
+      "maxAbsWetMinusDry": 0.0,
+      "expectedRemoval": {},
+      "first20Ms": [],
+      "wholeWaveformErrorVsIdealDb": -327.61171492218233,
+      "noTargetWetChangeDb": -327.61171492218233
+    },
+    {
+      "profile": "default",
+      "scene": "mix",
+      "accepted": true,
+      "dryCorrelation": 0.9999985228063333,
+      "attempts": 1,
+      "dryClock": "48k mono",
+      "latencySamples": 512,
+      "dryStemReconstructionDb": -55.252274632687765,
+      "wetMinusDryDb": -9.87206024729613,
+      "wetGainDb": -1.2679826191653158,
+      "maxAbsWetMinusDry": 0.13761651515960693,
+      "expectedRemoval": {
+        "gunshot": 0.15,
+        "explosion": 0.15,
+        "fragment": 0.15
+      },
+      "first20Ms": [
+        {
+          "repeat": 1,
+          "role": "gunshot",
+          "signedErrorDb": 10.76682414014699
+        },
+        {
+          "repeat": 2,
+          "role": "gunshot",
+          "signedErrorDb": 7.324644231659372
+        },
+        {
+          "repeat": 3,
+          "role": "gunshot",
+          "signedErrorDb": 7.154236086274585
+        },
+        {
+          "repeat": 1,
+          "role": "explosion",
+          "signedErrorDb": 5.987537550087794
+        },
+        {
+          "repeat": 2,
+          "role": "explosion",
+          "signedErrorDb": 3.1925602663284107
+        },
+        {
+          "repeat": 3,
+          "role": "explosion",
+          "signedErrorDb": -0.6523166667474768
+        },
+        {
+          "repeat": 1,
+          "role": "fragment",
+          "signedErrorDb": 0.01740805632289138
+        },
+        {
+          "repeat": 2,
+          "role": "fragment",
+          "signedErrorDb": 0.45956094924740976
+        },
+        {
+          "repeat": 3,
+          "role": "fragment",
+          "signedErrorDb": 0.16001770026304546
+        }
+      ],
+      "wholeWaveformErrorVsIdealDb": -8.892596326161764,
+      "noTargetWetChangeDb": -8.486560764330196,
+      "combinedResidualAndCollateralDb": 2.327193185817801,
+      "wetMinusLiteralStemsToRemovedDb": 2.327037393175599,
+      "jointSourceProjection": {
+        "ms": 2256.0,
+        "mixtureChangeDb": -1.0186203797956426,
+        "waveDifferenceVsDryDb": -10.91602325004056,
+        "condition": 1.125012238887177,
+        "dryGainByStem": {
+          "gunshot": 0.9999253912188044,
+          "explosion": 0.99989622762405,
+          "fragment": 0.9998395044635099,
+          "speech": 0.9998908597258468,
+          "music": 0.9999264894990091
+        },
+        "dryReferenceResidualDb": -63.91876010793755,
+        "signedGainByStem": {
+          "gunshot": 0.7969979351021236,
+          "explosion": 0.8791225342793222,
+          "fragment": 0.8566978855968581,
+          "speech": 0.7815026296412804,
+          "music": 0.9078206981227713
+        },
+        "projectedChangeDb": {
+          "gunshot": -1.9708560758397387,
+          "explosion": -1.1190117533028339,
+          "fragment": -1.3434460994699409,
+          "speech": -2.141391126106991,
+          "music": -0.8399983931317345
+        },
+        "unexplainedWetVsDryDb": -12.483792288445542,
+        "selectedProjectedDb": -1.3984413694895224,
+        "idealErrorVsUntreatedErrorDb": 2.3277648447859836,
+        "idealErrorVsOriginalTargetDb": 0.9161433590718436
+      },
+      "medianFirst20MsDb": 3.1925602663284107
+    },
+    {
+      "profile": "default",
+      "scene": "absent",
+      "accepted": true,
+      "dryCorrelation": 0.999999878606386,
+      "attempts": 1,
+      "dryClock": "48k mono",
+      "latencySamples": 512,
+      "dryStemReconstructionDb": -65.32404567499096,
+      "wetMinusDryDb": -9.13499030778391,
+      "wetGainDb": -1.485359182078507,
+      "maxAbsWetMinusDry": 0.12523658573627472,
+      "expectedRemoval": {
+        "gunshot": 0.15,
+        "explosion": 0.15,
+        "fragment": 0.15
+      },
+      "first20Ms": [
+        {
+          "repeat": 1,
+          "role": "explosion",
+          "signedErrorDb": 8.854666277714896
+        },
+        {
+          "repeat": 2,
+          "role": "explosion",
+          "signedErrorDb": 4.797076802002921
+        },
+        {
+          "repeat": 3,
+          "role": "explosion",
+          "signedErrorDb": 3.4450480536010977
+        }
+      ],
+      "wholeWaveformErrorVsIdealDb": -8.849860633639944,
+      "noTargetWetChangeDb": -8.812254617149224,
+      "combinedResidualAndCollateralDb": 5.851034894889498,
+      "wetMinusLiteralStemsToRemovedDb": 5.851852725767774,
+      "jointSourceProjection": {
+        "ms": 1950.0,
+        "mixtureChangeDb": -1.3755457099362194,
+        "waveDifferenceVsDryDb": -9.465971822230827,
+        "condition": 1.0137434009907338,
+        "dryGainByStem": {
+          "speech": 0.9998327714236432,
+          "music": 0.9998513213499413,
+          "explosion": 0.9997667035534586
+        },
+        "dryReferenceResidualDb": -65.9602260171969,
+        "signedGainByStem": {
+          "speech": 0.7126195374879175,
+          "music": 0.8688592569050076,
+          "explosion": 0.7783177971880395
+        },
+        "projectedChangeDb": {
+          "speech": -2.9428455002985148,
+          "music": -1.2210113501950943,
+          "explosion": -2.1768607752674356
+        },
+        "unexplainedWetVsDryDb": -11.523402911859264,
+        "selectedProjectedDb": -2.1768607752674396,
+        "idealErrorVsUntreatedErrorDb": 5.852671505940574,
+        "idealErrorVsOriginalTargetDb": 4.44105002022643
+      },
+      "medianFirst20MsDb": 4.797076802002921
+    },
+    {
+      "profile": "gun",
+      "scene": "mix",
+      "accepted": true,
+      "dryCorrelation": 0.9999986830018724,
+      "attempts": 1,
+      "dryClock": "48k mono",
+      "latencySamples": 512,
+      "dryStemReconstructionDb": -55.74278541826995,
+      "wetMinusDryDb": -25.590671167404047,
+      "wetGainDb": -0.015157165408018852,
+      "maxAbsWetMinusDry": 0.09046202152967453,
+      "expectedRemoval": {
+        "gunshot": 0
+      },
+      "first20Ms": [
+        {
+          "repeat": 1,
+          "role": "gunshot",
+          "signedErrorDb": 0.0
+        },
+        {
+          "repeat": 2,
+          "role": "gunshot",
+          "signedErrorDb": -1.614495519543636
+        },
+        {
+          "repeat": 3,
+          "role": "gunshot",
+          "signedErrorDb": -9.643274665532871e-16
+        }
+      ],
+      "wholeWaveformErrorVsIdealDb": -19.32073633587113,
+      "noTargetWetChangeDb": -325.43357306735794,
+      "combinedResidualAndCollateralDb": -0.9339073809113163,
+      "wetMinusLiteralStemsToRemovedDb": -0.9333294535089607,
+      "jointSourceProjection": {
+        "ms": 1260.0208333333333,
+        "mixtureChangeDb": -0.03853454684050225,
+        "waveDifferenceVsDryDb": -21.550025154950628,
+        "condition": 1.161893985990568,
+        "dryGainByStem": {
+          "gunshot": 0.9999608012561453,
+          "explosion": 0.9998272645204426,
+          "fragment": 0.999800459381189,
+          "speech": 0.9999214338209834,
+          "music": 0.9999164925880558
+        },
+        "dryReferenceResidualDb": -52.00217043779489,
+        "signedGainByStem": {
+          "gunshot": 0.8082072727739622,
+          "explosion": 1.000054611057465,
+          "fragment": 0.9959778104443474,
+          "speech": 0.9982829189894208,
+          "music": 1.0002506124920525
+        },
+        "projectedChangeDb": {
+          "gunshot": -1.8495449162393864,
+          "explosion": 0.0004743326663732622,
+          "fragment": -0.03500674375343424,
+          "speech": -0.014927195430138679,
+          "music": 0.0021765197277621466
+        },
+        "unexplainedWetVsDryDb": -22.481268042247976,
+        "selectedProjectedDb": -1.8495449162393887,
+        "idealErrorVsUntreatedErrorDb": -0.9339080365276551,
+        "idealErrorVsOriginalTargetDb": -0.9339080365276551
+      },
+      "medianFirst20MsDb": -9.643274665532871e-16
+    },
+    {
+      "profile": "gun",
+      "scene": "absent",
+      "accepted": true,
+      "dryCorrelation": 0.9993905449887945,
+      "attempts": 1,
+      "dryClock": "48k mono",
+      "latencySamples": 512,
+      "dryStemReconstructionDb": -29.139983566207597,
+      "wetMinusDryDb": -327.3514584553376,
+      "wetGainDb": 0.0,
+      "maxAbsWetMinusDry": 0.0,
+      "expectedRemoval": {
+        "gunshot": 0
+      },
+      "first20Ms": [],
+      "wholeWaveformErrorVsIdealDb": -327.3514584553376,
+      "noTargetWetChangeDb": -327.3514584553376
+    },
+    {
+      "profile": "gun",
+      "scene": "gun-alone",
+      "accepted": true,
+      "dryCorrelation": 0.9999958877860619,
+      "attempts": 1,
+      "dryClock": "48k mono",
+      "latencySamples": 512,
+      "dryStemReconstructionDb": -50.62061184908842,
+      "wetMinusDryDb": 1.019384570343428,
+      "wetGainDb": -18.07075256522021,
+      "maxAbsWetMinusDry": 0.10608857125043869,
+      "expectedRemoval": {
+        "gunshot": 0
+      },
+      "first20Ms": [
+        {
+          "repeat": 1,
+          "role": "gunshot",
+          "signedErrorDb": -18.201127799427535
+        },
+        {
+          "repeat": 2,
+          "role": "gunshot",
+          "signedErrorDb": -18.201127799426168
+        },
+        {
+          "repeat": 3,
+          "role": "gunshot",
+          "signedErrorDb": -18.201127799426168
+        }
+      ],
+      "wholeWaveformErrorVsIdealDb": -18.072673892677,
+      "noTargetWetChangeDb": -214.7651047897951,
+      "combinedResidualAndCollateralDb": -18.072981336690518,
+      "wetMinusLiteralStemsToRemovedDb": -18.071060101743537,
+      "jointSourceProjection": {
+        "ms": 1260.0,
+        "mixtureChangeDb": -18.0707526634205,
+        "waveDifferenceVsDryDb": 1.0193845718989027,
+        "condition": 1.0,
+        "dryGainByStem": {
+          "gunshot": 0.999960272373473
+        },
+        "dryReferenceResidualDb": -50.62156065698906,
+        "signedGainByStem": {
+          "gunshot": -0.12448607294165454
+        },
+        "projectedChangeDb": {
+          "gunshot": -18.097584663399463
+        },
+        "unexplainedWetVsDryDb": -40.16940546735708,
+        "selectedProjectedDb": -18.097584663399463,
+        "idealErrorVsUntreatedErrorDb": -18.069881387484852,
+        "idealErrorVsOriginalTargetDb": -18.069881387484852
+      },
+      "medianFirst20MsDb": -18.201127799426168
+    },
+    {
+      "profile": "gun-metal",
+      "scene": "mix",
+      "accepted": true,
+      "dryCorrelation": 0.9999998608515972,
+      "attempts": 1,
+      "dryClock": "48k mono",
+      "latencySamples": 512,
+      "dryStemReconstructionDb": -65.23245072071506,
+      "wetMinusDryDb": -16.447693031308358,
+      "wetGainDb": -0.14839104546931128,
+      "maxAbsWetMinusDry": 0.0966326966881752,
+      "expectedRemoval": {
+        "gunshot": 0,
+        "fragment": 0
+      },
+      "first20Ms": [
+        {
+          "repeat": 1,
+          "role": "gunshot",
+          "signedErrorDb": 0.0
+        },
+        {
+          "repeat": 2,
+          "role": "gunshot",
+          "signedErrorDb": -1.4778346915518492
+        },
+        {
+          "repeat": 3,
+          "role": "gunshot",
+          "signedErrorDb": 0.0
+        },
+        {
+          "repeat": 1,
+          "role": "fragment",
+          "signedErrorDb": 0.0
+        },
+        {
+          "repeat": 2,
+          "role": "fragment",
+          "signedErrorDb": -20.792598042661087
+        },
+        {
+          "repeat": 3,
+          "role": "fragment",
+          "signedErrorDb": -0.04092474498133197
+        }
+      ],
+      "wholeWaveformErrorVsIdealDb": -17.247015346178397,
+      "noTargetWetChangeDb": -325.4336143491915,
+      "combinedResidualAndCollateralDb": -3.4540503841303267,
+      "wetMinusLiteralStemsToRemovedDb": -3.454338576700429,
+      "jointSourceProjection": {
+        "ms": 1260.0,
+        "mixtureChangeDb": -0.3866040695104168,
+        "waveDifferenceVsDryDb": -12.406989670108437,
+        "condition": 1.161930936870884,
+        "dryGainByStem": {
+          "gunshot": 0.9999629070537619,
+          "explosion": 0.9999834339141794,
+          "fragment": 0.9999686490637281,
+          "speech": 0.9999708635257056,
+          "music": 0.9999762347879874
+        },
+        "dryReferenceResidualDb": -62.95942169207778,
+        "signedGainByStem": {
+          "gunshot": 0.6731240083962234,
+          "explosion": 1.0000666374464622,
+          "fragment": 0.335285370042153,
+          "speech": 1.0014042897702475,
+          "music": 0.9999909984507949
+        },
+        "projectedChangeDb": {
+          "gunshot": -3.438098382653478,
+          "explosion": 0.0005787862215292172,
+          "fragment": -9.491707926268896,
+          "speech": 0.012188949557322828,
+          "music": -7.818681486916712e-05
+        },
+        "unexplainedWetVsDryDb": -16.33783340937448,
+        "selectedProjectedDb": -6.351106299170354,
+        "idealErrorVsUntreatedErrorDb": -3.454060611417975,
+        "idealErrorVsOriginalTargetDb": -3.454060611417975
+      },
+      "medianFirst20MsDb": -0.020462372490665987
+    },
+    {
+      "profile": "gun-metal",
+      "scene": "absent",
+      "accepted": true,
+      "dryCorrelation": 0.9999999322066182,
+      "attempts": 1,
+      "dryClock": "48k mono",
+      "latencySamples": 512,
+      "dryStemReconstructionDb": -67.98645056170292,
+      "wetMinusDryDb": -327.3514324496353,
+      "wetGainDb": 0.0,
+      "maxAbsWetMinusDry": 0.0,
+      "expectedRemoval": {
+        "gunshot": 0,
+        "fragment": 0
+      },
+      "first20Ms": [],
+      "wholeWaveformErrorVsIdealDb": -327.3514324496353,
+      "noTargetWetChangeDb": -327.3514324496353
+    },
+    {
+      "profile": "gun-metal",
+      "scene": "gun-alone",
+      "accepted": true,
+      "dryCorrelation": 0.9999957476268019,
+      "attempts": 1,
+      "dryClock": "48k mono",
+      "latencySamples": 512,
+      "dryStemReconstructionDb": -50.48418842139093,
+      "wetMinusDryDb": -0.21607555603691603,
+      "wetGainDb": -32.12036191230395,
+      "maxAbsWetMinusDry": 0.09283938258886337,
+      "expectedRemoval": {
+        "gunshot": 0,
+        "fragment": 0
+      },
+      "first20Ms": [
+        {
+          "repeat": 1,
+          "role": "gunshot",
+          "signedErrorDb": -30.660986862244663
+        },
+        {
+          "repeat": 2,
+          "role": "gunshot",
+          "signedErrorDb": -30.66098686224479
+        },
+        {
+          "repeat": 3,
+          "role": "gunshot",
+          "signedErrorDb": -30.66098686224465
+        }
+      ],
+      "wholeWaveformErrorVsIdealDb": -32.16711038256339,
+      "noTargetWetChangeDb": -219.32289554365585,
+      "combinedResidualAndCollateralDb": -32.16731784261698,
+      "wetMinusLiteralStemsToRemovedDb": -32.12057661135168,
+      "jointSourceProjection": {
+        "ms": 1260.0,
+        "mixtureChangeDb": -32.12036914685544,
+        "waveDifferenceVsDryDb": -0.21607555159426947,
+        "condition": 1.0,
+        "dryGainByStem": {
+          "gunshot": 0.9999716435544028
+        },
+        "dryReferenceResidualDb": -50.48507558496589,
+        "signedGainByStem": {
+          "gunshot": 0.024566529074944946
+        },
+        "projectedChangeDb": {
+          "gunshot": -32.19312398483189
+        },
+        "unexplainedWetVsDryDb": -49.913621632206294,
+        "selectedProjectedDb": -32.19312398483189,
+        "idealErrorVsUntreatedErrorDb": -32.17705495089453,
+        "idealErrorVsOriginalTargetDb": -32.17705495089453
+      },
+      "medianFirst20MsDb": -30.660986862244663
+    },
+    {
+      "profile": "gun-metal",
+      "scene": "metal-alone",
+      "accepted": true,
+      "dryCorrelation": 0.9999995309283787,
+      "attempts": 1,
+      "dryClock": "48k mono",
+      "latencySamples": 512,
+      "dryStemReconstructionDb": -59.4358690591794,
+      "wetMinusDryDb": 0.25151777337344156,
+      "wetGainDb": -25.69626156600873,
+      "maxAbsWetMinusDry": 0.0808432549238205,
+      "expectedRemoval": {
+        "gunshot": 0,
+        "fragment": 0
+      },
+      "first20Ms": [
+        {
+          "repeat": 1,
+          "role": "fragment",
+          "signedErrorDb": -2.3680753218914514
+        },
+        {
+          "repeat": 2,
+          "role": "fragment",
+          "signedErrorDb": -2.368076956561871
+        },
+        {
+          "repeat": 3,
+          "role": "fragment",
+          "signedErrorDb": -2.385686345535813
+        }
+      ],
+      "wholeWaveformErrorVsIdealDb": -25.70769839643639,
+      "noTargetWetChangeDb": -211.7460421802659,
+      "combinedResidualAndCollateralDb": -25.70862422180553,
+      "wetMinusLiteralStemsToRemovedDb": -25.69718744971588,
+      "jointSourceProjection": {
+        "ms": 960.0,
+        "mixtureChangeDb": -25.696261720895173,
+        "waveDifferenceVsDryDb": 0.2515177737918088,
+        "condition": 1.0,
+        "dryGainByStem": {
+          "fragment": 0.9998928636812815
+        },
+        "dryReferenceResidualDb": -59.48007671062007,
+        "signedGainByStem": {
+          "fragment": -0.02846615649063414
+        },
+        "projectedChangeDb": {
+          "fragment": -30.91342334943366
+        },
+        "unexplainedWetVsDryDb": -27.250271253713642,
+        "selectedProjectedDb": -30.913423349433657,
+        "idealErrorVsUntreatedErrorDb": -25.697862862486936,
+        "idealErrorVsOriginalTargetDb": -25.697862862486936
+      },
+      "medianFirst20MsDb": -2.368076956561871
+    }
+  ],
+  "audio": {
+    "original": {
+      "file": "original.wav",
+      "sha256": "95887e7381f155fc52e5da59ad63b1e63e66216ee7ea916f241da8a859007449"
+    },
+    "default": {
+      "file": "default.wav",
+      "sha256": "a2b27a17e4fbacabf07dd3af06c264a6e8b2658c355f64622df5cc7c8e577321"
+    },
+    "gun": {
+      "file": "gun.wav",
+      "sha256": "1b3f7319d78baf5109cac324244e83befa84172dd9c14502c8752781f505e0c0"
+    },
+    "gun-metal": {
+      "file": "gun-metal.wav",
+      "sha256": "5e2f656cff31b3b51afd53d1c415791d158edcd518e26ba7cbd05bbd8eab7271"
+    },
+    "comparison": {
+      "file": "comparison.wav",
+      "sha256": "88095f2a974fe0417665f38aa8439149110de2387d7310698d52f06d5388c8a7",
+      "durationSec": 17.95,
+      "starts": {
+        "original": 0,
+        "default": 4.65,
+        "gun": 9.3,
+        "gun-metal": 13.95
+      }
+    }
+  },
+  "notes": "All dB ratios use signed time-domain waveform subtraction, before norm. Higher absolute residual or collateral increases error. Source projections assume one coherent gain per active stem; the joint signed waveform comparison also counts unexplained processing."
+}

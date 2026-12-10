@@ -1,0 +1,20 @@
+{
+  "release": "r5",
+  "reference": "77bd3caddcebac4550f5e6db01bcd8ffb889d9ab",
+  "backgroundReference": "c3b288156f81e3fca91d8dbd734eced6dc8fc0d8",
+  "genres": ["conversation", "game", "vlog"],
+  "targetClasses": ["scream", "gunshot", "explosion", "chewing", "dog_bark", "siren", "baby_cry", "glass_break"],
+  "minCleanMinutes": 30,
+  "minCleanMinutesPerGenre": 8,
+  "maxUncertainFraction": 0.10,
+  "requiredRecall": ["scream", "gunshot", "explosion", "chewing"],
+  "minRecall": 0.70,
+  "maxFalseDucksPer10Min": 2,
+  "maxTransientMedianMs": 150,
+  "mixedSnrDb": 9,
+  "blind": "Use independent time-bounded sound annotations covering all eight targets. Hide Hush scores, triggers, predictions, source names, and known-control identities from new listeners. Keep present events and ambiguous intervals, including real targets in games. Never accept an unreviewed or genre-only negative. Bind sources, waveforms, annotations and review method before detector diagnosis. Disclose the reviewer type, any independent control results and remaining disagreement.",
+  "A3": "Enable all eight rules. Score the first 5 ms tick below wet gain 0.95 after recovery independently in guard ON and OFF. Match its time inside the union of blind target intervals, with no added collar. Unknown takes precedence. Divide unmatched starts by clean minutes (union complement of targets and unknowns). Report guard, classifier by class, fault and matched/unknown starts separately; include raw exposure, clean time attenuated and longest episode. A rule named differently from a present target is reported as a wrong reason.",
+  "A2_A4": "For each isolated positive enable only its label. Keep prior A2 overlapping-window threshold definition; require >=0.70 for all four gate classes and no paired loss in hits versus r4 in each. A4 pools all four transient classes; unreached endpoints sort as infinity. The wet gain endpoint is 0.20 before offset, tick 5 ms, all priors as deployed.",
+  "background": "Mix eligible reviewed target-free backgrounds with fresh targets at +9 dB using a fixed source assignment and seed before scoring. Paired r3/r4/r5 receive identical PCM and classifier windows. Primary success requires an in-event reduction from unattenuated gain at onset reaching 0.20 during the target. Compare hit counts on identical trials: r5 must meet both r3 and r4; if r3 exceeds r4 the loss must be recovered. Report saturation or ties and counts reaching 0.20 within 150 ms. Also run the archived r4-dev stress set as a secondary regression.",
+  "holdout": "Never use r2-r4 holdout PCM or record-level outcomes. Partition distinct r5 sources first. Lock blind labels before modeling. Require eligible dev results, source-disjoint manifests and a clean committed production freeze before reserving the exclusive one-shot receipt. Run native inference once per unseen row, then replay baselines/configs on those same windows. An interrupted holdout attempt stays consumed."
+}

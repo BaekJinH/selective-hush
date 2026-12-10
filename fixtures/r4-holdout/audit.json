@@ -1,0 +1,61 @@
+{
+  "policy": "selective-hush-r4-source-allocation-1",
+  "split": "holdout",
+  "positives": 156,
+  "positiveCounts": {
+    "scream": 20,
+    "gunshot": 20,
+    "explosion": 20,
+    "chewing": 20,
+    "dog_bark": 20,
+    "siren": 16,
+    "baby_cry": 20,
+    "glass_break": 20
+  },
+  "negatives": 24,
+  "negativeSourceWorks": 12,
+  "negativeMinutes": 40.0,
+  "minutesByGenre": {
+    "talk": 6.666666666666667,
+    "music": 6.666666666666667,
+    "vlog": 6.666666666666667,
+    "lecture": 6.666666666666667,
+    "game": 6.666666666666667,
+    "korean-talk": 6.666666666666667
+  },
+  "positiveFreesoundRecordists": 127,
+  "babyAppInstallations": 20,
+  "priorIdentityCounts": {
+    "source": 354,
+    "fixtureSha256": 387,
+    "freesoundId": 327,
+    "recordist": 306,
+    "originalSha256": 327,
+    "decodedAudioSha256": 0,
+    "originalSha1": 24
+  },
+  "overlapWithPrior": {
+    "source": [],
+    "fixtureSha256": [],
+    "freesoundId": [],
+    "recordist": [],
+    "originalSha256": [],
+    "decodedAudioSha256": [],
+    "originalSha1": []
+  },
+  "verificationScope": "Earlier recordings are excluded using source IDs, Freesound uploader names, WAV hashes, Git/LFS source-object metadata and available published Commons content hashes. Newly decoded PCM hashes compare the two r4 partitions. Human identity behind an app installation is unverified. Negative clips form pairs from one work; separate works can share artists, games or speakers. Genre negatives are weak labels.",
+  "labelsSha256": "7228665cb27acc9e050aadd32d107f2f1ca6e9bb8e8ca9a1f1ce4412e97cf044",
+  "provenanceSha256LF": "ef3ffbe5e2b2f33f7e337f93e2fd880c96a6328bf77fe127b28187fff59ac863",
+  "waveManifestSha256": "924ecb0de4fd5b76dd91576a23e00358b57c2b5784814b0e65e1ee8bbb15acbd",
+  "positiveSelectionSha256LF": "7c288852fb2ba128d5c7fb64988ba425c427afd74c408c9e4b82f83673cc4668",
+  "negativeSelectionSha256LF": "e6185696b0ec83ed6d1dc1f8f981a922384074bca535b4172a05682d1f393d55",
+  "overlapAcrossR4": {
+    "source": [],
+    "fixtureSha256": [],
+    "freesoundId": [],
+    "recordist": [],
+    "originalSha256": [],
+    "decodedAudioSha256": [],
+    "originalSha1": []
+  }
+}

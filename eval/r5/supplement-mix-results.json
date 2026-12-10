@@ -1,0 +1,4320 @@
+{
+  "purpose": "auxiliary r5 dev conversation background only",
+  "assignmentCommit": "daa87e1641d8ba90474f777f96c560f298e27312",
+  "startedAt": "2026-11-06T07:11:43.024Z",
+  "assignmentSha256LF": "eead2875254a32aadfe78ddaf119eb5cf9cb8066f5f1cfa5279a7513bf9565d1",
+  "engineSourceSha256": "da26f6f4ca407e71bc0ab39740739bd13caf3f82ea3b5d67e0a927ce40e17800",
+  "modelSha256": "4d8b4a53282dc83ef04e3e7dbc4fbc98082e34e44ed798e16c3a0cdd4c584faf",
+  "versions": {
+    "r3": "c3b288156f81e3fca91d8dbd734eced6dc8fc0d8",
+    "r4": "77bd3caddcebac4550f5e6db01bcd8ffb889d9ab"
+  },
+  "configs": {
+    "r3": {
+      "rules": {
+        "scream": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.05
+        },
+        "gunshot": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.26171875000000006
+        },
+        "explosion": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.19921875000000003
+        },
+        "chewing": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.14843750000000003
+        },
+        "dog_bark": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.14843750000000003
+        },
+        "siren": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.10937500000000001
+        },
+        "baby_cry": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.05
+        },
+        "glass_break": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.14843750000000003
+        }
+      },
+      "transientGuard": {
+        "enabled": true,
+        "riseDb": 24,
+        "hfRatio": 0.55,
+        "minDbfs": -18,
+        "holdUntilClassifiedMs": 1100,
+        "impact": {
+          "minDbfs": -14,
+          "riseDb": 12
+        },
+        "attackMs": 7
+      },
+      "attackMs": 15,
+      "holdMs": 250,
+      "detectionEndOffsetMs": 500,
+      "releaseMs": 300,
+      "safeLevel": 0.2
+    },
+    "r4": {
+      "rules": {
+        "scream": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.05
+        },
+        "gunshot": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.26171875000000006
+        },
+        "explosion": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.19921875000000003
+        },
+        "chewing": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.14843750000000003
+        },
+        "dog_bark": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.14843750000000003
+        },
+        "siren": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.10937500000000001
+        },
+        "baby_cry": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.05
+        },
+        "glass_break": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.14843750000000003
+        }
+      },
+      "transientGuard": {
+        "enabled": true,
+        "riseDb": 24,
+        "hfRatio": 0.55,
+        "minDbfs": -18,
+        "holdUntilClassifiedMs": 1100,
+        "impact": {
+          "minDbfs": -18,
+          "riseDb": 15,
+          "corroboration": {
+            "localRiseDb": 27,
+            "highRiseDb": 18
+          }
+        },
+        "attackMs": 7
+      },
+      "confirmation": {
+        "otherWindows": 1,
+        "familyWindows": 5,
+        "instantMargin": 0.2,
+        "maxGapMs": 150
+      },
+      "attackMs": 15,
+      "holdMs": 250,
+      "detectionEndOffsetMs": 500,
+      "releaseMs": 300,
+      "safeLevel": 0.2
+    },
+    "B": {
+      "rules": {
+        "scream": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.05
+        },
+        "gunshot": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.26171875000000006
+        },
+        "explosion": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.19921875000000003
+        },
+        "chewing": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.14843750000000003
+        },
+        "dog_bark": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.14843750000000003
+        },
+        "siren": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.10937500000000001
+        },
+        "baby_cry": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.05
+        },
+        "glass_break": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.14843750000000003
+        }
+      },
+      "transientGuard": {
+        "enabled": true,
+        "riseDb": 24,
+        "hfRatio": 0.55,
+        "minDbfs": -18,
+        "holdUntilClassifiedMs": 1100,
+        "impact": {
+          "minDbfs": -18,
+          "riseDb": 15,
+          "corroboration": {
+            "localRiseDb": 27,
+            "highRiseDb": 18
+          }
+        },
+        "attackMs": 7,
+        "spectralImpulse": {
+          "minDbfs": -24,
+          "immediateShare": 0.9,
+          "decayShare": 0.7,
+          "decayDb": 6
+        }
+      },
+      "confirmation": {
+        "otherWindows": 1,
+        "familyWindows": 5,
+        "instantMargin": 0.2,
+        "maxGapMs": 150,
+        "priorSupport": {
+          "fraction": 0.5,
+          "required": 5
+        }
+      },
+      "attackMs": 15,
+      "holdMs": 250,
+      "detectionEndOffsetMs": 500,
+      "releaseMs": 300,
+      "safeLevel": 0.2
+    },
+    "C": {
+      "rules": {
+        "scream": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.05
+        },
+        "gunshot": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.26171875000000006
+        },
+        "explosion": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.19921875000000003
+        },
+        "chewing": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.14843750000000003
+        },
+        "dog_bark": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.14843750000000003
+        },
+        "siren": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.10937500000000001
+        },
+        "baby_cry": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.05
+        },
+        "glass_break": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.14843750000000003
+        }
+      },
+      "transientGuard": {
+        "enabled": true,
+        "riseDb": 24,
+        "hfRatio": 0.55,
+        "minDbfs": -18,
+        "holdUntilClassifiedMs": 1100,
+        "impact": {
+          "minDbfs": -18,
+          "riseDb": 15,
+          "corroboration": {
+            "localRiseDb": 27,
+            "highRiseDb": 18
+          }
+        },
+        "attackMs": 5,
+        "spectralImpulse": {
+          "minDbfs": -24,
+          "immediateShare": 0.9,
+          "decayShare": 0.7,
+          "decayDb": 6,
+          "loud": {
+            "minDbfs": -15,
+            "share": 0.75
+          }
+        },
+        "contextEvidence": {
+          "brightHighRiseDb": 12,
+          "impactNovelShare": 0.25
+        }
+      },
+      "confirmation": {
+        "otherWindows": 1,
+        "familyWindows": 5,
+        "instantMargin": 0.2,
+        "maxGapMs": 150,
+        "contextHoldMs": 500,
+        "priorSupport": {
+          "fraction": 0.5,
+          "required": 5,
+          "contextOnly": true
+        }
+      },
+      "attackMs": 15,
+      "holdMs": 250,
+      "detectionEndOffsetMs": 500,
+      "releaseMs": 300,
+      "safeLevel": 0.2
+    }
+  },
+  "finishedAt": "2026-11-06T07:12:14.626Z",
+  "windows": 3951,
+  "singleNativePass": true,
+  "summary": {
+    "r3": {
+      "pooled": {
+        "total": 72,
+        "reached": 37,
+        "within150": 0,
+        "atTargetPercent": 22.72881699978639,
+        "reducedPercent": 35.62209053151347,
+        "conventional": 37,
+        "preDucked": 0,
+        "strict": {
+          "clips": 72,
+          "reached": 37,
+          "within150": 0,
+          "medianReachedMs": 515,
+          "medianAllMs": 2571.5
+        },
+        "conventionalEndpoints": {
+          "clips": 72,
+          "reached": 37,
+          "within150": 0,
+          "medianReachedMs": 515,
+          "medianAllMs": 2571.5
+        },
+        "intentToTest": {
+          "clips": 74,
+          "reached": 37,
+          "within150": 0,
+          "medianReachedMs": 515,
+          "medianAllMs": null
+        },
+        "possibleAllSuccessCount": [
+          37,
+          39
+        ],
+        "infeasible": 2
+      },
+      "paired": {
+        "r3": {
+          "gained": [],
+          "lost": []
+        },
+        "r4": {
+          "gained": [
+            "audio/gunshot-343680.wav"
+          ],
+          "lost": []
+        }
+      },
+      "byClass": {
+        "scream": {
+          "total": 20,
+          "reached": 17,
+          "within150": 0,
+          "atTargetPercent": 41.758513152759726,
+          "reducedPercent": 62.25649595046723,
+          "conventional": 17,
+          "preDucked": 0,
+          "strict": {
+            "clips": 20,
+            "reached": 17,
+            "within150": 0,
+            "medianReachedMs": 515,
+            "medianAllMs": 604.5
+          },
+          "conventionalEndpoints": {
+            "clips": 20,
+            "reached": 17,
+            "within150": 0,
+            "medianReachedMs": 515,
+            "medianAllMs": 604.5
+          },
+          "intentToTest": {
+            "clips": 20,
+            "reached": 17,
+            "within150": 0,
+            "medianReachedMs": 515,
+            "medianAllMs": 604.5
+          },
+          "possibleAllSuccessCount": [
+            17,
+            17
+          ],
+          "infeasible": 0
+        },
+        "gunshot": {
+          "total": 16,
+          "reached": 3,
+          "within150": 0,
+          "atTargetPercent": 10.633762745412657,
+          "reducedPercent": 17.865528657089005,
+          "conventional": 3,
+          "preDucked": 0,
+          "strict": {
+            "clips": 16,
+            "reached": 3,
+            "within150": 0,
+            "medianReachedMs": 939,
+            "medianAllMs": null
+          },
+          "conventionalEndpoints": {
+            "clips": 16,
+            "reached": 3,
+            "within150": 0,
+            "medianReachedMs": 939,
+            "medianAllMs": null
+          },
+          "intentToTest": {
+            "clips": 17,
+            "reached": 3,
+            "within150": 0,
+            "medianReachedMs": 939,
+            "medianAllMs": null
+          },
+          "possibleAllSuccessCount": [
+            3,
+            4
+          ],
+          "infeasible": 1
+        },
+        "explosion": {
+          "total": 18,
+          "reached": 6,
+          "within150": 0,
+          "atTargetPercent": 7.970219370295104,
+          "reducedPercent": 14.001883862563924,
+          "conventional": 6,
+          "preDucked": 0,
+          "strict": {
+            "clips": 18,
+            "reached": 6,
+            "within150": 0,
+            "medianReachedMs": 711,
+            "medianAllMs": null
+          },
+          "conventionalEndpoints": {
+            "clips": 18,
+            "reached": 6,
+            "within150": 0,
+            "medianReachedMs": 711,
+            "medianAllMs": null
+          },
+          "intentToTest": {
+            "clips": 18,
+            "reached": 6,
+            "within150": 0,
+            "medianReachedMs": 711,
+            "medianAllMs": null
+          },
+          "possibleAllSuccessCount": [
+            6,
+            6
+          ],
+          "infeasible": 0
+        },
+        "glass_break": {
+          "total": 18,
+          "reached": 11,
+          "within150": 0,
+          "atTargetPercent": 30.417281373504903,
+          "reducedPercent": 47.81850456092464,
+          "conventional": 11,
+          "preDucked": 0,
+          "strict": {
+            "clips": 18,
+            "reached": 11,
+            "within150": 0,
+            "medianReachedMs": 383,
+            "medianAllMs": 839.5
+          },
+          "conventionalEndpoints": {
+            "clips": 18,
+            "reached": 11,
+            "within150": 0,
+            "medianReachedMs": 383,
+            "medianAllMs": 839.5
+          },
+          "intentToTest": {
+            "clips": 19,
+            "reached": 11,
+            "within150": 0,
+            "medianReachedMs": 383,
+            "medianAllMs": 863
+          },
+          "possibleAllSuccessCount": [
+            11,
+            12
+          ],
+          "infeasible": 1
+        }
+      }
+    },
+    "r4": {
+      "pooled": {
+        "total": 72,
+        "reached": 36,
+        "within150": 0,
+        "atTargetPercent": 20.465953441724967,
+        "reducedPercent": 32.61125083168599,
+        "conventional": 36,
+        "preDucked": 0,
+        "strict": {
+          "clips": 72,
+          "reached": 36,
+          "within150": 0,
+          "medianReachedMs": 616.5,
+          "medianAllMs": null
+        },
+        "conventionalEndpoints": {
+          "clips": 72,
+          "reached": 36,
+          "within150": 0,
+          "medianReachedMs": 616.5,
+          "medianAllMs": null
+        },
+        "intentToTest": {
+          "clips": 74,
+          "reached": 36,
+          "within150": 0,
+          "medianReachedMs": 616.5,
+          "medianAllMs": null
+        },
+        "possibleAllSuccessCount": [
+          36,
+          38
+        ],
+        "infeasible": 2
+      },
+      "paired": {
+        "r3": {
+          "gained": [],
+          "lost": [
+            "audio/gunshot-343680.wav"
+          ]
+        },
+        "r4": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "byClass": {
+        "scream": {
+          "total": 20,
+          "reached": 17,
+          "within150": 0,
+          "atTargetPercent": 36.543678875568844,
+          "reducedPercent": 56.37629797344202,
+          "conventional": 17,
+          "preDucked": 0,
+          "strict": {
+            "clips": 20,
+            "reached": 17,
+            "within150": 0,
+            "medianReachedMs": 695,
+            "medianAllMs": 774
+          },
+          "conventionalEndpoints": {
+            "clips": 20,
+            "reached": 17,
+            "within150": 0,
+            "medianReachedMs": 695,
+            "medianAllMs": 774
+          },
+          "intentToTest": {
+            "clips": 20,
+            "reached": 17,
+            "within150": 0,
+            "medianReachedMs": 695,
+            "medianAllMs": 774
+          },
+          "possibleAllSuccessCount": [
+            17,
+            17
+          ],
+          "infeasible": 0
+        },
+        "gunshot": {
+          "total": 16,
+          "reached": 2,
+          "within150": 0,
+          "atTargetPercent": 6.106867671615602,
+          "reducedPercent": 10.077599041792862,
+          "conventional": 2,
+          "preDucked": 0,
+          "strict": {
+            "clips": 16,
+            "reached": 2,
+            "within150": 0,
+            "medianReachedMs": 571.5,
+            "medianAllMs": null
+          },
+          "conventionalEndpoints": {
+            "clips": 16,
+            "reached": 2,
+            "within150": 0,
+            "medianReachedMs": 571.5,
+            "medianAllMs": null
+          },
+          "intentToTest": {
+            "clips": 17,
+            "reached": 2,
+            "within150": 0,
+            "medianReachedMs": 571.5,
+            "medianAllMs": null
+          },
+          "possibleAllSuccessCount": [
+            2,
+            3
+          ],
+          "infeasible": 1
+        },
+        "explosion": {
+          "total": 18,
+          "reached": 6,
+          "within150": 0,
+          "atTargetPercent": 7.970219370295104,
+          "reducedPercent": 14.001883862563924,
+          "conventional": 6,
+          "preDucked": 0,
+          "strict": {
+            "clips": 18,
+            "reached": 6,
+            "within150": 0,
+            "medianReachedMs": 711,
+            "medianAllMs": null
+          },
+          "conventionalEndpoints": {
+            "clips": 18,
+            "reached": 6,
+            "within150": 0,
+            "medianReachedMs": 711,
+            "medianAllMs": null
+          },
+          "intentToTest": {
+            "clips": 18,
+            "reached": 6,
+            "within150": 0,
+            "medianReachedMs": 711,
+            "medianAllMs": null
+          },
+          "possibleAllSuccessCount": [
+            6,
+            6
+          ],
+          "infeasible": 0
+        },
+        "glass_break": {
+          "total": 18,
+          "reached": 11,
+          "within150": 0,
+          "atTargetPercent": 28.47506772906282,
+          "reducedPercent": 45.08260347056814,
+          "conventional": 11,
+          "preDucked": 0,
+          "strict": {
+            "clips": 18,
+            "reached": 11,
+            "within150": 0,
+            "medianReachedMs": 394,
+            "medianAllMs": 1504.5
+          },
+          "conventionalEndpoints": {
+            "clips": 18,
+            "reached": 11,
+            "within150": 0,
+            "medianReachedMs": 394,
+            "medianAllMs": 1504.5
+          },
+          "intentToTest": {
+            "clips": 19,
+            "reached": 11,
+            "within150": 0,
+            "medianReachedMs": 394,
+            "medianAllMs": 2193
+          },
+          "possibleAllSuccessCount": [
+            11,
+            12
+          ],
+          "infeasible": 1
+        }
+      }
+    },
+    "B": {
+      "pooled": {
+        "total": 72,
+        "reached": 38,
+        "within150": 3,
+        "atTargetPercent": 23.854863057378278,
+        "reducedPercent": 37.59690341765333,
+        "conventional": 38,
+        "preDucked": 0,
+        "strict": {
+          "clips": 72,
+          "reached": 38,
+          "within150": 3,
+          "medianReachedMs": 555,
+          "medianAllMs": 1319.5
+        },
+        "conventionalEndpoints": {
+          "clips": 72,
+          "reached": 38,
+          "within150": 3,
+          "medianReachedMs": 555,
+          "medianAllMs": 1319.5
+        },
+        "intentToTest": {
+          "clips": 74,
+          "reached": 38,
+          "within150": 3,
+          "medianReachedMs": 555,
+          "medianAllMs": 1767.5
+        },
+        "possibleAllSuccessCount": [
+          38,
+          40
+        ],
+        "infeasible": 2
+      },
+      "paired": {
+        "r3": {
+          "gained": [
+            "audio/gunshot-221640.wav",
+            "audio/glass_break-141515.wav"
+          ],
+          "lost": [
+            "audio/gunshot-343680.wav"
+          ]
+        },
+        "r4": {
+          "gained": [
+            "audio/gunshot-221640.wav",
+            "audio/glass_break-141515.wav"
+          ],
+          "lost": []
+        }
+      },
+      "byClass": {
+        "scream": {
+          "total": 20,
+          "reached": 17,
+          "within150": 0,
+          "atTargetPercent": 36.543678875568844,
+          "reducedPercent": 56.37629797344202,
+          "conventional": 17,
+          "preDucked": 0,
+          "strict": {
+            "clips": 20,
+            "reached": 17,
+            "within150": 0,
+            "medianReachedMs": 695,
+            "medianAllMs": 774
+          },
+          "conventionalEndpoints": {
+            "clips": 20,
+            "reached": 17,
+            "within150": 0,
+            "medianReachedMs": 695,
+            "medianAllMs": 774
+          },
+          "intentToTest": {
+            "clips": 20,
+            "reached": 17,
+            "within150": 0,
+            "medianReachedMs": 695,
+            "medianAllMs": 774
+          },
+          "possibleAllSuccessCount": [
+            17,
+            17
+          ],
+          "infeasible": 0
+        },
+        "gunshot": {
+          "total": 16,
+          "reached": 3,
+          "within150": 1,
+          "atTargetPercent": 10.633762745412655,
+          "reducedPercent": 18.112671682047363,
+          "conventional": 3,
+          "preDucked": 0,
+          "strict": {
+            "clips": 16,
+            "reached": 3,
+            "within150": 1,
+            "medianReachedMs": 204,
+            "medianAllMs": null
+          },
+          "conventionalEndpoints": {
+            "clips": 16,
+            "reached": 3,
+            "within150": 1,
+            "medianReachedMs": 204,
+            "medianAllMs": null
+          },
+          "intentToTest": {
+            "clips": 17,
+            "reached": 3,
+            "within150": 1,
+            "medianReachedMs": 204,
+            "medianAllMs": null
+          },
+          "possibleAllSuccessCount": [
+            3,
+            4
+          ],
+          "infeasible": 1
+        },
+        "explosion": {
+          "total": 18,
+          "reached": 6,
+          "within150": 0,
+          "atTargetPercent": 11.735541290686882,
+          "reducedPercent": 19.89198046525129,
+          "conventional": 6,
+          "preDucked": 0,
+          "strict": {
+            "clips": 18,
+            "reached": 6,
+            "within150": 0,
+            "medianReachedMs": 711,
+            "medianAllMs": null
+          },
+          "conventionalEndpoints": {
+            "clips": 18,
+            "reached": 6,
+            "within150": 0,
+            "medianReachedMs": 711,
+            "medianAllMs": null
+          },
+          "intentToTest": {
+            "clips": 18,
+            "reached": 6,
+            "within150": 0,
+            "medianReachedMs": 711,
+            "medianAllMs": null
+          },
+          "possibleAllSuccessCount": [
+            6,
+            6
+          ],
+          "infeasible": 0
+        },
+        "glass_break": {
+          "total": 18,
+          "reached": 12,
+          "within150": 2,
+          "atTargetPercent": 33.52002103914456,
+          "reducedPercent": 51.59784364241528,
+          "conventional": 12,
+          "preDucked": 0,
+          "strict": {
+            "clips": 18,
+            "reached": 12,
+            "within150": 2,
+            "medianReachedMs": 361,
+            "medianAllMs": 631
+          },
+          "conventionalEndpoints": {
+            "clips": 18,
+            "reached": 12,
+            "within150": 2,
+            "medianReachedMs": 361,
+            "medianAllMs": 631
+          },
+          "intentToTest": {
+            "clips": 19,
+            "reached": 12,
+            "within150": 2,
+            "medianReachedMs": 361,
+            "medianAllMs": 796
+          },
+          "possibleAllSuccessCount": [
+            12,
+            13
+          ],
+          "infeasible": 1
+        }
+      }
+    },
+    "C": {
+      "pooled": {
+        "total": 72,
+        "reached": 37,
+        "within150": 8,
+        "atTargetPercent": 22.71591257899396,
+        "reducedPercent": 34.51165982308791,
+        "conventional": 37,
+        "preDucked": 0,
+        "strict": {
+          "clips": 72,
+          "reached": 37,
+          "within150": 8,
+          "medianReachedMs": 612,
+          "medianAllMs": 2490
+        },
+        "conventionalEndpoints": {
+          "clips": 72,
+          "reached": 37,
+          "within150": 8,
+          "medianReachedMs": 612,
+          "medianAllMs": 2490
+        },
+        "intentToTest": {
+          "clips": 74,
+          "reached": 37,
+          "within150": 8,
+          "medianReachedMs": 612,
+          "medianAllMs": null
+        },
+        "possibleAllSuccessCount": [
+          37,
+          39
+        ],
+        "infeasible": 2
+      },
+      "paired": {
+        "r3": {
+          "gained": [
+            "audio/gunshot-204010.wav",
+            "audio/gunshot-221640.wav",
+            "audio/gunshot-234305.wav",
+            "audio/gunshot-382735.wav",
+            "audio/glass_break-177959.wav",
+            "audio/glass_break-141515.wav"
+          ],
+          "lost": [
+            "audio/scream-336841.wav",
+            "audio/scream-169811.wav",
+            "audio/scream-161360.wav",
+            "audio/gunshot-343680.wav",
+            "audio/explosion-132929.wav",
+            "audio/explosion-154678.wav"
+          ]
+        },
+        "r4": {
+          "gained": [
+            "audio/gunshot-204010.wav",
+            "audio/gunshot-221640.wav",
+            "audio/gunshot-234305.wav",
+            "audio/gunshot-382735.wav",
+            "audio/glass_break-177959.wav",
+            "audio/glass_break-141515.wav"
+          ],
+          "lost": [
+            "audio/scream-336841.wav",
+            "audio/scream-169811.wav",
+            "audio/scream-161360.wav",
+            "audio/explosion-132929.wav",
+            "audio/explosion-154678.wav"
+          ]
+        }
+      },
+      "byClass": {
+        "scream": {
+          "total": 20,
+          "reached": 14,
+          "within150": 0,
+          "atTargetPercent": 29.110986173458592,
+          "reducedPercent": 44.47270622125657,
+          "conventional": 14,
+          "preDucked": 0,
+          "strict": {
+            "clips": 20,
+            "reached": 14,
+            "within150": 0,
+            "medianReachedMs": 765,
+            "medianAllMs": 975.5
+          },
+          "conventionalEndpoints": {
+            "clips": 20,
+            "reached": 14,
+            "within150": 0,
+            "medianReachedMs": 765,
+            "medianAllMs": 975.5
+          },
+          "intentToTest": {
+            "clips": 20,
+            "reached": 14,
+            "within150": 0,
+            "medianReachedMs": 765,
+            "medianAllMs": 975.5
+          },
+          "possibleAllSuccessCount": [
+            14,
+            14
+          ],
+          "infeasible": 0
+        },
+        "gunshot": {
+          "total": 16,
+          "reached": 6,
+          "within150": 4,
+          "atTargetPercent": 19.608982694642332,
+          "reducedPercent": 27.177773729532195,
+          "conventional": 6,
+          "preDucked": 0,
+          "strict": {
+            "clips": 16,
+            "reached": 6,
+            "within150": 4,
+            "medianReachedMs": 95,
+            "medianAllMs": null
+          },
+          "conventionalEndpoints": {
+            "clips": 16,
+            "reached": 6,
+            "within150": 4,
+            "medianReachedMs": 95,
+            "medianAllMs": null
+          },
+          "intentToTest": {
+            "clips": 17,
+            "reached": 6,
+            "within150": 4,
+            "medianReachedMs": 95,
+            "medianAllMs": null
+          },
+          "possibleAllSuccessCount": [
+            6,
+            7
+          ],
+          "infeasible": 1
+        },
+        "explosion": {
+          "total": 18,
+          "reached": 4,
+          "within150": 0,
+          "atTargetPercent": 10.785727516175037,
+          "reducedPercent": 15.700669488180107,
+          "conventional": 4,
+          "preDucked": 0,
+          "strict": {
+            "clips": 18,
+            "reached": 4,
+            "within150": 0,
+            "medianReachedMs": 1062,
+            "medianAllMs": null
+          },
+          "conventionalEndpoints": {
+            "clips": 18,
+            "reached": 4,
+            "within150": 0,
+            "medianReachedMs": 1062,
+            "medianAllMs": null
+          },
+          "intentToTest": {
+            "clips": 18,
+            "reached": 4,
+            "within150": 0,
+            "medianReachedMs": 1062,
+            "medianAllMs": null
+          },
+          "possibleAllSuccessCount": [
+            4,
+            4
+          ],
+          "infeasible": 0
+        },
+        "glass_break": {
+          "total": 18,
+          "reached": 13,
+          "within150": 4,
+          "atTargetPercent": 33.195587708555934,
+          "reducedPercent": 51.99772866908789,
+          "conventional": 13,
+          "preDucked": 0,
+          "strict": {
+            "clips": 18,
+            "reached": 13,
+            "within150": 4,
+            "medianReachedMs": 334,
+            "medianAllMs": 472.5
+          },
+          "conventionalEndpoints": {
+            "clips": 18,
+            "reached": 13,
+            "within150": 4,
+            "medianReachedMs": 334,
+            "medianAllMs": 472.5
+          },
+          "intentToTest": {
+            "clips": 19,
+            "reached": 13,
+            "within150": 4,
+            "medianReachedMs": 334,
+            "medianAllMs": 484
+          },
+          "possibleAllSuccessCount": [
+            13,
+            14
+          ],
+          "infeasible": 1
+        }
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "audio/scream-386055.wav",
+      "id": "scream",
+      "sha256": "afbe17e0eb1d30b6d814d8cc29123065eff87e98f509eaa7859cbe8621b5c998",
+      "bedFile": "audio/conversation-238211.wav",
+      "windows": 44,
+      "windowsSha256": "7db7147722029960af28168deb65ce08e553ad1b7bf092d24040d2f2acf837de",
+      "r3": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 650,
+        "conventionalLeakMs": 650,
+        "eventMs": 2040,
+        "atTargetMs": 1390.1675065916065,
+        "reducedMs": 1409.5756276472848
+      },
+      "r4": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 950,
+        "conventionalLeakMs": 950,
+        "eventMs": 2040,
+        "atTargetMs": 1090.1675065916065,
+        "reducedMs": 1109.5756276472848
+      },
+      "B": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 950,
+        "conventionalLeakMs": 950,
+        "eventMs": 2040,
+        "atTargetMs": 1090.1675065916065,
+        "reducedMs": 1109.5756276472848
+      },
+      "C": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 945,
+        "conventionalLeakMs": 945,
+        "eventMs": 2040,
+        "atTargetMs": 1095.8339332797188,
+        "reducedMs": 1109.6968768909178
+      }
+    },
+    {
+      "file": "audio/scream-278108.wav",
+      "id": "scream",
+      "sha256": "ac524df961e2d4dbf15bb9ab212bbc5c4c4891a97ec302721c81492d65a11a9c",
+      "bedFile": "audio/conversation-389993.wav",
+      "windows": 35,
+      "windowsSha256": "74b7476c7220dbae0f51787dad3c5928b10be582094b292e9458e479b14fb060",
+      "r3": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 342,
+        "conventionalLeakMs": 342,
+        "eventMs": 1100,
+        "atTargetMs": 758.1675065916065,
+        "reducedMs": 777.5756276472849
+      },
+      "r4": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 342,
+        "conventionalLeakMs": 342,
+        "eventMs": 1100,
+        "atTargetMs": 758.1675065916065,
+        "reducedMs": 777.5756276472849
+      },
+      "B": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 342,
+        "conventionalLeakMs": 342,
+        "eventMs": 1100,
+        "atTargetMs": 758.1675065916065,
+        "reducedMs": 777.5756276472849
+      },
+      "C": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 337,
+        "conventionalLeakMs": 337,
+        "eventMs": 1100,
+        "atTargetMs": 763.8339332797188,
+        "reducedMs": 777.6968768909178
+      }
+    },
+    {
+      "file": "audio/scream-220619.wav",
+      "id": "scream",
+      "sha256": "e33f0614c311a8cec977476d4df083e7d05ee63a4402c3442f96adf103caf622",
+      "bedFile": "audio/conversation-67307.wav",
+      "windows": 38,
+      "windowsSha256": "db36e150bdc221c87fd6f161adcb04692fd40381c731704688d31c9f2b085c16",
+      "r3": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 386,
+        "conventionalLeakMs": 386,
+        "eventMs": 1440,
+        "atTargetMs": 1054.1675065916065,
+        "reducedMs": 1073.5756276472848
+      },
+      "r4": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 386,
+        "conventionalLeakMs": 386,
+        "eventMs": 1440,
+        "atTargetMs": 1054.1675065916065,
+        "reducedMs": 1073.5756276472848
+      },
+      "B": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 386,
+        "conventionalLeakMs": 386,
+        "eventMs": 1440,
+        "atTargetMs": 1054.1675065916065,
+        "reducedMs": 1073.5756276472848
+      },
+      "C": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 681,
+        "conventionalLeakMs": 681,
+        "eventMs": 1440,
+        "atTargetMs": 759.8339332797188,
+        "reducedMs": 773.6968768909178
+      }
+    },
+    {
+      "file": "audio/scream-178313.wav",
+      "id": "scream",
+      "sha256": "f5e26b94d8eb67b3c9aaf1994c2db1a1343fea4780daad99bffdad91fd19cd4c",
+      "bedFile": "audio/conversation-62478.wav",
+      "windows": 57,
+      "windowsSha256": "ccdd29243657a260113ee90876bf5f39982e8dc794bb08d6edec6b1339b6a919",
+      "r3": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 1342,
+        "conventionalLeakMs": 1342,
+        "eventMs": 3390,
+        "atTargetMs": 1547.9877366729127,
+        "reducedMs": 2067.575627647285
+      },
+      "r4": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 1342,
+        "conventionalLeakMs": 1342,
+        "eventMs": 3390,
+        "atTargetMs": 1547.9877366729127,
+        "reducedMs": 2067.575627647285
+      },
+      "B": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 1342,
+        "conventionalLeakMs": 1342,
+        "eventMs": 3390,
+        "atTargetMs": 1547.9877366729127,
+        "reducedMs": 2067.575627647285
+      },
+      "C": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 1437,
+        "conventionalLeakMs": 1437,
+        "eventMs": 3390,
+        "atTargetMs": 1263.3742934376576,
+        "reducedMs": 1967.6968768909178
+      }
+    },
+    {
+      "file": "audio/scream-320247.wav",
+      "id": "scream",
+      "sha256": "c7c0aef33ce2a8bfed9215eae041280050acffe2a33b0ae85a2027dc7b703d96",
+      "bedFile": "audio/conversation-330847.wav",
+      "windows": 31,
+      "windowsSha256": "370230515e7ba2653fbe28aa7d09d737aa72f9d095931fdf4ebf27e9efadfc73",
+      "r3": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 600,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "r4": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 600,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "B": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 600,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "C": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 600,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      }
+    },
+    {
+      "file": "audio/scream-336841.wav",
+      "id": "scream",
+      "sha256": "8749ef798a82f0d91ad67b037e57f0df3d8616c348dcdc924d83501bdcdf9cdd",
+      "bedFile": "audio/conversation-62479.wav",
+      "windows": 81,
+      "windowsSha256": "b05bf9ae3547e7c0fb7acb04ab178e2325d592f63a603d31abf42eb9e1427ec4",
+      "r3": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 514,
+        "conventionalLeakMs": 514,
+        "eventMs": 5758.5625,
+        "atTargetMs": 708.665284319279,
+        "reducedMs": 2249.5396308641493
+      },
+      "r4": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 914,
+        "conventionalLeakMs": 914,
+        "eventMs": 5758.5625,
+        "atTargetMs": 607.0997821421433,
+        "reducedMs": 1849.5396308641493
+      },
+      "B": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 914,
+        "conventionalLeakMs": 914,
+        "eventMs": 5758.5625,
+        "atTargetMs": 607.0997821421433,
+        "reducedMs": 1849.5396308641493
+      },
+      "C": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 5758.5625,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      }
+    },
+    {
+      "file": "audio/scream-169811.wav",
+      "id": "scream",
+      "sha256": "ca3079711787739a431de0e205760047a069435cb5ffed49f1005be7e0116136",
+      "bedFile": "audio/conversation-62333.wav",
+      "windows": 37,
+      "windowsSha256": "246901e41ec7f917f670da8e0f43c919bdd829111c9fcd3330084c7b53603898",
+      "r3": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 644,
+        "conventionalLeakMs": 644,
+        "eventMs": 1330,
+        "atTargetMs": 305.5341629878974,
+        "reducedMs": 705.5756276472849
+      },
+      "r4": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 844,
+        "conventionalLeakMs": 844,
+        "eventMs": 1330,
+        "atTargetMs": 198.35489313641978,
+        "reducedMs": 505.57562764728493
+      },
+      "B": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 844,
+        "conventionalLeakMs": 844,
+        "eventMs": 1330,
+        "atTargetMs": 198.35489313641978,
+        "reducedMs": 505.57562764728493
+      },
+      "C": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 1330,
+        "atTargetMs": 0,
+        "reducedMs": 5.696876890917825
+      }
+    },
+    {
+      "file": "audio/scream-149825.wav",
+      "id": "scream",
+      "sha256": "7b35be5923dfb41c9be5f8634bd841e7758d763d80d720b7497376de945644a6",
+      "bedFile": "audio/conversation-233261.wav",
+      "windows": 54,
+      "windowsSha256": "6522108e57b8e5036d0014f115196aa067238d821796e42ca0e8bf99fb1eb70b",
+      "r3": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 430,
+        "conventionalLeakMs": 430,
+        "eventMs": 3080,
+        "atTargetMs": 1592.4237980520259,
+        "reducedMs": 2669.575627647285
+      },
+      "r4": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 530,
+        "conventionalLeakMs": 530,
+        "eventMs": 3080,
+        "atTargetMs": 1492.4237980520259,
+        "reducedMs": 2569.575627647285
+      },
+      "B": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 530,
+        "conventionalLeakMs": 530,
+        "eventMs": 3080,
+        "atTargetMs": 1492.4237980520259,
+        "reducedMs": 2569.575627647285
+      },
+      "C": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 725,
+        "conventionalLeakMs": 725,
+        "eventMs": 3080,
+        "atTargetMs": 1303.5526480628357,
+        "reducedMs": 2369.696876890918
+      }
+    },
+    {
+      "file": "audio/scream-132828.wav",
+      "id": "scream",
+      "sha256": "8d4a58b01007c90279f086e23cfc6b3491b5f0c65519ecf3f428798cbb43a10c",
+      "bedFile": "audio/conversation-90421.wav",
+      "windows": 61,
+      "windowsSha256": "7660890629ebe5f59650505641d29a06e095d4302d8a5de7495e934a0689eadb",
+      "r3": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 327,
+        "conventionalLeakMs": 327,
+        "eventMs": 3710,
+        "atTargetMs": 605.5343083673068,
+        "reducedMs": 1549.5395777244016
+      },
+      "r4": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 327,
+        "conventionalLeakMs": 327,
+        "eventMs": 3710,
+        "atTargetMs": 605.5343083673068,
+        "reducedMs": 1549.5395777244016
+      },
+      "B": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 327,
+        "conventionalLeakMs": 327,
+        "eventMs": 3710,
+        "atTargetMs": 605.5343083673068,
+        "reducedMs": 1549.5395777244016
+      },
+      "C": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 622,
+        "conventionalLeakMs": 622,
+        "eventMs": 3710,
+        "atTargetMs": 314.3459074982903,
+        "reducedMs": 1249.6608799325013
+      }
+    },
+    {
+      "file": "audio/scream-264918.wav",
+      "id": "scream",
+      "sha256": "08442622308206c25bcb8d292fa70b3392894fac38171139401d41e0667b769d",
+      "bedFile": "audio/conversation-188058.wav",
+      "windows": 112,
+      "windowsSha256": "c9420d2f42731fcb192514dd7cbad6f385159218f891694cb1fcb6f7e9a35568",
+      "r3": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 237,
+        "conventionalLeakMs": 237,
+        "eventMs": 8730,
+        "atTargetMs": 5089.16133261325,
+        "reducedMs": 7511.870024208663
+      },
+      "r4": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 637,
+        "conventionalLeakMs": 637,
+        "eventMs": 8730,
+        "atTargetMs": 4088.7315121744114,
+        "reducedMs": 6661.693846412928
+      },
+      "B": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 637,
+        "conventionalLeakMs": 637,
+        "eventMs": 8730,
+        "atTargetMs": 4088.7315121744114,
+        "reducedMs": 6661.693846412928
+      },
+      "C": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 632,
+        "conventionalLeakMs": 632,
+        "eventMs": 8730,
+        "atTargetMs": 3811.102303723071,
+        "reducedMs": 6361.883928183669
+      }
+    },
+    {
+      "file": "audio/scream-161360.wav",
+      "id": "scream",
+      "sha256": "cb8f766c88b20876627d4d53c74ffc531988f648e2d1cbcedf9d9809c6988422",
+      "bedFile": "audio/conversation-67308.wav",
+      "windows": 31,
+      "windowsSha256": "004b080ac5e5d6a603fe1f6d719da22280dacdf310255a8f1d20b46e6c808281",
+      "r3": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 695,
+        "conventionalLeakMs": 695,
+        "eventMs": 750,
+        "atTargetMs": 55.16750659160649,
+        "reducedMs": 74.57562764728496
+      },
+      "r4": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 695,
+        "conventionalLeakMs": 695,
+        "eventMs": 750,
+        "atTargetMs": 55.16750659160649,
+        "reducedMs": 74.57562764728496
+      },
+      "B": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 695,
+        "conventionalLeakMs": 695,
+        "eventMs": 750,
+        "atTargetMs": 55.16750659160649,
+        "reducedMs": 74.57562764728496
+      },
+      "C": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 750,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      }
+    },
+    {
+      "file": "audio/scream-173088.wav",
+      "id": "scream",
+      "sha256": "fcb8c05d137e72ae143429bf6dec0b29871c6f6caeaef1d4207788065d3261a9",
+      "bedFile": "audio/conversation-233514.wav",
+      "windows": 78,
+      "windowsSha256": "9b73ce92c9516d6ebc06eb7cc99a5a6df49bec7840b1d075d475d49cb023a3de",
+      "r3": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 317,
+        "conventionalLeakMs": 317,
+        "eventMs": 5412.8125,
+        "atTargetMs": 1299.9095248164272,
+        "reducedMs": 3114.507652956811
+      },
+      "r4": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 417,
+        "conventionalLeakMs": 417,
+        "eventMs": 5412.8125,
+        "atTargetMs": 1199.9095248164272,
+        "reducedMs": 3014.507652956811
+      },
+      "B": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 417,
+        "conventionalLeakMs": 417,
+        "eventMs": 5412.8125,
+        "atTargetMs": 1199.9095248164272,
+        "reducedMs": 3014.507652956811
+      },
+      "C": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 612,
+        "conventionalLeakMs": 612,
+        "eventMs": 5412.8125,
+        "atTargetMs": 406.5579304941182,
+        "reducedMs": 1449.6608801077823
+      }
+    },
+    {
+      "file": "audio/scream-124805.wav",
+      "id": "scream",
+      "sha256": "5616317486d02d03cf0be2f7707e57e7e908ab7458742a28ae110b455d378133",
+      "bedFile": "audio/conversation-67307.wav",
+      "windows": 28,
+      "windowsSha256": "092f4a5e113012c6f8bea6ef371a50966404011fa5c72f59148dc9a9dfcd7ff2",
+      "r3": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 500,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "r4": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 500,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "B": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 500,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "C": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 500,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      }
+    },
+    {
+      "file": "audio/scream-68136.wav",
+      "id": "scream",
+      "sha256": "680fc98fb1fec52faaaf38cf9d8f71b22b4cee7232a0e26abca17c8d2eef4a65",
+      "bedFile": "audio/conversation-62333.wav",
+      "windows": 30,
+      "windowsSha256": "d90b0867aa5f1ca5946ecea5dfa9f13157a92222c96b1025b6018d5524c2b049",
+      "r3": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 550,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "r4": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 550,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "B": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 550,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "C": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 550,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      }
+    },
+    {
+      "file": "audio/scream-168725.wav",
+      "id": "scream",
+      "sha256": "07c5d2efb6d94a7fb95e578d1cb1e605e343a24144266ad14e1c0a1c9d20f0fd",
+      "bedFile": "audio/conversation-238211.wav",
+      "windows": 36,
+      "windowsSha256": "182e5815efe65b8cd41c21b91b25e278ada76581e7365b0cf70611f64635ece1",
+      "r3": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 480,
+        "conventionalLeakMs": 480,
+        "eventMs": 1100,
+        "atTargetMs": 620.1675065916065,
+        "reducedMs": 639.5756276472849
+      },
+      "r4": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 580,
+        "conventionalLeakMs": 580,
+        "eventMs": 1100,
+        "atTargetMs": 520.1675065916065,
+        "reducedMs": 539.5756276472849
+      },
+      "B": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 580,
+        "conventionalLeakMs": 580,
+        "eventMs": 1100,
+        "atTargetMs": 520.1675065916065,
+        "reducedMs": 539.5756276472849
+      },
+      "C": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 575,
+        "conventionalLeakMs": 575,
+        "eventMs": 1100,
+        "atTargetMs": 525.8339332797188,
+        "reducedMs": 539.6968768909178
+      }
+    },
+    {
+      "file": "audio/scream-420015.wav",
+      "id": "scream",
+      "sha256": "06a608e061c5af4dd06b0d4109893b1c308c151e8a936b1f7938872d97f02d17",
+      "bedFile": "audio/conversation-62478.wav",
+      "windows": 47,
+      "windowsSha256": "d7d3a6ad133f6056f987851e25eca925bb20d3d38e7917aabc1580a44bec7167",
+      "r3": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 1005,
+        "conventionalLeakMs": 1005,
+        "eventMs": 2390,
+        "atTargetMs": 1378.354893136537,
+        "reducedMs": 1404.5756276472848
+      },
+      "r4": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 1005,
+        "conventionalLeakMs": 1005,
+        "eventMs": 2390,
+        "atTargetMs": 1378.354893136537,
+        "reducedMs": 1404.5756276472848
+      },
+      "B": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 1005,
+        "conventionalLeakMs": 1005,
+        "eventMs": 2390,
+        "atTargetMs": 1378.354893136537,
+        "reducedMs": 1404.5756276472848
+      },
+      "C": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 1090,
+        "conventionalLeakMs": 1090,
+        "eventMs": 2390,
+        "atTargetMs": 1294.0213198246493,
+        "reducedMs": 1314.6968768909178
+      }
+    },
+    {
+      "file": "audio/scream-345450.wav",
+      "id": "scream",
+      "sha256": "9faf1288a113d76f2d70a84422f16fb7283035094a2dbfc0c9f8def5a9504286",
+      "bedFile": "audio/conversation-330847.wav",
+      "windows": 41,
+      "windowsSha256": "68473699ffddb85b0bbc7b9cf4e4a694e06f7912b3482f74e43e36a3de27da91",
+      "r3": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 605,
+        "conventionalLeakMs": 605,
+        "eventMs": 1620,
+        "atTargetMs": 705.5343615070565,
+        "reducedMs": 1034.5756276472848
+      },
+      "r4": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 1105,
+        "conventionalLeakMs": 1105,
+        "eventMs": 1620,
+        "atTargetMs": 298.354893136537,
+        "reducedMs": 534.5756276472849
+      },
+      "B": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 1105,
+        "conventionalLeakMs": 1105,
+        "eventMs": 1620,
+        "atTargetMs": 298.354893136537,
+        "reducedMs": 534.5756276472849
+      },
+      "C": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 1200,
+        "conventionalLeakMs": 1200,
+        "eventMs": 1620,
+        "atTargetMs": 204.02131982464937,
+        "reducedMs": 434.6968768909178
+      }
+    },
+    {
+      "file": "audio/scream-77148.wav",
+      "id": "scream",
+      "sha256": "7a5839f20377d8acf564cbe4a047725caaa5355a882f1f0c444a86f5e58e085a",
+      "bedFile": "audio/conversation-188058.wav",
+      "windows": 42,
+      "windowsSha256": "63910016167cccb7b0f363078792b697d1e280bb94553c7f7b75ca0fddccfd98",
+      "r3": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 657,
+        "conventionalLeakMs": 657,
+        "eventMs": 1800,
+        "atTargetMs": 1143.1675065916065,
+        "reducedMs": 1162.5756276472848
+      },
+      "r4": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 957,
+        "conventionalLeakMs": 957,
+        "eventMs": 1800,
+        "atTargetMs": 843.1675065916065,
+        "reducedMs": 862.5756276472849
+      },
+      "B": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 957,
+        "conventionalLeakMs": 957,
+        "eventMs": 1800,
+        "atTargetMs": 843.1675065916065,
+        "reducedMs": 862.5756276472849
+      },
+      "C": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 952,
+        "conventionalLeakMs": 952,
+        "eventMs": 1800,
+        "atTargetMs": 848.8339332797188,
+        "reducedMs": 862.6968768909178
+      }
+    },
+    {
+      "file": "audio/scream-340940.wav",
+      "id": "scream",
+      "sha256": "f3c7710afe99b6450af554ab6d482b4f05d3037051bb7f58112ee578aa87cf93",
+      "bedFile": "audio/conversation-90421.wav",
+      "windows": 55,
+      "windowsSha256": "137bd8b765ea919ed7914bae58dfb67be6fb8f48da3f7ab1ef9201a1d95195a4",
+      "r3": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 515,
+        "conventionalLeakMs": 515,
+        "eventMs": 3010,
+        "atTargetMs": 1698.354893136537,
+        "reducedMs": 2514.575627647285
+      },
+      "r4": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 515,
+        "conventionalLeakMs": 515,
+        "eventMs": 3010,
+        "atTargetMs": 1698.354893136537,
+        "reducedMs": 2514.575627647285
+      },
+      "B": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 515,
+        "conventionalLeakMs": 515,
+        "eventMs": 3010,
+        "atTargetMs": 1698.354893136537,
+        "reducedMs": 2514.575627647285
+      },
+      "C": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 805,
+        "conventionalLeakMs": 805,
+        "eventMs": 3010,
+        "atTargetMs": 1410.2153301955464,
+        "reducedMs": 2219.696876890918
+      }
+    },
+    {
+      "file": "audio/scream-381951.wav",
+      "id": "scream",
+      "sha256": "5f2c86e5ce6df9c59d51e1553218431a2d1231b4944b34862c11a2c6e129192d",
+      "bedFile": "audio/conversation-389993.wav",
+      "windows": 43,
+      "windowsSha256": "040369a3342cca9f1ee1635ea9492bc7726587b2af61bc2d0e33a8cb85a8a71a",
+      "r3": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 604,
+        "conventionalLeakMs": 604,
+        "eventMs": 1860,
+        "atTargetMs": 998.3548931365369,
+        "reducedMs": 1275.5756276472848
+      },
+      "r4": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 704,
+        "conventionalLeakMs": 704,
+        "eventMs": 1860,
+        "atTargetMs": 898.3548931365369,
+        "reducedMs": 1175.5756276472848
+      },
+      "B": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 704,
+        "conventionalLeakMs": 704,
+        "eventMs": 1860,
+        "atTargetMs": 898.3548931365369,
+        "reducedMs": 1175.5756276472848
+      },
+      "C": {
+        "id": "scream",
+        "onsetWet": 1,
+        "leakMs": 999,
+        "conventionalLeakMs": 999,
+        "eventMs": 1860,
+        "atTargetMs": 604.0213198246493,
+        "reducedMs": 875.6968768909178
+      }
+    },
+    {
+      "file": "audio/gunshot-329716.wav",
+      "id": "gunshot",
+      "sha256": "bb240afba2de8169c06307c352178a6f01b868df96ee5baafca5c1575377213d",
+      "bedFile": "audio/conversation-62479.wav",
+      "windows": 39,
+      "windowsSha256": "a6e6c922f3ab6bee85a062ee8ed66da428ac9bee309edd834dab3cbc948f91cd",
+      "r3": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": 204,
+        "conventionalLeakMs": 204,
+        "eventMs": 1380,
+        "atTargetMs": 1176.1675065916065,
+        "reducedMs": 1195.5756276472848
+      },
+      "r4": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": 204,
+        "conventionalLeakMs": 204,
+        "eventMs": 1380,
+        "atTargetMs": 1176.1675065916065,
+        "reducedMs": 1195.5756276472848
+      },
+      "B": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": 204,
+        "conventionalLeakMs": 204,
+        "eventMs": 1380,
+        "atTargetMs": 1176.1675065916065,
+        "reducedMs": 1195.5756276472848
+      },
+      "C": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": 199,
+        "conventionalLeakMs": 199,
+        "eventMs": 1380,
+        "atTargetMs": 1181.8339332797188,
+        "reducedMs": 1195.6968768909178
+      }
+    },
+    {
+      "file": "audio/gunshot-343680.wav",
+      "id": "gunshot",
+      "sha256": "c7a72ec7f26f75e840e2606b266f290fbffe47517d6b72212bc86a92f065f25e",
+      "bedFile": "audio/conversation-233514.wav",
+      "windows": 74,
+      "windowsSha256": "5b8ac81d75d1c737de05172586492e4196474bd4b1762af351892787492343c4",
+      "r3": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": 3050,
+        "conventionalLeakMs": 3050,
+        "eventMs": 4920,
+        "atTargetMs": 1098.354893136537,
+        "reducedMs": 1889.5756276472848
+      },
+      "r4": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 4920,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "B": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 4920,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "C": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 4920,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      }
+    },
+    {
+      "file": "audio/gunshot-149177.wav",
+      "id": "gunshot",
+      "sha256": "792f26d2a93009d8db5ec95be84ff65dd3e4f4ebfd3b22be296fc2cfd79c7cfb",
+      "bedFile": "audio/conversation-67308.wav",
+      "windows": 39,
+      "windowsSha256": "4729ad17d81119ab4b6621b74ee5e3ab13aa6414408f9e9ade1c02c51b812ab8",
+      "r3": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 1480,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "r4": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 1480,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "B": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 1480,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "C": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 1480,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      }
+    },
+    {
+      "file": "audio/gunshot-404816.wav",
+      "id": "gunshot",
+      "sha256": "6949d5b60ae1f83e287b19f4a0c62792a74ad1aebb30b64c2e27776354f33621",
+      "bedFile": "audio/conversation-233261.wav",
+      "windows": 52,
+      "windowsSha256": "995914860c1730baa6dccba5994f7e91a670768d8c4f1763910c69f1bad5fcc9",
+      "r3": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": 939,
+        "conventionalLeakMs": 939,
+        "eventMs": 2842.875,
+        "atTargetMs": 305.5341629878974,
+        "reducedMs": 1249.5396308641145
+      },
+      "r4": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": 939,
+        "conventionalLeakMs": 939,
+        "eventMs": 2842.875,
+        "atTargetMs": 305.5341629878974,
+        "reducedMs": 1249.5396308641145
+      },
+      "B": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": 939,
+        "conventionalLeakMs": 939,
+        "eventMs": 2842.875,
+        "atTargetMs": 305.5341629878974,
+        "reducedMs": 1249.5396308641145
+      },
+      "C": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": 934,
+        "conventionalLeakMs": 934,
+        "eventMs": 2842.875,
+        "atTargetMs": 314.3459070291758,
+        "reducedMs": 1249.6608801077823
+      }
+    },
+    {
+      "file": "audio/gunshot-386758.wav",
+      "id": "gunshot",
+      "sha256": "44c0e5fb7c248a0803da5c22b27bb23acb35da151954030a4c173f82ef362b2a",
+      "bedFile": "audio/conversation-389993.wav",
+      "windows": 34,
+      "windowsSha256": "8373293a4d766a40c071859e902f0b4e993912ac2d5a41aa9486d781e76cdc3c",
+      "r3": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 1080,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "r4": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 1080,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "B": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 1080,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "C": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 1080,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      }
+    },
+    {
+      "file": "audio/gunshot-204010.wav",
+      "id": "gunshot",
+      "sha256": "a378a52f25b20248c2d3eb83201b53d923fb13a0b4c4f15e274ca483a139e41d",
+      "bedFile": "audio/conversation-188058.wav",
+      "windows": 29,
+      "windowsSha256": "1deaaec914bb6327565d5f0864563fa0155a09934004ccb5dc347530008d33de",
+      "r3": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 660,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "r4": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 660,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "B": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 660,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "C": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": 55,
+        "conventionalLeakMs": 55,
+        "eventMs": 660,
+        "atTargetMs": 605.8339332797188,
+        "reducedMs": 619.6968768909178
+      }
+    },
+    {
+      "file": "audio/gunshot-52357.wav",
+      "id": "gunshot",
+      "sha256": "2d8c56e458bb7a2294a41cedd02850928d8267cb41257c368cf411cd86637541",
+      "bedFile": "audio/conversation-62333.wav",
+      "windows": 42,
+      "windowsSha256": "7ea4f930e986ad2f96b225215790a47d6adc8ceff8e712f3b31987189b11547a",
+      "r3": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 1820,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "r4": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 1820,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "B": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 1820,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "C": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 1820,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      }
+    },
+    {
+      "file": "audio/gunshot-132551.wav",
+      "id": "gunshot",
+      "sha256": "6a68f019ebb77539ae70bb9990ccc2ef1ffe3e4fa218106aa5bed4b06d22190e",
+      "bedFile": "audio/conversation-238211.wav",
+      "windows": 30,
+      "windowsSha256": "73ee9c114713c693bd76fb58e6ac5cce0cbfbf4fd00671bad2b44609e74c7366",
+      "r3": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 670,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "r4": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 670,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "B": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 670,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "C": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 670,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      }
+    },
+    {
+      "file": "audio/gunshot-221640.wav",
+      "id": "gunshot",
+      "sha256": "3048b9f1489032e62ddac12b218acf7a6016c80deb4742f0da7e37b5e29eb977",
+      "bedFile": "audio/conversation-62479.wav",
+      "windows": 47,
+      "windowsSha256": "62ffb82b5fcdcbfc20b113c3579ee9f49b46d2ad7094e3e69b3a689e6001b0b6",
+      "r3": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 2290,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "r4": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 2290,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "B": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": 140,
+        "conventionalLeakMs": 140,
+        "eventMs": 2290,
+        "atTargetMs": 1098.354893136537,
+        "reducedMs": 1949.5396308641493
+      },
+      "C": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": 135,
+        "conventionalLeakMs": 135,
+        "eventMs": 2290,
+        "atTargetMs": 1104.0213198246493,
+        "reducedMs": 1949.6608801077823
+      }
+    },
+    {
+      "file": "audio/gunshot-234305.wav",
+      "id": "gunshot",
+      "sha256": "0156c5b52db56a15ce5704069f25fbc2088447525ecdcd6d482fb2886c24492f",
+      "bedFile": "audio/conversation-330847.wav",
+      "windows": 31,
+      "windowsSha256": "63c7162445c99cc345e0d72ef852309dff6de825bfc696d5123d81a9057891ce",
+      "r3": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 750,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "r4": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 750,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "B": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 750,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "C": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": 30,
+        "conventionalLeakMs": 30,
+        "eventMs": 750,
+        "atTargetMs": 720.8339332797188,
+        "reducedMs": 734.6968768909178
+      }
+    },
+    {
+      "file": "audio/gunshot-155654.wav",
+      "id": "gunshot",
+      "sha256": "87a74100b3b287885c8b958189648a828c78e25e59af1fe223a02886a8c773aa",
+      "bedFile": "audio/conversation-233514.wav",
+      "windows": 47,
+      "windowsSha256": "74665979e9e478c93bab2e8f049a1460632b4af8eb1c55a0863936e7bee25ab4",
+      "r3": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 2290,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "r4": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 2290,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "B": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 2290,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "C": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 2290,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      }
+    },
+    {
+      "file": "audio/gunshot-238675.wav",
+      "id": "gunshot",
+      "sha256": "c26177b8c9366ccc1270d657599e2d8946d41c1c159a21e23a6690be2526878e",
+      "bedFile": "audio/conversation-67307.wav",
+      "windows": 40,
+      "windowsSha256": "1508417bcd5d20e1f42595eb50f5b3af4291c18ac5c459d7319be35a868e2f92",
+      "r3": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 1590,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "r4": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 1590,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "B": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 1590,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "C": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 1590,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      }
+    },
+    {
+      "file": "audio/gunshot-382735.wav",
+      "id": "gunshot",
+      "sha256": "e35218ba15721c1935f5c09226c205ce183a5b29298fa4e7c004233561dd56cc",
+      "bedFile": "audio/conversation-233261.wav",
+      "windows": 34,
+      "windowsSha256": "1b393b3c40d0544b0520a526b5061afd10f888e77a251efc673691656e32615b",
+      "r3": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 860,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "r4": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 860,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "B": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 860,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "C": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": 30,
+        "conventionalLeakMs": 30,
+        "eventMs": 860,
+        "atTargetMs": 830.8339332797188,
+        "reducedMs": 844.6968768909178
+      }
+    },
+    {
+      "file": "audio/gunshot-204009.wav",
+      "id": "gunshot",
+      "sha256": "56fc8c6100b35a5fa077effc7e8cf1e480be27e89f0f1a7dc3ab1ca499b454a6",
+      "bedFile": "audio/conversation-62478.wav",
+      "windows": 29,
+      "windowsSha256": "8cf685f21899ecae83766dbbf0722e8fc0f015e7d0d69f0c4eb79a00ce351dad",
+      "r3": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 600,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "r4": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 600,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "B": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 600,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "C": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 600,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      }
+    },
+    {
+      "file": "audio/gunshot-161195.wav",
+      "id": "gunshot",
+      "sha256": "ffc5c1bb3c03fea3151f7bd2e6c9ab17b7c2586888804129e16a7ff545c31a03",
+      "bedFile": "audio/conversation-90421.wav",
+      "windows": 30,
+      "windowsSha256": "c46478c61a1ae8691ce31681d7456722560ea4d5578efa9d604c06f178af68c9",
+      "r3": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 530,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "r4": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 530,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "B": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 530,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "C": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 530,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      }
+    },
+    {
+      "file": "audio/gunshot-369124.wav",
+      "id": "gunshot",
+      "sha256": "a83f570236f4ed1c69511471789c89320a685ed91ece3bef28bf3680f4e38387",
+      "bedFile": "audio/conversation-67308.wav",
+      "windows": 29,
+      "windowsSha256": "18aec43842b8aec4723a525d4c9bb059be7b59badee28e4626c3f947beb232ae",
+      "r3": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 500,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "r4": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 500,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "B": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 500,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "C": {
+        "id": "gunshot",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 500,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      }
+    },
+    {
+      "file": "audio/explosion-130974.wav",
+      "id": "explosion",
+      "sha256": "ba38cf8b43f20ebace7ddfca4536ab846ca0ce0a0726bf9303ed7e2c4065e1f0",
+      "bedFile": "audio/conversation-62479.wav",
+      "windows": 103,
+      "windowsSha256": "6b79464916b3538e075ef62068f0cde0f365209b42fd5238e9da68005d006b3d",
+      "r3": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 7800,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "r4": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 7800,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "B": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 7800,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "C": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 7800,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      }
+    },
+    {
+      "file": "audio/explosion-344296.wav",
+      "id": "explosion",
+      "sha256": "98450cf25d1746e7cd969b0de417502b2471511af837e078493023507957d4f8",
+      "bedFile": "audio/conversation-90421.wav",
+      "windows": 32,
+      "windowsSha256": "352c40ea0ec46eafa9c52eefbe576288f6d3ec7100c8f685a337803703b75ad1",
+      "r3": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 880,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "r4": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 880,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "B": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 880,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "C": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 880,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      }
+    },
+    {
+      "file": "audio/explosion-409538.wav",
+      "id": "explosion",
+      "sha256": "c7e17ea917b14363ad559dc06156bbc8e918443994bdd1e1709ea5a823296fe9",
+      "bedFile": "audio/conversation-389993.wav",
+      "windows": 34,
+      "windowsSha256": "5268f737e994f8c983d821f30dc6968a74b7909b381d498056b6fe483cb24823",
+      "r3": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 1070,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "r4": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 1070,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "B": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 1070,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "C": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 1070,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      }
+    },
+    {
+      "file": "audio/explosion-147583.wav",
+      "id": "explosion",
+      "sha256": "061a6e7f3b465761fe2831a53f7b6537ae6419081f5585a7c5d0a788aa37371d",
+      "bedFile": "audio/conversation-188058.wav",
+      "windows": 55,
+      "windowsSha256": "0cd5c9b9167b04aeda51e26d3e605822ec25512ea6ee220ce64cbd4d25443035",
+      "r3": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 3160,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "r4": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 3160,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "B": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 3160,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "C": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 3160,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      }
+    },
+    {
+      "file": "audio/explosion-361592.wav",
+      "id": "explosion",
+      "sha256": "c981be39a72bc78c3e3b356cc188ff32b17cee1cdd2ebb4516a9a79e55b479ab",
+      "bedFile": "audio/conversation-233261.wav",
+      "windows": 50,
+      "windowsSha256": "5fa76b19bb771dd7bb6e06e32586afac9eed81e1a2e5336cc98b66c97a53d1c4",
+      "r3": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 2600,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "r4": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 2600,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "B": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 2600,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "C": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 2600,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      }
+    },
+    {
+      "file": "audio/explosion-147584.wav",
+      "id": "explosion",
+      "sha256": "bef1b7c9a2c8fb02577efa8dbf303cc6b26e6abf207b50e18acf6ecc24d5edaf",
+      "bedFile": "audio/conversation-67307.wav",
+      "windows": 55,
+      "windowsSha256": "bf91c7897843d27051d7f7aeb733541312cf2e77a9abec6239cba21672b78ad3",
+      "r3": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 3190,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "r4": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 3190,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "B": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 3190,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "C": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 3190,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      }
+    },
+    {
+      "file": "audio/explosion-244394.wav",
+      "id": "explosion",
+      "sha256": "49c5d7c66062e70a1a78c8ee504805d3c90c07cd87d195bb9763bb040acfea11",
+      "bedFile": "audio/conversation-62333.wav",
+      "windows": 44,
+      "windowsSha256": "89d493200916cf2acaa409a87bee67a1883114126bcf8e30c9892f0ab6f0b927",
+      "r3": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 1940,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "r4": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 1940,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "B": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 1940,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "C": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 1940,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      }
+    },
+    {
+      "file": "audio/explosion-376817.wav",
+      "id": "explosion",
+      "sha256": "f97009cb0d941addc8178f4b996087b1b1d91f306838d23f7d11252a73f48e99",
+      "bedFile": "audio/conversation-330847.wav",
+      "windows": 48,
+      "windowsSha256": "dd51fe0cf3f5bda70a98563dbb72511d85b195159ff43469252f4291bd9216c8",
+      "r3": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": 1138,
+        "conventionalLeakMs": 1138,
+        "eventMs": 2420,
+        "atTargetMs": 998.3548931365369,
+        "reducedMs": 1301.5756276472848
+      },
+      "r4": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": 1138,
+        "conventionalLeakMs": 1138,
+        "eventMs": 2420,
+        "atTargetMs": 998.3548931365369,
+        "reducedMs": 1301.5756276472848
+      },
+      "B": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": 1138,
+        "conventionalLeakMs": 1138,
+        "eventMs": 2420,
+        "atTargetMs": 998.3548931365369,
+        "reducedMs": 1301.5756276472848
+      },
+      "C": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": 1133,
+        "conventionalLeakMs": 1133,
+        "eventMs": 2420,
+        "atTargetMs": 1004.0213198246493,
+        "reducedMs": 1301.6968768909178
+      }
+    },
+    {
+      "file": "audio/explosion-132929.wav",
+      "id": "explosion",
+      "sha256": "e1195bb119eef60ec228c45a25c58f6300a8ca150f4906dde1c253b49fa586e3",
+      "bedFile": "audio/conversation-62478.wav",
+      "windows": 97,
+      "windowsSha256": "fd7f99c524109e503ff1f337210962c43f549ad6a1c9d54a4ae24f8a34fb6c03",
+      "r3": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": 826,
+        "conventionalLeakMs": 826,
+        "eventMs": 7260,
+        "atTargetMs": 198.35489313641978,
+        "reducedMs": 1049.5396308640327
+      },
+      "r4": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": 826,
+        "conventionalLeakMs": 826,
+        "eventMs": 7260,
+        "atTargetMs": 198.35489313641978,
+        "reducedMs": 1049.5396308640327
+      },
+      "B": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": 826,
+        "conventionalLeakMs": 826,
+        "eventMs": 7260,
+        "atTargetMs": 198.35489313641978,
+        "reducedMs": 1049.5396308640327
+      },
+      "C": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 7260,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      }
+    },
+    {
+      "file": "audio/explosion-95058.wav",
+      "id": "explosion",
+      "sha256": "b43e7e3f482209e1401442909b8120434e7da63c6a915ccfbf96478087200241",
+      "bedFile": "audio/conversation-238211.wav",
+      "windows": 49,
+      "windowsSha256": "22900868aa3de97c1e6e6b5f9b0927eecd5c7deecb5dbe253b80ba040c1ed91b",
+      "r3": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 2610,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "r4": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 2610,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "B": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 2610,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "C": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 2610,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      }
+    },
+    {
+      "file": "audio/explosion-154678.wav",
+      "id": "explosion",
+      "sha256": "8d5455b4cf4b37a2d15d3b3d3a8c489e662818af68e5e29afbfeaaedfce3fc45",
+      "bedFile": "audio/conversation-233514.wav",
+      "windows": 41,
+      "windowsSha256": "14e71d36877083549a51ef02df3e9d0f581af913a66825b5cf28a66ed7c9cdf4",
+      "r3": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": 327,
+        "conventionalLeakMs": 327,
+        "eventMs": 1610,
+        "atTargetMs": 98.35470567399307,
+        "reducedMs": 949.539443401606
+      },
+      "r4": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": 327,
+        "conventionalLeakMs": 327,
+        "eventMs": 1610,
+        "atTargetMs": 98.35470567399307,
+        "reducedMs": 949.539443401606
+      },
+      "B": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": 327,
+        "conventionalLeakMs": 327,
+        "eventMs": 1610,
+        "atTargetMs": 98.35470567399307,
+        "reducedMs": 949.539443401606
+      },
+      "C": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 1610,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      }
+    },
+    {
+      "file": "audio/explosion-251759.wav",
+      "id": "explosion",
+      "sha256": "42836b9eb767eb33d5d119d1e88f29ac3c3ba1647e90f0f61997f4d002ee011b",
+      "bedFile": "audio/conversation-67308.wav",
+      "windows": 44,
+      "windowsSha256": "00a439158649b075aa3bfba027efec6be43fc3839096f11ad6f39874a425ce77",
+      "r3": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": 596,
+        "conventionalLeakMs": 596,
+        "eventMs": 2130,
+        "atTargetMs": 898.3548931365369,
+        "reducedMs": 1553.5756276472848
+      },
+      "r4": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": 596,
+        "conventionalLeakMs": 596,
+        "eventMs": 2130,
+        "atTargetMs": 898.3548931365369,
+        "reducedMs": 1553.5756276472848
+      },
+      "B": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": 596,
+        "conventionalLeakMs": 596,
+        "eventMs": 2130,
+        "atTargetMs": 898.3548931365369,
+        "reducedMs": 1553.5756276472848
+      },
+      "C": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": 991,
+        "conventionalLeakMs": 991,
+        "eventMs": 2130,
+        "atTargetMs": 504.02131982464937,
+        "reducedMs": 1153.6968768909178
+      }
+    },
+    {
+      "file": "audio/explosion-210044.wav",
+      "id": "explosion",
+      "sha256": "2df7af9565e70c75cdc031d81564c8829dc06935d35149f69f7c0b62036418b5",
+      "bedFile": "audio/conversation-62333.wav",
+      "windows": 40,
+      "windowsSha256": "dab90856fcd3291f6f383d7d7b45caadbcb58e07775ab2b2788ed6407d7da086",
+      "r3": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 1690,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "r4": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 1690,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "B": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 1690,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "C": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 1690,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      }
+    },
+    {
+      "file": "audio/explosion-156031.wav",
+      "id": "explosion",
+      "sha256": "c42e0244398b53e248f0eed107ef364716259623f9f4cb090e3e64e0d4da7603",
+      "bedFile": "audio/conversation-238211.wav",
+      "windows": 82,
+      "windowsSha256": "d318ea749bcecb48ab295a4ccb248004d659d364b5464b2e3aa20c0e8950d899",
+      "r3": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 5940,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "r4": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 5940,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "B": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 5940,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "C": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 5940,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      }
+    },
+    {
+      "file": "audio/explosion-235968.wav",
+      "id": "explosion",
+      "sha256": "a76ca4715fac9ada1e4100b8fa871e717b28ef5f1df0aa025507d0eb9039dfff",
+      "bedFile": "audio/conversation-389993.wav",
+      "windows": 93,
+      "windowsSha256": "208bb3990f52a58cd35e1ab3c8d930f4a3a4163c68e291e5caed574aa2a93755",
+      "r3": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": 422,
+        "conventionalLeakMs": 422,
+        "eventMs": 6780,
+        "atTargetMs": 4093.9656687229576,
+        "reducedMs": 5414.539577724401
+      },
+      "r4": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": 422,
+        "conventionalLeakMs": 422,
+        "eventMs": 6780,
+        "atTargetMs": 4093.9656687229576,
+        "reducedMs": 5414.539577724401
+      },
+      "B": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": 422,
+        "conventionalLeakMs": 422,
+        "eventMs": 6780,
+        "atTargetMs": 4093.9656687229576,
+        "reducedMs": 5414.539577724401
+      },
+      "C": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": 417,
+        "conventionalLeakMs": 417,
+        "eventMs": 6780,
+        "atTargetMs": 4115.439606660843,
+        "reducedMs": 5414.6608799325
+      }
+    },
+    {
+      "file": "audio/explosion-198353.wav",
+      "id": "explosion",
+      "sha256": "7c15539c99369f442a94223e44fef64843522b9b345e010ce14882865915d325",
+      "bedFile": "audio/conversation-188058.wav",
+      "windows": 227,
+      "windowsSha256": "886b6650a451ebb8f52f7e31e14eff3f88357cae7a5e854cf0a4f8c7b4f218e1",
+      "r3": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": 1297,
+        "conventionalLeakMs": 1297,
+        "eventMs": 20350,
+        "atTargetMs": 98.35470567399307,
+        "reducedMs": 949.539443401606
+      },
+      "r4": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": 1297,
+        "conventionalLeakMs": 1297,
+        "eventMs": 20350,
+        "atTargetMs": 98.35470567399307,
+        "reducedMs": 949.539443401606
+      },
+      "B": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": 1297,
+        "conventionalLeakMs": 1297,
+        "eventMs": 20350,
+        "atTargetMs": 3115.1306282918863,
+        "reducedMs": 5668.684841474724
+      },
+      "C": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": 2792,
+        "conventionalLeakMs": 2792,
+        "eventMs": 20350,
+        "atTargetMs": 3018.0426396492985,
+        "reducedMs": 4709.321760215565
+      }
+    },
+    {
+      "file": "audio/explosion-424317.wav",
+      "id": "explosion",
+      "sha256": "ebba7ad06160ea9bfddae7533b747bc2fad8a5523c6fcad4364a1f83bb0cf587",
+      "bedFile": "audio/conversation-330847.wav",
+      "windows": 99,
+      "windowsSha256": "822d94e9590e0084c12305d879121c0fe92c114103d03307a54a1f93cbf4f0a2",
+      "r3": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 7510,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "r4": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 7510,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "B": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 7510,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "C": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 7510,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      }
+    },
+    {
+      "file": "audio/explosion-209772.wav",
+      "id": "explosion",
+      "sha256": "08738eee4725550fb207e8feca1e32411bd9ce49bcfd50070529e842e5490ea6",
+      "bedFile": "audio/conversation-67308.wav",
+      "windows": 35,
+      "windowsSha256": "abe15c2c919273db8ecb076ec387c7882be8286feef5f60bec3e29761501a048",
+      "r3": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 1180,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "r4": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 1180,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "B": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 1180,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "C": {
+        "id": "explosion",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 1180,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      }
+    },
+    {
+      "file": "audio/glass_break-330800.wav",
+      "id": "glass_break",
+      "sha256": "55e83ad27e2d78bc82bd1faa80ca3313e9b5e67c5a5d4db4bdce411a249782f1",
+      "bedFile": "audio/conversation-233261.wav",
+      "windows": 29,
+      "windowsSha256": "642ad4d02e5151b44a25034d392a943b0fff927628771ca725dd4bc817a67de5",
+      "r3": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 155,
+        "conventionalLeakMs": 155,
+        "eventMs": 530,
+        "atTargetMs": 375.1675065916065,
+        "reducedMs": 394.57562764728493
+      },
+      "r4": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 155,
+        "conventionalLeakMs": 155,
+        "eventMs": 530,
+        "atTargetMs": 375.1675065916065,
+        "reducedMs": 394.57562764728493
+      },
+      "B": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 155,
+        "conventionalLeakMs": 155,
+        "eventMs": 530,
+        "atTargetMs": 375.1675065916065,
+        "reducedMs": 394.57562764728493
+      },
+      "C": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 35,
+        "conventionalLeakMs": 35,
+        "eventMs": 530,
+        "atTargetMs": 495.8339332797189,
+        "reducedMs": 509.6968768909178
+      }
+    },
+    {
+      "file": "audio/glass_break-257642.wav",
+      "id": "glass_break",
+      "sha256": "0ace2d9dbd3cf5d19ba0b8dda8b5fb072986924ab09c954c4b0253d15907e726",
+      "bedFile": "audio/conversation-62479.wav",
+      "windows": 92,
+      "windowsSha256": "a1b2e6874b45e85c0ab533f36077733e3b6afed646a779c6d62ac6db13720296",
+      "r3": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 863,
+        "conventionalLeakMs": 863,
+        "eventMs": 6760,
+        "atTargetMs": 1613.1107706038079,
+        "reducedMs": 4020.7093988114907
+      },
+      "r4": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 3463,
+        "conventionalLeakMs": 3463,
+        "eventMs": 6760,
+        "atTargetMs": 1005.3545915883626,
+        "reducedMs": 2466.1395161351597
+      },
+      "B": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 1063,
+        "conventionalLeakMs": 1063,
+        "eventMs": 6760,
+        "atTargetMs": 1203.7140599635163,
+        "reducedMs": 3515.6837222379268
+      },
+      "C": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 1058,
+        "conventionalLeakMs": 1058,
+        "eventMs": 6760,
+        "atTargetMs": 721.2040403643296,
+        "reducedMs": 2516.021516692872
+      }
+    },
+    {
+      "file": "audio/glass_break-20133.wav",
+      "id": "glass_break",
+      "sha256": "c23b5c7a38efa8cccc6de83a8d12994c5079732f9e365a0bbf428d9d7927ec46",
+      "bedFile": "audio/conversation-90421.wav",
+      "windows": 56,
+      "windowsSha256": "e0d22b68d3ef0736003fe3163ebc1eac02cbab59be95b451c7b26aa1044f9e14",
+      "r3": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 217,
+        "conventionalLeakMs": 217,
+        "eventMs": 3154.75,
+        "atTargetMs": 1348.354893136537,
+        "reducedMs": 2199.5396308641493
+      },
+      "r4": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 217,
+        "conventionalLeakMs": 217,
+        "eventMs": 3154.75,
+        "atTargetMs": 1348.354893136537,
+        "reducedMs": 2199.5396308641493
+      },
+      "B": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 197,
+        "conventionalLeakMs": 197,
+        "eventMs": 3154.75,
+        "atTargetMs": 2437.633394876823,
+        "reducedMs": 2977.325627647285
+      },
+      "C": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 192,
+        "conventionalLeakMs": 192,
+        "eventMs": 3154.75,
+        "atTargetMs": 2448.5773924962823,
+        "reducedMs": 2977.446876890918
+      }
+    },
+    {
+      "file": "audio/glass_break-328611.wav",
+      "id": "glass_break",
+      "sha256": "817a548af2116d67ec26cd968ecb58192d3fafecb7e470dcd1a5f9a6f42d26a4",
+      "bedFile": "audio/conversation-67307.wav",
+      "windows": 95,
+      "windowsSha256": "9cc471aeba198c463462dafefa96eadd5d445919136d8a49975be95a9ccf027c",
+      "r3": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 394,
+        "conventionalLeakMs": 394,
+        "eventMs": 7080,
+        "atTargetMs": 1479.522399932359,
+        "reducedMs": 2350.11525871565
+      },
+      "r4": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 394,
+        "conventionalLeakMs": 394,
+        "eventMs": 7080,
+        "atTargetMs": 1479.522399932359,
+        "reducedMs": 2350.11525871565
+      },
+      "B": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 394,
+        "conventionalLeakMs": 394,
+        "eventMs": 7080,
+        "atTargetMs": 1479.522399932359,
+        "reducedMs": 2350.11525871565
+      },
+      "C": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 484,
+        "conventionalLeakMs": 484,
+        "eventMs": 7080,
+        "atTargetMs": 809.0213198246493,
+        "reducedMs": 1654.6608801077823
+      }
+    },
+    {
+      "file": "audio/glass_break-320167.wav",
+      "id": "glass_break",
+      "sha256": "cf513ed25980923ca24ef3d042e68bb284ea7d5bb26ae0cee7e60f9195ebc270",
+      "bedFile": "audio/conversation-233514.wav",
+      "windows": 52,
+      "windowsSha256": "a73da7ed6244eda8340abebed0ce3264d44bf75187a65170d288558475617953",
+      "r3": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 383,
+        "conventionalLeakMs": 383,
+        "eventMs": 2710,
+        "atTargetMs": 553.8514938283237,
+        "reducedMs": 1804.5394928162066
+      },
+      "r4": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 383,
+        "conventionalLeakMs": 383,
+        "eventMs": 2710,
+        "atTargetMs": 553.8514938283237,
+        "reducedMs": 1804.5394928162066
+      },
+      "B": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 383,
+        "conventionalLeakMs": 383,
+        "eventMs": 2710,
+        "atTargetMs": 553.8514938283237,
+        "reducedMs": 1804.5394928162066
+      },
+      "C": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 378,
+        "conventionalLeakMs": 378,
+        "eventMs": 2710,
+        "atTargetMs": 564.5725289105128,
+        "reducedMs": 1804.660879652431
+      }
+    },
+    {
+      "file": "audio/glass_break-245410.wav",
+      "id": "glass_break",
+      "sha256": "f64223a4628828ace8071ae2714800b0fa9b61febe02077efbfb678fb04e15e0",
+      "bedFile": "audio/conversation-62478.wav",
+      "windows": 52,
+      "windowsSha256": "351cb7b7c5f8b879b6b7122fe76821ea5b6af663ccd313c157818d160d8d3018",
+      "r3": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 645,
+        "conventionalLeakMs": 645,
+        "eventMs": 2758.3125,
+        "atTargetMs": 698.3548931365369,
+        "reducedMs": 1549.5396308641493
+      },
+      "r4": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 645,
+        "conventionalLeakMs": 645,
+        "eventMs": 2758.3125,
+        "atTargetMs": 698.3548931365369,
+        "reducedMs": 1549.5396308641493
+      },
+      "B": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 50,
+        "conventionalLeakMs": 50,
+        "eventMs": 2758.3125,
+        "atTargetMs": 1293.354893136537,
+        "reducedMs": 2144.5396308641493
+      },
+      "C": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 45,
+        "conventionalLeakMs": 45,
+        "eventMs": 2758.3125,
+        "atTargetMs": 1299.0213198246493,
+        "reducedMs": 2144.6608801077823
+      }
+    },
+    {
+      "file": "audio/glass_break-68654.wav",
+      "id": "glass_break",
+      "sha256": "a44dd029cdc7ba8f35570acd5a45a6c3be8f15d7594921211262b89eac76eb4b",
+      "bedFile": "audio/conversation-389993.wav",
+      "windows": 45,
+      "windowsSha256": "74b1f49b31e8c7ddebffd4d3df02493641134430e47feb2101a34134b1146653",
+      "r3": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 816,
+        "conventionalLeakMs": 816,
+        "eventMs": 2043.375,
+        "atTargetMs": 1227.5425065916065,
+        "reducedMs": 1246.9506276472848
+      },
+      "r4": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 816,
+        "conventionalLeakMs": 816,
+        "eventMs": 2043.375,
+        "atTargetMs": 1227.5425065916065,
+        "reducedMs": 1246.9506276472848
+      },
+      "B": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 796,
+        "conventionalLeakMs": 796,
+        "eventMs": 2043.375,
+        "atTargetMs": 1247.5425065916065,
+        "reducedMs": 1266.9506276472848
+      },
+      "C": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 791,
+        "conventionalLeakMs": 791,
+        "eventMs": 2043.375,
+        "atTargetMs": 1253.2089332797188,
+        "reducedMs": 1267.0718768909178
+      }
+    },
+    {
+      "file": "audio/glass_break-182896.wav",
+      "id": "glass_break",
+      "sha256": "b30afa07953bc8de8712d5d5f7494aa8cfaf0330121f534d10e7003f6531da34",
+      "bedFile": "audio/conversation-233514.wav",
+      "windows": 63,
+      "windowsSha256": "c7d4d95ba4a5716d10f87c760c6ab8927cd58b9b0066d8301c0508e7852fd6ed",
+      "r3": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 3890,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "r4": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 3890,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "B": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 3890,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "C": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 3890,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      }
+    },
+    {
+      "file": "audio/glass_break-382732.wav",
+      "id": "glass_break",
+      "sha256": "c5e0e76a7f5cf6d963524cc3ce5a355a434cee2692ea892ea0171e94d064d872",
+      "bedFile": "audio/conversation-90421.wav",
+      "windows": 37,
+      "windowsSha256": "844595221d96812aea188519d060afb6ee778caf457c33cec3b452f5ce6a2c38",
+      "r3": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 1150,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "r4": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 1150,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "B": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 1150,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "C": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 1150,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      }
+    },
+    {
+      "file": "audio/glass_break-177959.wav",
+      "id": "glass_break",
+      "sha256": "00b52fef525bb8df1780a51ed82d821609823d14cb7dae620cdabbda61e07dbf",
+      "bedFile": "audio/conversation-62479.wav",
+      "windows": 47,
+      "windowsSha256": "1a70e36581337eaba6040787f0b8a3a1042da9a6e75b444a33c1d24393af27ae",
+      "r3": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 2180,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "r4": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 2180,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "B": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 2180,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "C": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 46,
+        "conventionalLeakMs": 46,
+        "eventMs": 2180,
+        "atTargetMs": 1104.0213198246493,
+        "reducedMs": 1949.6608801077823
+      }
+    },
+    {
+      "file": "audio/glass_break-392319.wav",
+      "id": "glass_break",
+      "sha256": "264f53a8e44fcdbb5c9d1d41caf62dcbd97e7fce4b3dc520cf0023bc9bd031e2",
+      "bedFile": "audio/conversation-188058.wav",
+      "windows": 30,
+      "windowsSha256": "c2407b3c34a38d0d1c26927ce0ab9045c7dec142c40149489846c589e793a264",
+      "r3": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 660,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "r4": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 660,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "B": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 660,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "C": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 660,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      }
+    },
+    {
+      "file": "audio/glass_break-204777.wav",
+      "id": "glass_break",
+      "sha256": "a85f54d9a4abc1e9f9757a0dbade16c4c0a7a3314eded0dce1d4056aaaefc585",
+      "bedFile": "audio/conversation-62333.wav",
+      "windows": 199,
+      "windowsSha256": "999fdc2e259c564e226603d4259cb8e5e67a19b0b7d5e1e104598fa80197dec6",
+      "r3": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 278,
+        "conventionalLeakMs": 278,
+        "eventMs": 17590,
+        "atTargetMs": 10532.245486501506,
+        "reducedMs": 13630.836150884032
+      },
+      "r4": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 278,
+        "conventionalLeakMs": 278,
+        "eventMs": 17590,
+        "atTargetMs": 10123.444227310742,
+        "reducedMs": 13630.836150884032
+      },
+      "B": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 278,
+        "conventionalLeakMs": 278,
+        "eventMs": 17590,
+        "atTargetMs": 10532.245486501506,
+        "reducedMs": 13630.836150884032
+      },
+      "C": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 273,
+        "conventionalLeakMs": 273,
+        "eventMs": 17590,
+        "atTargetMs": 10176.775991134495,
+        "reducedMs": 13531.148108768039
+      }
+    },
+    {
+      "file": "audio/glass_break-336425.wav",
+      "id": "glass_break",
+      "sha256": "2e8b3522d568afdbcfe0c8fbd2358cb83eb5a279e6b0287e845d86c4362fd4e9",
+      "bedFile": "audio/conversation-238211.wav",
+      "windows": 57,
+      "windowsSha256": "6171734a637e6e1e02fa87f733036220544068a4ec7b6dd9953aaa38d1e3c2cc",
+      "r3": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 3220,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "r4": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 3220,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "B": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 3220,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "C": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 3220,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      }
+    },
+    {
+      "file": "audio/glass_break-378321.wav",
+      "id": "glass_break",
+      "sha256": "8b5c8865c2921ebd61f3a5caeaeee67a088f5d95bf0abb4f63bc6d4875aa02aa",
+      "bedFile": "audio/conversation-330847.wav",
+      "windows": 52,
+      "windowsSha256": "f3bfbd3c49f3db152c6f2d4660a179c1a7aa023962d7233ea728998e15ebbf03",
+      "r3": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 349,
+        "conventionalLeakMs": 349,
+        "eventMs": 2900,
+        "atTargetMs": 1193.9316908546896,
+        "reducedMs": 2334.5396308641493
+      },
+      "r4": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 349,
+        "conventionalLeakMs": 349,
+        "eventMs": 2900,
+        "atTargetMs": 1193.9316908546896,
+        "reducedMs": 2334.5396308641493
+      },
+      "B": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 339,
+        "conventionalLeakMs": 339,
+        "eventMs": 2900,
+        "atTargetMs": 1203.9316908546896,
+        "reducedMs": 2344.5396308641493
+      },
+      "C": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 334,
+        "conventionalLeakMs": 334,
+        "eventMs": 2900,
+        "atTargetMs": 1216.9689676490475,
+        "reducedMs": 2344.6608801077823
+      }
+    },
+    {
+      "file": "audio/glass_break-376462.wav",
+      "id": "glass_break",
+      "sha256": "f9ab5669b1f0e69e38292933db089e079ee85bb540d8b57fc726170fd63c1658",
+      "bedFile": "audio/conversation-62478.wav",
+      "windows": 76,
+      "windowsSha256": "531a2b3b370b2700bb0d2cc45730a4b9d93bf9f2c24b52751e0a96bc0d78a72b",
+      "r3": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 2093,
+        "conventionalLeakMs": 2093,
+        "eventMs": 5120,
+        "atTargetMs": 698.3548931365369,
+        "reducedMs": 1549.5396308641493
+      },
+      "r4": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 2193,
+        "conventionalLeakMs": 2193,
+        "eventMs": 5120,
+        "atTargetMs": 598.3548931365369,
+        "reducedMs": 1449.5396308641493
+      },
+      "B": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 2193,
+        "conventionalLeakMs": 2193,
+        "eventMs": 5120,
+        "atTargetMs": 598.3548931365369,
+        "reducedMs": 1449.5396308641493
+      },
+      "C": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 2188,
+        "conventionalLeakMs": 2188,
+        "eventMs": 5120,
+        "atTargetMs": 604.0213198246493,
+        "reducedMs": 1449.6608801077823
+      }
+    },
+    {
+      "file": "audio/glass_break-272489.wav",
+      "id": "glass_break",
+      "sha256": "ae28fd77c63a0f42ee21cf4f7e14a71684bcf16f9f877d71be5c44292f84e2ad",
+      "bedFile": "audio/conversation-67307.wav",
+      "windows": 41,
+      "windowsSha256": "cf8a41dd8dce3ab2e655070a4198476f73664e9fa6986bd3aa6ef3b094bae7dd",
+      "r3": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 266,
+        "conventionalLeakMs": 266,
+        "eventMs": 1580,
+        "atTargetMs": 898.3548931365369,
+        "reducedMs": 1333.5756276472848
+      },
+      "r4": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 466,
+        "conventionalLeakMs": 466,
+        "eventMs": 1580,
+        "atTargetMs": 698.3548931365369,
+        "reducedMs": 1133.5756276472848
+      },
+      "B": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 466,
+        "conventionalLeakMs": 466,
+        "eventMs": 1580,
+        "atTargetMs": 698.3548931365369,
+        "reducedMs": 1133.5756276472848
+      },
+      "C": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 461,
+        "conventionalLeakMs": 461,
+        "eventMs": 1580,
+        "atTargetMs": 704.0213198246493,
+        "reducedMs": 1133.6968768909178
+      }
+    },
+    {
+      "file": "audio/glass_break-141515.wav",
+      "id": "glass_break",
+      "sha256": "965a5401ce906b090d69b999443c0bad8b7528f4a3f10c27751c784ffc6f292f",
+      "bedFile": "audio/conversation-233261.wav",
+      "windows": 58,
+      "windowsSha256": "55b27bfa978bdfe122506ebdee5be94117e6441850e7265a8f1a4901679c2bac",
+      "r3": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 3470,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "r4": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 3470,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "B": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 115,
+        "conventionalLeakMs": 115,
+        "eventMs": 3470,
+        "atTargetMs": 1098.354893136537,
+        "reducedMs": 1964.119004178154
+      },
+      "C": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": 110,
+        "conventionalLeakMs": 110,
+        "eventMs": 3470,
+        "atTargetMs": 1104.8579285805965,
+        "reducedMs": 1964.3604324749285
+      }
+    },
+    {
+      "file": "audio/glass_break-209996.wav",
+      "id": "glass_break",
+      "sha256": "81ced9a8269550ad5cd09abe1e7df2f76142d31cd25042fb46a90f5171472524",
+      "bedFile": "audio/conversation-67308.wav",
+      "windows": 35,
+      "windowsSha256": "dbdedbb36066c9983b8b551ad320154c7f2b1d84ba33eb78fbceffa83770adba",
+      "r3": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 990,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "r4": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 990,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "B": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 990,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      },
+      "C": {
+        "id": "glass_break",
+        "onsetWet": 1,
+        "leakMs": null,
+        "conventionalLeakMs": null,
+        "eventMs": 990,
+        "atTargetMs": 0,
+        "reducedMs": 0
+      }
+    }
+  ]
+}

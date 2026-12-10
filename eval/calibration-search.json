@@ -1,0 +1,3664 @@
+{
+  "protocol": {
+    "protocol": "hush-release-v2-1",
+    "baselineCommit": "aa02cd324b318d5260c9a2f12e13219a5f0eabb7",
+    "testLabelSha256": "4574570f9c7ef0fde3b2576d6615f38a0a8e829a47f220530e9a5176a94e5c67",
+    "reduceLevel": 0.15,
+    "tickMs": 5,
+    "maxClassFalsePer10Min": 0.5,
+    "medMin": 0,
+    "medMax": 1,
+    "guardGrid": {
+      "riseDb": [
+        12,
+        18,
+        24,
+        30
+      ],
+      "hfRatio": [
+        0.15,
+        0.35,
+        0.55,
+        0.75
+      ],
+      "minDbfs": [
+        -36,
+        -30,
+        -24,
+        -18
+      ]
+    },
+    "guardPreference": "Prefer dev A3 <= 2.0. Within feasible settings maximize number of A4 events reaching level+0.05 in 150 ms; then minimize all-event A4 median (misses last), then minimize A3 rate. If none feasible minimize A3 first. Remaining ties prefer closest grid steps to [12,0.35,-30], then declared order.",
+    "thresholdPreference": "Within [0,1], evaluate every distinct dev decision regime for each rule (observed negative-window and positive-max boundaries, equality included), using classifier-only audible episodes. Maximize class recall subject to the cap; ties minimize false episode count then prefer thresholds in [0.05,0.90] to keep sensitivity tiers ordered, then take least restrictive threshold. If no feasible threshold exists abort calibration and report impossibility.",
+    "overrunDecision": "Same annotated dev positives, baseline engine/old guard/Med=0.45/hold=250 with hop 250 vs hop 100 ms. If sample-pooled mean overrun for hop-only 100 ms exceeds 700 ms, enable nominal detection-end compensation of 500 ms. No backdating actual gain. Count already recovered as 0; exclude no attenuation and right-censored recoveries and report n.",
+    "guardOnMetrics": "All eight rules for negative episodes (count crossing below gain 0.95 from at least 0.95). On positive clips enable just the labeled rule; the guard arms only for selected transient classes. Report clip-level recall from any overlapping classifier window independently of gain. Leak endpoints use selected target + 0.05 before labeled offset, missed endpoints rank infinite.",
+    "testPolicy": "Single inference pass at the frozen revision over original 100 WAVs. Replay the cached results with guard on/off. Apply only the predeclared A3 default-off fallback. No rerun for default-off packaging or any threshold/parameter decision."
+  },
+  "classSearch": {
+    "scream": {
+      "selected": {
+        "threshold": 0.05,
+        "hits": 10,
+        "positiveClips": 10,
+        "recall": 1,
+        "episodes": 0,
+        "per10min": 0,
+        "negativeMs": 1440000
+      },
+      "curve": [
+        {
+          "threshold": 0,
+          "hits": 10,
+          "episodes": 24,
+          "per10min": 10,
+          "feasible": false
+        },
+        {
+          "threshold": 5e-324,
+          "hits": 10,
+          "episodes": 51,
+          "per10min": 21.25,
+          "feasible": false
+        },
+        {
+          "threshold": 0.00390625,
+          "hits": 10,
+          "episodes": 51,
+          "per10min": 21.25,
+          "feasible": false
+        },
+        {
+          "threshold": 0.003906250000000001,
+          "hits": 10,
+          "episodes": 13,
+          "per10min": 5.416666666666667,
+          "feasible": false
+        },
+        {
+          "threshold": 0.0078125,
+          "hits": 10,
+          "episodes": 13,
+          "per10min": 5.416666666666667,
+          "feasible": false
+        },
+        {
+          "threshold": 0.007812500000000002,
+          "hits": 10,
+          "episodes": 5,
+          "per10min": 2.0833333333333335,
+          "feasible": false
+        },
+        {
+          "threshold": 0.01171875,
+          "hits": 10,
+          "episodes": 5,
+          "per10min": 2.0833333333333335,
+          "feasible": false
+        },
+        {
+          "threshold": 0.011718750000000002,
+          "hits": 10,
+          "episodes": 4,
+          "per10min": 1.6666666666666667,
+          "feasible": false
+        },
+        {
+          "threshold": 0.015625,
+          "hits": 10,
+          "episodes": 4,
+          "per10min": 1.6666666666666667,
+          "feasible": false
+        },
+        {
+          "threshold": 0.015625000000000003,
+          "hits": 10,
+          "episodes": 3,
+          "per10min": 1.25,
+          "feasible": false
+        },
+        {
+          "threshold": 0.01953125,
+          "hits": 10,
+          "episodes": 3,
+          "per10min": 1.25,
+          "feasible": false
+        },
+        {
+          "threshold": 0.019531250000000003,
+          "hits": 10,
+          "episodes": 1,
+          "per10min": 0.4166666666666667,
+          "feasible": true
+        },
+        {
+          "threshold": 0.04296875,
+          "hits": 10,
+          "episodes": 1,
+          "per10min": 0.4166666666666667,
+          "feasible": true
+        },
+        {
+          "threshold": 0.04296875000000001,
+          "hits": 10,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.05,
+          "hits": 10,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.19921875,
+          "hits": 10,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.19921875000000003,
+          "hits": 9,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.33203125,
+          "hits": 9,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.33203125000000006,
+          "hits": 8,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.4140625,
+          "hits": 8,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.41406250000000006,
+          "hits": 6,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.66796875,
+          "hits": 6,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.6679687500000001,
+          "hits": 5,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.73828125,
+          "hits": 5,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.7382812500000001,
+          "hits": 1,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.890625,
+          "hits": 1,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.8906250000000001,
+          "hits": 0,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.9,
+          "hits": 0,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 1,
+          "hits": 0,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        }
+      ]
+    },
+    "gunshot": {
+      "selected": {
+        "threshold": 0.26171875000000006,
+        "hits": 9,
+        "positiveClips": 10,
+        "recall": 0.9,
+        "episodes": 0,
+        "per10min": 0,
+        "negativeMs": 1440000
+      },
+      "curve": [
+        {
+          "threshold": 0,
+          "hits": 10,
+          "episodes": 24,
+          "per10min": 10,
+          "feasible": false
+        },
+        {
+          "threshold": 5e-324,
+          "hits": 10,
+          "episodes": 54,
+          "per10min": 22.5,
+          "feasible": false
+        },
+        {
+          "threshold": 0.00390625,
+          "hits": 10,
+          "episodes": 54,
+          "per10min": 22.5,
+          "feasible": false
+        },
+        {
+          "threshold": 0.003906250000000001,
+          "hits": 10,
+          "episodes": 26,
+          "per10min": 10.833333333333334,
+          "feasible": false
+        },
+        {
+          "threshold": 0.0078125,
+          "hits": 10,
+          "episodes": 26,
+          "per10min": 10.833333333333334,
+          "feasible": false
+        },
+        {
+          "threshold": 0.007812500000000002,
+          "hits": 10,
+          "episodes": 30,
+          "per10min": 12.5,
+          "feasible": false
+        },
+        {
+          "threshold": 0.01171875,
+          "hits": 10,
+          "episodes": 30,
+          "per10min": 12.5,
+          "feasible": false
+        },
+        {
+          "threshold": 0.011718750000000002,
+          "hits": 10,
+          "episodes": 28,
+          "per10min": 11.666666666666666,
+          "feasible": false
+        },
+        {
+          "threshold": 0.015625,
+          "hits": 10,
+          "episodes": 28,
+          "per10min": 11.666666666666666,
+          "feasible": false
+        },
+        {
+          "threshold": 0.015625000000000003,
+          "hits": 10,
+          "episodes": 30,
+          "per10min": 12.5,
+          "feasible": false
+        },
+        {
+          "threshold": 0.01953125,
+          "hits": 10,
+          "episodes": 30,
+          "per10min": 12.5,
+          "feasible": false
+        },
+        {
+          "threshold": 0.019531250000000003,
+          "hits": 10,
+          "episodes": 24,
+          "per10min": 10,
+          "feasible": false
+        },
+        {
+          "threshold": 0.03125,
+          "hits": 10,
+          "episodes": 24,
+          "per10min": 10,
+          "feasible": false
+        },
+        {
+          "threshold": 0.03125000000000001,
+          "hits": 10,
+          "episodes": 17,
+          "per10min": 7.083333333333333,
+          "feasible": false
+        },
+        {
+          "threshold": 0.04296875,
+          "hits": 10,
+          "episodes": 17,
+          "per10min": 7.083333333333333,
+          "feasible": false
+        },
+        {
+          "threshold": 0.04296875000000001,
+          "hits": 10,
+          "episodes": 13,
+          "per10min": 5.416666666666667,
+          "feasible": false
+        },
+        {
+          "threshold": 0.05,
+          "hits": 10,
+          "episodes": 13,
+          "per10min": 5.416666666666667,
+          "feasible": false
+        },
+        {
+          "threshold": 0.05859375,
+          "hits": 10,
+          "episodes": 13,
+          "per10min": 5.416666666666667,
+          "feasible": false
+        },
+        {
+          "threshold": 0.05859375000000001,
+          "hits": 10,
+          "episodes": 9,
+          "per10min": 3.75,
+          "feasible": false
+        },
+        {
+          "threshold": 0.08203125,
+          "hits": 10,
+          "episodes": 9,
+          "per10min": 3.75,
+          "feasible": false
+        },
+        {
+          "threshold": 0.08203125000000001,
+          "hits": 9,
+          "episodes": 5,
+          "per10min": 2.0833333333333335,
+          "feasible": false
+        },
+        {
+          "threshold": 0.109375,
+          "hits": 9,
+          "episodes": 5,
+          "per10min": 2.0833333333333335,
+          "feasible": false
+        },
+        {
+          "threshold": 0.10937500000000001,
+          "hits": 9,
+          "episodes": 2,
+          "per10min": 0.8333333333333334,
+          "feasible": false
+        },
+        {
+          "threshold": 0.1484375,
+          "hits": 9,
+          "episodes": 2,
+          "per10min": 0.8333333333333334,
+          "feasible": false
+        },
+        {
+          "threshold": 0.14843750000000003,
+          "hits": 9,
+          "episodes": 1,
+          "per10min": 0.4166666666666667,
+          "feasible": true
+        },
+        {
+          "threshold": 0.26171875,
+          "hits": 9,
+          "episodes": 1,
+          "per10min": 0.4166666666666667,
+          "feasible": true
+        },
+        {
+          "threshold": 0.26171875000000006,
+          "hits": 9,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.33203125,
+          "hits": 9,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.33203125000000006,
+          "hits": 8,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.5,
+          "hits": 8,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.5000000000000001,
+          "hits": 7,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.66796875,
+          "hits": 7,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.6679687500000001,
+          "hits": 5,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.73828125,
+          "hits": 5,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.7382812500000001,
+          "hits": 4,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.80078125,
+          "hits": 4,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.8007812500000001,
+          "hits": 3,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.8515625,
+          "hits": 3,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.8515625000000001,
+          "hits": 2,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.9,
+          "hits": 2,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.91796875,
+          "hits": 2,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.9179687500000001,
+          "hits": 1,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.94140625,
+          "hits": 1,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.9414062500000001,
+          "hits": 0,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 1,
+          "hits": 0,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        }
+      ]
+    },
+    "explosion": {
+      "selected": {
+        "threshold": 0.19921875000000003,
+        "hits": 8,
+        "positiveClips": 10,
+        "recall": 0.8,
+        "episodes": 0,
+        "per10min": 0,
+        "negativeMs": 1440000
+      },
+      "curve": [
+        {
+          "threshold": 0,
+          "hits": 10,
+          "episodes": 24,
+          "per10min": 10,
+          "feasible": false
+        },
+        {
+          "threshold": 5e-324,
+          "hits": 10,
+          "episodes": 89,
+          "per10min": 37.083333333333336,
+          "feasible": false
+        },
+        {
+          "threshold": 0.00390625,
+          "hits": 10,
+          "episodes": 89,
+          "per10min": 37.083333333333336,
+          "feasible": false
+        },
+        {
+          "threshold": 0.003906250000000001,
+          "hits": 10,
+          "episodes": 30,
+          "per10min": 12.5,
+          "feasible": false
+        },
+        {
+          "threshold": 0.0078125,
+          "hits": 10,
+          "episodes": 30,
+          "per10min": 12.5,
+          "feasible": false
+        },
+        {
+          "threshold": 0.007812500000000002,
+          "hits": 10,
+          "episodes": 24,
+          "per10min": 10,
+          "feasible": false
+        },
+        {
+          "threshold": 0.01171875,
+          "hits": 10,
+          "episodes": 24,
+          "per10min": 10,
+          "feasible": false
+        },
+        {
+          "threshold": 0.011718750000000002,
+          "hits": 10,
+          "episodes": 27,
+          "per10min": 11.25,
+          "feasible": false
+        },
+        {
+          "threshold": 0.015625,
+          "hits": 10,
+          "episodes": 27,
+          "per10min": 11.25,
+          "feasible": false
+        },
+        {
+          "threshold": 0.015625000000000003,
+          "hits": 10,
+          "episodes": 26,
+          "per10min": 10.833333333333334,
+          "feasible": false
+        },
+        {
+          "threshold": 0.01953125,
+          "hits": 10,
+          "episodes": 26,
+          "per10min": 10.833333333333334,
+          "feasible": false
+        },
+        {
+          "threshold": 0.019531250000000003,
+          "hits": 9,
+          "episodes": 23,
+          "per10min": 9.583333333333334,
+          "feasible": false
+        },
+        {
+          "threshold": 0.03125,
+          "hits": 9,
+          "episodes": 23,
+          "per10min": 9.583333333333334,
+          "feasible": false
+        },
+        {
+          "threshold": 0.03125000000000001,
+          "hits": 8,
+          "episodes": 18,
+          "per10min": 7.5,
+          "feasible": false
+        },
+        {
+          "threshold": 0.04296875,
+          "hits": 8,
+          "episodes": 18,
+          "per10min": 7.5,
+          "feasible": false
+        },
+        {
+          "threshold": 0.04296875000000001,
+          "hits": 8,
+          "episodes": 14,
+          "per10min": 5.833333333333333,
+          "feasible": false
+        },
+        {
+          "threshold": 0.05,
+          "hits": 8,
+          "episodes": 14,
+          "per10min": 5.833333333333333,
+          "feasible": false
+        },
+        {
+          "threshold": 0.05859375,
+          "hits": 8,
+          "episodes": 14,
+          "per10min": 5.833333333333333,
+          "feasible": false
+        },
+        {
+          "threshold": 0.05859375000000001,
+          "hits": 8,
+          "episodes": 8,
+          "per10min": 3.3333333333333335,
+          "feasible": false
+        },
+        {
+          "threshold": 0.08203125,
+          "hits": 8,
+          "episodes": 8,
+          "per10min": 3.3333333333333335,
+          "feasible": false
+        },
+        {
+          "threshold": 0.08203125000000001,
+          "hits": 8,
+          "episodes": 5,
+          "per10min": 2.0833333333333335,
+          "feasible": false
+        },
+        {
+          "threshold": 0.109375,
+          "hits": 8,
+          "episodes": 5,
+          "per10min": 2.0833333333333335,
+          "feasible": false
+        },
+        {
+          "threshold": 0.10937500000000001,
+          "hits": 8,
+          "episodes": 3,
+          "per10min": 1.25,
+          "feasible": false
+        },
+        {
+          "threshold": 0.1484375,
+          "hits": 8,
+          "episodes": 3,
+          "per10min": 1.25,
+          "feasible": false
+        },
+        {
+          "threshold": 0.14843750000000003,
+          "hits": 8,
+          "episodes": 1,
+          "per10min": 0.4166666666666667,
+          "feasible": true
+        },
+        {
+          "threshold": 0.19921875,
+          "hits": 8,
+          "episodes": 1,
+          "per10min": 0.4166666666666667,
+          "feasible": true
+        },
+        {
+          "threshold": 0.19921875000000003,
+          "hits": 8,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.5,
+          "hits": 8,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.5000000000000001,
+          "hits": 6,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.80078125,
+          "hits": 6,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.8007812500000001,
+          "hits": 5,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.8515625,
+          "hits": 5,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.8515625000000001,
+          "hits": 4,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.890625,
+          "hits": 4,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.8906250000000001,
+          "hits": 3,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.9,
+          "hits": 3,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.91796875,
+          "hits": 3,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.9179687500000001,
+          "hits": 2,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.94140625,
+          "hits": 2,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.9414062500000001,
+          "hits": 0,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 1,
+          "hits": 0,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        }
+      ]
+    },
+    "chewing": {
+      "selected": {
+        "threshold": 0.14843750000000003,
+        "hits": 9,
+        "positiveClips": 10,
+        "recall": 0.9,
+        "episodes": 0,
+        "per10min": 0,
+        "negativeMs": 1440000
+      },
+      "curve": [
+        {
+          "threshold": 0,
+          "hits": 10,
+          "episodes": 24,
+          "per10min": 10,
+          "feasible": false
+        },
+        {
+          "threshold": 5e-324,
+          "hits": 10,
+          "episodes": 47,
+          "per10min": 19.583333333333332,
+          "feasible": false
+        },
+        {
+          "threshold": 0.00390625,
+          "hits": 10,
+          "episodes": 47,
+          "per10min": 19.583333333333332,
+          "feasible": false
+        },
+        {
+          "threshold": 0.003906250000000001,
+          "hits": 10,
+          "episodes": 37,
+          "per10min": 15.416666666666666,
+          "feasible": false
+        },
+        {
+          "threshold": 0.0078125,
+          "hits": 10,
+          "episodes": 37,
+          "per10min": 15.416666666666666,
+          "feasible": false
+        },
+        {
+          "threshold": 0.007812500000000002,
+          "hits": 10,
+          "episodes": 28,
+          "per10min": 11.666666666666666,
+          "feasible": false
+        },
+        {
+          "threshold": 0.01171875,
+          "hits": 10,
+          "episodes": 28,
+          "per10min": 11.666666666666666,
+          "feasible": false
+        },
+        {
+          "threshold": 0.011718750000000002,
+          "hits": 10,
+          "episodes": 22,
+          "per10min": 9.166666666666666,
+          "feasible": false
+        },
+        {
+          "threshold": 0.015625,
+          "hits": 10,
+          "episodes": 22,
+          "per10min": 9.166666666666666,
+          "feasible": false
+        },
+        {
+          "threshold": 0.015625000000000003,
+          "hits": 10,
+          "episodes": 17,
+          "per10min": 7.083333333333333,
+          "feasible": false
+        },
+        {
+          "threshold": 0.01953125,
+          "hits": 10,
+          "episodes": 17,
+          "per10min": 7.083333333333333,
+          "feasible": false
+        },
+        {
+          "threshold": 0.019531250000000003,
+          "hits": 10,
+          "episodes": 10,
+          "per10min": 4.166666666666667,
+          "feasible": false
+        },
+        {
+          "threshold": 0.03125,
+          "hits": 10,
+          "episodes": 10,
+          "per10min": 4.166666666666667,
+          "feasible": false
+        },
+        {
+          "threshold": 0.03125000000000001,
+          "hits": 10,
+          "episodes": 7,
+          "per10min": 2.9166666666666665,
+          "feasible": false
+        },
+        {
+          "threshold": 0.04296875,
+          "hits": 10,
+          "episodes": 7,
+          "per10min": 2.9166666666666665,
+          "feasible": false
+        },
+        {
+          "threshold": 0.04296875000000001,
+          "hits": 10,
+          "episodes": 5,
+          "per10min": 2.0833333333333335,
+          "feasible": false
+        },
+        {
+          "threshold": 0.05,
+          "hits": 10,
+          "episodes": 5,
+          "per10min": 2.0833333333333335,
+          "feasible": false
+        },
+        {
+          "threshold": 0.05859375,
+          "hits": 10,
+          "episodes": 5,
+          "per10min": 2.0833333333333335,
+          "feasible": false
+        },
+        {
+          "threshold": 0.05859375000000001,
+          "hits": 10,
+          "episodes": 4,
+          "per10min": 1.6666666666666667,
+          "feasible": false
+        },
+        {
+          "threshold": 0.08203125,
+          "hits": 10,
+          "episodes": 4,
+          "per10min": 1.6666666666666667,
+          "feasible": false
+        },
+        {
+          "threshold": 0.08203125000000001,
+          "hits": 10,
+          "episodes": 3,
+          "per10min": 1.25,
+          "feasible": false
+        },
+        {
+          "threshold": 0.109375,
+          "hits": 10,
+          "episodes": 3,
+          "per10min": 1.25,
+          "feasible": false
+        },
+        {
+          "threshold": 0.10937500000000001,
+          "hits": 10,
+          "episodes": 2,
+          "per10min": 0.8333333333333334,
+          "feasible": false
+        },
+        {
+          "threshold": 0.1484375,
+          "hits": 10,
+          "episodes": 2,
+          "per10min": 0.8333333333333334,
+          "feasible": false
+        },
+        {
+          "threshold": 0.14843750000000003,
+          "hits": 9,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.5,
+          "hits": 9,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.5000000000000001,
+          "hits": 8,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.73828125,
+          "hits": 8,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.7382812500000001,
+          "hits": 7,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.80078125,
+          "hits": 7,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.8007812500000001,
+          "hits": 5,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.8515625,
+          "hits": 5,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.8515625000000001,
+          "hits": 4,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.890625,
+          "hits": 4,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.8906250000000001,
+          "hits": 3,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.9,
+          "hits": 3,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.94140625,
+          "hits": 3,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.9414062500000001,
+          "hits": 2,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.95703125,
+          "hits": 2,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.9570312500000001,
+          "hits": 1,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.96875,
+          "hits": 1,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.9687500000000001,
+          "hits": 0,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 1,
+          "hits": 0,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        }
+      ]
+    },
+    "dog_bark": {
+      "selected": {
+        "threshold": 0.14843750000000003,
+        "hits": 10,
+        "positiveClips": 10,
+        "recall": 1,
+        "episodes": 0,
+        "per10min": 0,
+        "negativeMs": 1440000
+      },
+      "curve": [
+        {
+          "threshold": 0,
+          "hits": 10,
+          "episodes": 24,
+          "per10min": 10,
+          "feasible": false
+        },
+        {
+          "threshold": 5e-324,
+          "hits": 10,
+          "episodes": 121,
+          "per10min": 50.416666666666664,
+          "feasible": false
+        },
+        {
+          "threshold": 0.00390625,
+          "hits": 10,
+          "episodes": 121,
+          "per10min": 50.416666666666664,
+          "feasible": false
+        },
+        {
+          "threshold": 0.003906250000000001,
+          "hits": 10,
+          "episodes": 67,
+          "per10min": 27.916666666666668,
+          "feasible": false
+        },
+        {
+          "threshold": 0.0078125,
+          "hits": 10,
+          "episodes": 67,
+          "per10min": 27.916666666666668,
+          "feasible": false
+        },
+        {
+          "threshold": 0.007812500000000002,
+          "hits": 10,
+          "episodes": 45,
+          "per10min": 18.75,
+          "feasible": false
+        },
+        {
+          "threshold": 0.01171875,
+          "hits": 10,
+          "episodes": 45,
+          "per10min": 18.75,
+          "feasible": false
+        },
+        {
+          "threshold": 0.011718750000000002,
+          "hits": 10,
+          "episodes": 25,
+          "per10min": 10.416666666666666,
+          "feasible": false
+        },
+        {
+          "threshold": 0.015625,
+          "hits": 10,
+          "episodes": 25,
+          "per10min": 10.416666666666666,
+          "feasible": false
+        },
+        {
+          "threshold": 0.015625000000000003,
+          "hits": 10,
+          "episodes": 18,
+          "per10min": 7.5,
+          "feasible": false
+        },
+        {
+          "threshold": 0.01953125,
+          "hits": 10,
+          "episodes": 18,
+          "per10min": 7.5,
+          "feasible": false
+        },
+        {
+          "threshold": 0.019531250000000003,
+          "hits": 10,
+          "episodes": 12,
+          "per10min": 5,
+          "feasible": false
+        },
+        {
+          "threshold": 0.03125,
+          "hits": 10,
+          "episodes": 12,
+          "per10min": 5,
+          "feasible": false
+        },
+        {
+          "threshold": 0.03125000000000001,
+          "hits": 10,
+          "episodes": 8,
+          "per10min": 3.3333333333333335,
+          "feasible": false
+        },
+        {
+          "threshold": 0.04296875,
+          "hits": 10,
+          "episodes": 8,
+          "per10min": 3.3333333333333335,
+          "feasible": false
+        },
+        {
+          "threshold": 0.04296875000000001,
+          "hits": 10,
+          "episodes": 8,
+          "per10min": 3.3333333333333335,
+          "feasible": false
+        },
+        {
+          "threshold": 0.05,
+          "hits": 10,
+          "episodes": 8,
+          "per10min": 3.3333333333333335,
+          "feasible": false
+        },
+        {
+          "threshold": 0.05859375,
+          "hits": 10,
+          "episodes": 8,
+          "per10min": 3.3333333333333335,
+          "feasible": false
+        },
+        {
+          "threshold": 0.05859375000000001,
+          "hits": 10,
+          "episodes": 4,
+          "per10min": 1.6666666666666667,
+          "feasible": false
+        },
+        {
+          "threshold": 0.08203125,
+          "hits": 10,
+          "episodes": 4,
+          "per10min": 1.6666666666666667,
+          "feasible": false
+        },
+        {
+          "threshold": 0.08203125000000001,
+          "hits": 10,
+          "episodes": 1,
+          "per10min": 0.4166666666666667,
+          "feasible": true
+        },
+        {
+          "threshold": 0.109375,
+          "hits": 10,
+          "episodes": 1,
+          "per10min": 0.4166666666666667,
+          "feasible": true
+        },
+        {
+          "threshold": 0.10937500000000001,
+          "hits": 10,
+          "episodes": 1,
+          "per10min": 0.4166666666666667,
+          "feasible": true
+        },
+        {
+          "threshold": 0.1484375,
+          "hits": 10,
+          "episodes": 1,
+          "per10min": 0.4166666666666667,
+          "feasible": true
+        },
+        {
+          "threshold": 0.14843750000000003,
+          "hits": 10,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.73828125,
+          "hits": 10,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.7382812500000001,
+          "hits": 9,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.9,
+          "hits": 9,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.91796875,
+          "hits": 9,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.9179687500000001,
+          "hits": 5,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.95703125,
+          "hits": 5,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.9570312500000001,
+          "hits": 4,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.96875,
+          "hits": 4,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.9687500000000001,
+          "hits": 3,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.98046875,
+          "hits": 3,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.9804687500000001,
+          "hits": 1,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.984375,
+          "hits": 1,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.9843750000000001,
+          "hits": 0,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 1,
+          "hits": 0,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        }
+      ]
+    },
+    "siren": {
+      "selected": {
+        "threshold": 0.10937500000000001,
+        "hits": 10,
+        "positiveClips": 10,
+        "recall": 1,
+        "episodes": 0,
+        "per10min": 0,
+        "negativeMs": 1440000
+      },
+      "curve": [
+        {
+          "threshold": 0,
+          "hits": 10,
+          "episodes": 24,
+          "per10min": 10,
+          "feasible": false
+        },
+        {
+          "threshold": 5e-324,
+          "hits": 10,
+          "episodes": 28,
+          "per10min": 11.666666666666666,
+          "feasible": false
+        },
+        {
+          "threshold": 0.00390625,
+          "hits": 10,
+          "episodes": 28,
+          "per10min": 11.666666666666666,
+          "feasible": false
+        },
+        {
+          "threshold": 0.003906250000000001,
+          "hits": 10,
+          "episodes": 10,
+          "per10min": 4.166666666666667,
+          "feasible": false
+        },
+        {
+          "threshold": 0.0078125,
+          "hits": 10,
+          "episodes": 10,
+          "per10min": 4.166666666666667,
+          "feasible": false
+        },
+        {
+          "threshold": 0.007812500000000002,
+          "hits": 10,
+          "episodes": 9,
+          "per10min": 3.75,
+          "feasible": false
+        },
+        {
+          "threshold": 0.01171875,
+          "hits": 10,
+          "episodes": 9,
+          "per10min": 3.75,
+          "feasible": false
+        },
+        {
+          "threshold": 0.011718750000000002,
+          "hits": 10,
+          "episodes": 6,
+          "per10min": 2.5,
+          "feasible": false
+        },
+        {
+          "threshold": 0.015625,
+          "hits": 10,
+          "episodes": 6,
+          "per10min": 2.5,
+          "feasible": false
+        },
+        {
+          "threshold": 0.015625000000000003,
+          "hits": 10,
+          "episodes": 4,
+          "per10min": 1.6666666666666667,
+          "feasible": false
+        },
+        {
+          "threshold": 0.01953125,
+          "hits": 10,
+          "episodes": 4,
+          "per10min": 1.6666666666666667,
+          "feasible": false
+        },
+        {
+          "threshold": 0.019531250000000003,
+          "hits": 10,
+          "episodes": 4,
+          "per10min": 1.6666666666666667,
+          "feasible": false
+        },
+        {
+          "threshold": 0.03125,
+          "hits": 10,
+          "episodes": 4,
+          "per10min": 1.6666666666666667,
+          "feasible": false
+        },
+        {
+          "threshold": 0.03125000000000001,
+          "hits": 10,
+          "episodes": 3,
+          "per10min": 1.25,
+          "feasible": false
+        },
+        {
+          "threshold": 0.04296875,
+          "hits": 10,
+          "episodes": 3,
+          "per10min": 1.25,
+          "feasible": false
+        },
+        {
+          "threshold": 0.04296875000000001,
+          "hits": 10,
+          "episodes": 3,
+          "per10min": 1.25,
+          "feasible": false
+        },
+        {
+          "threshold": 0.05,
+          "hits": 10,
+          "episodes": 3,
+          "per10min": 1.25,
+          "feasible": false
+        },
+        {
+          "threshold": 0.05859375,
+          "hits": 10,
+          "episodes": 3,
+          "per10min": 1.25,
+          "feasible": false
+        },
+        {
+          "threshold": 0.05859375000000001,
+          "hits": 10,
+          "episodes": 2,
+          "per10min": 0.8333333333333334,
+          "feasible": false
+        },
+        {
+          "threshold": 0.08203125,
+          "hits": 10,
+          "episodes": 2,
+          "per10min": 0.8333333333333334,
+          "feasible": false
+        },
+        {
+          "threshold": 0.08203125000000001,
+          "hits": 10,
+          "episodes": 1,
+          "per10min": 0.4166666666666667,
+          "feasible": true
+        },
+        {
+          "threshold": 0.109375,
+          "hits": 10,
+          "episodes": 1,
+          "per10min": 0.4166666666666667,
+          "feasible": true
+        },
+        {
+          "threshold": 0.10937500000000001,
+          "hits": 10,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.33203125,
+          "hits": 10,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.33203125000000006,
+          "hits": 9,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.5,
+          "hits": 9,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.5000000000000001,
+          "hits": 8,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.66796875,
+          "hits": 8,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.6679687500000001,
+          "hits": 6,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.73828125,
+          "hits": 6,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.7382812500000001,
+          "hits": 5,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.80078125,
+          "hits": 5,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.8007812500000001,
+          "hits": 3,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.8515625,
+          "hits": 3,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.8515625000000001,
+          "hits": 2,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.9,
+          "hits": 2,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.99609375,
+          "hits": 2,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.9960937500000001,
+          "hits": 0,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 1,
+          "hits": 0,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        }
+      ]
+    },
+    "baby_cry": {
+      "selected": {
+        "threshold": 0.05,
+        "hits": 10,
+        "positiveClips": 10,
+        "recall": 1,
+        "episodes": 0,
+        "per10min": 0,
+        "negativeMs": 1440000
+      },
+      "curve": [
+        {
+          "threshold": 0,
+          "hits": 10,
+          "episodes": 24,
+          "per10min": 10,
+          "feasible": false
+        },
+        {
+          "threshold": 5e-324,
+          "hits": 10,
+          "episodes": 37,
+          "per10min": 15.416666666666666,
+          "feasible": false
+        },
+        {
+          "threshold": 0.00390625,
+          "hits": 10,
+          "episodes": 37,
+          "per10min": 15.416666666666666,
+          "feasible": false
+        },
+        {
+          "threshold": 0.003906250000000001,
+          "hits": 10,
+          "episodes": 6,
+          "per10min": 2.5,
+          "feasible": false
+        },
+        {
+          "threshold": 0.0078125,
+          "hits": 10,
+          "episodes": 6,
+          "per10min": 2.5,
+          "feasible": false
+        },
+        {
+          "threshold": 0.007812500000000002,
+          "hits": 10,
+          "episodes": 3,
+          "per10min": 1.25,
+          "feasible": false
+        },
+        {
+          "threshold": 0.01171875,
+          "hits": 10,
+          "episodes": 3,
+          "per10min": 1.25,
+          "feasible": false
+        },
+        {
+          "threshold": 0.011718750000000002,
+          "hits": 10,
+          "episodes": 1,
+          "per10min": 0.4166666666666667,
+          "feasible": true
+        },
+        {
+          "threshold": 0.015625,
+          "hits": 10,
+          "episodes": 1,
+          "per10min": 0.4166666666666667,
+          "feasible": true
+        },
+        {
+          "threshold": 0.015625000000000003,
+          "hits": 10,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.05,
+          "hits": 10,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.1484375,
+          "hits": 10,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.14843750000000003,
+          "hits": 9,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.5,
+          "hits": 9,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.5000000000000001,
+          "hits": 8,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.80078125,
+          "hits": 8,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.8007812500000001,
+          "hits": 7,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.9,
+          "hits": 7,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.91796875,
+          "hits": 7,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.9179687500000001,
+          "hits": 5,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.98046875,
+          "hits": 5,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.9804687500000001,
+          "hits": 4,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.984375,
+          "hits": 4,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.9843750000000001,
+          "hits": 3,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.98828125,
+          "hits": 3,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.9882812500000001,
+          "hits": 2,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.9921875,
+          "hits": 2,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.9921875000000001,
+          "hits": 1,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.99609375,
+          "hits": 1,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.9960937500000001,
+          "hits": 0,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 1,
+          "hits": 0,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        }
+      ]
+    },
+    "glass_break": {
+      "selected": {
+        "threshold": 0.14843750000000003,
+        "hits": 9,
+        "positiveClips": 10,
+        "recall": 0.9,
+        "episodes": 0,
+        "per10min": 0,
+        "negativeMs": 1440000
+      },
+      "curve": [
+        {
+          "threshold": 0,
+          "hits": 10,
+          "episodes": 24,
+          "per10min": 10,
+          "feasible": false
+        },
+        {
+          "threshold": 5e-324,
+          "hits": 10,
+          "episodes": 87,
+          "per10min": 36.25,
+          "feasible": false
+        },
+        {
+          "threshold": 0.00390625,
+          "hits": 10,
+          "episodes": 87,
+          "per10min": 36.25,
+          "feasible": false
+        },
+        {
+          "threshold": 0.003906250000000001,
+          "hits": 10,
+          "episodes": 42,
+          "per10min": 17.5,
+          "feasible": false
+        },
+        {
+          "threshold": 0.0078125,
+          "hits": 10,
+          "episodes": 42,
+          "per10min": 17.5,
+          "feasible": false
+        },
+        {
+          "threshold": 0.007812500000000002,
+          "hits": 10,
+          "episodes": 30,
+          "per10min": 12.5,
+          "feasible": false
+        },
+        {
+          "threshold": 0.01171875,
+          "hits": 10,
+          "episodes": 30,
+          "per10min": 12.5,
+          "feasible": false
+        },
+        {
+          "threshold": 0.011718750000000002,
+          "hits": 10,
+          "episodes": 25,
+          "per10min": 10.416666666666666,
+          "feasible": false
+        },
+        {
+          "threshold": 0.015625,
+          "hits": 10,
+          "episodes": 25,
+          "per10min": 10.416666666666666,
+          "feasible": false
+        },
+        {
+          "threshold": 0.015625000000000003,
+          "hits": 10,
+          "episodes": 19,
+          "per10min": 7.916666666666667,
+          "feasible": false
+        },
+        {
+          "threshold": 0.01953125,
+          "hits": 10,
+          "episodes": 19,
+          "per10min": 7.916666666666667,
+          "feasible": false
+        },
+        {
+          "threshold": 0.019531250000000003,
+          "hits": 9,
+          "episodes": 13,
+          "per10min": 5.416666666666667,
+          "feasible": false
+        },
+        {
+          "threshold": 0.03125,
+          "hits": 9,
+          "episodes": 13,
+          "per10min": 5.416666666666667,
+          "feasible": false
+        },
+        {
+          "threshold": 0.03125000000000001,
+          "hits": 9,
+          "episodes": 7,
+          "per10min": 2.9166666666666665,
+          "feasible": false
+        },
+        {
+          "threshold": 0.04296875,
+          "hits": 9,
+          "episodes": 7,
+          "per10min": 2.9166666666666665,
+          "feasible": false
+        },
+        {
+          "threshold": 0.04296875000000001,
+          "hits": 9,
+          "episodes": 2,
+          "per10min": 0.8333333333333334,
+          "feasible": false
+        },
+        {
+          "threshold": 0.05,
+          "hits": 9,
+          "episodes": 2,
+          "per10min": 0.8333333333333334,
+          "feasible": false
+        },
+        {
+          "threshold": 0.05859375,
+          "hits": 9,
+          "episodes": 2,
+          "per10min": 0.8333333333333334,
+          "feasible": false
+        },
+        {
+          "threshold": 0.05859375000000001,
+          "hits": 9,
+          "episodes": 1,
+          "per10min": 0.4166666666666667,
+          "feasible": true
+        },
+        {
+          "threshold": 0.08203125,
+          "hits": 9,
+          "episodes": 1,
+          "per10min": 0.4166666666666667,
+          "feasible": true
+        },
+        {
+          "threshold": 0.08203125000000001,
+          "hits": 9,
+          "episodes": 1,
+          "per10min": 0.4166666666666667,
+          "feasible": true
+        },
+        {
+          "threshold": 0.109375,
+          "hits": 9,
+          "episodes": 1,
+          "per10min": 0.4166666666666667,
+          "feasible": true
+        },
+        {
+          "threshold": 0.10937500000000001,
+          "hits": 9,
+          "episodes": 1,
+          "per10min": 0.4166666666666667,
+          "feasible": true
+        },
+        {
+          "threshold": 0.1484375,
+          "hits": 9,
+          "episodes": 1,
+          "per10min": 0.4166666666666667,
+          "feasible": true
+        },
+        {
+          "threshold": 0.14843750000000003,
+          "hits": 9,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.4140625,
+          "hits": 9,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.41406250000000006,
+          "hits": 8,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.66796875,
+          "hits": 8,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.6679687500000001,
+          "hits": 6,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.8515625,
+          "hits": 6,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.8515625000000001,
+          "hits": 5,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.890625,
+          "hits": 5,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.8906250000000001,
+          "hits": 4,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.9,
+          "hits": 4,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.91796875,
+          "hits": 4,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.9179687500000001,
+          "hits": 2,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.94140625,
+          "hits": 2,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.9414062500000001,
+          "hits": 1,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.95703125,
+          "hits": 1,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 0.9570312500000001,
+          "hits": 0,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        },
+        {
+          "threshold": 1,
+          "hits": 0,
+          "episodes": 0,
+          "per10min": 0,
+          "feasible": true
+        }
+      ]
+    }
+  },
+  "guard": {
+    "selected": {
+      "riseDb": 24,
+      "hfRatio": 0.55,
+      "minDbfs": -18,
+      "A3": {
+        "clips": 24,
+        "durationMs": 1440000,
+        "episodes": 2,
+        "per10min": 0.8333333333333334,
+        "byStartReason": {
+          "transient": 2
+        }
+      },
+      "A4": {
+        "clips": 40,
+        "reached": 35,
+        "within150": 11,
+        "medianReachedMs": 196,
+        "medianAllMs": 211
+      }
+    },
+    "trials": [
+      {
+        "riseDb": 12,
+        "hfRatio": 0.15,
+        "minDbfs": -36,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 82,
+          "per10min": 34.166666666666664,
+          "byStartReason": {
+            "transient": 82
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 38,
+          "within150": 25,
+          "medianReachedMs": 75.5,
+          "medianAllMs": 81.5
+        }
+      },
+      {
+        "riseDb": 12,
+        "hfRatio": 0.15,
+        "minDbfs": -30,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 72,
+          "per10min": 30,
+          "byStartReason": {
+            "transient": 72
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 38,
+          "within150": 25,
+          "medianReachedMs": 87.5,
+          "medianAllMs": 97
+        }
+      },
+      {
+        "riseDb": 12,
+        "hfRatio": 0.15,
+        "minDbfs": -24,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 63,
+          "per10min": 26.25,
+          "byStartReason": {
+            "transient": 63
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 36,
+          "within150": 22,
+          "medianReachedMs": 133.5,
+          "medianAllMs": 145.5
+        }
+      },
+      {
+        "riseDb": 12,
+        "hfRatio": 0.15,
+        "minDbfs": -18,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 31,
+          "per10min": 12.916666666666666,
+          "byStartReason": {
+            "transient": 31
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 35,
+          "within150": 20,
+          "medianReachedMs": 128,
+          "medianAllMs": 153
+        }
+      },
+      {
+        "riseDb": 12,
+        "hfRatio": 0.35,
+        "minDbfs": -36,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 65,
+          "per10min": 27.083333333333332,
+          "byStartReason": {
+            "transient": 65
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 38,
+          "within150": 18,
+          "medianReachedMs": 165,
+          "medianAllMs": 174.5
+        }
+      },
+      {
+        "riseDb": 12,
+        "hfRatio": 0.35,
+        "minDbfs": -30,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 59,
+          "per10min": 24.583333333333332,
+          "byStartReason": {
+            "transient": 59
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 38,
+          "within150": 18,
+          "medianReachedMs": 165,
+          "medianAllMs": 174.5
+        }
+      },
+      {
+        "riseDb": 12,
+        "hfRatio": 0.35,
+        "minDbfs": -24,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 46,
+          "per10min": 19.166666666666668,
+          "byStartReason": {
+            "transient": 46
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 35,
+          "within150": 16,
+          "medianReachedMs": 167,
+          "medianAllMs": 195.5
+        }
+      },
+      {
+        "riseDb": 12,
+        "hfRatio": 0.35,
+        "minDbfs": -18,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 22,
+          "per10min": 9.166666666666666,
+          "byStartReason": {
+            "transient": 22
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 35,
+          "within150": 15,
+          "medianReachedMs": 167,
+          "medianAllMs": 195.5
+        }
+      },
+      {
+        "riseDb": 12,
+        "hfRatio": 0.55,
+        "minDbfs": -36,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 51,
+          "per10min": 21.25,
+          "byStartReason": {
+            "transient": 51
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 37,
+          "within150": 14,
+          "medianReachedMs": 195,
+          "medianAllMs": 196.5
+        }
+      },
+      {
+        "riseDb": 12,
+        "hfRatio": 0.55,
+        "minDbfs": -30,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 40,
+          "per10min": 16.666666666666668,
+          "byStartReason": {
+            "transient": 40
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 37,
+          "within150": 14,
+          "medianReachedMs": 195,
+          "medianAllMs": 196.5
+        }
+      },
+      {
+        "riseDb": 12,
+        "hfRatio": 0.55,
+        "minDbfs": -24,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 35,
+          "per10min": 14.583333333333334,
+          "byStartReason": {
+            "transient": 35
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 35,
+          "within150": 13,
+          "medianReachedMs": 195,
+          "medianAllMs": 203.5
+        }
+      },
+      {
+        "riseDb": 12,
+        "hfRatio": 0.55,
+        "minDbfs": -18,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 11,
+          "per10min": 4.583333333333333,
+          "byStartReason": {
+            "transient": 11
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 35,
+          "within150": 11,
+          "medianReachedMs": 196,
+          "medianAllMs": 211
+        }
+      },
+      {
+        "riseDb": 12,
+        "hfRatio": 0.75,
+        "minDbfs": -36,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 42,
+          "per10min": 17.5,
+          "byStartReason": {
+            "transient": 42
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 36,
+          "within150": 11,
+          "medianReachedMs": 195.5,
+          "medianAllMs": 203.5
+        }
+      },
+      {
+        "riseDb": 12,
+        "hfRatio": 0.75,
+        "minDbfs": -30,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 29,
+          "per10min": 12.083333333333334,
+          "byStartReason": {
+            "transient": 29
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 35,
+          "within150": 10,
+          "medianReachedMs": 197,
+          "medianAllMs": 216
+        }
+      },
+      {
+        "riseDb": 12,
+        "hfRatio": 0.75,
+        "minDbfs": -24,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 19,
+          "per10min": 7.916666666666667,
+          "byStartReason": {
+            "transient": 19
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 35,
+          "within150": 10,
+          "medianReachedMs": 197,
+          "medianAllMs": 216
+        }
+      },
+      {
+        "riseDb": 12,
+        "hfRatio": 0.75,
+        "minDbfs": -18,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 1,
+          "per10min": 0.4166666666666667,
+          "byStartReason": {
+            "transient": 1
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 35,
+          "within150": 10,
+          "medianReachedMs": 197,
+          "medianAllMs": 216
+        }
+      },
+      {
+        "riseDb": 18,
+        "hfRatio": 0.15,
+        "minDbfs": -36,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 59,
+          "per10min": 24.583333333333332,
+          "byStartReason": {
+            "transient": 59
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 38,
+          "within150": 25,
+          "medianReachedMs": 75.5,
+          "medianAllMs": 81.5
+        }
+      },
+      {
+        "riseDb": 18,
+        "hfRatio": 0.15,
+        "minDbfs": -30,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 50,
+          "per10min": 20.833333333333332,
+          "byStartReason": {
+            "transient": 50
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 38,
+          "within150": 25,
+          "medianReachedMs": 87.5,
+          "medianAllMs": 97
+        }
+      },
+      {
+        "riseDb": 18,
+        "hfRatio": 0.15,
+        "minDbfs": -24,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 42,
+          "per10min": 17.5,
+          "byStartReason": {
+            "transient": 42
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 36,
+          "within150": 22,
+          "medianReachedMs": 133.5,
+          "medianAllMs": 145.5
+        }
+      },
+      {
+        "riseDb": 18,
+        "hfRatio": 0.15,
+        "minDbfs": -18,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 25,
+          "per10min": 10.416666666666666,
+          "byStartReason": {
+            "transient": 25
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 35,
+          "within150": 20,
+          "medianReachedMs": 128,
+          "medianAllMs": 153
+        }
+      },
+      {
+        "riseDb": 18,
+        "hfRatio": 0.35,
+        "minDbfs": -36,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 46,
+          "per10min": 19.166666666666668,
+          "byStartReason": {
+            "transient": 46
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 38,
+          "within150": 18,
+          "medianReachedMs": 165,
+          "medianAllMs": 174.5
+        }
+      },
+      {
+        "riseDb": 18,
+        "hfRatio": 0.35,
+        "minDbfs": -30,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 42,
+          "per10min": 17.5,
+          "byStartReason": {
+            "transient": 42
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 37,
+          "within150": 18,
+          "medianReachedMs": 163,
+          "medianAllMs": 174.5
+        }
+      },
+      {
+        "riseDb": 18,
+        "hfRatio": 0.35,
+        "minDbfs": -24,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 29,
+          "per10min": 12.083333333333334,
+          "byStartReason": {
+            "transient": 29
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 35,
+          "within150": 16,
+          "medianReachedMs": 167,
+          "medianAllMs": 195.5
+        }
+      },
+      {
+        "riseDb": 18,
+        "hfRatio": 0.35,
+        "minDbfs": -18,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 15,
+          "per10min": 6.25,
+          "byStartReason": {
+            "transient": 15
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 35,
+          "within150": 15,
+          "medianReachedMs": 167,
+          "medianAllMs": 195.5
+        }
+      },
+      {
+        "riseDb": 18,
+        "hfRatio": 0.55,
+        "minDbfs": -36,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 37,
+          "per10min": 15.416666666666666,
+          "byStartReason": {
+            "transient": 37
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 36,
+          "within150": 14,
+          "medianReachedMs": 188.5,
+          "medianAllMs": 196.5
+        }
+      },
+      {
+        "riseDb": 18,
+        "hfRatio": 0.55,
+        "minDbfs": -30,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 28,
+          "per10min": 11.666666666666666,
+          "byStartReason": {
+            "transient": 28
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 36,
+          "within150": 14,
+          "medianReachedMs": 188.5,
+          "medianAllMs": 196.5
+        }
+      },
+      {
+        "riseDb": 18,
+        "hfRatio": 0.55,
+        "minDbfs": -24,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 22,
+          "per10min": 9.166666666666666,
+          "byStartReason": {
+            "transient": 22
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 35,
+          "within150": 13,
+          "medianReachedMs": 195,
+          "medianAllMs": 203.5
+        }
+      },
+      {
+        "riseDb": 18,
+        "hfRatio": 0.55,
+        "minDbfs": -18,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 7,
+          "per10min": 2.9166666666666665,
+          "byStartReason": {
+            "transient": 7
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 35,
+          "within150": 11,
+          "medianReachedMs": 196,
+          "medianAllMs": 211
+        }
+      },
+      {
+        "riseDb": 18,
+        "hfRatio": 0.75,
+        "minDbfs": -36,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 28,
+          "per10min": 11.666666666666666,
+          "byStartReason": {
+            "transient": 28
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 36,
+          "within150": 11,
+          "medianReachedMs": 195.5,
+          "medianAllMs": 203.5
+        }
+      },
+      {
+        "riseDb": 18,
+        "hfRatio": 0.75,
+        "minDbfs": -30,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 19,
+          "per10min": 7.916666666666667,
+          "byStartReason": {
+            "transient": 19
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 35,
+          "within150": 10,
+          "medianReachedMs": 197,
+          "medianAllMs": 216
+        }
+      },
+      {
+        "riseDb": 18,
+        "hfRatio": 0.75,
+        "minDbfs": -24,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 10,
+          "per10min": 4.166666666666667,
+          "byStartReason": {
+            "transient": 10
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 35,
+          "within150": 10,
+          "medianReachedMs": 197,
+          "medianAllMs": 216
+        }
+      },
+      {
+        "riseDb": 18,
+        "hfRatio": 0.75,
+        "minDbfs": -18,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 1,
+          "per10min": 0.4166666666666667,
+          "byStartReason": {
+            "transient": 1
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 35,
+          "within150": 10,
+          "medianReachedMs": 197,
+          "medianAllMs": 216
+        }
+      },
+      {
+        "riseDb": 24,
+        "hfRatio": 0.15,
+        "minDbfs": -36,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 39,
+          "per10min": 16.25,
+          "byStartReason": {
+            "transient": 39
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 38,
+          "within150": 25,
+          "medianReachedMs": 75.5,
+          "medianAllMs": 81.5
+        }
+      },
+      {
+        "riseDb": 24,
+        "hfRatio": 0.15,
+        "minDbfs": -30,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 35,
+          "per10min": 14.583333333333334,
+          "byStartReason": {
+            "transient": 35
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 38,
+          "within150": 25,
+          "medianReachedMs": 87.5,
+          "medianAllMs": 97
+        }
+      },
+      {
+        "riseDb": 24,
+        "hfRatio": 0.15,
+        "minDbfs": -24,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 30,
+          "per10min": 12.5,
+          "byStartReason": {
+            "transient": 30
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 36,
+          "within150": 22,
+          "medianReachedMs": 133.5,
+          "medianAllMs": 145.5
+        }
+      },
+      {
+        "riseDb": 24,
+        "hfRatio": 0.15,
+        "minDbfs": -18,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 16,
+          "per10min": 6.666666666666667,
+          "byStartReason": {
+            "transient": 16
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 35,
+          "within150": 20,
+          "medianReachedMs": 128,
+          "medianAllMs": 153
+        }
+      },
+      {
+        "riseDb": 24,
+        "hfRatio": 0.35,
+        "minDbfs": -36,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 27,
+          "per10min": 11.25,
+          "byStartReason": {
+            "transient": 27
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 38,
+          "within150": 18,
+          "medianReachedMs": 165,
+          "medianAllMs": 174.5
+        }
+      },
+      {
+        "riseDb": 24,
+        "hfRatio": 0.35,
+        "minDbfs": -30,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 25,
+          "per10min": 10.416666666666666,
+          "byStartReason": {
+            "transient": 25
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 37,
+          "within150": 18,
+          "medianReachedMs": 163,
+          "medianAllMs": 174.5
+        }
+      },
+      {
+        "riseDb": 24,
+        "hfRatio": 0.35,
+        "minDbfs": -24,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 18,
+          "per10min": 7.5,
+          "byStartReason": {
+            "transient": 18
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 35,
+          "within150": 16,
+          "medianReachedMs": 167,
+          "medianAllMs": 195.5
+        }
+      },
+      {
+        "riseDb": 24,
+        "hfRatio": 0.35,
+        "minDbfs": -18,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 10,
+          "per10min": 4.166666666666667,
+          "byStartReason": {
+            "transient": 10
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 35,
+          "within150": 15,
+          "medianReachedMs": 167,
+          "medianAllMs": 195.5
+        }
+      },
+      {
+        "riseDb": 24,
+        "hfRatio": 0.55,
+        "minDbfs": -36,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 18,
+          "per10min": 7.5,
+          "byStartReason": {
+            "transient": 18
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 36,
+          "within150": 14,
+          "medianReachedMs": 188.5,
+          "medianAllMs": 196.5
+        }
+      },
+      {
+        "riseDb": 24,
+        "hfRatio": 0.55,
+        "minDbfs": -30,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 14,
+          "per10min": 5.833333333333333,
+          "byStartReason": {
+            "transient": 14
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 36,
+          "within150": 14,
+          "medianReachedMs": 188.5,
+          "medianAllMs": 196.5
+        }
+      },
+      {
+        "riseDb": 24,
+        "hfRatio": 0.55,
+        "minDbfs": -24,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 11,
+          "per10min": 4.583333333333333,
+          "byStartReason": {
+            "transient": 11
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 35,
+          "within150": 13,
+          "medianReachedMs": 195,
+          "medianAllMs": 203.5
+        }
+      },
+      {
+        "riseDb": 24,
+        "hfRatio": 0.55,
+        "minDbfs": -18,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 2,
+          "per10min": 0.8333333333333334,
+          "byStartReason": {
+            "transient": 2
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 35,
+          "within150": 11,
+          "medianReachedMs": 196,
+          "medianAllMs": 211
+        }
+      },
+      {
+        "riseDb": 24,
+        "hfRatio": 0.75,
+        "minDbfs": -36,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 13,
+          "per10min": 5.416666666666667,
+          "byStartReason": {
+            "transient": 13
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 36,
+          "within150": 11,
+          "medianReachedMs": 195.5,
+          "medianAllMs": 203.5
+        }
+      },
+      {
+        "riseDb": 24,
+        "hfRatio": 0.75,
+        "minDbfs": -30,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 10,
+          "per10min": 4.166666666666667,
+          "byStartReason": {
+            "transient": 10
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 35,
+          "within150": 10,
+          "medianReachedMs": 197,
+          "medianAllMs": 216
+        }
+      },
+      {
+        "riseDb": 24,
+        "hfRatio": 0.75,
+        "minDbfs": -24,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 6,
+          "per10min": 2.5,
+          "byStartReason": {
+            "transient": 6
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 35,
+          "within150": 10,
+          "medianReachedMs": 197,
+          "medianAllMs": 216
+        }
+      },
+      {
+        "riseDb": 24,
+        "hfRatio": 0.75,
+        "minDbfs": -18,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 0,
+          "per10min": 0,
+          "byStartReason": {}
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 35,
+          "within150": 10,
+          "medianReachedMs": 197,
+          "medianAllMs": 216
+        }
+      },
+      {
+        "riseDb": 30,
+        "hfRatio": 0.15,
+        "minDbfs": -36,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 25,
+          "per10min": 10.416666666666666,
+          "byStartReason": {
+            "transient": 25
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 38,
+          "within150": 25,
+          "medianReachedMs": 75.5,
+          "medianAllMs": 81.5
+        }
+      },
+      {
+        "riseDb": 30,
+        "hfRatio": 0.15,
+        "minDbfs": -30,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 23,
+          "per10min": 9.583333333333334,
+          "byStartReason": {
+            "transient": 23
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 38,
+          "within150": 25,
+          "medianReachedMs": 87.5,
+          "medianAllMs": 97
+        }
+      },
+      {
+        "riseDb": 30,
+        "hfRatio": 0.15,
+        "minDbfs": -24,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 20,
+          "per10min": 8.333333333333334,
+          "byStartReason": {
+            "transient": 20
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 36,
+          "within150": 22,
+          "medianReachedMs": 133.5,
+          "medianAllMs": 145.5
+        }
+      },
+      {
+        "riseDb": 30,
+        "hfRatio": 0.15,
+        "minDbfs": -18,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 10,
+          "per10min": 4.166666666666667,
+          "byStartReason": {
+            "transient": 10
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 35,
+          "within150": 20,
+          "medianReachedMs": 128,
+          "medianAllMs": 153
+        }
+      },
+      {
+        "riseDb": 30,
+        "hfRatio": 0.35,
+        "minDbfs": -36,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 17,
+          "per10min": 7.083333333333333,
+          "byStartReason": {
+            "transient": 17
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 38,
+          "within150": 18,
+          "medianReachedMs": 165,
+          "medianAllMs": 174.5
+        }
+      },
+      {
+        "riseDb": 30,
+        "hfRatio": 0.35,
+        "minDbfs": -30,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 16,
+          "per10min": 6.666666666666667,
+          "byStartReason": {
+            "transient": 16
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 37,
+          "within150": 18,
+          "medianReachedMs": 163,
+          "medianAllMs": 174.5
+        }
+      },
+      {
+        "riseDb": 30,
+        "hfRatio": 0.35,
+        "minDbfs": -24,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 13,
+          "per10min": 5.416666666666667,
+          "byStartReason": {
+            "transient": 13
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 35,
+          "within150": 16,
+          "medianReachedMs": 167,
+          "medianAllMs": 195.5
+        }
+      },
+      {
+        "riseDb": 30,
+        "hfRatio": 0.35,
+        "minDbfs": -18,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 7,
+          "per10min": 2.9166666666666665,
+          "byStartReason": {
+            "transient": 7
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 35,
+          "within150": 15,
+          "medianReachedMs": 167,
+          "medianAllMs": 195.5
+        }
+      },
+      {
+        "riseDb": 30,
+        "hfRatio": 0.55,
+        "minDbfs": -36,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 11,
+          "per10min": 4.583333333333333,
+          "byStartReason": {
+            "transient": 11
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 36,
+          "within150": 14,
+          "medianReachedMs": 188.5,
+          "medianAllMs": 196.5
+        }
+      },
+      {
+        "riseDb": 30,
+        "hfRatio": 0.55,
+        "minDbfs": -30,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 9,
+          "per10min": 3.75,
+          "byStartReason": {
+            "transient": 9
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 36,
+          "within150": 14,
+          "medianReachedMs": 188.5,
+          "medianAllMs": 196.5
+        }
+      },
+      {
+        "riseDb": 30,
+        "hfRatio": 0.55,
+        "minDbfs": -24,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 9,
+          "per10min": 3.75,
+          "byStartReason": {
+            "transient": 9
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 35,
+          "within150": 13,
+          "medianReachedMs": 195,
+          "medianAllMs": 203.5
+        }
+      },
+      {
+        "riseDb": 30,
+        "hfRatio": 0.55,
+        "minDbfs": -18,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 2,
+          "per10min": 0.8333333333333334,
+          "byStartReason": {
+            "transient": 2
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 35,
+          "within150": 11,
+          "medianReachedMs": 196,
+          "medianAllMs": 211
+        }
+      },
+      {
+        "riseDb": 30,
+        "hfRatio": 0.75,
+        "minDbfs": -36,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 7,
+          "per10min": 2.9166666666666665,
+          "byStartReason": {
+            "transient": 7
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 36,
+          "within150": 11,
+          "medianReachedMs": 195.5,
+          "medianAllMs": 203.5
+        }
+      },
+      {
+        "riseDb": 30,
+        "hfRatio": 0.75,
+        "minDbfs": -30,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 5,
+          "per10min": 2.0833333333333335,
+          "byStartReason": {
+            "transient": 5
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 35,
+          "within150": 10,
+          "medianReachedMs": 197,
+          "medianAllMs": 216
+        }
+      },
+      {
+        "riseDb": 30,
+        "hfRatio": 0.75,
+        "minDbfs": -24,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 4,
+          "per10min": 1.6666666666666667,
+          "byStartReason": {
+            "transient": 4
+          }
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 35,
+          "within150": 10,
+          "medianReachedMs": 197,
+          "medianAllMs": 216
+        }
+      },
+      {
+        "riseDb": 30,
+        "hfRatio": 0.75,
+        "minDbfs": -18,
+        "A3": {
+          "clips": 24,
+          "durationMs": 1440000,
+          "episodes": 0,
+          "per10min": 0,
+          "byStartReason": {}
+        },
+        "A4": {
+          "clips": 40,
+          "reached": 35,
+          "within150": 10,
+          "medianReachedMs": 197,
+          "medianAllMs": 216
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "file": "registered-four-comparison.wav",
+  "sha256": "d1fdbb29961ef5b544ec9ec6fe86e4da0e6365eab288365cd0382b72799c7c0f",
+  "sampleRate": 48000,
+  "durationSeconds": 13.0,
+  "commonGain": 1.0,
+  "stereo": true,
+  "sequence": [
+    {
+      "startSeconds": 0.0,
+      "durationSeconds": 4.0,
+      "mode": "original",
+      "archive": "selective-hush-components-0.8.2.0.zip",
+      "archiveSha256": "cd9aebe7b509b68608795771f0022b6cf69d96c31839711e00c34fb483fdd677",
+      "inputWavSha256": "829cf730749f4e66437454762b38c6525987001690f0115cbfaaff75e60c09e8",
+      "dryBedCorrelation": 0.9999758581023128
+    },
+    {
+      "startSeconds": 4.5,
+      "durationSeconds": 4.0,
+      "mode": "four-registered",
+      "archive": "selective-hush-components-0.8.2.0.zip",
+      "archiveSha256": "cd9aebe7b509b68608795771f0022b6cf69d96c31839711e00c34fb483fdd677",
+      "inputWavSha256": "d7b46912b03d9f08f3b758efa208772c207a8bbba1ae526a9b98f21c501e4f74",
+      "dryBedCorrelation": 0.9999758580844005
+    },
+    {
+      "startSeconds": 9.0,
+      "durationSeconds": 4.0,
+      "mode": "four-registered",
+      "archive": "selective-hush.zip",
+      "archiveSha256": "0769c1083387800b366a1485144a44a266dc850db23c1e5f86017bf2a9c893ac",
+      "inputWavSha256": "809239d7411b757356773db149be58458dc17afbf18260b371fb836f222d431c",
+      "dryBedCorrelation": 0.9999031374061729
+    }
+  ]
+}

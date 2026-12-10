@@ -1,0 +1,5 @@
+# Secondary conversation inventory
+
+Keep the primary 19-recordist selection and its locked metrics. Before scoring, also register a descriptive cut of all 45 licensed Conversation originals in that same pre-scoring inventory, including additional takes by a common uploader and new recordings from previously seen uploaders. The 45 original recording IDs are distinct from all previous project selections and pilot clips. Verify original hashes and rendered hashes before scoring. These 45 clips are **not** 45 independent recording environments. Report unique uploader count. The primary records are a subset; numbers from the two cuts must not be added.
+
+Use the previously locked per-clip status and exact same r4/B/C classifier windows and engine configurations in both cuts. Only clean whole clips count towards clean minutes and false starts. List positive classes from human refinement, including multi-label cases. Keep positive and unknown exposure and all associated starts outside that denominator. Score each original exactly once for this diagnostic. These data do not alter release gates or settings.

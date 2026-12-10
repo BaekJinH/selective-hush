@@ -1,0 +1,14 @@
+{
+  "componentName": {"message":"Selective Hush · Selected Sounds"},
+  "description": {"message":"Estimate selected sound components on your device and adjust their levels."},
+  "componentTitle": {"message":"Separate sounds in this tab"},
+  "chooseSound": {"message":"Sounds to reduce"},
+  "componentHelp": {"message":"Select sounds and set the level to keep for each. Some sound may remain at Mute, and overlapping dialogue or music can also change."},
+  "gunshot": {"message":"Gunshots and rapid fire"},
+  "explosion": {"message":"Explosions and artillery"},
+  "fragment": {"message":"Fragments and debris"},
+  "fault": {"message":"Separation unavailable · playing original"},
+  "waiting": {"message":"Starting sound separation"},
+  "editing": {"message":"Reducing selected components"},
+  "comparing": {"message":"Hearing original"}
+}

@@ -1,0 +1,119 @@
+{
+  "method": "Local HTML tone page, isolated profile, CDP toolbar action, actual popup target and chrome.tabCapture.getCapturedTabs()",
+  "chromium": "156.0.8078.4",
+  "firstCapture": [
+    {
+      "tabId": 883991533,
+      "status": "active"
+    }
+  ],
+  "ko": {
+    "lang": "ko",
+    "rows": 8,
+    "preset": "startle",
+    "advancedInitiallyCollapsed": true,
+    "toggle": "true"
+  },
+  "chewingPreset": "one enabled class, mute",
+  "englishSettings": {
+    "lang": "en",
+    "settings": {
+      "guard": false,
+      "preDelayMs": 120,
+      "preset": "custom",
+      "rules": {
+        "baby_cry": {
+          "action": "reduce",
+          "enabled": false,
+          "level": 0.15,
+          "threshold": 0.45
+        },
+        "chewing": {
+          "action": "reduce",
+          "enabled": false,
+          "level": 0.15,
+          "threshold": 0.45
+        },
+        "dog_bark": {
+          "action": "reduce",
+          "enabled": true,
+          "level": 0.35,
+          "threshold": 0.6
+        },
+        "explosion": {
+          "action": "reduce",
+          "enabled": false,
+          "level": 0.15,
+          "threshold": 0.45
+        },
+        "glass_break": {
+          "action": "reduce",
+          "enabled": false,
+          "level": 0.15,
+          "threshold": 0.45
+        },
+        "gunshot": {
+          "action": "reduce",
+          "enabled": false,
+          "level": 0.15,
+          "threshold": 0.45
+        },
+        "scream": {
+          "action": "reduce",
+          "enabled": false,
+          "level": 0.15,
+          "threshold": 0.45
+        },
+        "siren": {
+          "action": "reduce",
+          "enabled": true,
+          "level": 0.3,
+          "threshold": 0.45
+        }
+      }
+    }
+  },
+  "masterStop": {
+    "capturedTabs": [
+      {
+        "tabId": 883991533,
+        "status": "stopped"
+      }
+    ],
+    "sourceContextAdvancedMs": 469.3
+  },
+  "additionalToolbarClicks": 1,
+  "reopened": {
+    "lang": "en",
+    "delay": "120",
+    "guard": false,
+    "dogSensitivity": "0.6",
+    "preset": "custom"
+  },
+  "threeActive": [
+    {
+      "tabId": 883991533,
+      "status": "active"
+    },
+    {
+      "tabId": 883991534,
+      "status": "active"
+    },
+    {
+      "tabId": 883991535,
+      "status": "active"
+    }
+  ],
+  "fourthTabMessage": "Limit reached. You can process three tabs at once.",
+  "afterClose": [
+    {
+      "tabId": 883991533,
+      "status": "active"
+    },
+    {
+      "tabId": 883991535,
+      "status": "active"
+    }
+  ],
+  "passed": true
+}

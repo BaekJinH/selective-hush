@@ -1,0 +1,147 @@
+{
+  "formatVersion": 2,
+  "description": "Explicit classifier failure immediately engages safe gain. A second error restarts recovery.",
+  "sampleRate": 48000,
+  "blockMs": 10,
+  "config": {
+    "rules": {
+      "scream": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "gunshot": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "explosion": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "chewing": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "dog_bark": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "siren": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "baby_cry": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "glass_break": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      }
+    },
+    "transientGuard": {
+      "enabled": true,
+      "riseDb": 12,
+      "hfRatio": 0.35,
+      "minDbfs": -30,
+      "holdUntilClassifiedMs": 1100
+    },
+    "attackMs": 15,
+    "holdMs": 250,
+    "releaseMs": 300,
+    "safeLevel": 0.2,
+    "detectionEndOffsetMs": 0
+  },
+  "framesRle": [
+    {
+      "count": 24000,
+      "value": 0
+    }
+  ],
+  "events": [
+    {
+      "atMs": 10,
+      "workerError": true
+    },
+    {
+      "atMs": 30,
+      "detection": {
+        "tStartMs": 0,
+        "tEndMs": 30,
+        "scores": {}
+      }
+    },
+    {
+      "atMs": 40,
+      "workerError": true
+    },
+    {
+      "atMs": 50,
+      "detection": {
+        "tStartMs": 0,
+        "tEndMs": 50,
+        "scores": {}
+      }
+    },
+    {
+      "atMs": 60,
+      "detection": {
+        "tStartMs": 0,
+        "tEndMs": 50,
+        "scores": {}
+      }
+    },
+    {
+      "atMs": 80,
+      "detection": {
+        "tStartMs": 0,
+        "tEndMs": 80,
+        "scores": {}
+      }
+    }
+  ],
+  "expectedCommands": [
+    {
+      "atMs": 0,
+      "value": 1,
+      "timeConstantMs": 300,
+      "reason": "pass"
+    },
+    {
+      "atMs": 10,
+      "value": 0.2,
+      "timeConstantMs": 15,
+      "reason": "fault"
+    },
+    {
+      "atMs": 80,
+      "value": 1,
+      "timeConstantMs": 300,
+      "reason": "pass"
+    }
+  ],
+  "expectedGainEvery10Ms": [
+    1, 1.0, 0.610734, 0.410878, 0.308268, 0.255587, 0.228539, 0.214653, 0.207523, 0.233503,
+    0.258632, 0.282937, 0.306445, 0.329183, 0.351175, 0.372446, 0.393019, 0.412918, 0.432165, 0.450781,
+    0.468787, 0.486202, 0.503046, 0.519338, 0.535096, 0.550338, 0.565079, 0.579338, 0.593129, 0.606467,
+    0.619369, 0.631848, 0.643917, 0.655591, 0.666882, 0.677803, 0.688366, 0.698582, 0.708464, 0.718022,
+    0.727266, 0.736207, 0.744855, 0.75322, 0.76131, 0.769136, 0.776704, 0.784025, 0.791105, 0.797954,
+    0.804578
+  ],
+  "tolerance": 0.02
+}

@@ -1,0 +1,1212 @@
+{
+  "archiveSha256": "917b912640f52f6ca92c6bf4d72f96d67185b46aae6fcc15586926b9baa5b669",
+  "caseManifestSha256": "c2e6c20f0a9936cdc9ecb2101a1f046386eaa76c28399ae8ca19eda07c01c8e4",
+  "browser": {
+    "protocolVersion": "1.3",
+    "product": "Chrome/157.0.8103.50",
+    "revision": "@049750111b1e5c11565c792b2aeed5541f332bad",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+    "jsVersion": "15.7.112.23"
+  },
+  "offlineDuringCapture": true,
+  "algorithmDelaySamples": 3192,
+  "sampleRate": 48000,
+  "rows": [
+    {
+      "scene": "smg",
+      "mode": "original",
+      "targetGain": 1,
+      "attempts": [
+        {
+          "tapFile": "original-smg-1.npz",
+          "tapSha256": "7faa33622d0768f0124f84ea969c4bf5b7b5df6fab3052c1c78dddb94534b792",
+          "referenceCorrelation": 0.9993876500598744,
+          "referenceIntegerCorrelation": 0.998858433052564,
+          "referenceDelaySamples": 0.10599934238777027,
+          "maxAbsWetDry": 0.0
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "peak": 0.35316094756126404,
+      "fractionAtFullScale": 0.0,
+      "samples": 288000,
+      "group": "compound",
+      "projectionDb": {
+        "all": {
+          "body": 0.0,
+          "debris": 0.0,
+          "blast": 0.0,
+          "speech": 0.0,
+          "music": 0.0,
+          "combinedTarget": 0.0
+        },
+        "attack": {
+          "body": 0.0,
+          "debris": 0.0,
+          "blast": 0.0,
+          "speech": 0.0,
+          "music": 0.0,
+          "combinedTarget": 0.0
+        },
+        "tail": {
+          "body": 0.0,
+          "debris": 0.0,
+          "blast": 0.0,
+          "speech": 0.0,
+          "music": 0.0,
+          "combinedTarget": 0.0
+        }
+      },
+      "fitResidualVsBedDb": -21.892862385013775,
+      "outsideTarget": {
+        "audibleFrames": 378,
+        "over3Db": 0,
+        "dropOver20Db": 0
+      },
+      "wetErrorVsIdealDbfs": -240.0,
+      "idealErrorChangeVsDryDb": null,
+      "bandError": {
+        "below2k": {
+          "dryReferenceCorrelation": 0.999999698103874,
+          "wetErrorDbfs": -240.0,
+          "dryErrorDbfs": -240.0,
+          "changeVsDryErrorDb": null
+        },
+        "2to8k": {
+          "dryReferenceCorrelation": 0.9998110290258616,
+          "wetErrorDbfs": -240.0,
+          "dryErrorDbfs": -240.0,
+          "changeVsDryErrorDb": null
+        },
+        "above8k": {
+          "dryReferenceCorrelation": 0.9783085571499697,
+          "wetErrorDbfs": -240.0,
+          "dryErrorDbfs": -240.0,
+          "changeVsDryErrorDb": null
+        }
+      },
+      "tailMixTilt": {
+        "2to8k": {
+          "wetMinusDryDb": 0.0,
+          "idealMinusDryDb": 0.0,
+          "wetMinusIdealDb": 0.0
+        },
+        "above8k": {
+          "wetMinusDryDb": 0.0,
+          "idealMinusDryDb": 0.0,
+          "wetMinusIdealDb": 0.0
+        }
+      }
+    },
+    {
+      "scene": "only-speech",
+      "mode": "original",
+      "targetGain": 1,
+      "attempts": [
+        {
+          "tapFile": "original-only-speech-1.npz",
+          "tapSha256": "36622088957e0e9cee7f62d6203aafc0daefe77ebeee8a08b1cf90839424b280",
+          "referenceCorrelation": 1.0000000857960951,
+          "referenceIntegerCorrelation": 0.9999602249453031,
+          "referenceDelaySamples": 0.10601737967220863,
+          "maxAbsWetDry": 0.0
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "peak": 0.1214141845703125,
+      "fractionAtFullScale": 0.0,
+      "samples": 96000,
+      "group": "control",
+      "audibleFrames": 200,
+      "over3Db": 0,
+      "dropOver20Db": 0,
+      "projectionDb": 0.0
+    },
+    {
+      "scene": "only-music",
+      "mode": "original",
+      "targetGain": 1,
+      "attempts": [
+        {
+          "tapFile": "original-only-music-1.npz",
+          "tapSha256": "0d590a7016192cedcdf0a7b06fd4a3b386c65ce7ce1dd5ab5bb00de8a827e739",
+          "referenceCorrelation": 0.999643432408377,
+          "referenceIntegerCorrelation": 0.9994692648028634,
+          "referenceDelaySamples": 0.10600750542323172,
+          "maxAbsWetDry": 0.0
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "peak": 0.08892324566841125,
+      "fractionAtFullScale": 0.0,
+      "samples": 96000,
+      "group": "control",
+      "audibleFrames": 200,
+      "over3Db": 0,
+      "dropOver20Db": 0,
+      "projectionDb": 0.0
+    },
+    {
+      "scene": "only-body",
+      "mode": "original",
+      "targetGain": 1,
+      "attempts": [
+        {
+          "tapFile": "original-only-body-1.npz",
+          "tapSha256": "281e1ff483200881b95477febdd5762f141ab9e2ad5e694e51b269fc3cf9fe60",
+          "referenceCorrelation": 1.0000000949270662,
+          "referenceIntegerCorrelation": 0.9997746800872067,
+          "referenceDelaySamples": 0.10600085387043368,
+          "maxAbsWetDry": 0.0
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "peak": 0.18245643377304077,
+      "fractionAtFullScale": 0.0,
+      "samples": 96000,
+      "group": "control",
+      "audibleFrames": 95,
+      "over3Db": 0,
+      "dropOver20Db": 0,
+      "projectionDb": 0.0
+    },
+    {
+      "scene": "only-debris",
+      "mode": "original",
+      "targetGain": 1,
+      "attempts": [
+        {
+          "tapFile": "original-only-debris-1.npz",
+          "tapSha256": "c0eb728e560c041f2b12bb2309b1c225fb5c8fa0108e229def19b87020188c09",
+          "referenceCorrelation": 0.9857148197437733,
+          "referenceIntegerCorrelation": 0.9855612076177482,
+          "referenceDelaySamples": -0.011997941214177146,
+          "maxAbsWetDry": 0.0
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "peak": 0.1427588313817978,
+      "fractionAtFullScale": 0.0,
+      "samples": 96000,
+      "group": "control",
+      "audibleFrames": 89,
+      "over3Db": 0,
+      "dropOver20Db": 0,
+      "projectionDb": 0.0
+    },
+    {
+      "scene": "pistol",
+      "mode": "original",
+      "targetGain": 1,
+      "attempts": [
+        {
+          "tapFile": "original-pistol-1.npz",
+          "tapSha256": "18c906068718f6aeb2ae4acd2c71efdb3999900a8677a96cd0ae8c5245e6e3c4",
+          "referenceCorrelation": 0.9969560371578814,
+          "referenceIntegerCorrelation": 0.9969466990095093,
+          "referenceDelaySamples": 0.014117098456882941,
+          "maxAbsWetDry": 0.0
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "peak": 0.3549763560295105,
+      "fractionAtFullScale": 0.0,
+      "samples": 288000,
+      "group": "compound",
+      "projectionDb": {
+        "all": {
+          "body": 0.0,
+          "debris": 0.0,
+          "blast": 0.0,
+          "speech": 0.0,
+          "music": 0.0,
+          "combinedTarget": 0.0
+        },
+        "attack": {
+          "body": 0.0,
+          "debris": 0.0,
+          "blast": 0.0,
+          "speech": 0.0,
+          "music": 0.0,
+          "combinedTarget": 0.0
+        },
+        "tail": {
+          "body": 0.0,
+          "debris": 0.0,
+          "blast": 0.0,
+          "speech": 0.0,
+          "music": 0.0,
+          "combinedTarget": 0.0
+        }
+      },
+      "fitResidualVsBedDb": -22.28491424708902,
+      "outsideTarget": {
+        "audibleFrames": 352,
+        "over3Db": 0,
+        "dropOver20Db": 0
+      },
+      "wetErrorVsIdealDbfs": -240.0,
+      "idealErrorChangeVsDryDb": null,
+      "bandError": {
+        "below2k": {
+          "dryReferenceCorrelation": 0.9999988944906912,
+          "wetErrorDbfs": -240.0,
+          "dryErrorDbfs": -240.0,
+          "changeVsDryErrorDb": null
+        },
+        "2to8k": {
+          "dryReferenceCorrelation": 0.99970691978231,
+          "wetErrorDbfs": -240.0,
+          "dryErrorDbfs": -240.0,
+          "changeVsDryErrorDb": null
+        },
+        "above8k": {
+          "dryReferenceCorrelation": 0.9771550537850588,
+          "wetErrorDbfs": -240.0,
+          "dryErrorDbfs": -240.0,
+          "changeVsDryErrorDb": null
+        }
+      },
+      "tailMixTilt": {
+        "2to8k": {
+          "wetMinusDryDb": 0.0,
+          "idealMinusDryDb": 0.0,
+          "wetMinusIdealDb": 0.0
+        },
+        "above8k": {
+          "wetMinusDryDb": 0.0,
+          "idealMinusDryDb": 0.0,
+          "wetMinusIdealDb": 0.0
+        }
+      }
+    },
+    {
+      "scene": "only-independent-blast",
+      "mode": "original",
+      "targetGain": 1,
+      "attempts": [
+        {
+          "tapFile": "original-only-independent-blast-1.npz",
+          "tapSha256": "1043ae185cb277669f62cf7fee76c27b24dda36542b6a4cd25a28a60d93d20e2",
+          "referenceCorrelation": 0.999999976162866,
+          "referenceIntegerCorrelation": 0.999927773060318,
+          "referenceDelaySamples": -0.2480072007731718,
+          "maxAbsWetDry": 0.0
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "peak": 0.279654324054718,
+      "fractionAtFullScale": 0.0,
+      "samples": 96000,
+      "group": "control",
+      "audibleFrames": 90,
+      "over3Db": 0,
+      "dropOver20Db": 0,
+      "projectionDb": 0.0
+    },
+    {
+      "scene": "smg",
+      "mode": "reduce",
+      "targetGain": 0.15,
+      "attempts": [
+        {
+          "tapFile": "reduce-smg-1.npz",
+          "tapSha256": "a15b2273ba080ae5e2ae77a9339338b19e2b4e2f5014cb35108a7c3bd0a705e6",
+          "referenceCorrelation": 0.999387645653658,
+          "referenceIntegerCorrelation": 0.9981718817832879,
+          "referenceDelaySamples": -0.1609970299140248,
+          "maxAbsWetDry": 0.116789311170578
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "peak": 0.25726041197776794,
+      "fractionAtFullScale": 0.0,
+      "samples": 288000,
+      "group": "compound",
+      "projectionDb": {
+        "all": {
+          "body": -3.1913127385342883,
+          "debris": -1.3509650192981164,
+          "blast": -3.423955336412028,
+          "speech": -1.6798811890418501,
+          "music": -0.9651647246678329,
+          "combinedTarget": -3.0776610583525277
+        },
+        "attack": {
+          "body": -2.0699944617053054,
+          "debris": -1.2520153340029174,
+          "blast": -4.53393644594914,
+          "speech": -2.912302656423125,
+          "music": -0.8443845453165715,
+          "combinedTarget": -2.6959144566224653
+        },
+        "tail": {
+          "body": -3.4803697919564143,
+          "debris": -1.374829833038205,
+          "blast": -3.1289755917075524,
+          "speech": -1.463665170535767,
+          "music": -0.9891763694583375,
+          "combinedTarget": -3.224467875972952
+        }
+      },
+      "fitResidualVsBedDb": -11.515203331481684,
+      "outsideTarget": {
+        "audibleFrames": 378,
+        "over3Db": 18,
+        "dropOver20Db": 0
+      },
+      "wetErrorVsIdealDbfs": -30.28664812412329,
+      "idealErrorChangeVsDryDb": -3.2970284269141454,
+      "bandError": {
+        "below2k": {
+          "dryReferenceCorrelation": 0.999999699365647,
+          "wetErrorDbfs": -31.00886605111048,
+          "dryErrorDbfs": -27.46068613567655,
+          "changeVsDryErrorDb": -3.5481799154339297
+        },
+        "2to8k": {
+          "dryReferenceCorrelation": 0.9998119749304505,
+          "wetErrorDbfs": -41.730453865579605,
+          "dryErrorDbfs": -40.050540791292036,
+          "changeVsDryErrorDb": -1.679913074287572
+        },
+        "above8k": {
+          "dryReferenceCorrelation": 0.9783108813521917,
+          "wetErrorDbfs": -41.090719035527655,
+          "dryErrorDbfs": -39.63449311047076,
+          "changeVsDryErrorDb": -1.4562259250568987
+        }
+      },
+      "tailMixTilt": {
+        "2to8k": {
+          "wetMinusDryDb": 1.2470850538733558,
+          "idealMinusDryDb": -2.0504464575700805,
+          "wetMinusIdealDb": 3.2975315114434363
+        },
+        "above8k": {
+          "wetMinusDryDb": 1.2457128677838956,
+          "idealMinusDryDb": -6.096320473707019,
+          "wetMinusIdealDb": 7.3420333414909145
+        }
+      }
+    },
+    {
+      "scene": "only-speech",
+      "mode": "reduce",
+      "targetGain": 0.15,
+      "attempts": [
+        {
+          "tapFile": "reduce-only-speech-1.npz",
+          "tapSha256": "85c62399489a97ab158dd30e7c21a99c913ad1695ca4458abed02a69eb43da3a",
+          "referenceCorrelation": 0.9849260562602935,
+          "referenceIntegerCorrelation": 0.9846501911538834,
+          "referenceDelaySamples": -0.36358296581233723,
+          "maxAbsWetDry": 0.0348825603723526
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "peak": 0.08650064468383789,
+      "fractionAtFullScale": 0.0,
+      "samples": 96000,
+      "group": "control",
+      "audibleFrames": 200,
+      "over3Db": 6,
+      "dropOver20Db": 0,
+      "projectionDb": -1.5411250401350582
+    },
+    {
+      "scene": "only-music",
+      "mode": "reduce",
+      "targetGain": 0.15,
+      "attempts": [
+        {
+          "tapFile": "reduce-only-music-1.npz",
+          "tapSha256": "c24d41ddb568f4cc00b18197563f01b4520102d458a94a942700802b46c6b1be",
+          "referenceCorrelation": 0.9996435655204581,
+          "referenceIntegerCorrelation": 0.9987021928485413,
+          "referenceDelaySamples": 0.24900331673324597,
+          "maxAbsWetDry": 0.00024050846695899963
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "peak": 0.09018834680318832,
+      "fractionAtFullScale": 0.0,
+      "samples": 96000,
+      "group": "control",
+      "audibleFrames": 200,
+      "over3Db": 0,
+      "dropOver20Db": 0,
+      "projectionDb": -0.0021542212226527274
+    },
+    {
+      "scene": "only-body",
+      "mode": "reduce",
+      "targetGain": 0.15,
+      "attempts": [
+        {
+          "tapFile": "reduce-only-body-1.npz",
+          "tapSha256": "c1ad239dc12eca7ee5df3f0d58d1f1f60efac1c8445aaceb684260524f66c246",
+          "referenceCorrelation": 1.000000122748367,
+          "referenceIntegerCorrelation": 0.9987672925901522,
+          "referenceDelaySamples": 0.24899989696315583,
+          "maxAbsWetDry": 0.1453978717327118
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "peak": 0.1336425542831421,
+      "fractionAtFullScale": 0.0,
+      "samples": 96000,
+      "group": "control",
+      "audibleFrames": 95,
+      "over3Db": 76,
+      "dropOver20Db": 0,
+      "projectionDb": -7.808582240267801
+    },
+    {
+      "scene": "only-debris",
+      "mode": "reduce",
+      "targetGain": 0.15,
+      "attempts": [
+        {
+          "tapFile": "reduce-only-debris-1.npz",
+          "tapSha256": "b3e75ad00a30b96ce60bddb3d4710b9ee9c65f4106d3806badd9ac0d2ac8bfab",
+          "referenceCorrelation": 0.9857179484453424,
+          "referenceIntegerCorrelation": 0.9208708874721281,
+          "referenceDelaySamples": 0.24899958348473147,
+          "maxAbsWetDry": 0.05049700662493706
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "peak": 0.15762187540531158,
+      "fractionAtFullScale": 0.0,
+      "samples": 96000,
+      "group": "control",
+      "audibleFrames": 89,
+      "over3Db": 14,
+      "dropOver20Db": 0,
+      "projectionDb": -0.9998327541314243
+    },
+    {
+      "scene": "pistol",
+      "mode": "reduce",
+      "targetGain": 0.15,
+      "attempts": [
+        {
+          "tapFile": "reduce-pistol-1.npz",
+          "tapSha256": "c2fa24213179405250bd163f76e67c7da150a1d6cc3024f62d6efa8f11a51360",
+          "referenceCorrelation": 0.9994522441353398,
+          "referenceIntegerCorrelation": 0.9965570889591637,
+          "referenceDelaySamples": 0.24900109172228455,
+          "maxAbsWetDry": 0.13174927234649658
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "peak": 0.3429376184940338,
+      "fractionAtFullScale": 0.0,
+      "samples": 288000,
+      "group": "compound",
+      "projectionDb": {
+        "all": {
+          "body": -3.172351808813217,
+          "debris": -1.3953312830609221,
+          "blast": -2.8119139543877885,
+          "speech": -0.8768552535080545,
+          "music": -0.6135942732137298,
+          "combinedTarget": -2.953388705535222
+        },
+        "attack": {
+          "body": -3.7785598498190054,
+          "debris": -2.1749567525001257,
+          "blast": -5.253990989412464,
+          "speech": -1.5339433984400095,
+          "music": -0.6106488871501361,
+          "combinedTarget": -3.826772589806786
+        },
+        "tail": {
+          "body": -2.45685067975556,
+          "debris": -1.3154089414619994,
+          "blast": -2.579934121622691,
+          "speech": -0.7658821075221098,
+          "music": -0.593588347454824,
+          "combinedTarget": -2.3534607102815657
+        }
+      },
+      "fitResidualVsBedDb": -10.929570513791635,
+      "outsideTarget": {
+        "audibleFrames": 352,
+        "over3Db": 21,
+        "dropOver20Db": 0
+      },
+      "wetErrorVsIdealDbfs": -28.825489164302528,
+      "idealErrorChangeVsDryDb": -3.1337629814535846,
+      "bandError": {
+        "below2k": {
+          "dryReferenceCorrelation": 0.9999997622948453,
+          "wetErrorDbfs": -29.439347001758172,
+          "dryErrorDbfs": -26.11748554670459,
+          "changeVsDryErrorDb": -3.3218614550535843
+        },
+        "2to8k": {
+          "dryReferenceCorrelation": 0.9998467022527093,
+          "wetErrorDbfs": -41.12847474585592,
+          "dryErrorDbfs": -39.19011264816173,
+          "changeVsDryErrorDb": -1.9383620976941858
+        },
+        "above8k": {
+          "dryReferenceCorrelation": 0.978155147226588,
+          "wetErrorDbfs": -40.1795860852297,
+          "dryErrorDbfs": -38.79678831603971,
+          "changeVsDryErrorDb": -1.3827977691899884
+        }
+      },
+      "tailMixTilt": {
+        "2to8k": {
+          "wetMinusDryDb": 0.49272061587705274,
+          "idealMinusDryDb": 0.6379200579301614,
+          "wetMinusIdealDb": -0.14519944205310864
+        },
+        "above8k": {
+          "wetMinusDryDb": 0.5150207654099166,
+          "idealMinusDryDb": -6.619107631572872,
+          "wetMinusIdealDb": 7.1341283969827884
+        }
+      }
+    },
+    {
+      "scene": "only-independent-blast",
+      "mode": "reduce",
+      "targetGain": 0.15,
+      "attempts": [
+        {
+          "tapFile": "reduce-only-independent-blast-1.npz",
+          "tapSha256": "c1e261513556adc3e46556fee0095c3b83fd590d4b397960cdf3fd4ac88fd145",
+          "referenceCorrelation": 1.0000001027405347,
+          "referenceIntegerCorrelation": 0.9999273078928601,
+          "referenceDelaySamples": 0.24902422881981393,
+          "maxAbsWetDry": 0.23378515243530273
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "peak": 0.1042223796248436,
+      "fractionAtFullScale": 0.0,
+      "samples": 96000,
+      "group": "control",
+      "audibleFrames": 90,
+      "over3Db": 37,
+      "dropOver20Db": 0,
+      "projectionDb": -10.781892097557266
+    },
+    {
+      "scene": "smg",
+      "mode": "mute",
+      "targetGain": 0,
+      "attempts": [
+        {
+          "tapFile": "mute-smg-1.npz",
+          "tapSha256": "4c5d5a933d523adb71797731085faee1d0ba5a0455f59d11c473031125dba65e",
+          "referenceCorrelation": 0.9993878295203976,
+          "referenceIntegerCorrelation": 0.9965102319170762,
+          "referenceDelaySamples": 0.2490008204778217,
+          "maxAbsWetDry": 0.14193695783615112
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "peak": 0.2381683588027954,
+      "fractionAtFullScale": 0.0,
+      "samples": 288000,
+      "group": "compound",
+      "projectionDb": {
+        "all": {
+          "body": -3.9101725381107375,
+          "debris": -1.614960257729596,
+          "blast": -4.2202139085781525,
+          "speech": -2.033905872701508,
+          "music": -1.1447524943876215,
+          "combinedTarget": -3.7667308066016942
+        },
+        "attack": {
+          "body": -2.4979627897522603,
+          "debris": -1.4979262352165514,
+          "blast": -5.714146399355578,
+          "speech": -3.604545926952408,
+          "music": -1.009460837829324,
+          "combinedTarget": -3.2904311816681413
+        },
+        "tail": {
+          "body": -4.281056603855054,
+          "debris": -1.6433443764640552,
+          "blast": -3.829153355935113,
+          "speech": -1.764204431021306,
+          "music": -1.1703640477119703,
+          "combinedTarget": -3.9513937304994866
+        }
+      },
+      "fitResidualVsBedDb": -10.18957111574293,
+      "outsideTarget": {
+        "audibleFrames": 378,
+        "over3Db": 34,
+        "dropOver20Db": 0
+      },
+      "wetErrorVsIdealDbfs": -28.882895388529874,
+      "idealErrorChangeVsDryDb": -3.3049628207954367,
+      "bandError": {
+        "below2k": {
+          "dryReferenceCorrelation": 0.9999997005231711,
+          "wetErrorDbfs": -29.606100034558548,
+          "dryErrorDbfs": -26.0490630682309,
+          "changeVsDryErrorDb": -3.5570369663276424
+        },
+        "2to8k": {
+          "dryReferenceCorrelation": 0.9998128528362128,
+          "wetErrorDbfs": -40.321899564831305,
+          "dryErrorDbfs": -38.6384001354191,
+          "changeVsDryErrorDb": -1.6834994294122034
+        },
+        "above8k": {
+          "dryReferenceCorrelation": 0.9783134859776574,
+          "wetErrorDbfs": -39.6809247363677,
+          "dryErrorDbfs": -38.22215422571548,
+          "changeVsDryErrorDb": -1.4587705106522155
+        }
+      },
+      "tailMixTilt": {
+        "2to8k": {
+          "wetMinusDryDb": 1.4889739808777005,
+          "idealMinusDryDb": -2.336787086485545,
+          "wetMinusIdealDb": 3.8257610673632456
+        },
+        "above8k": {
+          "wetMinusDryDb": 1.4857499078880725,
+          "idealMinusDryDb": -6.825397533919546,
+          "wetMinusIdealDb": 8.311147441807618
+        }
+      }
+    },
+    {
+      "scene": "only-speech",
+      "mode": "mute",
+      "targetGain": 0,
+      "attempts": [
+        {
+          "tapFile": "mute-only-speech-1.npz",
+          "tapSha256": "5591ec65c91c9a12c1e62e20b8f0c133a12c045ca8b432bf01551e1d53885deb",
+          "referenceCorrelation": 0.999999989445647,
+          "referenceIntegerCorrelation": 0.9997802833250491,
+          "referenceDelaySamples": 0.24900799187205233,
+          "maxAbsWetDry": 0.043822869658470154
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "peak": 0.07756033539772034,
+      "fractionAtFullScale": 0.0,
+      "samples": 96000,
+      "group": "control",
+      "audibleFrames": 200,
+      "over3Db": 11,
+      "dropOver20Db": 0,
+      "projectionDb": -1.9581535923361497
+    },
+    {
+      "scene": "only-music",
+      "mode": "mute",
+      "targetGain": 0,
+      "attempts": [
+        {
+          "tapFile": "mute-only-music-1.npz",
+          "tapSha256": "eefe27a7ca1c893ea5f701437e33a5f1e90af48560036cece8cf8549d3194e02",
+          "referenceCorrelation": 0.9996435655204581,
+          "referenceIntegerCorrelation": 0.9987021928485413,
+          "referenceDelaySamples": 0.24900331673324597,
+          "maxAbsWetDry": 0.0002829506993293762
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "peak": 0.09018833935260773,
+      "fractionAtFullScale": 0.0,
+      "samples": 96000,
+      "group": "control",
+      "audibleFrames": 200,
+      "over3Db": 0,
+      "dropOver20Db": 0,
+      "projectionDb": -0.0025344356793430825
+    },
+    {
+      "scene": "only-body",
+      "mode": "mute",
+      "targetGain": 0,
+      "attempts": [
+        {
+          "tapFile": "mute-only-body-1.npz",
+          "tapSha256": "253558fac58e23d519e38656552b0356160d13c8c933be90d89612d53ac7f67a",
+          "referenceCorrelation": 1.000000122748367,
+          "referenceIntegerCorrelation": 0.9987672925901522,
+          "referenceDelaySamples": 0.24899989696315583,
+          "maxAbsWetDry": 0.17105631530284882
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "peak": 0.12430895864963531,
+      "fractionAtFullScale": 0.0,
+      "samples": 96000,
+      "group": "control",
+      "audibleFrames": 95,
+      "over3Db": 78,
+      "dropOver20Db": 34,
+      "projectionDb": -10.390461053248394
+    },
+    {
+      "scene": "only-debris",
+      "mode": "mute",
+      "targetGain": 0,
+      "attempts": [
+        {
+          "tapFile": "mute-only-debris-1.npz",
+          "tapSha256": "5a6b461fd7199b9d4ad44a1fa45e0181abf8098abeb92cac08922f86558201db",
+          "referenceCorrelation": 0.9857179484361369,
+          "referenceIntegerCorrelation": 0.9208708874701135,
+          "referenceDelaySamples": 0.24899958347358198,
+          "maxAbsWetDry": 0.059408243745565414
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "peak": 0.15762174129486084,
+      "fractionAtFullScale": 0.0,
+      "samples": 96000,
+      "group": "control",
+      "audibleFrames": 89,
+      "over3Db": 18,
+      "dropOver20Db": 0,
+      "projectionDb": -1.188872300299527
+    },
+    {
+      "scene": "pistol",
+      "mode": "mute",
+      "targetGain": 0,
+      "attempts": [
+        {
+          "tapFile": "mute-pistol-1.npz",
+          "tapSha256": "6d63995b8b34d732aec2e64c472866fd3a5fffe8f6dda8fc2998014f088e8475",
+          "referenceCorrelation": 0.9994522441353398,
+          "referenceIntegerCorrelation": 0.9965570889591637,
+          "referenceDelaySamples": 0.24900109172228455,
+          "maxAbsWetDry": 0.15627872943878174
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "peak": 0.3433173894882202,
+      "fractionAtFullScale": 0.0,
+      "samples": 288000,
+      "group": "compound",
+      "projectionDb": {
+        "all": {
+          "body": -3.9421077424151285,
+          "debris": -1.6364617284902085,
+          "blast": -3.321281381951811,
+          "speech": -1.0483855295033586,
+          "music": -0.7359523453873247,
+          "combinedTarget": -3.6201985434424673
+        },
+        "attack": {
+          "body": -4.726086913869035,
+          "debris": -2.7218167552054817,
+          "blast": -6.39310209514438,
+          "speech": -1.8544044599040987,
+          "music": -0.7351280224662302,
+          "combinedTarget": -4.775148726095997
+        },
+        "tail": {
+          "body": -3.0360784369133595,
+          "debris": -1.5271261811995887,
+          "blast": -3.042023501341189,
+          "speech": -0.9129203258394625,
+          "music": -0.711866044847625,
+          "combinedTarget": -2.8472097322391683
+        }
+      },
+      "fitResidualVsBedDb": -9.920490963509996,
+      "outsideTarget": {
+        "audibleFrames": 352,
+        "over3Db": 20,
+        "dropOver20Db": 0
+      },
+      "wetErrorVsIdealDbfs": -27.460678210489057,
+      "idealErrorChangeVsDryDb": -3.1805735133542585,
+      "bandError": {
+        "below2k": {
+          "dryReferenceCorrelation": 0.9999997622948453,
+          "wetErrorDbfs": -28.083810749176003,
+          "dryErrorDbfs": -24.705864060990447,
+          "changeVsDryErrorDb": -3.3779466881855598
+        },
+        "2to8k": {
+          "dryReferenceCorrelation": 0.9998467022527093,
+          "wetErrorDbfs": -39.69713361674776,
+          "dryErrorDbfs": -37.77849116244759,
+          "changeVsDryErrorDb": -1.9186424543001703
+        },
+        "above8k": {
+          "dryReferenceCorrelation": 0.978155147226588,
+          "wetErrorDbfs": -38.759699992815314,
+          "dryErrorDbfs": -37.385166830325566,
+          "changeVsDryErrorDb": -1.3745331624897528
+        }
+      },
+      "tailMixTilt": {
+        "2to8k": {
+          "wetMinusDryDb": 0.549034794305614,
+          "idealMinusDryDb": 0.630176754720198,
+          "wetMinusIdealDb": -0.08114196041458399
+        },
+        "above8k": {
+          "wetMinusDryDb": 0.617347186213788,
+          "idealMinusDryDb": -7.402070938050544,
+          "wetMinusIdealDb": 8.019418124264332
+        }
+      }
+    },
+    {
+      "scene": "only-independent-blast",
+      "mode": "mute",
+      "targetGain": 0,
+      "attempts": [
+        {
+          "tapFile": "mute-only-independent-blast-1.npz",
+          "tapSha256": "f38ef8d277c71d3b1cd2832b74b924c43db48ebd135b2450bd5d9e3545e04df2",
+          "referenceCorrelation": 0.9999999624611886,
+          "referenceIntegerCorrelation": 0.9999797182456215,
+          "referenceDelaySamples": 0.13104232531875684,
+          "maxAbsWetDry": 0.275461882352829
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "peak": 0.10200401395559311,
+      "fractionAtFullScale": 0.0,
+      "samples": 96000,
+      "group": "control",
+      "audibleFrames": 90,
+      "over3Db": 38,
+      "dropOver20Db": 18,
+      "projectionDb": -14.925535975980939
+    },
+    {
+      "scene": "smg",
+      "mode": "boost",
+      "targetGain": 2,
+      "attempts": [
+        {
+          "tapFile": "boost-smg-1.npz",
+          "tapSha256": "7a3e35cf724fba84851f2350ec2e011ebf40c449c11ae92daf117d0bb3123323",
+          "referenceCorrelation": 0.9993877807273515,
+          "referenceIntegerCorrelation": 0.9985808155149107,
+          "referenceDelaySamples": 0.1309980410677072,
+          "maxAbsWetDry": 0.12172022461891174
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "peak": 0.4706399142742157,
+      "fractionAtFullScale": 0.0,
+      "samples": 288000,
+      "group": "compound",
+      "projectionDb": {
+        "all": {
+          "body": 2.7003329613646176,
+          "debris": 1.345337991038582,
+          "blast": 2.9761096415647885,
+          "speech": 1.7245381649438825,
+          "music": 1.0533606166892002,
+          "combinedTarget": 2.6570876465711963
+        },
+        "attack": {
+          "body": 1.8690849818957467,
+          "debris": 1.2648252970646798,
+          "blast": 3.6055337665902663,
+          "speech": 2.8664248454597803,
+          "music": 0.943450741086473,
+          "combinedTarget": 2.4032869022155285
+        },
+        "tail": {
+          "body": 2.8861566812807062,
+          "debris": 1.3646049574596146,
+          "blast": 2.7885267356167134,
+          "speech": 1.487067692612338,
+          "music": 1.070543360390108,
+          "combinedTarget": 2.7500327898778716
+        }
+      },
+      "fitResidualVsBedDb": -9.732415783312033,
+      "outsideTarget": {
+        "audibleFrames": 378,
+        "over3Db": 12,
+        "dropOver20Db": 0
+      },
+      "wetErrorVsIdealDbfs": -28.918136433778706,
+      "idealErrorChangeVsDryDb": -3.340106456535379,
+      "bandError": {
+        "below2k": {
+          "dryReferenceCorrelation": 0.9999996990672816,
+          "wetErrorDbfs": -29.64930130688125,
+          "dryErrorDbfs": -26.04908090597011,
+          "changeVsDryErrorDb": -3.6002204009111387
+        },
+        "2to8k": {
+          "dryReferenceCorrelation": 0.9998117636745386,
+          "wetErrorDbfs": -40.309464167664075,
+          "dryErrorDbfs": -38.63906073656889,
+          "changeVsDryErrorDb": -1.6704034310951883
+        },
+        "above8k": {
+          "dryReferenceCorrelation": 0.9783107347225062,
+          "wetErrorDbfs": -39.676026802163996,
+          "dryErrorDbfs": -38.223061305935836,
+          "changeVsDryErrorDb": -1.4529654962281604
+        }
+      },
+      "tailMixTilt": {
+        "2to8k": {
+          "wetMinusDryDb": -1.1541744266542118,
+          "idealMinusDryDb": 0.4697505501864381,
+          "wetMinusIdealDb": -1.6239249768406498
+        },
+        "above8k": {
+          "wetMinusDryDb": -1.1671385763302418,
+          "idealMinusDryDb": 1.081582864745787,
+          "wetMinusIdealDb": -2.248721441076029
+        }
+      }
+    },
+    {
+      "scene": "only-speech",
+      "mode": "boost",
+      "targetGain": 2,
+      "attempts": [
+        {
+          "tapFile": "boost-only-speech-1.npz",
+          "tapSha256": "87270394d07cac47b12e1d804d0971cdfab63b697722832646f44fc72652cac9",
+          "referenceCorrelation": 0.9993721056639054,
+          "referenceIntegerCorrelation": 0.9990568581537728,
+          "referenceDelaySamples": -0.30137112384377346,
+          "maxAbsWetDry": 0.04366897791624069
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "peak": 0.16506725549697876,
+      "fractionAtFullScale": 0.0,
+      "samples": 96000,
+      "group": "control",
+      "audibleFrames": 200,
+      "over3Db": 4,
+      "dropOver20Db": 0,
+      "projectionDb": 1.5998655761619096
+    },
+    {
+      "scene": "only-music",
+      "mode": "boost",
+      "targetGain": 2,
+      "attempts": [
+        {
+          "tapFile": "boost-only-music-1.npz",
+          "tapSha256": "c4b65836558c25c31fe9d7e0ca59b1c6c6d5c8b857fc8e0cc00a8a68ac806e2d",
+          "referenceCorrelation": 0.9996433598793149,
+          "referenceIntegerCorrelation": 0.9996407234279432,
+          "referenceDelaySamples": 0.013011406076555316,
+          "maxAbsWetDry": 0.00023862719535827637
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "peak": 0.08948233723640442,
+      "fractionAtFullScale": 0.0,
+      "samples": 96000,
+      "group": "control",
+      "audibleFrames": 200,
+      "over3Db": 0,
+      "dropOver20Db": 0,
+      "projectionDb": 0.0025110750356772
+    },
+    {
+      "scene": "only-body",
+      "mode": "boost",
+      "targetGain": 2,
+      "attempts": [
+        {
+          "tapFile": "boost-only-body-1.npz",
+          "tapSha256": "7ae4173ddade4eb2998f6c8e668d8463574bda8fbf1d4365c19b446df5bbb259",
+          "referenceCorrelation": 1.0000000842453567,
+          "referenceIntegerCorrelation": 0.9999966864512515,
+          "referenceDelaySamples": 0.013001040768863303,
+          "maxAbsWetDry": 0.1731138825416565
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "peak": 0.35086894035339355,
+      "fractionAtFullScale": 0.0,
+      "samples": 96000,
+      "group": "control",
+      "audibleFrames": 95,
+      "over3Db": 67,
+      "dropOver20Db": 0,
+      "projectionDb": 4.634867251241726
+    },
+    {
+      "scene": "only-debris",
+      "mode": "boost",
+      "targetGain": 2,
+      "attempts": [
+        {
+          "tapFile": "boost-only-debris-1.npz",
+          "tapSha256": "bb30120dfb18ea9a07cb2465a804587e3faf0676c94757f26c8b7d8511fc0e46",
+          "referenceCorrelation": 0.9857145563946087,
+          "referenceIntegerCorrelation": 0.9855342663802122,
+          "referenceDelaySamples": 0.012998219906564835,
+          "maxAbsWetDry": 0.06760987639427185
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "peak": 0.18755094707012177,
+      "fractionAtFullScale": 0.0,
+      "samples": 96000,
+      "group": "control",
+      "audibleFrames": 89,
+      "over3Db": 9,
+      "dropOver20Db": 0,
+      "projectionDb": 0.9314269844906302
+    },
+    {
+      "scene": "pistol",
+      "mode": "boost",
+      "targetGain": 2,
+      "attempts": [
+        {
+          "tapFile": "boost-pistol-1.npz",
+          "tapSha256": "f5165172ce3f83b4144d32091257f5d1c47b7761950f0f495e54976cd69c91d9",
+          "referenceCorrelation": 0.9994522034345791,
+          "referenceIntegerCorrelation": 0.9994441820273561,
+          "referenceDelaySamples": 0.013000232733344271,
+          "maxAbsWetDry": 0.15578216314315796
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "peak": 0.4253855049610138,
+      "fractionAtFullScale": 0.0,
+      "samples": 288000,
+      "group": "compound",
+      "projectionDb": {
+        "all": {
+          "body": 2.7024388588451496,
+          "debris": 1.3773810696865676,
+          "blast": 2.4018809155870513,
+          "speech": 0.9389395076634186,
+          "music": 0.6801725572958885,
+          "combinedTarget": 2.5493298498236365
+        },
+        "attack": {
+          "body": 3.044887562763861,
+          "debris": 2.069911437365899,
+          "blast": 3.6409065372571843,
+          "speech": 1.527677464930204,
+          "music": 0.677235313477128,
+          "combinedTarget": 3.06467173221788
+        },
+        "tail": {
+          "body": 2.2456533379741006,
+          "debris": 1.2993037398753773,
+          "blast": 2.254847340109963,
+          "speech": 0.8302095877005954,
+          "music": 0.6600779016225622,
+          "combinedTarget": 2.143075818882769
+        }
+      },
+      "fitResidualVsBedDb": -9.764432286087821,
+      "outsideTarget": {
+        "audibleFrames": 352,
+        "over3Db": 18,
+        "dropOver20Db": 0
+      },
+      "wetErrorVsIdealDbfs": -27.464141018966075,
+      "idealErrorChangeVsDryDb": -3.1838884383145274,
+      "bandError": {
+        "below2k": {
+          "dryReferenceCorrelation": 0.9999997600952184,
+          "wetErrorDbfs": -28.08739974518435,
+          "dryErrorDbfs": -24.705875852435145,
+          "changeVsDryErrorDb": -3.3815238927492026
+        },
+        "2to8k": {
+          "dryReferenceCorrelation": 0.9998452032494672,
+          "wetErrorDbfs": -39.699971328062674,
+          "dryErrorDbfs": -37.77960640845222,
+          "changeVsDryErrorDb": -1.9203649196104604
+        },
+        "above8k": {
+          "dryReferenceCorrelation": 0.9781500597681086,
+          "wetErrorDbfs": -38.76221819198824,
+          "dryErrorDbfs": -37.386957716576006,
+          "changeVsDryErrorDb": -1.3752604754122288
+        }
+      },
+      "tailMixTilt": {
+        "2to8k": {
+          "wetMinusDryDb": -0.4965991944561221,
+          "idealMinusDryDb": -0.39143358278742824,
+          "wetMinusIdealDb": -0.10516561166869387
+        },
+        "above8k": {
+          "wetMinusDryDb": -0.6063486429702376,
+          "idealMinusDryDb": 1.2994890931496723,
+          "wetMinusIdealDb": -1.90583773611991
+        }
+      }
+    },
+    {
+      "scene": "only-independent-blast",
+      "mode": "boost",
+      "targetGain": 2,
+      "attempts": [
+        {
+          "tapFile": "boost-only-independent-blast-1.npz",
+          "tapSha256": "357cc0e42ac3fd838d213f57712a9b1f9d2afadd685f5f985d6ca9456cac07f4",
+          "referenceCorrelation": 0.9999999999943413,
+          "referenceIntegerCorrelation": 0.9999997985406472,
+          "referenceDelaySamples": 0.013061644737902372,
+          "maxAbsWetDry": 0.2754552960395813
+        }
+      ],
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "peak": 0.5533972978591919,
+      "fractionAtFullScale": 0.0,
+      "samples": 96000,
+      "group": "control",
+      "audibleFrames": 90,
+      "over3Db": 37,
+      "dropOver20Db": 0,
+      "projectionDb": 5.20503448719445
+    }
+  ]
+}

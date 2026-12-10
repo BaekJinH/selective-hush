@@ -1,0 +1,7 @@
+#peak-reading { color:#37584b; font-variant-numeric:tabular-nums; margin-top:4px; }
+#peak-reading[data-fault=true] { color:#8f3b20; }
+.session [data-peak-t=peakHelp] { color:#475b51; font-size:12px; margin-bottom:6px; }
+.extra-sounds { margin-top:12px; padding-top:6px; border-top:1px solid #d9dfd7; }
+.extra-sounds h3 { margin:0 0 3px; font-size:13px; }
+.extra-sounds input[type=search], .extra-sounds select[multiple] { width:100%; min-width:0; box-sizing:border-box; margin:3px 0; }
+#extra-sound-selected { display:flex; flex-wrap:wrap; gap:4px; margin:6px 0; }

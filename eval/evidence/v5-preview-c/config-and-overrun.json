@@ -1,0 +1,177 @@
+{
+  "archiveSha256": "a8e5aecf68eb0d8171dc9054488247c9aa60e11c6baef94d22cb425e1681b87a",
+  "previewDefaultEqualsScoredConfig": true,
+  "split": "r5-dev isolated positives",
+  "config": {
+    "rules": {
+      "scream": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.05
+      },
+      "gunshot": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.26171875000000006
+      },
+      "explosion": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.19921875000000003
+      },
+      "chewing": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.14843750000000003
+      },
+      "dog_bark": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.14843750000000003
+      },
+      "siren": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.10937500000000001
+      },
+      "baby_cry": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.05
+      },
+      "glass_break": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.14843750000000003
+      }
+    },
+    "transientGuard": {
+      "enabled": true,
+      "riseDb": 24,
+      "hfRatio": 0.55,
+      "minDbfs": -18,
+      "holdUntilClassifiedMs": 1100,
+      "impact": {
+        "minDbfs": -18,
+        "riseDb": 15,
+        "corroboration": {
+          "localRiseDb": 27,
+          "highRiseDb": 18
+        }
+      },
+      "attackMs": 5,
+      "spectralImpulse": {
+        "minDbfs": -24,
+        "immediateShare": 0.9,
+        "decayShare": 0.7,
+        "decayDb": 6,
+        "loud": {
+          "minDbfs": -15,
+          "share": 0.75
+        }
+      },
+      "contextEvidence": {
+        "brightHighRiseDb": 12,
+        "impactNovelShare": 0.25
+      }
+    },
+    "confirmation": {
+      "otherWindows": 1,
+      "familyWindows": 5,
+      "instantMargin": 0.2,
+      "maxGapMs": 150,
+      "contextHoldMs": 500,
+      "priorSupport": {
+        "fraction": 0.5,
+        "required": 5,
+        "contextOnly": true
+      }
+    },
+    "attackMs": 15,
+    "holdMs": 250,
+    "detectionEndOffsetMs": 500,
+    "releaseMs": 300,
+    "safeLevel": 0.2
+  },
+  "total": 149,
+  "A5": {
+    "clips": 75,
+    "reached": 66,
+    "within150": 3,
+    "medianReachedMs": 631.5,
+    "medianAllMs": 726
+  },
+  "overrun": {
+    "meanMs": 934.3773320895523,
+    "observed": 134,
+    "total": 149,
+    "censored": 0
+  },
+  "pairedR4": {
+    "commit": "77bd3caddcebac4550f5e6db01bcd8ffb889d9ab",
+    "overrun": {
+      "meanMs": 925.9726851851852,
+      "observed": 135,
+      "total": 149,
+      "censored": 0
+    }
+  },
+  "byClass": {
+    "scream": {
+      "meanMs": 1199.7222222222222,
+      "observed": 18,
+      "total": 20,
+      "censored": 0
+    },
+    "gunshot": {
+      "meanMs": 1025.875,
+      "observed": 16,
+      "total": 17,
+      "censored": 0
+    },
+    "explosion": {
+      "meanMs": 611.8125,
+      "observed": 16,
+      "total": 18,
+      "censored": 0
+    },
+    "chewing": {
+      "meanMs": 653.3298611111111,
+      "observed": 18,
+      "total": 20,
+      "censored": 0
+    },
+    "dog_bark": {
+      "meanMs": 1132.3368055555557,
+      "observed": 18,
+      "total": 20,
+      "censored": 0
+    },
+    "siren": {
+      "meanMs": 1141.5454545454545,
+      "observed": 11,
+      "total": 15,
+      "censored": 0
+    },
+    "baby_cry": {
+      "meanMs": 985.1578947368421,
+      "observed": 19,
+      "total": 20,
+      "censored": 0
+    },
+    "glass_break": {
+      "meanMs": 777.3090277777778,
+      "observed": 18,
+      "total": 19,
+      "censored": 0
+    }
+  }
+}

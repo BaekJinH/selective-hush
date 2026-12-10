@@ -1,0 +1,76 @@
+{
+  "generatedStimuliOnly": true,
+  "rateHz": 48000,
+  "cases": [
+    {
+      "expectedMs": 0,
+      "targetAmplitude": 0.08,
+      "targetRiseMs": 0,
+      "observedMs": 0.0,
+      "count": 7,
+      "referenceCount": 7,
+      "absErrorMs": 0.0,
+      "passed": true
+    },
+    {
+      "expectedMs": 20,
+      "targetAmplitude": 0.08,
+      "targetRiseMs": 0,
+      "observedMs": 21.0,
+      "count": 7,
+      "referenceCount": 7,
+      "absErrorMs": 1.0,
+      "passed": true
+    },
+    {
+      "expectedMs": 72,
+      "targetAmplitude": 0.01,
+      "targetRiseMs": 0,
+      "observedMs": 73.0,
+      "count": 7,
+      "referenceCount": 7,
+      "absErrorMs": 1.0,
+      "passed": true
+    },
+    {
+      "expectedMs": 103,
+      "targetAmplitude": 0.004,
+      "targetRiseMs": 0,
+      "observedMs": 104.0,
+      "count": 7,
+      "referenceCount": 7,
+      "absErrorMs": 1.0,
+      "passed": true
+    },
+    {
+      "expectedMs": 137,
+      "targetAmplitude": 0.02,
+      "targetRiseMs": 8,
+      "observedMs": 141.0,
+      "count": 7,
+      "referenceCount": 7,
+      "absErrorMs": 4.0,
+      "passed": true
+    },
+    {
+      "expectedMs": 245,
+      "targetAmplitude": 0.008,
+      "targetRiseMs": 3,
+      "observedMs": 247.0,
+      "count": 7,
+      "referenceCount": 7,
+      "absErrorMs": 2.0,
+      "passed": true
+    },
+    {
+      "expectedMs": null,
+      "targetAmplitude": 0,
+      "targetRiseMs": 0,
+      "observedMs": null,
+      "count": 0,
+      "referenceCount": 7,
+      "absErrorMs": null,
+      "passed": true
+    }
+  ]
+}

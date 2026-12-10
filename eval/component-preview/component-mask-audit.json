@@ -1,0 +1,505 @@
+{
+  "archiveSha256": "de17f9d9504091d4cad2809ba443e46b3eca3a4124589840d4536ddaf1ee8fba",
+  "method": "Mono controlled scenes only. Fixed production mask replay validated against native wet. Source contributions derived by applying the same mixture mask separately to sample-aligned stems. Two possible worklet quantum phases checked; no model or acoustic parameter optimized. Require total replay error below -45 dB and registered stem-sum errors below -18 dB. These are estimates conditional on measured reconstruction.",
+  "rows": [
+    {
+      "scene": "quiet-rifle",
+      "mode": "reduce",
+      "registration": 0.9998357859789826,
+      "phaseErrorsVsWetDb": {
+        "62": -24.52971832942877,
+        "190": -165.32089417193225
+      },
+      "selectedQuantumPhase": 190,
+      "replayedWetErrorVsWetDb": -151.71164806885253,
+      "dryStemSumErrorVsDryDb": -34.83242925665811,
+      "processedStemSumErrorVsWetDb": -36.10760969040608,
+      "accepted": true,
+      "activeRmsChangeDb": {
+        "speech": -0.0806563399363173,
+        "music": -0.04326924961858568,
+        "gunshot": -1.2155840593075864,
+        "fragment": -0.4684768905055926,
+        "explosion": -0.4358147096832756,
+        "selectedCombined": -0.8673519732991553
+      },
+      "activeWaveformDifferenceRelativeToEachStemDb": {
+        "speech": -27.632090976030273,
+        "music": -30.606922573695083,
+        "gunshot": -11.012945168094575,
+        "fragment": -16.245705362958653,
+        "explosion": -18.91180056921486
+      },
+      "firstTarget": "gunshot",
+      "firstTargetRmsChangeDb": {
+        "10": -3.1126306314442056,
+        "20": -2.06107325499688,
+        "50": -1.0669923518634241
+      },
+      "fragmentAbove8kRmsDb": -0.616222504756415
+    },
+    {
+      "scene": "clean-bed",
+      "mode": "reduce",
+      "registration": 0.9997835137599053,
+      "phaseErrorsVsWetDb": {
+        "62": -37.159778612065246,
+        "190": -164.32257900421777
+      },
+      "selectedQuantumPhase": 190,
+      "replayedWetErrorVsWetDb": -151.68002853387128,
+      "dryStemSumErrorVsDryDb": -33.631662587778465,
+      "processedStemSumErrorVsWetDb": -36.20894711971626,
+      "accepted": true,
+      "activeRmsChangeDb": {
+        "speech": -0.015657161303750625,
+        "music": -0.02071538175113399
+      },
+      "activeWaveformDifferenceRelativeToEachStemDb": {
+        "speech": -30.29941859824891,
+        "music": -30.17437884687961
+      }
+    },
+    {
+      "scene": "dog-over-bed",
+      "mode": "reduce",
+      "registration": 0.9998880807743094,
+      "phaseErrorsVsWetDb": {
+        "62": -168.6680146514399,
+        "190": -40.04273136197922
+      },
+      "selectedQuantumPhase": 62,
+      "replayedWetErrorVsWetDb": -152.01466553718421,
+      "dryStemSumErrorVsDryDb": -36.498469373329954,
+      "processedStemSumErrorVsWetDb": -39.12332808851693,
+      "accepted": true,
+      "activeRmsChangeDb": {
+        "dog_bark": -0.0001694808730189383,
+        "speech": -0.004223904265924444,
+        "music": -0.017305146260187018
+      },
+      "activeWaveformDifferenceRelativeToEachStemDb": {
+        "dog_bark": -67.43766113605552,
+        "speech": -39.28901777934112,
+        "music": -31.21778054828606
+      },
+      "firstTarget": "dog_bark",
+      "firstTargetRmsChangeDb": {
+        "10": -1.0455433638325122e-05,
+        "20": -6.6223505058604405e-06,
+        "50": -3.847274027879123e-06
+      }
+    },
+    {
+      "scene": "quiet-gunshot-alone",
+      "mode": "reduce",
+      "registration": 0.9999999887753591,
+      "phaseErrorsVsWetDb": {
+        "62": -10.569027599350338,
+        "190": -303.41340776370805
+      },
+      "selectedQuantumPhase": 190,
+      "replayedWetErrorVsWetDb": -151.75400976530602,
+      "dryStemSumErrorVsDryDb": -68.91125640832075,
+      "processedStemSumErrorVsWetDb": -65.64962923971238,
+      "accepted": true,
+      "activeRmsChangeDb": {
+        "gunshot": -4.943602216012529,
+        "selectedCombined": -4.943602216012529
+      },
+      "activeWaveformDifferenceRelativeToEachStemDb": {
+        "gunshot": -4.6142289460686365
+      },
+      "firstTarget": "gunshot",
+      "firstTargetRmsChangeDb": {
+        "10": -6.490228236285418,
+        "20": -6.986905876659516,
+        "50": -6.907755671630139
+      }
+    },
+    {
+      "scene": "barrage",
+      "mode": "reduce",
+      "registration": 0.9999356450227385,
+      "phaseErrorsVsWetDb": {
+        "64": -38.850267571753484,
+        "192": -152.06292716904397
+      },
+      "selectedQuantumPhase": 192,
+      "replayedWetErrorVsWetDb": -148.98637077610874,
+      "dryStemSumErrorVsDryDb": -38.90018094101581,
+      "processedStemSumErrorVsWetDb": -40.548059906615,
+      "accepted": true,
+      "activeRmsChangeDb": {
+        "speech": -0.010724538522100317,
+        "music": -0.019614086750670875,
+        "gunshot": -0.0037966737543952403,
+        "fragment": -0.2768501894170779,
+        "explosion": -0.08034734733455104,
+        "selectedCombined": -0.04368305350753749
+      },
+      "activeWaveformDifferenceRelativeToEachStemDb": {
+        "speech": -35.46484727834221,
+        "music": -31.356418847822653,
+        "gunshot": -53.66267706083476,
+        "fragment": -21.616341192299117,
+        "explosion": -24.077838001619124
+      },
+      "firstTarget": "explosion",
+      "firstTargetRmsChangeDb": {
+        "10": -2.428536073078969e-05,
+        "20": -9.094861535470531e-05,
+        "50": -0.007899595538439627
+      },
+      "fragmentAbove8kRmsDb": -0.28251966896905156
+    },
+    {
+      "scene": "quiet-cannon-alone",
+      "mode": "reduce",
+      "registration": 0.9999999351933256,
+      "phaseErrorsVsWetDb": {
+        "67": -91.12036833930829,
+        "195": -305.57372782915786
+      },
+      "selectedQuantumPhase": 195,
+      "replayedWetErrorVsWetDb": -151.90453925371784,
+      "dryStemSumErrorVsDryDb": -62.002588226523656,
+      "processedStemSumErrorVsWetDb": -62.009679404570484,
+      "accepted": true,
+      "activeRmsChangeDb": {
+        "explosion": -5.890030123031409e-05,
+        "selectedCombined": -5.890030123031409e-05
+      },
+      "activeWaveformDifferenceRelativeToEachStemDb": {
+        "explosion": -89.77535294318807
+      },
+      "firstTarget": "explosion",
+      "firstTargetRmsChangeDb": {
+        "10": -1.2922524134378954e-05,
+        "20": -1.1922603533912378e-05,
+        "50": -2.544941063166332e-05
+      }
+    },
+    {
+      "scene": "quiet-rifle",
+      "mode": "mute",
+      "registration": 0.9998590167820807,
+      "phaseErrorsVsWetDb": {
+        "68": -23.209935104524074,
+        "196": -160.51065824362962
+      },
+      "selectedQuantumPhase": 196,
+      "replayedWetErrorVsWetDb": -151.34941315599087,
+      "dryStemSumErrorVsDryDb": -35.49426856279553,
+      "processedStemSumErrorVsWetDb": -36.99703297553906,
+      "accepted": true,
+      "activeRmsChangeDb": {
+        "speech": -0.08837658411122276,
+        "music": -0.048719913175901346,
+        "gunshot": -1.3183360094473442,
+        "fragment": -0.5248040153607031,
+        "explosion": -0.4756624859732932,
+        "selectedCombined": -0.9407734628192378
+      },
+      "activeWaveformDifferenceRelativeToEachStemDb": {
+        "speech": -26.610230866803594,
+        "music": -29.348037086450823,
+        "gunshot": -9.79541252036381,
+        "fragment": -14.976989619996408,
+        "explosion": -17.801086210117113
+      },
+      "firstTarget": "gunshot",
+      "firstTargetRmsChangeDb": {
+        "10": -3.5271864717206585,
+        "20": -2.217570067577682,
+        "50": -1.1233549771206424
+      },
+      "fragmentAbove8kRmsDb": -0.6750501721729929
+    },
+    {
+      "scene": "clean-bed",
+      "mode": "mute",
+      "registration": 0.9998916365317198,
+      "phaseErrorsVsWetDb": {
+        "70": -160.109693710463,
+        "198": -35.592992368843184
+      },
+      "selectedQuantumPhase": 70,
+      "replayedWetErrorVsWetDb": -151.32550712333966,
+      "dryStemSumErrorVsDryDb": -36.63330219363577,
+      "processedStemSumErrorVsWetDb": -39.755909855295094,
+      "accepted": true,
+      "activeRmsChangeDb": {
+        "speech": -0.004770282359827306,
+        "music": -0.020104745530861067
+      },
+      "activeWaveformDifferenceRelativeToEachStemDb": {
+        "speech": -37.93748443530148,
+        "music": -29.726965606552742
+      }
+    },
+    {
+      "scene": "quiet-gunshot-alone",
+      "mode": "mute",
+      "registration": 0.9999998598995478,
+      "phaseErrorsVsWetDb": {
+        "70": -304.2810832856351,
+        "198": -9.226697120990986
+      },
+      "selectedQuantumPhase": 70,
+      "replayedWetErrorVsWetDb": -151.96022106631906,
+      "dryStemSumErrorVsDryDb": -62.82219374000186,
+      "processedStemSumErrorVsWetDb": -62.37450843174514,
+      "accepted": true,
+      "activeRmsChangeDb": {
+        "gunshot": -4.079725359313555,
+        "selectedCombined": -4.079725359313555
+      },
+      "activeWaveformDifferenceRelativeToEachStemDb": {
+        "gunshot": -4.339636082109676
+      },
+      "firstTarget": "gunshot",
+      "firstTargetRmsChangeDb": {
+        "10": -5.488213732309402,
+        "20": -6.227953106410417,
+        "50": -5.867269778341009
+      }
+    },
+    {
+      "scene": "barrage",
+      "mode": "mute",
+      "registration": 0.9999633631317024,
+      "phaseErrorsVsWetDb": {
+        "70": -167.13039513465318,
+        "198": -37.81560729864075
+      },
+      "selectedQuantumPhase": 70,
+      "replayedWetErrorVsWetDb": -151.80760380634734,
+      "dryStemSumErrorVsDryDb": -41.34107011515201,
+      "processedStemSumErrorVsWetDb": -43.41262553924325,
+      "accepted": true,
+      "activeRmsChangeDb": {
+        "speech": -0.02152725380034591,
+        "music": -0.021809659510807322,
+        "gunshot": -0.0042030084257743145,
+        "fragment": -0.18237313950457423,
+        "explosion": -0.09943724315427066,
+        "selectedCombined": -0.051348090845216215
+      },
+      "activeWaveformDifferenceRelativeToEachStemDb": {
+        "speech": -32.30267457266133,
+        "music": -30.871077532773437,
+        "gunshot": -53.93627503708866,
+        "fragment": -26.049714041253505,
+        "explosion": -22.426549767560854
+      },
+      "firstTarget": "explosion",
+      "firstTargetRmsChangeDb": {
+        "10": -3.8306931356671224e-05,
+        "20": -4.982970346862375e-05,
+        "50": -0.017818004544637302
+      },
+      "fragmentAbove8kRmsDb": -0.17309696753400342
+    },
+    {
+      "scene": "quiet-cannon-alone",
+      "mode": "mute",
+      "registration": 0.9999998934666131,
+      "phaseErrorsVsWetDb": {
+        "70": -89.83839339439173,
+        "198": -305.5736845799263
+      },
+      "selectedQuantumPhase": 198,
+      "replayedWetErrorVsWetDb": -151.89068928869426,
+      "dryStemSumErrorVsDryDb": -61.107219693159,
+      "processedStemSumErrorVsWetDb": -61.114055218484175,
+      "accepted": true,
+      "activeRmsChangeDb": {
+        "explosion": -6.992131418766541e-05,
+        "selectedCombined": -6.992131418766541e-05
+      },
+      "activeWaveformDifferenceRelativeToEachStemDb": {
+        "explosion": -88.2568125787121
+      },
+      "firstTarget": "explosion",
+      "firstTargetRmsChangeDb": {
+        "10": -1.5454392052123233e-05,
+        "20": -1.4293425705300082e-05,
+        "50": -3.0319958601958316e-05
+      }
+    },
+    {
+      "scene": "quiet-rifle",
+      "mode": "gun-only",
+      "registration": 0.9986834428675067,
+      "phaseErrorsVsWetDb": {
+        "72": -192.70774986357807,
+        "200": -25.91762417167615
+      },
+      "selectedQuantumPhase": 72,
+      "replayedWetErrorVsWetDb": -152.29376522466646,
+      "dryStemSumErrorVsDryDb": -25.79348991555851,
+      "processedStemSumErrorVsWetDb": -26.44364291397465,
+      "accepted": true,
+      "activeRmsChangeDb": {
+        "speech": -0.10508064527952042,
+        "music": -0.06505189181160508,
+        "gunshot": -1.240375947712309,
+        "fragment": -0.47789749212859767,
+        "explosion": -0.15607462386692136,
+        "selectedCombined": -1.240375947712309
+      },
+      "activeWaveformDifferenceRelativeToEachStemDb": {
+        "speech": -25.945019341307727,
+        "music": -27.363682467976265,
+        "gunshot": -11.568050929392285,
+        "fragment": -15.881370491550209,
+        "explosion": -27.220735917711657
+      },
+      "firstTarget": "gunshot",
+      "firstTargetRmsChangeDb": {
+        "10": -2.6861648437703085,
+        "20": -1.957641904810668,
+        "50": -1.3110067730910366
+      },
+      "fragmentAbove8kRmsDb": -0.6775805318838115
+    },
+    {
+      "scene": "barrage",
+      "mode": "gun-only",
+      "registration": 0.999471334465312,
+      "phaseErrorsVsWetDb": {
+        "72": -188.0090964909105,
+        "200": -40.32697668588247
+      },
+      "selectedQuantumPhase": 72,
+      "replayedWetErrorVsWetDb": -151.92317817583523,
+      "dryStemSumErrorVsDryDb": -29.7572011949692,
+      "processedStemSumErrorVsWetDb": -30.08803669702097,
+      "accepted": true,
+      "activeRmsChangeDb": {
+        "speech": -0.0008596155753212271,
+        "music": -0.0024203665533662935,
+        "gunshot": -0.001731366875826713,
+        "fragment": -0.13411464076745896,
+        "explosion": -0.0034802438244605025,
+        "selectedCombined": -0.001731366875826713
+      },
+      "activeWaveformDifferenceRelativeToEachStemDb": {
+        "speech": -52.66224843622079,
+        "music": -49.3634536279192,
+        "gunshot": -58.99942647970803,
+        "fragment": -29.05166883752973,
+        "explosion": -55.08256948009998
+      },
+      "firstTarget": "explosion",
+      "firstTargetRmsChangeDb": {
+        "10": -1.8276754189150435e-05,
+        "20": -2.3943349351827873e-05,
+        "50": -0.016092570437825103
+      },
+      "fragmentAbove8kRmsDb": -0.1277276617518625
+    },
+    {
+      "scene": "quiet-rifle",
+      "mode": "unselected",
+      "registration": 0.9998514063499149,
+      "phaseErrorsVsWetDb": {
+        "72": -323.8656451550034,
+        "200": -323.8656451550034
+      },
+      "selectedQuantumPhase": 72,
+      "replayedWetErrorVsWetDb": -323.8656451550034,
+      "dryStemSumErrorVsDryDb": -35.26616607037881,
+      "processedStemSumErrorVsWetDb": -35.26616607037881,
+      "accepted": true,
+      "activeRmsChangeDb": {
+        "speech": 0.0,
+        "music": 0.0,
+        "gunshot": 0.0,
+        "fragment": 0.0,
+        "explosion": 0.0
+      },
+      "activeWaveformDifferenceRelativeToEachStemDb": {
+        "speech": -302.31034958609854,
+        "music": -318.03929606111853,
+        "gunshot": -315.3708095909333,
+        "fragment": -297.31777461743764,
+        "explosion": -313.96842138639613
+      },
+      "firstTarget": "gunshot",
+      "firstTargetRmsChangeDb": {
+        "10": 0.0,
+        "20": 0.0,
+        "50": 0.0
+      },
+      "fragmentAbove8kRmsDb": 0.0
+    },
+    {
+      "scene": "barrage",
+      "mode": "unselected",
+      "registration": 0.9999342327189407,
+      "phaseErrorsVsWetDb": {
+        "72": -326.07777487366263,
+        "200": -326.07777487366263
+      },
+      "selectedQuantumPhase": 72,
+      "replayedWetErrorVsWetDb": -326.07777487366263,
+      "dryStemSumErrorVsDryDb": -38.80621705793405,
+      "processedStemSumErrorVsWetDb": -38.80621705793405,
+      "accepted": true,
+      "activeRmsChangeDb": {
+        "speech": 0.0,
+        "music": 0.0,
+        "gunshot": 0.0,
+        "fragment": 0.0,
+        "explosion": 0.0
+      },
+      "activeWaveformDifferenceRelativeToEachStemDb": {
+        "speech": -318.3092022728021,
+        "music": -318.1386292050064,
+        "gunshot": -312.63048206628815,
+        "fragment": -297.2886087815554,
+        "explosion": -312.1809806563727
+      },
+      "firstTarget": "explosion",
+      "firstTargetRmsChangeDb": {
+        "10": 0.0,
+        "20": 0.0,
+        "50": 0.0
+      },
+      "fragmentAbove8kRmsDb": 0.0
+    },
+    {
+      "scene": "dog-over-bed",
+      "mode": "dog-mute",
+      "registration": 0.999898723300316,
+      "phaseErrorsVsWetDb": {
+        "72": -38.96627070479951,
+        "200": -192.58734477429493
+      },
+      "selectedQuantumPhase": 200,
+      "replayedWetErrorVsWetDb": -152.0986526736161,
+      "dryStemSumErrorVsDryDb": -36.93192650069903,
+      "processedStemSumErrorVsWetDb": -36.875306503476104,
+      "accepted": true,
+      "activeRmsChangeDb": {
+        "dog_bark": -0.26028739907641035,
+        "speech": -0.11393721803547681,
+        "music": -0.07380211100592954,
+        "selectedCombined": -0.26028739907641035
+      },
+      "activeWaveformDifferenceRelativeToEachStemDb": {
+        "dog_bark": -26.67405216957258,
+        "speech": -31.490461873174272,
+        "music": -34.13469963411448
+      },
+      "firstTarget": "dog_bark",
+      "firstTargetRmsChangeDb": {
+        "10": -0.031899950615954686,
+        "20": -0.02489871776747818,
+        "50": -0.03571494218067599
+      }
+    }
+  ]
+}

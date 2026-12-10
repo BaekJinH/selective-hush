@@ -1,0 +1,86 @@
+{
+  "frozenInput": "c6b4816bf28a2be6e43fd23a6147a3ce2292cc09ff3fc3f739f56c439bbeacf4",
+  "cases": [
+    {
+      "name": "mix",
+      "inputSha256": "a0784cf3e3ac1a328d5a63b07a9bb29e103cba7e2c3aa5a460955973aaaa2c6f",
+      "roles": [
+        "gunshot",
+        "explosion",
+        "fragment",
+        "speech",
+        "music"
+      ],
+      "durationSec": 4,
+      "events": [
+        {
+          "role": "gunshot",
+          "sourceId": "51055",
+          "repeat": 1,
+          "start": 0.55,
+          "end": 0.97
+        },
+        {
+          "role": "gunshot",
+          "sourceId": "51055",
+          "repeat": 2,
+          "start": 1.63,
+          "end": 2.05
+        },
+        {
+          "role": "gunshot",
+          "sourceId": "51055",
+          "repeat": 3,
+          "start": 2.75,
+          "end": 3.17
+        },
+        {
+          "role": "explosion",
+          "sourceId": "14742",
+          "repeat": 1,
+          "start": 0.652,
+          "end": 1.302
+        },
+        {
+          "role": "explosion",
+          "sourceId": "14742",
+          "repeat": 2,
+          "start": 1.732,
+          "end": 2.382
+        },
+        {
+          "role": "explosion",
+          "sourceId": "14742",
+          "repeat": 3,
+          "start": 2.852,
+          "end": 3.502
+        },
+        {
+          "role": "fragment",
+          "sourceId": "19778",
+          "repeat": 1,
+          "start": 0.571,
+          "end": 0.891
+        },
+        {
+          "role": "fragment",
+          "sourceId": "19778",
+          "repeat": 2,
+          "start": 1.651,
+          "end": 1.971
+        },
+        {
+          "role": "fragment",
+          "sourceId": "19778",
+          "repeat": 3,
+          "start": 2.771,
+          "end": 3.091
+        }
+      ],
+      "peak": 0.28378697220363347,
+      "modes": [
+        "unselected"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "runnerCommit": "a7b0fad701752f3a1ade570643924d489d422e73",
+  "command": [
+    "node",
+    "tools/eval/r5-run.mjs",
+    "--preflight",
+    "a7b0fad701752f3a1ade570643924d489d422e73"
+  ],
+  "exit": 1,
+  "stderr": "node:internal/modules/run_main:123\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: BLIND_REVIEW_REQUIRED: dev; holdout unconsumed\n+ actual - expected\n\n+ 'pending'\n- 'complete'\n\n    at file:///<local>/ai-sound/tools/eval/r5-run.mjs:23:10 {\n  generatedMessage: false,\n  code: 'ERR_ASSERTION',\n  actual: 'pending',\n  expected: 'complete',\n  operator: 'strictEqual',\n  diff: 'simple'\n}\n\nNode.js v22.20.0\n",
+  "filesPresentAfterCheck": {
+    "eval/r5/holdout.receipt.json": false,
+    "eval/r5/holdout-results.json": false,
+    "eval/r5/holdout-completion.json": false,
+    "work/r5-holdout.rows.jsonl": false
+  }
+}

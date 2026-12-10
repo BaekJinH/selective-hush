@@ -1,0 +1,194 @@
+{
+  "archive": "selective-hush-components-0.8.1.0.zip",
+  "sha256": "faa90548d5aff0c18fe668082e5cab2b8c871e7666c16dccf9fa27a6d7d66b1f",
+  "inputManifestSha256": "949fad59b45767dcb5b792722651c5daed8c1ef1d331da7e605b1c853b4f9f40",
+  "captures": [
+    {
+      "mode": "unselected",
+      "scene": "burst",
+      "delaySamples": 512,
+      "takes": [
+        {
+          "file": "unselected-burst-1.npz",
+          "sha256": "7771540c705723789dbad2a0f1bac81e820f2f0879b9c024b9ec1169b6a1274d",
+          "dryInitialCorr": 1.0000002343494543,
+          "registration": {
+            "method": "constant-dry-offset",
+            "correlation": 0.9999999920472739,
+            "pooledCorrelation": 0.9999999920472739,
+            "minimumEnergetic100msCorrelation": 0.9999998998938726,
+            "centers": [
+              0,
+              191999
+            ],
+            "offsets": [
+              5.176127915174078e-09,
+              5.176127915174078e-09
+            ],
+            "maxAbsOffsetSamples": 5.176127915174078e-09
+          }
+        }
+      ]
+    },
+    {
+      "mode": "unselected",
+      "scene": "isolated-burst",
+      "delaySamples": 512,
+      "takes": [
+        {
+          "file": "unselected-isolated-burst-1.npz",
+          "sha256": "a469d671469456b069707888307527a43c64df55801fe42a5067e045869de48b",
+          "dryInitialCorr": 1.0000000918890632,
+          "registration": {
+            "method": "constant-dry-offset",
+            "correlation": 0.9999999347140078,
+            "pooledCorrelation": 0.9999999347140078,
+            "minimumEnergetic100msCorrelation": 0.99999980060743,
+            "centers": [
+              0,
+              191999
+            ],
+            "offsets": [
+              -8.104227455785207e-09,
+              -8.104227455785207e-09
+            ],
+            "maxAbsOffsetSamples": 8.104227455785207e-09
+          }
+        }
+      ]
+    },
+    {
+      "mode": "unselected",
+      "scene": "clean-bed",
+      "delaySamples": 512,
+      "takes": [
+        {
+          "file": "unselected-clean-bed-1.npz",
+          "sha256": "30b98e0225f437ba2283b3a1dc16e5a56966564a18c971fe675f823eec4e9d86",
+          "dryInitialCorr": 1.00000041067802,
+          "registration": {
+            "method": "constant-dry-offset",
+            "correlation": 0.9999999977908575,
+            "pooledCorrelation": 0.9999999977908575,
+            "minimumEnergetic100msCorrelation": 0.9999999673431978,
+            "centers": [
+              0,
+              191999
+            ],
+            "offsets": [
+              -3.75264921914642e-09,
+              -3.75264921914642e-09
+            ],
+            "maxAbsOffsetSamples": 3.75264921914642e-09
+          }
+        }
+      ]
+    }
+  ],
+  "profileSetup": {
+    "name": "검증용 burst",
+    "enabled": true,
+    "exactSamples": 26396,
+    "originalLevel": 0.15,
+    "selectedLevel": 0
+  },
+  "browser": "157.0.8103.79",
+  "initialState": {
+    "settings": {
+      "preset": "startle",
+      "rules": {
+        "scream": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.05,
+          "sensitivity": "med"
+        },
+        "gunshot": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.26171875000000006,
+          "sensitivity": "med"
+        },
+        "explosion": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.19921875000000003,
+          "sensitivity": "med"
+        },
+        "chewing": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.14843750000000003,
+          "sensitivity": "med"
+        },
+        "dog_bark": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.14843750000000003,
+          "sensitivity": "med"
+        },
+        "siren": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.10937500000000001,
+          "sensitivity": "med"
+        },
+        "baby_cry": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.05,
+          "sensitivity": "med"
+        },
+        "glass_break": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.14843750000000003,
+          "sensitivity": "med"
+        }
+      },
+      "preDelayMs": 0,
+      "guard": true,
+      "overlay": true
+    },
+    "status": {
+      "active": true,
+      "reason": "pass",
+      "last": null,
+      "bypassed": false,
+      "counts": {},
+      "guardCount": 0,
+      "events": [],
+      "currentEvent": null,
+      "recoveryUntil": 0,
+      "ready": true,
+      "armed": true,
+      "editing": false,
+      "differenceRms": 0,
+      "levels": {
+        "gunshot": 0.15,
+        "explosion": 0.15,
+        "fragment": 0.15,
+        "glass_break": 1,
+        "dog_bark": 1,
+        "scream": 1,
+        "chewing": 1,
+        "siren": 1,
+        "baby_cry": 1
+      },
+      "latencySamples": 512,
+      "sampleRate": 48000,
+      "editedRuns": 0,
+      "sessionId": "c14d4b75-f165-4ed8-9f0e-a63a12d9ea0e"
+    }
+  },
+  "offlineDuringCapture": true,
+  "pageErrors": []
+}

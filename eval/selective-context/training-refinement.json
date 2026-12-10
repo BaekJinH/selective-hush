@@ -1,0 +1,47 @@
+{
+  "seed": 121078,
+  "refinement": true,
+  "training": 5760,
+  "validation": 640,
+  "epochs": 18,
+  "validationLoss": [
+    0.17718683449285372,
+    0.1698408057647092,
+    0.16891899066311972,
+    0.16731122029679163,
+    0.16950552804129465,
+    0.1669977871435029,
+    0.1614819190331868,
+    0.16550556676728384,
+    0.16780578983681543,
+    0.16614202622856414,
+    0.1782097082052912,
+    0.1705054278884615,
+    0.1683478887592043,
+    0.17817215302160808,
+    0.18347124861819403,
+    0.17885356289999826,
+    0.18387615893568313,
+    0.18156089846576964
+  ],
+  "selectedEpoch": 7,
+  "device": "cuda",
+  "seconds": 191.21800000000076,
+  "manifest": "fixtures\\selective-context-dev\\sources.json",
+  "manifestSha256": "3d4d1b47eacddc034659598cb10a0a442cbff3bd455a3d2e53e81572b80cd0e9",
+  "modelSha256": "b05bdf55dbd05a38d7ced17ebe03fa71afc11733de967a52632477c3c4830a7b",
+  "groupSizes": {
+    "train": {
+      "shot": 23,
+      "bed": 22,
+      "distractor": 128,
+      "explosion": 24
+    },
+    "validation": {
+      "shot": 6,
+      "bed": 6,
+      "distractor": 32,
+      "explosion": 6
+    }
+  }
+}

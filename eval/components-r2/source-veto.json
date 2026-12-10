@@ -1,0 +1,12 @@
+{
+  "baselineGit": "ba3921c14f02d2c280c798051506f6477b8b575a",
+  "registeredRecordings": 9,
+  "distinctIds": 9,
+  "distinctCreditedAuthors": 9,
+  "historicalHashStringsInspected": 3013,
+  "matchingHistoricalDigests": 0,
+  "matchingHistoricalSourceIds": 0,
+  "matchingHistoricalCreditedAuthors": 0,
+  "protectedWaveformsRead": 0,
+  "scope": "Historical fixture, component training and Chrome source text metadata. This identity audit cannot detect reuploads with changed metadata and differently encoded audio."
+}

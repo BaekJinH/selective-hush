@@ -1,0 +1,493 @@
+{
+  "device": "cpu",
+  "torch": "2.10.0+cpu",
+  "torchaudio": "2.10.0+cpu",
+  "modelSha256": "db13a79ae90a0cfd0f9911a6a1d8cdb89324322bee642dcfe32de022123b8b54",
+  "upstreamRevision": "1aa47e482f7e89904cba2338999345025d8b4e36",
+  "model": "BEATs_strong_1 from PretrainedSED v0.0.1",
+  "operatingPoint": 0.2,
+  "medianFrames": 9,
+  "frameMs": 40,
+  "mapping": {
+    "scream": [
+      "Screaming",
+      "Yell"
+    ],
+    "gunshot": [
+      "Gunshot, gunfire",
+      "Machine gun",
+      "Cap gun",
+      "Fusillade",
+      "Artillery fire"
+    ],
+    "explosion": [
+      "Explosion",
+      "Boom"
+    ],
+    "chewing": [
+      "Chewing, mastication",
+      "Biting"
+    ],
+    "dog_bark": [
+      "Bark",
+      "Bow-wow"
+    ],
+    "siren": [
+      "Siren",
+      "Ambulance (siren)",
+      "Police car (siren)",
+      "Civil defense siren",
+      "Fire engine, fire truck (siren)"
+    ],
+    "baby_cry": [
+      "Baby cry, infant cry"
+    ],
+    "glass_break": [
+      "Glass shatter"
+    ]
+  },
+  "positiveHitsOf3": {
+    "scream": 1,
+    "gunshot": 1,
+    "explosion": 2,
+    "chewing": 0,
+    "dog_bark": 3,
+    "siren": 0,
+    "baby_cry": 1,
+    "glass_break": 3
+  },
+  "negativeClearOf8": 8,
+  "spuriousClassOccurrences": {
+    "scream": 0,
+    "gunshot": 0,
+    "explosion": 2,
+    "chewing": 0,
+    "dog_bark": 0,
+    "siren": 0,
+    "baby_cry": 0,
+    "glass_break": 0
+  },
+  "predictionsSha256": "a39e66d35b1f960b9120a1fb0494d23b4466c0a3d2a4d979e449a639cf7afa21",
+  "passedPilot": false,
+  "detail": [
+    {
+      "file": "066b31b1a002415a0f7ae2e4.wav",
+      "sha256": "2558b148345aa9efd0950cd50c03348d6ee76d0d8a7629d7db9a8002770cc4f1",
+      "events": [],
+      "expected": [
+        [
+          "chewing",
+          1.7468125,
+          4.7468125
+        ]
+      ]
+    },
+    {
+      "file": "098aa2f5a4a9c29666b4ddef.wav",
+      "sha256": "150c7a045a944a05bd14e37df5043bd2186b5b9c2d53f300da55d5b91222b2fd",
+      "events": [],
+      "expected": []
+    },
+    {
+      "file": "0a5fca0329ee1293577941be.wav",
+      "sha256": "8b8cf90326a93b0b5c44518bc02770bba6184570375e690bfac9e550d5cae85f",
+      "events": [
+        [
+          "explosion",
+          1.0,
+          3.4
+        ]
+      ],
+      "expected": [
+        [
+          "explosion",
+          1.075,
+          4.075
+        ]
+      ]
+    },
+    {
+      "file": "0d371c124ad40e58bfc5d86b.wav",
+      "sha256": "c46793214657b180896fd8ad6a59130866f7df396e7c16a64dc9aee80f0b5102",
+      "events": [
+        [
+          "gunshot",
+          0.52,
+          2.0
+        ]
+      ],
+      "expected": [
+        [
+          "gunshot",
+          0.5541875,
+          3.5541875
+        ]
+      ]
+    },
+    {
+      "file": "0eba45365df3355a9224d581.wav",
+      "sha256": "262d1f34f300560a4c82ba8127ddea9e1d72946f187fdbd3e8f70ee096077aec",
+      "events": [],
+      "expected": []
+    },
+    {
+      "file": "12f1fadf816cc580b14289c0.wav",
+      "sha256": "3d34da84b79c36cfb0b98d9afed6aede4c7c0ac084aa5d3e80c416a45a7e9445",
+      "events": [],
+      "expected": [
+        [
+          "baby_cry",
+          1.1623125,
+          4.1623125
+        ]
+      ]
+    },
+    {
+      "file": "1f237f5e59acb981f659546d.wav",
+      "sha256": "af2036eb865f8094540dc2cc53b41fe8659cb6c16faa8129de4230c3548aa515",
+      "events": [],
+      "expected": []
+    },
+    {
+      "file": "1f237f5e59acb981f659546d.wav",
+      "sha256": "af2036eb865f8094540dc2cc53b41fe8659cb6c16faa8129de4230c3548aa515",
+      "events": [],
+      "expected": []
+    },
+    {
+      "file": "26dc001a0016bf3c98a82c5c.wav",
+      "sha256": "3685e4e9d84fce94264a128c7db210cfc53e2e3aa14e4a2ab90878753e090b4e",
+      "events": [],
+      "expected": [
+        [
+          "chewing",
+          0.96175,
+          3.96175
+        ]
+      ]
+    },
+    {
+      "file": "32d86b471fed8806af196277.wav",
+      "sha256": "d3e3c4f42a412721ed9c9fee62b5ea2d1c1b9f07d3db3be5357660ba668873a9",
+      "events": [
+        [
+          "explosion",
+          1.24,
+          2.4
+        ]
+      ],
+      "expected": [
+        [
+          "gunshot",
+          1.2818125,
+          4.2818125
+        ]
+      ]
+    },
+    {
+      "file": "34e62edb0ec8ddbb72b62b07.wav",
+      "sha256": "3ec6a3a64074e88e4f10bb359e4568a55641677ae795199ed81fa25bb3f3ed30",
+      "events": [
+        [
+          "dog_bark",
+          2.0,
+          2.52
+        ]
+      ],
+      "expected": [
+        [
+          "dog_bark",
+          0.8541875,
+          3.4741875
+        ]
+      ]
+    },
+    {
+      "file": "3f6a5f839f35c9e4aeb29c12.wav",
+      "sha256": "ad2c06a6bd3ce2310b1d7d6145891712ff6199f1c47782d085bdffd681d377f0",
+      "events": [
+        [
+          "glass_break",
+          0.24,
+          1.4
+        ]
+      ],
+      "expected": [
+        [
+          "glass_break",
+          0.260375,
+          3.260375
+        ]
+      ]
+    },
+    {
+      "file": "447c04c636fa3bab43e6a0b6.wav",
+      "sha256": "0a5a6aa80ca99c9ae66729d0ba15dd065371b4dd195c91d6c11abb9b7a149110",
+      "events": [],
+      "expected": [
+        [
+          "siren",
+          1.537625,
+          4.537625
+        ]
+      ]
+    },
+    {
+      "file": "4ff0f764069f2c0fdb03621f.wav",
+      "sha256": "d3789d329f03665bdba290c5687a79ab9838023b5f99d3411cd1a3e631831243",
+      "events": [
+        [
+          "glass_break",
+          0.28,
+          0.72
+        ]
+      ],
+      "expected": [
+        [
+          "glass_break",
+          0.300125,
+          0.750125
+        ]
+      ]
+    },
+    {
+      "file": "5d996b16342a63a3cfb3273d.wav",
+      "sha256": "8bf777693a81b454786f09f8dc9b684a310b535e8cf168ec5e95e11df59a1111",
+      "events": [
+        [
+          "dog_bark",
+          3.2,
+          3.6
+        ],
+        [
+          "dog_bark",
+          3.84,
+          4.16
+        ]
+      ],
+      "expected": [
+        [
+          "dog_bark",
+          1.101,
+          4.101
+        ]
+      ]
+    },
+    {
+      "file": "5fa4d3f36bd334b8c4a78b33.wav",
+      "sha256": "756e0b6f6b182857256ac83b62f29985213dcec9db4bb6d2c1ad84a65ae54dca",
+      "events": [],
+      "expected": []
+    },
+    {
+      "file": "6e59513e290d96b90d045e08.wav",
+      "sha256": "dfc32dc396334557f43eebcb98ec72ecbde0ec8ca14aeb175430964f61764953",
+      "events": [],
+      "expected": [
+        [
+          "scream",
+          0.5144375,
+          1.3844375
+        ]
+      ]
+    },
+    {
+      "file": "714f4e2228d24b6dc46e40eb.wav",
+      "sha256": "340685604940297dddcc052b80a54ab1fb5e553b9fa75f63e6c2cc896b22ae0b",
+      "events": [],
+      "expected": [
+        [
+          "scream",
+          0.823875,
+          2.793875
+        ]
+      ]
+    },
+    {
+      "file": "7f8fe794786fba280e9b7ee2.wav",
+      "sha256": "07bc541996a2dea9bf747add69014f052fcae5d7736a9d3d5ccdf6af743d857d",
+      "events": [
+        [
+          "glass_break",
+          2.72,
+          3.72
+        ]
+      ],
+      "expected": [
+        [
+          "glass_break",
+          2.78225,
+          3.56225
+        ]
+      ]
+    },
+    {
+      "file": "956a21ecc943951029ba85f5.wav",
+      "sha256": "af3ebce52c6d542d186c7cad2cd887b84332ac7df7fe51165e0be006c37538cd",
+      "events": [
+        [
+          "explosion",
+          1.36,
+          3.52
+        ]
+      ],
+      "expected": [
+        [
+          "gunshot",
+          1.41075,
+          3.50075
+        ]
+      ]
+    },
+    {
+      "file": "9995076d0ae0ca898e48839c.wav",
+      "sha256": "1c6ad2132be1a5a4ba20a64ace91a746f0518db9a73ee50e93106fe443b14000",
+      "events": [],
+      "expected": []
+    },
+    {
+      "file": "a0bf905c18af38b529a346ad.wav",
+      "sha256": "d4bda3225e59e1e7276067f95f1baff021da08783ca1bdfe6b210ea268496b15",
+      "events": [
+        [
+          "dog_bark",
+          1.08,
+          2.08
+        ]
+      ],
+      "expected": [
+        [
+          "dog_bark",
+          1.159,
+          2.029
+        ]
+      ]
+    },
+    {
+      "file": "bd84486c7fa934df320d94f5.wav",
+      "sha256": "30ff908fd5e2d4ce1759d62fb622e447ada9fea3da49a093cae5390edd76c0d8",
+      "events": [],
+      "expected": [
+        [
+          "siren",
+          0.7498125,
+          3.5098125
+        ]
+      ]
+    },
+    {
+      "file": "bef4b20a656c0ac58caacb54.wav",
+      "sha256": "865c06d45e19f8c9039df615e914a2565a95399eb3c7c27868e97495283bc94d",
+      "events": [],
+      "expected": []
+    },
+    {
+      "file": "d6e64efd06614e6961d4d65f.wav",
+      "sha256": "71398a67b3be5b2993a06850d9ccb32f9be73b3c8b85dab8bb31390b7ae742f4",
+      "events": [],
+      "expected": [
+        [
+          "siren",
+          0.7171875,
+          3.7171875
+        ]
+      ]
+    },
+    {
+      "file": "d76c0bf6ec84348238af9e72.wav",
+      "sha256": "76993b6dfa69a2a8e0a7a7b1ec2e7c17b47fa51019189182cb3f9721e6640ab0",
+      "events": [],
+      "expected": [
+        [
+          "chewing",
+          0.4641875,
+          3.4641875
+        ]
+      ]
+    },
+    {
+      "file": "e2e3f34569ec44deefbab3b5.wav",
+      "sha256": "fe98fd155da2125180feb1fd0baef44a801f20fad8cc972bb0a2c5912dae4fe6",
+      "events": [],
+      "expected": [
+        [
+          "baby_cry",
+          1.3993125,
+          4.3993125
+        ]
+      ]
+    },
+    {
+      "file": "e859af4426b1628c68a27425.wav",
+      "sha256": "c2b8e4a84638e57326b788698cbcf52a2329276d932b1650451b4ce2494171c3",
+      "events": [
+        [
+          "explosion",
+          3.24,
+          4.0
+        ]
+      ],
+      "expected": [
+        [
+          "explosion",
+          0.9893125,
+          3.9893125
+        ]
+      ]
+    },
+    {
+      "file": "e9a02566677d863088283adc.wav",
+      "sha256": "3e9a1f17f45c24a0ce3c313a52b9fdba9b1abd290c888d340d3b8cff3f61e5a0",
+      "events": [
+        [
+          "baby_cry",
+          0.68,
+          3.12
+        ]
+      ],
+      "expected": [
+        [
+          "baby_cry",
+          0.4665,
+          3.4665
+        ]
+      ]
+    },
+    {
+      "file": "e9cbd553a476d0eb9d7d0e41.wav",
+      "sha256": "c27a572f7b9a73377d846ba18acd2717cb826e4ef6f5fcf9d383f839cc562a97",
+      "events": [
+        [
+          "scream",
+          1.2,
+          4.28
+        ]
+      ],
+      "expected": [
+        [
+          "scream",
+          1.23875,
+          4.23875
+        ]
+      ]
+    },
+    {
+      "file": "f5816b87004c1363b17ec261.wav",
+      "sha256": "fd2ecf0a77b843fb0d9ea9f5bb7a4846aeea4898993aed480e1de13cdc15d1be",
+      "events": [],
+      "expected": [
+        [
+          "explosion",
+          1.5835625,
+          4.5835625
+        ]
+      ]
+    },
+    {
+      "file": "fea5930e56e0be57336e3fd6.wav",
+      "sha256": "6872fbe8c56ff126b44ad668f94cb403edb3537f9fda3228f8ffb6babcd87ff2",
+      "events": [],
+      "expected": []
+    }
+  ]
+}

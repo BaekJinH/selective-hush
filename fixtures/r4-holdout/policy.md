@@ -1,0 +1,13 @@
+# R4 positive and negative source policy
+
+Allocation precedes detector scoring. Every previous development and test fixture is excluded by source metadata and recorded WAV hashes. Earlier detector outputs are outside this preparation workflow.
+
+## Positives
+
+Use the raw, pinned FSD50K collection labels and commercial-use-compatible CC0, CC BY or CC BY-SA recording licenses. Reject cross-target annotations, previously credited Freesound IDs and case-folded uploader names. Compare immutable Git/LFS original-object identifiers to all 327 prior Freesound sources without fetching an earlier waveform. The eight target classes use the existing label map. Seven classes use FSD50K. For infant cries, the eligible FSD pool contained no new uploader. Use the cleaned WAV tree of the pinned public Donate-a-cry corpus and the contributor's cry tag. Distinct app installations are the strongest available grouping. Individual human identity and recording independence across installations are unverified. The recording license is Database Contents License 1.0. The Donate-a-cry selection as a database is made available under ODbL 1.0, with all edits and original links in the source rows. [Publisher and license](https://github.com/gveres/donateacry-corpus/tree/6baf5aca0460964ad072653585837f968a87c2af) · [FSD50K](https://zenodo.org/records/4060432).
+
+Use seed `selective-hush-r4-source-allocation-1`. Assign each namespaced recordist or installation to a split with the last bit of SHA-256(seed:split:identity), even to dev and odd to holdout. Within class and split, sort by count of extra labels and SHA-256(seed:select:class:id), selecting distinct creators first. Take at most 20 separate originals per class per split, requiring at least ten. Exclude duplicate originals across both selections. The two saved selections are fixed before decoding. Keep the established 16 kHz mono PCM conversion, 10 ms broadband trim at one percent of peak frame RMS, 1.2–1.449 s deterministic lead and 2 s silent tail. All onset/offset labels are deterministic weak annotations. Any decode/hash failure stops assembly for source inspection and is documented before replacement. Never drop or replace a source because of a model output.
+
+## Negatives
+
+Use twelve independently attributed works per split, with two in each of conversation, music, vlog, lecture, game and Korean-language talk. Take the intervals [10,110) and [115,215) seconds from each work, 40 minutes in total. The negative selection manifest records the source URLs, original revision hashes and download paths. Technical source or decode errors require a documented repair before scoring. No substitutions or crop changes are allowed after a successful decode. Comparisons use source metadata and hashes.

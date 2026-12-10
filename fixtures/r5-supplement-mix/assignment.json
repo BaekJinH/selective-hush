@@ -1,0 +1,48 @@
+{
+  "seed": "hush-r5-supplement-conversation-mix-1",
+  "totalForegrounds": 74,
+  "feasible": 72,
+  "infeasible": [
+    {
+      "file": "audio/gunshot-197322.wav",
+      "group": "gunshot",
+      "sha256": "d826d4ec951158ba36ebac34b37ec9430ee07be2b4cccab446a96dfacf07f5e2",
+      "durationMs": 31732.0,
+      "reason": "All recordings shorter than full foreground WAV"
+    },
+    {
+      "file": "audio/glass_break-208656.wav",
+      "group": "glass_break",
+      "sha256": "05e97335530cc030955201f62c5c21fee7f63a993a92e79c2571cfc58e964c1f",
+      "durationMs": 30556.0,
+      "reason": "All recordings shorter than full foreground WAV"
+    }
+  ],
+  "cleanBedCandidates": 15,
+  "usedRecordings": 12,
+  "usageByOriginal": {
+    "https://freesound.org/s/238211/": 6,
+    "https://freesound.org/s/389993/": 6,
+    "https://freesound.org/s/67307/": 6,
+    "https://freesound.org/s/62478/": 6,
+    "https://freesound.org/s/330847/": 6,
+    "https://freesound.org/s/62479/": 6,
+    "https://freesound.org/s/62333/": 6,
+    "https://freesound.org/s/233261/": 6,
+    "https://freesound.org/s/90421/": 6,
+    "https://freesound.org/s/188058/": 6,
+    "https://freesound.org/s/67308/": 6,
+    "https://freesound.org/s/233514/": 6
+  },
+  "foregroundsSha256LF": "a9cbf9ee5c38f9515685be4bceb6634da0cbd7721af285b673770e4d01dc3134",
+  "originalSupplementLockSha256LF": "461fc8c9739edc1b9ec53e13603790c6f3ab0f5c1ebd3fd8e21690aa639e9fc8",
+  "sourcesSha256LF": "ac512ef52f27604f41439aa8907573f35f41b5f4b632bae0b1da14d3a37ac9f9",
+  "policySha256LF": "6392017bad248192ae9e0fc9caaa5105d2325b4a7a038f9b5acd9a1f1a8f79c2",
+  "wavShaList": "0ef06729ddd8770a6cd1b11d97bbbdd371a1923aa1efb12c6db2c43076650ce5",
+  "classCounts": {
+    "scream": 20,
+    "gunshot": 16,
+    "explosion": 18,
+    "glass_break": 18
+  }
+}

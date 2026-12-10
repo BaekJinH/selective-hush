@@ -1,0 +1,274 @@
+{
+  "formatVersion": 5,
+  "description": "Five supporting windows never act alone. A fresh weak Med crossing admits the confirmed class.",
+  "sampleRate": 16000,
+  "blockMs": 10,
+  "config": {
+    "rules": {
+      "scream": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.05
+      },
+      "gunshot": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.26171875000000006
+      },
+      "explosion": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.19921875000000003
+      },
+      "chewing": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.14843750000000003
+      },
+      "dog_bark": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.14843750000000003
+      },
+      "siren": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.10937500000000001
+      },
+      "baby_cry": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.05
+      },
+      "glass_break": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.14843750000000003
+      }
+    },
+    "transientGuard": {
+      "enabled": true,
+      "riseDb": 24,
+      "hfRatio": 0.55,
+      "minDbfs": -18,
+      "holdUntilClassifiedMs": 1100,
+      "impact": {
+        "minDbfs": -18,
+        "riseDb": 15,
+        "corroboration": {
+          "localRiseDb": 27,
+          "highRiseDb": 18
+        }
+      },
+      "attackMs": 7,
+      "spectralImpulse": {
+        "minDbfs": -24,
+        "immediateShare": 0.9,
+        "decayShare": 0.7,
+        "decayDb": 6
+      }
+    },
+    "confirmation": {
+      "otherWindows": 1,
+      "familyWindows": 5,
+      "instantMargin": 0.2,
+      "maxGapMs": 150,
+      "priorSupport": {
+        "fraction": 0.5,
+        "required": 5
+      }
+    },
+    "attackMs": 15,
+    "holdMs": 250,
+    "detectionEndOffsetMs": 500,
+    "releaseMs": 300,
+    "safeLevel": 0.2
+  },
+  "framesRle": [
+    {
+      "count": 11200,
+      "value": 0
+    }
+  ],
+  "events": [
+    {
+      "atMs": 100,
+      "detection": {
+        "tStartMs": 0,
+        "tEndMs": 100,
+        "topFamily": "speech",
+        "scores": {
+          "scream": 0.035
+        }
+      }
+    },
+    {
+      "atMs": 200,
+      "detection": {
+        "tStartMs": 0,
+        "tEndMs": 200,
+        "topFamily": "speech",
+        "scores": {
+          "scream": 0.035
+        }
+      }
+    },
+    {
+      "atMs": 300,
+      "detection": {
+        "tStartMs": 0,
+        "tEndMs": 300,
+        "topFamily": "speech",
+        "scores": {
+          "scream": 0.035
+        }
+      }
+    },
+    {
+      "atMs": 400,
+      "detection": {
+        "tStartMs": 0,
+        "tEndMs": 400,
+        "topFamily": "speech",
+        "scores": {
+          "scream": 0.035
+        }
+      }
+    },
+    {
+      "atMs": 500,
+      "detection": {
+        "tStartMs": 0,
+        "tEndMs": 500,
+        "topFamily": "speech",
+        "scores": {
+          "scream": 0.035
+        }
+      }
+    },
+    {
+      "atMs": 600,
+      "detection": {
+        "tStartMs": 0,
+        "tEndMs": 600,
+        "topFamily": "speech",
+        "scores": {
+          "scream": 0.06
+        }
+      }
+    },
+    {
+      "atMs": 700,
+      "detection": {
+        "tStartMs": 0,
+        "tEndMs": 700,
+        "topFamily": "speech",
+        "scores": {
+          "scream": 0
+        }
+      }
+    }
+  ],
+  "expectedCommands": [
+    {
+      "atMs": 0,
+      "reason": "pass",
+      "value": 1,
+      "timeConstantMs": 300
+    },
+    {
+      "atMs": 600,
+      "value": 0.15,
+      "reason": "rule:scream",
+      "timeConstantMs": 7
+    },
+    {
+      "atMs": 700,
+      "value": 1,
+      "reason": "pass",
+      "timeConstantMs": 300
+    }
+  ],
+  "expectedGainEvery10Ms": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0.35370338,
+    0.19881773,
+    0.16169922,
+    0.15280373,
+    0.15067192,
+    0.15016103,
+    0.15003859,
+    0.15000925,
+    0.15000222,
+    0.15000053
+  ],
+  "tolerance": 0.00001
+}

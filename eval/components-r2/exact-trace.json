@@ -1,0 +1,98 @@
+[
+  {
+    "trim": 4,
+    "found": [
+      {
+        "declaredAt": 56,
+        "start": -232,
+        "initialGain": 0.0011270278226965455
+      },
+      {
+        "declaredAt": 135800,
+        "start": 121156,
+        "initialGain": 0.09927810748260064
+      }
+    ],
+    "scene": "burst",
+    "reference": "burst",
+    "residualReproductionDb": -89.85533142089844,
+    "expectedStartsSamples": [
+      31204,
+      72580,
+      121156
+    ]
+  },
+  {
+    "trim": 4,
+    "found": [
+      {
+        "declaredAt": 31224,
+        "start": 30968,
+        "initialGain": 0.0015513292499022865
+      },
+      {
+        "declaredAt": 72632,
+        "start": 72344,
+        "initialGain": 0.0015513292499022865
+      },
+      {
+        "declaredAt": 121208,
+        "start": 120920,
+        "initialGain": 0.0015513292499022865
+      }
+    ],
+    "scene": "isolated-burst",
+    "reference": "burst",
+    "residualReproductionDb": -88.57535552978516,
+    "expectedStartsSamples": [
+      31204,
+      72580,
+      121156
+    ]
+  },
+  {
+    "trim": 4,
+    "found": [
+      {
+        "declaredAt": 56,
+        "start": -232,
+        "initialGain": 0.0011270278226965455
+      }
+    ],
+    "scene": "clean-bed",
+    "reference": "burst",
+    "residualReproductionDb": -86.75093841552734,
+    "expectedStartsSamples": []
+  },
+  {
+    "trim": 2,
+    "found": [
+      {
+        "declaredAt": 72915,
+        "start": 72717,
+        "initialGain": 1
+      },
+      {
+        "declaredAt": 121555,
+        "start": 121122,
+        "initialGain": 0.13748300373405956
+      }
+    ],
+    "scene": "artillery",
+    "reference": "artillery",
+    "residualReproductionDb": -73.05322265625,
+    "expectedStartsSamples": [
+      31202,
+      72578,
+      121154
+    ]
+  },
+  {
+    "trim": 2,
+    "found": [],
+    "scene": "clean-bed",
+    "reference": "artillery",
+    "residualReproductionDb": -60.0,
+    "expectedStartsSamples": []
+  }
+]

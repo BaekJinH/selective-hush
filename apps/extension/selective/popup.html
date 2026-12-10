@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Selective Hush</title><link rel="stylesheet" href="popup.css"><script defer src="popup.js"></script></head>
+<body><main>
+<header><div class="brand"><img src="icons/48.png" width="29" height="29" alt=""><h1>Selective Hush</h1></div><select id="lang" aria-label="언어 / Language"><option value="ko">한국어</option><option value="en">English</option></select></header>
+<section class="master"><div><h2 data-t="selectiveTitle"></h2><p id="state" role="status"></p></div><button id="toggle" type="button" role="switch" aria-checked="false" disabled><span></span></button></section>
+<section class="session"><div class="session-head"><label for="component-gain" data-t="componentGain"></label><output id="level" for="component-gain">15%</output></div>
+<input id="component-gain" type="range" min="0" max="200" step="1" value="15" aria-describedby="component-help">
+<div id="shortcuts"><button type="button" data-gain="0" data-t="mute"></button><button type="button" data-gain="15" data-t="reduce15"></button><button type="button" data-gain="100" data-t="original100"></button><button type="button" data-gain="150" data-t="boost150"></button></div>
+<p id="component-help" data-t="componentHelp"></p></section>
+<div class="session-head"><button id="compare" type="button" aria-pressed="false" aria-describedby="compare-help" disabled data-t="compare"></button><span id="count"></span></div>
+<p id="compare-help" data-t="compareHelp"></p>
+<label class="advancedRow"><span data-t="overlay"></span><input type="checkbox" id="overlay" checked></label>
+<p id="error" role="alert" hidden></p>
+</main></body></html>

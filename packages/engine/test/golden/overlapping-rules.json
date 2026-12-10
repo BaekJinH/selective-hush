@@ -1,0 +1,153 @@
+{
+  "formatVersion": 2,
+  "description": "Inclusive medium threshold, strongest overlapping rule, independent holds, smooth recovery.",
+  "sampleRate": 48000,
+  "blockMs": 10,
+  "config": {
+    "rules": {
+      "scream": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "gunshot": {
+        "enabled": true,
+        "action": "mute",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "explosion": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "chewing": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "dog_bark": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "siren": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "baby_cry": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "glass_break": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      }
+    },
+    "transientGuard": {
+      "enabled": false,
+      "riseDb": 12,
+      "hfRatio": 0.35,
+      "minDbfs": -30,
+      "holdUntilClassifiedMs": 1100
+    },
+    "attackMs": 15,
+    "holdMs": 250,
+    "releaseMs": 300,
+    "safeLevel": 0.2,
+    "detectionEndOffsetMs": 0
+  },
+  "framesRle": [
+    {
+      "count": 38400,
+      "value": 0
+    }
+  ],
+  "events": [
+    {
+      "atMs": 20,
+      "detection": {
+        "tStartMs": 0,
+        "tEndMs": 20,
+        "scores": {
+          "scream": 0.45
+        }
+      }
+    },
+    {
+      "atMs": 70,
+      "detection": {
+        "tStartMs": 0,
+        "tEndMs": 70,
+        "scores": {
+          "gunshot": 1,
+          "scream": 0.9
+        }
+      }
+    },
+    {
+      "atMs": 180,
+      "detection": {
+        "tStartMs": 0,
+        "tEndMs": 180,
+        "scores": {
+          "scream": 0.9
+        }
+      }
+    }
+  ],
+  "expectedCommands": [
+    {
+      "atMs": 0,
+      "value": 1,
+      "timeConstantMs": 300,
+      "reason": "pass"
+    },
+    {
+      "atMs": 20,
+      "value": 0.15,
+      "timeConstantMs": 15,
+      "reason": "rule:scream"
+    },
+    {
+      "atMs": 70,
+      "value": 0,
+      "timeConstantMs": 15,
+      "reason": "rule:gunshot"
+    },
+    {
+      "atMs": 320,
+      "value": 0.15,
+      "timeConstantMs": 300,
+      "reason": "rule:scream"
+    },
+    {
+      "atMs": 430,
+      "value": 1,
+      "timeConstantMs": 300,
+      "reason": "pass"
+    }
+  ],
+  "expectedGainEvery10Ms": [
+    1, 1.0, 1.0, 0.586405, 0.374058, 0.265035, 0.209061, 0.180323, 0.092581, 0.047533,
+    0.024404, 0.012529, 0.006433, 0.003303, 0.001696, 0.000871, 0.000447, 0.000229, 0.000118, 6e-05,
+    3.1e-05, 1.6e-05, 8e-06, 4e-06, 2e-06, 1e-06, 1e-06, 0.0, 0.0, 0.0,
+    0.0, 0.0, 0.0, 0.004918, 0.009674, 0.014274, 0.018724, 0.023028, 0.02719, 0.031217,
+    0.035111, 0.038877, 0.04252, 0.046044, 0.077318, 0.107567, 0.136825, 0.165123, 0.192494, 0.218967,
+    0.244572, 0.269338, 0.293292, 0.316461, 0.33887, 0.360544, 0.381508, 0.401785, 0.421396, 0.440365,
+    0.458712, 0.476458, 0.493622, 0.510223, 0.526279, 0.54181, 0.556831, 0.57136, 0.585412, 0.599004,
+    0.61215, 0.624866, 0.637164, 0.649059, 0.660564, 0.671692, 0.682456, 0.692866, 0.702935, 0.712674,
+    0.722094
+  ],
+  "tolerance": 0.02
+}

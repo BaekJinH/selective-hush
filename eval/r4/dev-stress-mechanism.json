@@ -1,0 +1,618 @@
+{
+  "split": "r4-dev-mixed",
+  "purpose": "Component counterfactuals on paired r4 development mix windows",
+  "baselineCommit": "c3b288156f81e3fca91d8dbd734eced6dc8fc0d8",
+  "branchDefaults": {
+    "rules": {
+      "scream": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.05
+      },
+      "gunshot": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.26171875000000006
+      },
+      "explosion": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.19921875000000003
+      },
+      "chewing": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.14843750000000003
+      },
+      "dog_bark": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.14843750000000003
+      },
+      "siren": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.10937500000000001
+      },
+      "baby_cry": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.05
+      },
+      "glass_break": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.14843750000000003
+      }
+    },
+    "transientGuard": {
+      "enabled": true,
+      "riseDb": 24,
+      "hfRatio": 0.55,
+      "minDbfs": -18,
+      "holdUntilClassifiedMs": 1100,
+      "impact": {
+        "minDbfs": -18,
+        "riseDb": 15,
+        "corroboration": {
+          "localRiseDb": 27,
+          "highRiseDb": 18
+        }
+      },
+      "attackMs": 7
+    },
+    "confirmation": {
+      "otherWindows": 1,
+      "familyWindows": 5,
+      "instantMargin": 0.2,
+      "maxGapMs": 150
+    },
+    "attackMs": 15,
+    "holdMs": 250,
+    "detectionEndOffsetMs": 500,
+    "releaseMs": 300,
+    "safeLevel": 0.2
+  },
+  "priorGuard": {
+    "enabled": true,
+    "riseDb": 24,
+    "hfRatio": 0.55,
+    "minDbfs": -18,
+    "holdUntilClassifiedMs": 1100,
+    "impact": {
+      "minDbfs": -14,
+      "riseDb": 12
+    },
+    "attackMs": 7
+  },
+  "method": "Replace the entire transient guard config and/or disable classifier confirmation on the current branch. Current guard-analyzer features are used for every branch. The prior guard without confirmation is a parity control.",
+  "interventions": {
+    "currentGuardWithoutConfirmation": {
+      "pooled": {
+        "clips": 80,
+        "reached": 38,
+        "within150": 2,
+        "medianReachedMs": 756.5,
+        "medianAllMs": null,
+        "misses": 42,
+        "alreadyAtTargetAtOnset": 1,
+        "eventMs": 340980.6875,
+        "msAtTarget": 56642.40473987601,
+        "msReduced": 89000.07030177287,
+        "eventTimeAtTargetPercent": 16.611616674001812,
+        "eventTimeReducedPercent": 26.101205600323876,
+        "medianClipTimeAtTargetPercent": 0
+      },
+      "byClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 16,
+          "within150": 0,
+          "medianReachedMs": 628.5,
+          "medianAllMs": 786,
+          "misses": 4,
+          "alreadyAtTargetAtOnset": 0,
+          "eventMs": 79460.75,
+          "msAtTarget": 19275.249669841425,
+          "msReduced": 28470.239298417247,
+          "eventTimeAtTargetPercent": 24.257573292275023,
+          "eventTimeReducedPercent": 35.829311072972814,
+          "medianClipTimeAtTargetPercent": 22.37452961678733
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 5,
+          "within150": 2,
+          "medianReachedMs": 566,
+          "medianAllMs": null,
+          "misses": 15,
+          "alreadyAtTargetAtOnset": 1,
+          "eventMs": 71389.3125,
+          "msAtTarget": 13096.344722096264,
+          "msReduced": 21556.422314600433,
+          "eventTimeAtTargetPercent": 18.34496546257714,
+          "eventTimeReducedPercent": 30.195587490214916,
+          "medianClipTimeAtTargetPercent": 0
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 7,
+          "within150": 0,
+          "medianReachedMs": 2894,
+          "medianAllMs": null,
+          "misses": 13,
+          "alreadyAtTargetAtOnset": 0,
+          "eventMs": 108573.875,
+          "msAtTarget": 14608.130536342802,
+          "msReduced": 23303.01077755685,
+          "eventTimeAtTargetPercent": 13.454553902900491,
+          "eventTimeReducedPercent": 21.46281578101256,
+          "medianClipTimeAtTargetPercent": 0
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 10,
+          "within150": 0,
+          "medianReachedMs": 841,
+          "medianAllMs": null,
+          "misses": 10,
+          "alreadyAtTargetAtOnset": 0,
+          "eventMs": 81556.75,
+          "msAtTarget": 9662.679811595524,
+          "msReduced": 15670.397911198357,
+          "eventTimeAtTargetPercent": 11.84779900081296,
+          "eventTimeReducedPercent": 19.214102954321202,
+          "medianClipTimeAtTargetPercent": 0.4937485224598045
+        }
+      },
+      "filesWithChangedLeak": [
+        {
+          "file": "audio/scream-355741.wav",
+          "originalR3Ms": 464,
+          "currentR4Ms": 864,
+          "counterfactualMs": 464
+        },
+        {
+          "file": "audio/scream-381895.wav",
+          "originalR3Ms": 660,
+          "currentR4Ms": 760,
+          "counterfactualMs": 660
+        },
+        {
+          "file": "audio/scream-219663.wav",
+          "originalR3Ms": 442,
+          "currentR4Ms": 642,
+          "counterfactualMs": 442
+        },
+        {
+          "file": "audio/scream-222589.wav",
+          "originalR3Ms": 416,
+          "currentR4Ms": 516,
+          "counterfactualMs": 416
+        },
+        {
+          "file": "audio/scream-391358.wav",
+          "originalR3Ms": 597,
+          "currentR4Ms": 897,
+          "counterfactualMs": 597
+        },
+        {
+          "file": "audio/scream-144337.wav",
+          "originalR3Ms": 918,
+          "currentR4Ms": 1018,
+          "counterfactualMs": 918
+        },
+        {
+          "file": "audio/scream-220306.wav",
+          "originalR3Ms": 949,
+          "currentR4Ms": 1049,
+          "counterfactualMs": 949
+        },
+        {
+          "file": "audio/scream-241591.wav",
+          "originalR3Ms": 1014,
+          "currentR4Ms": 1114,
+          "counterfactualMs": 1014
+        },
+        {
+          "file": "audio/scream-219871.wav",
+          "originalR3Ms": 384,
+          "currentR4Ms": 484,
+          "counterfactualMs": 384
+        },
+        {
+          "file": "audio/scream-220617.wav",
+          "originalR3Ms": 1488,
+          "currentR4Ms": 2488,
+          "counterfactualMs": 1488
+        },
+        {
+          "file": "audio/scream-30988.wav",
+          "originalR3Ms": 567,
+          "currentR4Ms": 767,
+          "counterfactualMs": 567
+        },
+        {
+          "file": "audio/scream-219658.wav",
+          "originalR3Ms": 247,
+          "currentR4Ms": null,
+          "counterfactualMs": 247
+        },
+        {
+          "file": "audio/gunshot-78776.wav",
+          "originalR3Ms": 579,
+          "currentR4Ms": null,
+          "counterfactualMs": 579
+        },
+        {
+          "file": "audio/glass_break-30368.wav",
+          "originalR3Ms": 2287,
+          "currentR4Ms": null,
+          "counterfactualMs": 2287
+        },
+        {
+          "file": "audio/glass_break-355340.wav",
+          "originalR3Ms": 7215,
+          "currentR4Ms": null,
+          "counterfactualMs": 7215
+        },
+        {
+          "file": "audio/glass_break-189575.wav",
+          "originalR3Ms": 330,
+          "currentR4Ms": 630,
+          "counterfactualMs": 330
+        },
+        {
+          "file": "audio/glass_break-401619.wav",
+          "originalR3Ms": 886,
+          "currentR4Ms": 1486,
+          "counterfactualMs": 886
+        }
+      ]
+    },
+    "priorGuardWithConfirmation": {
+      "pooled": {
+        "clips": 80,
+        "reached": 36,
+        "within150": 3,
+        "medianReachedMs": 808,
+        "medianAllMs": null,
+        "misses": 44,
+        "alreadyAtTargetAtOnset": 1,
+        "eventMs": 340980.6875,
+        "msAtTarget": 56219.4885026767,
+        "msReduced": 85316.31273216048,
+        "eventTimeAtTargetPercent": 16.487587292660585,
+        "eventTimeReducedPercent": 25.020863603062704,
+        "medianClipTimeAtTargetPercent": 0
+      },
+      "byClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 15,
+          "within150": 0,
+          "medianReachedMs": 856,
+          "medianAllMs": 957.5,
+          "misses": 5,
+          "alreadyAtTargetAtOnset": 0,
+          "eventMs": 79460.75,
+          "msAtTarget": 16861.22818149711,
+          "msReduced": 25021.524470971945,
+          "eventTimeAtTargetPercent": 21.219568379982707,
+          "eventTimeReducedPercent": 31.489162222823147,
+          "medianClipTimeAtTargetPercent": 18.89533153582365
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 6,
+          "within150": 3,
+          "medianReachedMs": 134.5,
+          "medianAllMs": null,
+          "misses": 14,
+          "alreadyAtTargetAtOnset": 1,
+          "eventMs": 71389.3125,
+          "msAtTarget": 15802.699894466054,
+          "msReduced": 25084.99822148097,
+          "eventTimeAtTargetPercent": 22.135946321749564,
+          "eventTimeReducedPercent": 35.13831040392912,
+          "medianClipTimeAtTargetPercent": 0
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 7,
+          "within150": 0,
+          "medianReachedMs": 3637,
+          "medianAllMs": null,
+          "misses": 13,
+          "alreadyAtTargetAtOnset": 0,
+          "eventMs": 108573.875,
+          "msAtTarget": 14494.775511826005,
+          "msReduced": 22338.47101531244,
+          "eventTimeAtTargetPercent": 13.350150311781729,
+          "eventTimeReducedPercent": 20.574443912324618,
+          "medianClipTimeAtTargetPercent": 0
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 8,
+          "within150": 0,
+          "medianReachedMs": 756.5,
+          "medianAllMs": null,
+          "misses": 12,
+          "alreadyAtTargetAtOnset": 0,
+          "eventMs": 81556.75,
+          "msAtTarget": 9060.784914887528,
+          "msReduced": 12871.319024395143,
+          "eventTimeAtTargetPercent": 11.109791543787031,
+          "eventTimeReducedPercent": 15.782040143084593,
+          "medianClipTimeAtTargetPercent": 0
+        }
+      },
+      "filesWithChangedLeak": [
+        {
+          "file": "audio/gunshot-368736.wav",
+          "originalR3Ms": null,
+          "currentR4Ms": 4,
+          "counterfactualMs": null
+        },
+        {
+          "file": "audio/gunshot-128979.wav",
+          "originalR3Ms": 231,
+          "currentR4Ms": null,
+          "counterfactualMs": 231
+        },
+        {
+          "file": "audio/gunshot-233318.wav",
+          "originalR3Ms": 2,
+          "currentR4Ms": null,
+          "counterfactualMs": 2
+        },
+        {
+          "file": "audio/gunshot-187534.wav",
+          "originalR3Ms": 36,
+          "currentR4Ms": 566,
+          "counterfactualMs": 36
+        },
+        {
+          "file": "audio/gunshot-30185.wav",
+          "originalR3Ms": 755,
+          "currentR4Ms": null,
+          "counterfactualMs": 755
+        },
+        {
+          "file": "audio/explosion-156896.wav",
+          "originalR3Ms": 6274,
+          "currentR4Ms": 2894,
+          "counterfactualMs": 6274
+        }
+      ]
+    },
+    "priorGuardWithoutConfirmation": {
+      "pooled": {
+        "clips": 80,
+        "reached": 40,
+        "within150": 3,
+        "medianReachedMs": 736,
+        "medianAllMs": null,
+        "misses": 40,
+        "alreadyAtTargetAtOnset": 1,
+        "eventMs": 340980.6875,
+        "msAtTarget": 59333.75959340299,
+        "msReduced": 92513.64588981059,
+        "eventTimeAtTargetPercent": 17.400914998566595,
+        "eventTimeReducedPercent": 27.13163803149719,
+        "medianClipTimeAtTargetPercent": 0.4937485224598045
+      },
+      "byClass": {
+        "scream": {
+          "clips": 20,
+          "reached": 16,
+          "within150": 0,
+          "medianReachedMs": 628.5,
+          "medianAllMs": 786,
+          "misses": 4,
+          "alreadyAtTargetAtOnset": 0,
+          "eventMs": 79460.75,
+          "msAtTarget": 19275.249669841425,
+          "msReduced": 28470.239298417247,
+          "eventTimeAtTargetPercent": 24.257573292275023,
+          "eventTimeReducedPercent": 35.829311072972814,
+          "medianClipTimeAtTargetPercent": 22.37452961678733
+        },
+        "gunshot": {
+          "clips": 20,
+          "reached": 7,
+          "within150": 3,
+          "medianReachedMs": 231,
+          "medianAllMs": null,
+          "misses": 13,
+          "alreadyAtTargetAtOnset": 1,
+          "eventMs": 71389.3125,
+          "msAtTarget": 15901.054600140047,
+          "msReduced": 26034.537664882577,
+          "eventTimeAtTargetPercent": 22.273718632799618,
+          "eventTimeReducedPercent": 36.468396673357205,
+          "medianClipTimeAtTargetPercent": 0
+        },
+        "explosion": {
+          "clips": 20,
+          "reached": 7,
+          "within150": 0,
+          "medianReachedMs": 3637,
+          "medianAllMs": null,
+          "misses": 13,
+          "alreadyAtTargetAtOnset": 0,
+          "eventMs": 108573.875,
+          "msAtTarget": 14494.775511826005,
+          "msReduced": 22338.47101531244,
+          "eventTimeAtTargetPercent": 13.350150311781729,
+          "eventTimeReducedPercent": 20.574443912324618,
+          "medianClipTimeAtTargetPercent": 0
+        },
+        "glass_break": {
+          "clips": 20,
+          "reached": 10,
+          "within150": 0,
+          "medianReachedMs": 841,
+          "medianAllMs": null,
+          "misses": 10,
+          "alreadyAtTargetAtOnset": 0,
+          "eventMs": 81556.75,
+          "msAtTarget": 9662.679811595524,
+          "msReduced": 15670.397911198357,
+          "eventTimeAtTargetPercent": 11.84779900081296,
+          "eventTimeReducedPercent": 19.214102954321202,
+          "medianClipTimeAtTargetPercent": 0.4937485224598045
+        }
+      },
+      "filesWithChangedLeak": [
+        {
+          "file": "audio/scream-355741.wav",
+          "originalR3Ms": 464,
+          "currentR4Ms": 864,
+          "counterfactualMs": 464
+        },
+        {
+          "file": "audio/scream-381895.wav",
+          "originalR3Ms": 660,
+          "currentR4Ms": 760,
+          "counterfactualMs": 660
+        },
+        {
+          "file": "audio/scream-219663.wav",
+          "originalR3Ms": 442,
+          "currentR4Ms": 642,
+          "counterfactualMs": 442
+        },
+        {
+          "file": "audio/scream-222589.wav",
+          "originalR3Ms": 416,
+          "currentR4Ms": 516,
+          "counterfactualMs": 416
+        },
+        {
+          "file": "audio/scream-391358.wav",
+          "originalR3Ms": 597,
+          "currentR4Ms": 897,
+          "counterfactualMs": 597
+        },
+        {
+          "file": "audio/scream-144337.wav",
+          "originalR3Ms": 918,
+          "currentR4Ms": 1018,
+          "counterfactualMs": 918
+        },
+        {
+          "file": "audio/scream-220306.wav",
+          "originalR3Ms": 949,
+          "currentR4Ms": 1049,
+          "counterfactualMs": 949
+        },
+        {
+          "file": "audio/scream-241591.wav",
+          "originalR3Ms": 1014,
+          "currentR4Ms": 1114,
+          "counterfactualMs": 1014
+        },
+        {
+          "file": "audio/scream-219871.wav",
+          "originalR3Ms": 384,
+          "currentR4Ms": 484,
+          "counterfactualMs": 384
+        },
+        {
+          "file": "audio/scream-220617.wav",
+          "originalR3Ms": 1488,
+          "currentR4Ms": 2488,
+          "counterfactualMs": 1488
+        },
+        {
+          "file": "audio/scream-30988.wav",
+          "originalR3Ms": 567,
+          "currentR4Ms": 767,
+          "counterfactualMs": 567
+        },
+        {
+          "file": "audio/scream-219658.wav",
+          "originalR3Ms": 247,
+          "currentR4Ms": null,
+          "counterfactualMs": 247
+        },
+        {
+          "file": "audio/gunshot-368736.wav",
+          "originalR3Ms": null,
+          "currentR4Ms": 4,
+          "counterfactualMs": null
+        },
+        {
+          "file": "audio/gunshot-128979.wav",
+          "originalR3Ms": 231,
+          "currentR4Ms": null,
+          "counterfactualMs": 231
+        },
+        {
+          "file": "audio/gunshot-233318.wav",
+          "originalR3Ms": 2,
+          "currentR4Ms": null,
+          "counterfactualMs": 2
+        },
+        {
+          "file": "audio/gunshot-187534.wav",
+          "originalR3Ms": 36,
+          "currentR4Ms": 566,
+          "counterfactualMs": 36
+        },
+        {
+          "file": "audio/gunshot-30185.wav",
+          "originalR3Ms": 755,
+          "currentR4Ms": null,
+          "counterfactualMs": 755
+        },
+        {
+          "file": "audio/gunshot-78776.wav",
+          "originalR3Ms": 579,
+          "currentR4Ms": null,
+          "counterfactualMs": 579
+        },
+        {
+          "file": "audio/explosion-156896.wav",
+          "originalR3Ms": 6274,
+          "currentR4Ms": 2894,
+          "counterfactualMs": 6274
+        },
+        {
+          "file": "audio/glass_break-30368.wav",
+          "originalR3Ms": 2287,
+          "currentR4Ms": null,
+          "counterfactualMs": 2287
+        },
+        {
+          "file": "audio/glass_break-355340.wav",
+          "originalR3Ms": 7215,
+          "currentR4Ms": null,
+          "counterfactualMs": 7215
+        },
+        {
+          "file": "audio/glass_break-189575.wav",
+          "originalR3Ms": 330,
+          "currentR4Ms": 630,
+          "counterfactualMs": 330
+        },
+        {
+          "file": "audio/glass_break-401619.wav",
+          "originalR3Ms": 886,
+          "currentR4Ms": 1486,
+          "counterfactualMs": 886
+        }
+      ]
+    }
+  }
+}

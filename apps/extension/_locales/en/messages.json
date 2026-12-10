@@ -1,0 +1,152 @@
+{
+  "description": {
+    "message": "Reduce tab volume while sounds you choose are playing."
+  },
+  "activate": {
+    "message": "Start on this tab"
+  },
+  "thisTab": {
+    "message": "Tab audio control"
+  },
+  "settings": {
+    "message": "Sound settings"
+  },
+  "fault": {
+    "message": "Detector fault · fallback volume"
+  },
+  "duck": {
+    "message": "Reducing volume"
+  },
+  "active": {
+    "message": "Listening"
+  },
+  "inactive": {
+    "message": "Off"
+  },
+  "stop": {
+    "message": "Turn off for this tab"
+  },
+  "preset": {
+    "message": "Preset"
+  },
+  "startle": {
+    "message": "Startle"
+  },
+  "chewingOnly": {
+    "message": "Eating sounds"
+  },
+  "pets": {
+    "message": "Pets & sirens"
+  },
+  "custom": {
+    "message": "Custom"
+  },
+  "sound": {
+    "message": "Sound"
+  },
+  "action": {
+    "message": "Action"
+  },
+  "sensitivity": {
+    "message": "Sensitivity"
+  },
+  "mute": {
+    "message": "Mute"
+  },
+  "reduce": {
+    "message": "Reduce"
+  },
+  "level": {
+    "message": "Remaining volume"
+  },
+  "low": {
+    "message": "Low"
+  },
+  "med": {
+    "message": "Med"
+  },
+  "high": {
+    "message": "High"
+  },
+  "scream": {
+    "message": "Screams"
+  },
+  "gunshot": {
+    "message": "Gunshots"
+  },
+  "explosion": {
+    "message": "Explosions"
+  },
+  "chewing": {
+    "message": "Chewing"
+  },
+  "dog_bark": {
+    "message": "Dog barking"
+  },
+  "siren": {
+    "message": "Sirens"
+  },
+  "baby_cry": {
+    "message": "Baby crying"
+  },
+  "glass_break": {
+    "message": "Breaking glass"
+  },
+  "advanced": {
+    "message": "Advanced settings"
+  },
+  "guard": {
+    "message": "Reduce sudden loud onsets"
+  },
+  "delay": {
+    "message": "Audio delay"
+  },
+  "delayHelp": {
+    "message": "More delay gives detection a head start. Audio will arrive later than the picture."
+  },
+  "noAction": {
+    "message": "No volume changes yet."
+  },
+  "lastMute": {
+    "message": "{time} · Muted {name}"
+  },
+  "lastReduce": {
+    "message": "{time} · Reduced {name} to {level}%"
+  },
+  "transient": {
+    "message": "Sudden onset"
+  },
+  "captureError": {
+    "message": "Check audio control for this tab"
+  },
+  "limit": {
+    "message": "Limit reached. You can process three tabs at once."
+  },
+  "noTab": {
+    "message": "Open a media tab first."
+  },
+  "sessionTitle": {
+    "message": "Reductions in this tab"
+  },
+  "recentEvents": {
+    "message": "Last five events"
+  },
+  "compare": {
+    "message": "Hear original"
+  },
+  "compareHelp": {
+    "message": "Hold the button to hear the original volume."
+  },
+  "comparing": {
+    "message": "Playing at original volume"
+  },
+  "videoTime": {
+    "message": "Video"
+  },
+  "localTime": {
+    "message": "Local"
+  },
+  "overlay": {
+    "message": "Show sound and level on the page"
+  }
+}

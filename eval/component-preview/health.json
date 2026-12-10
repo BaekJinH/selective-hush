@@ -1,0 +1,333 @@
+{
+  "zip": "selective-hush-components-0.8.0.1.zip",
+  "sha256": "de17f9d9504091d4cad2809ba443e46b3eca3a4124589840d4536ddaf1ee8fba",
+  "method": "Isolated local Chrome. Separate tabs mix 1500 Hz and 2800 Hz tones at amplitude 0.09 each. Original and terminal channels are simultaneously measured with 8192-sample Hann projections. A local 0.2 s mono 1500 Hz WAV is imported via the actual editor. No user recording.",
+  "browser": "157.0.8103.79",
+  "id": "fdjimakmdhkbbpopfkbaanligmbebbmh",
+  "panelLifecycle": [
+    {
+      "ms": 375,
+      "kind": "seen",
+      "target": "8DBF06AEE759BB43980999ED4EB5C7E2"
+    },
+    {
+      "ms": 375,
+      "kind": "seen",
+      "target": "8DBF06AEE759BB43980999ED4EB5C7E2"
+    },
+    {
+      "ms": 375,
+      "kind": "seen",
+      "target": "8DBF06AEE759BB43980999ED4EB5C7E2"
+    },
+    {
+      "ms": 688,
+      "kind": "seen",
+      "target": "8DBF06AEE759BB43980999ED4EB5C7E2"
+    },
+    {
+      "ms": 688,
+      "kind": "closed",
+      "target": "8DBF06AEE759BB43980999ED4EB5C7E2"
+    },
+    {
+      "ms": 719,
+      "kind": "seen",
+      "target": "5304CE9F1400A63C99AF7C51ED8E4253"
+    },
+    {
+      "ms": 719,
+      "kind": "seen",
+      "target": "5304CE9F1400A63C99AF7C51ED8E4253"
+    },
+    {
+      "ms": 719,
+      "kind": "seen",
+      "target": "5304CE9F1400A63C99AF7C51ED8E4253"
+    },
+    {
+      "ms": 2063,
+      "kind": "seen",
+      "target": "5304CE9F1400A63C99AF7C51ED8E4253"
+    },
+    {
+      "ms": 2063,
+      "kind": "closed",
+      "target": "5304CE9F1400A63C99AF7C51ED8E4253"
+    },
+    {
+      "ms": 3000,
+      "kind": "seen",
+      "target": "904903CDF5F8EEA3AD40F4028B8378D8"
+    },
+    {
+      "ms": 3000,
+      "kind": "seen",
+      "target": "904903CDF5F8EEA3AD40F4028B8378D8"
+    },
+    {
+      "ms": 3016,
+      "kind": "seen",
+      "target": "904903CDF5F8EEA3AD40F4028B8378D8"
+    },
+    {
+      "ms": 6031,
+      "kind": "seen",
+      "target": "904903CDF5F8EEA3AD40F4028B8378D8"
+    },
+    {
+      "ms": 6031,
+      "kind": "closed",
+      "target": "904903CDF5F8EEA3AD40F4028B8378D8"
+    },
+    {
+      "ms": 6828,
+      "kind": "seen",
+      "target": "333CB8CC43390F42C3FB4042EB1126D7"
+    },
+    {
+      "ms": 6828,
+      "kind": "seen",
+      "target": "333CB8CC43390F42C3FB4042EB1126D7"
+    },
+    {
+      "ms": 6828,
+      "kind": "seen",
+      "target": "333CB8CC43390F42C3FB4042EB1126D7"
+    },
+    {
+      "ms": 7016,
+      "kind": "seen",
+      "target": "333CB8CC43390F42C3FB4042EB1126D7"
+    },
+    {
+      "ms": 7016,
+      "kind": "closed",
+      "target": "333CB8CC43390F42C3FB4042EB1126D7"
+    }
+  ],
+  "controls": {
+    "initial": {
+      "gunshot": 0.15,
+      "explosion": 0.15,
+      "fragment": 0.15,
+      "glass_break": 1,
+      "dog_bark": 1,
+      "scream": 1,
+      "chewing": 1,
+      "siren": 1,
+      "baby_cry": 1
+    },
+    "shown": 9,
+    "simultaneousLevels": {
+      "gunshot": 0,
+      "explosion": 0.5,
+      "fragment": 0.15,
+      "glass_break": 1,
+      "dog_bark": 1,
+      "scream": 1,
+      "chewing": 1,
+      "siren": 1,
+      "baby_cry": 1
+    },
+    "reopened": [
+      "0",
+      "0.5"
+    ],
+    "afterClosingSecond": [
+      1392679372
+    ],
+    "remainingGraphs": 0
+  },
+  "observerPanelReopens": [
+    "CDPSession.send: Protocol error (Target.sendMessageToTarget): No session with given id"
+  ],
+  "unselected": {
+    "rate": 48000,
+    "delay": 512,
+    "peaks": [
+      {
+        "hz": 1500,
+        "input": 0.08999953114551824,
+        "output": 0.08999953149103754,
+        "dB": 3.334620071888101e-08
+      },
+      {
+        "hz": 2800,
+        "input": 0.08999851201658259,
+        "output": 0.08999851245216398,
+        "dB": 4.203860410560821e-08
+      }
+    ],
+    "maxError": 0,
+    "relativeError": 0,
+    "pairedFrames": 4096,
+    "sequentialAnalyserRelativeError": 0
+  },
+  "editorReturnedTo": {
+    "url": "http://127.0.0.1/component-health",
+    "tab": 1392679372,
+    "captured": [
+      [
+        1392679372,
+        "active"
+      ]
+    ],
+    "popup": "chrome-extension://fdjimakmdhkbbpopfkbaanligmbebbmh/popup.html"
+  },
+  "reference": {
+    "registered": [
+      {
+        "id": "88371a37-2846-45c2-8a7a-1384a4171167",
+        "name": "1500 Hz",
+        "enabled": true,
+        "level": 0.15,
+        "frames": 3
+      }
+    ],
+    "mute": {
+      "rate": 48000,
+      "delay": 512,
+      "peaks": [
+        {
+          "hz": 1500,
+          "input": 0.08999953115277938,
+          "output": 7.134592436549608e-05,
+          "dB": -62.01742155836445
+        },
+        {
+          "hz": 2800,
+          "input": 0.08999851229562615,
+          "output": 0.08999799410947204,
+          "dB": -5.001105673080616e-05
+        }
+      ],
+      "maxError": 0.09165398310869932,
+      "relativeError": 0.7067296751358693,
+      "pairedFrames": 4096,
+      "sequentialAnalyserRelativeError": 0.7066121282169278
+    },
+    "held": {
+      "rate": 48000,
+      "delay": 512,
+      "peaks": [
+        {
+          "hz": 1500,
+          "input": 0.08999953350283783,
+          "output": 0.08999953111316056,
+          "dB": -2.306286776106738e-07
+        },
+        {
+          "hz": 2800,
+          "input": 0.08999851492292447,
+          "output": 0.08999851252895717,
+          "dB": -2.3104532398261817e-07
+        }
+      ],
+      "maxError": 0,
+      "relativeError": 0,
+      "pairedFrames": 4096,
+      "sequentialAnalyserRelativeError": 1.4064584012798953
+    },
+    "released": {
+      "rate": 48000,
+      "delay": 512,
+      "peaks": [
+        {
+          "hz": 1500,
+          "input": 0.08999953140018016,
+          "output": 7.105413294997887e-05,
+          "dB": -62.05301807886546
+        },
+        {
+          "hz": 2800,
+          "input": 0.08999851282524969,
+          "output": 0.08999783788532355,
+          "dB": -6.513969519606109e-05
+        }
+      ],
+      "maxError": 0.09165397938340902,
+      "relativeError": 0.7066420579011626,
+      "pairedFrames": 4096,
+      "sequentialAnalyserRelativeError": 0.7066121256266826
+    },
+    "removed": {
+      "rate": 48000,
+      "delay": 512,
+      "peaks": [
+        {
+          "hz": 1500,
+          "input": 0.08999170221751493,
+          "output": 0.08999874611073128,
+          "dB": 0.0006798413993511265
+        },
+        {
+          "hz": 2800,
+          "input": 0.0899717318684612,
+          "output": 0.08999628496315759,
+          "dB": 0.0023700374753635937
+        }
+      ],
+      "maxError": 0,
+      "relativeError": 0,
+      "pairedFrames": 4096,
+      "sequentialAnalyserRelativeError": 0
+    },
+    "selectiveGate": true
+  },
+  "fault": {
+    "error": "componentProcessorError",
+    "dryOutput": {
+      "rate": 48000,
+      "delay": 512,
+      "peaks": [
+        {
+          "hz": 1500,
+          "input": 0.08915428287370594,
+          "output": 0.08865244634152993,
+          "dB": -0.049029733892795635
+        },
+        {
+          "hz": 2800,
+          "input": 0.08711271187850303,
+          "output": 0.08541099694812784,
+          "dB": -0.17135485392365085
+        }
+      ],
+      "maxError": 0,
+      "relativeError": 0,
+      "pairedFrames": 4096,
+      "sequentialAnalyserRelativeError": 0
+    },
+    "otherTabReady": true
+  },
+  "network": {
+    "cdpURLs": [
+      "chrome-extension://fdjimakmdhkbbpopfkbaanligmbebbmh/reference-editor.html",
+      "chrome-extension://fdjimakmdhkbbpopfkbaanligmbebbmh/reference-editor.js"
+    ],
+    "cdpExternal": [],
+    "netlogAllJobs": 5,
+    "netlogOwned": 0,
+    "netlogExternal": [],
+    "positiveControl": {
+      "method": "Separate temporary MV3 test extension and profile; exactly one HTTP fetch to a 127.0.0.1 listener. The frozen product was not loaded in this profile.",
+      "chromeVersion": "157.0.8103.79",
+      "controlExtensionId": "dooainffbfjljpcemclpkanbjdefmdme",
+      "responseBytes": 9,
+      "cdpObserved": 1,
+      "netLogURLRequestJobs": 1,
+      "netLogAttributedByExtensionId": 1,
+      "netLogFields": [
+        {
+          "initiator": "chrome-extension://dooainffbfjljpcemclpkanbjdefmdme",
+          "network_isolation_key": "chrome-extension://dooainffbfjljpcemclpkanbjdefmdme chrome-extension://dooainffbfjljpcemclpkanbjdefmdme",
+          "site_for_cookies": "SiteForCookies: {site=chrome-extension://dooainffbfjljpcemclpkanbjdefmdme; schemefully_same=true}",
+          "url": "http://127.0.0.1:51666/positive"
+        }
+      ],
+      "received": 1
+    }
+  },
+  "runtimeErrors": []
+}

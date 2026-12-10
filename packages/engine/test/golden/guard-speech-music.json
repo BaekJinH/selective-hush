@@ -1,0 +1,169 @@
+{
+  "formatVersion": 2,
+  "description": "Speech and music suppress a 13.98 dB onset; the following 19.08 dB onset exceeds the extra 6 dB and triggers even during music.",
+  "sampleRate": 16000,
+  "blockMs": 10,
+  "config": {
+    "rules": {
+      "scream": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "gunshot": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "explosion": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "chewing": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "dog_bark": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "siren": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "baby_cry": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      },
+      "glass_break": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.45
+      }
+    },
+    "transientGuard": {
+      "enabled": true,
+      "riseDb": 12,
+      "hfRatio": 0.35,
+      "minDbfs": -30,
+      "holdUntilClassifiedMs": 1100
+    },
+    "attackMs": 15,
+    "holdMs": 250,
+    "releaseMs": 300,
+    "safeLevel": 0.2,
+    "detectionEndOffsetMs": 0
+  },
+  "framesRle": [
+    {
+      "count": 4800,
+      "value": 0.01
+    },
+    {
+      "count": 320,
+      "pattern": [
+        0.05,
+        -0.05
+      ]
+    },
+    {
+      "count": 1280,
+      "value": 0.01
+    },
+    {
+      "count": 320,
+      "pattern": [
+        0.05,
+        -0.05
+      ]
+    },
+    {
+      "count": 1280,
+      "value": 0.01
+    },
+    {
+      "count": 320,
+      "pattern": [
+        0.09,
+        -0.09
+      ]
+    },
+    {
+      "count": 18400,
+      "value": 0
+    }
+  ],
+  "events": [
+    {
+      "atMs": 290,
+      "detection": {
+        "tStartMs": 0,
+        "tEndMs": 290,
+        "topFamily": "speech",
+        "scores": {}
+      }
+    },
+    {
+      "atMs": 390,
+      "detection": {
+        "tStartMs": 0,
+        "tEndMs": 390,
+        "topFamily": "music",
+        "scores": {}
+      }
+    }
+  ],
+  "expectedCommands": [
+    {
+      "atMs": 0,
+      "value": 1,
+      "timeConstantMs": 300,
+      "reason": "pass"
+    },
+    {
+      "atMs": 510,
+      "value": 0.15,
+      "timeConstantMs": 15,
+      "reason": "transient"
+    },
+    {
+      "atMs": 1610,
+      "value": 1,
+      "timeConstantMs": 300,
+      "reason": "pass"
+    }
+  ],
+  "expectedGainEvery10Ms": [
+    1, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,
+    1.0, 1.0, 0.586405, 0.374058, 0.265035, 0.209061, 0.180323, 0.165568, 0.157993, 0.154104,
+    0.152107, 0.151082, 0.150555, 0.150285, 0.150146, 0.150075, 0.150039, 0.15002, 0.15001, 0.150005,
+    0.150003, 0.150001, 0.150001, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15,
+    0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15,
+    0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15,
+    0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15,
+    0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15,
+    0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15,
+    0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15,
+    0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15,
+    0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15,
+    0.15, 0.15, 0.177866, 0.204819, 0.230888, 0.256103, 0.280491, 0.304079
+  ],
+  "tolerance": 0.02
+}

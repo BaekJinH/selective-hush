@@ -1,0 +1,35 @@
+{
+  "anonymousScanSha256": "229bc71f300089610d36139c994a7514ddeea7edb6c2d0d5e3e54e71750af090",
+  "scenes": 36,
+  "maxima": {
+    "forward": 0.7210671551983625,
+    "reversed": 0.43004609612427946,
+    "randomPhase": 0.4049654221565206
+  },
+  "negativeControlHits": [],
+  "claims": [
+    {
+      "file": "audio/d94d44f8ae3e0b207ddffed7.wav",
+      "source": "https://commons.wikimedia.org/wiki/File:Red_Eclipse_1,5_Gameplay_2.webm",
+      "genre": "game",
+      "work": "Red Eclipse 1,5 Gameplay 2.webm",
+      "sourceMatchedFromSec": 162.02362499999998,
+      "path": "weapons/mine/explode.ogg",
+      "label": "explosion",
+      "assetStartS": 0.06575,
+      "kind": "forward",
+      "speed": 1.0,
+      "startMs": 67023.625,
+      "endMs": 67215.625,
+      "correlation": 0.6815410989326184,
+      "halfCorrelations": [
+        0.767356004004351,
+        0.5766468500589413
+      ]
+    }
+  ],
+  "ambiguous": [],
+  "withheld": 0,
+  "confirmedCleanMs": 0,
+  "reviewStatus": "partial positive-only asset evidence; review pending"
+}

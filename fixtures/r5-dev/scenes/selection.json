@@ -1,0 +1,86 @@
+[
+  {
+    "genre": "conversation",
+    "title": "Podcast Ciência é Notícia.wav",
+    "status": "selected",
+    "originalSha1": "f93780bdc76842d4f5cb0f034c2227e9c123f7fd"
+  },
+  {
+    "genre": "conversation",
+    "title": "Preservapedia Podcast Jennifer Geigel Mikulay.flac",
+    "status": "selected",
+    "originalSha1": "a672d55ecac1e84c7c07a8473fd238ca94217e2f"
+  },
+  {
+    "genre": "conversation",
+    "title": "The Culture Bum Podcast Episode 26- UK Emma Teaching ESL (IA TheCultureBumPodcastEpisode26UKEmmaTeachingESL).mp3",
+    "status": "skipped",
+    "reason": "license outside CC BY, BY-SA, CC0, PDM: http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  {
+    "genre": "conversation",
+    "title": "Wikipedia Weekly Episode 120 (IA wikipedia-weekly-120).mp3",
+    "status": "selected",
+    "originalSha1": "85b4467d67d8f56ec719f739fca49b0bc0331b64"
+  },
+  {
+    "genre": "conversation",
+    "title": "Podcast1 LaDimensionHumanaEInternacionalDelMovimientoWikimedia.wav",
+    "status": "selected",
+    "originalSha1": "c2b7bed98883675d4a12cd473d6d624c5b2a03bf"
+  },
+  {
+    "genre": "game",
+    "title": "Red Eclipse 1,5 Gameplay 2.webm",
+    "status": "selected",
+    "originalSha1": "259eef6355bd028b8ee3f7a7399673d35e886787"
+  },
+  {
+    "genre": "game",
+    "title": "Gigalomania - Gameplay (PC⧸UHD) (kgLUlxtxfh8).webm",
+    "status": "skipped",
+    "reason": "license outside CC BY, BY-SA, CC0, PDM: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html"
+  },
+  {
+    "genre": "game",
+    "title": "Glitch by Wuzzy (Minetest), Beginning 2023.01.29 - 12.00.21.02.webm",
+    "status": "selected",
+    "originalSha1": "0d32b028cd09c951acfddd7dac17ef3e0ecff567"
+  },
+  {
+    "genre": "game",
+    "title": "Total War- PHARAOH - Suppiluliuma Gameplay Showcase.webm",
+    "status": "selected",
+    "originalSha1": "e834badb22cec9fb58a17ae4851b2ee22eacc837"
+  },
+  {
+    "genre": "game",
+    "title": "Gameplay 0 A.D. Alpha 26 Han in Tarimbecken 20221002 Teil 1 von 3.webm",
+    "status": "selected",
+    "originalSha1": "95c6b3da89b95658333e52b7b74b014192186776"
+  },
+  {
+    "genre": "vlog",
+    "title": "AM FACUT ACIDENT IN SLOVENIA -( AUTO VLOG 03.webm",
+    "status": "selected",
+    "originalSha1": "70907be993abaa3c4c9cf64e7c9cd68dd1ac1cee"
+  },
+  {
+    "genre": "vlog",
+    "title": "VLOG D66 - GRVK2018.webm",
+    "status": "selected",
+    "originalSha1": "18baddf522255c0053a755222543e83fce42b0ca"
+  },
+  {
+    "genre": "vlog",
+    "title": "Vlog de Reformulação do verbete História Digital - parte 3.webm",
+    "status": "selected",
+    "originalSha1": "85efd7dcea437d9d83718252c9a8fcf030e272ad"
+  },
+  {
+    "genre": "vlog",
+    "title": "VLOG MADEIRA - 5 DIAS em 15 MINUTOS.webm",
+    "status": "selected",
+    "originalSha1": "fc12e710b5f9969b75c24e2076fdb1355539de2a"
+  }
+]

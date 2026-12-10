@@ -1,0 +1,395 @@
+{
+  "archive": "cd9aebe7b509b68608795771f0022b6cf69d96c31839711e00c34fb483fdd677",
+  "method": "Post-freeze diagnostic on already recorded native mono mixes. Start time is the registered onset. Count the end of the first two consecutive complete 10ms windows with original target >= -55 dBFS and specified gain ratio. In the bed-preserved variant require every concurrently active speech/music window within ±1 dB. Missing endpoints count as infinity (null if the median is infinite). Repeated uses of the same sources do not estimate population recall or original detector A4.",
+  "summary": {
+    "compound/explosion": {
+      "events": 9,
+      "sixDbMs": {
+        "ever": 5,
+        "within150": 5,
+        "medianMsIncludingMisses": 140.0
+      },
+      "endpoint20PctMs": {
+        "ever": 3,
+        "within150": 2,
+        "medianMsIncludingMisses": null
+      },
+      "sixDbWithBedMs": {
+        "ever": 2,
+        "within150": 2,
+        "medianMsIncludingMisses": null
+      }
+    },
+    "compound/fragment": {
+      "events": 9,
+      "sixDbMs": {
+        "ever": 0,
+        "within150": 0,
+        "medianMsIncludingMisses": null
+      },
+      "endpoint20PctMs": {
+        "ever": 0,
+        "within150": 0,
+        "medianMsIncludingMisses": null
+      },
+      "sixDbWithBedMs": {
+        "ever": 0,
+        "within150": 0,
+        "medianMsIncludingMisses": null
+      }
+    },
+    "compound/gunshot": {
+      "events": 9,
+      "sixDbMs": {
+        "ever": 2,
+        "within150": 0,
+        "medianMsIncludingMisses": null
+      },
+      "endpoint20PctMs": {
+        "ever": 1,
+        "within150": 0,
+        "medianMsIncludingMisses": null
+      },
+      "sixDbWithBedMs": {
+        "ever": 0,
+        "within150": 0,
+        "medianMsIncludingMisses": null
+      }
+    },
+    "isolated/explosion": {
+      "events": 3,
+      "sixDbMs": {
+        "ever": 3,
+        "within150": 3,
+        "medianMsIncludingMisses": 30.0
+      },
+      "endpoint20PctMs": {
+        "ever": 3,
+        "within150": 3,
+        "medianMsIncludingMisses": 70.0
+      },
+      "sixDbWithBedMs": {
+        "ever": 3,
+        "within150": 3,
+        "medianMsIncludingMisses": 30.0
+      }
+    },
+    "isolated/gunshot": {
+      "events": 3,
+      "sixDbMs": {
+        "ever": 3,
+        "within150": 3,
+        "medianMsIncludingMisses": 30.0
+      },
+      "endpoint20PctMs": {
+        "ever": 3,
+        "within150": 3,
+        "medianMsIncludingMisses": 30.0
+      },
+      "sixDbWithBedMs": {
+        "ever": 3,
+        "within150": 3,
+        "medianMsIncludingMisses": 30.0
+      }
+    }
+  },
+  "events": [
+    {
+      "scene": "burst",
+      "sound": "gunshot",
+      "source": "383796",
+      "at": 0.65,
+      "sixDbMs": 270,
+      "endpoint20PctMs": null,
+      "sixDbWithBedMs": null
+    },
+    {
+      "scene": "burst",
+      "sound": "explosion",
+      "source": "125348",
+      "at": 0.87,
+      "sixDbMs": 20,
+      "endpoint20PctMs": 70,
+      "sixDbWithBedMs": null
+    },
+    {
+      "scene": "burst",
+      "sound": "fragment",
+      "source": "340534",
+      "at": 0.735,
+      "sixDbMs": null,
+      "endpoint20PctMs": null,
+      "sixDbWithBedMs": null
+    },
+    {
+      "scene": "burst",
+      "sound": "gunshot",
+      "source": "383796",
+      "at": 1.512,
+      "sixDbMs": null,
+      "endpoint20PctMs": null,
+      "sixDbWithBedMs": null
+    },
+    {
+      "scene": "burst",
+      "sound": "explosion",
+      "source": "125348",
+      "at": 1.732,
+      "sixDbMs": 110,
+      "endpoint20PctMs": 480,
+      "sixDbWithBedMs": null
+    },
+    {
+      "scene": "burst",
+      "sound": "fragment",
+      "source": "340534",
+      "at": 1.597,
+      "sixDbMs": null,
+      "endpoint20PctMs": null,
+      "sixDbWithBedMs": null
+    },
+    {
+      "scene": "burst",
+      "sound": "gunshot",
+      "source": "383796",
+      "at": 2.524,
+      "sixDbMs": 230,
+      "endpoint20PctMs": 320,
+      "sixDbWithBedMs": null
+    },
+    {
+      "scene": "burst",
+      "sound": "explosion",
+      "source": "125348",
+      "at": 2.744,
+      "sixDbMs": 20,
+      "endpoint20PctMs": 100,
+      "sixDbWithBedMs": null
+    },
+    {
+      "scene": "burst",
+      "sound": "fragment",
+      "source": "340534",
+      "at": 2.609,
+      "sixDbMs": null,
+      "endpoint20PctMs": null,
+      "sixDbWithBedMs": null
+    },
+    {
+      "scene": "isolated-burst",
+      "sound": "gunshot",
+      "source": "383796",
+      "at": 0.65,
+      "sixDbMs": 30,
+      "endpoint20PctMs": 80,
+      "sixDbWithBedMs": 30
+    },
+    {
+      "scene": "isolated-burst",
+      "sound": "gunshot",
+      "source": "383796",
+      "at": 1.512,
+      "sixDbMs": 20,
+      "endpoint20PctMs": 30,
+      "sixDbWithBedMs": 20
+    },
+    {
+      "scene": "isolated-burst",
+      "sound": "gunshot",
+      "source": "383796",
+      "at": 2.524,
+      "sixDbMs": 30,
+      "endpoint20PctMs": 30,
+      "sixDbWithBedMs": 30
+    },
+    {
+      "scene": "artillery",
+      "sound": "gunshot",
+      "source": "259758",
+      "at": 0.79,
+      "sixDbMs": null,
+      "endpoint20PctMs": null,
+      "sixDbWithBedMs": null
+    },
+    {
+      "scene": "artillery",
+      "sound": "explosion",
+      "source": "125348",
+      "at": 0.65,
+      "sixDbMs": null,
+      "endpoint20PctMs": null,
+      "sixDbWithBedMs": null
+    },
+    {
+      "scene": "artillery",
+      "sound": "fragment",
+      "source": "240273",
+      "at": 0.735,
+      "sixDbMs": null,
+      "endpoint20PctMs": null,
+      "sixDbWithBedMs": null
+    },
+    {
+      "scene": "artillery",
+      "sound": "gunshot",
+      "source": "259758",
+      "at": 1.6520000000000001,
+      "sixDbMs": null,
+      "endpoint20PctMs": null,
+      "sixDbWithBedMs": null
+    },
+    {
+      "scene": "artillery",
+      "sound": "explosion",
+      "source": "125348",
+      "at": 1.512,
+      "sixDbMs": 140,
+      "endpoint20PctMs": null,
+      "sixDbWithBedMs": 140
+    },
+    {
+      "scene": "artillery",
+      "sound": "fragment",
+      "source": "240273",
+      "at": 1.597,
+      "sixDbMs": null,
+      "endpoint20PctMs": null,
+      "sixDbWithBedMs": null
+    },
+    {
+      "scene": "artillery",
+      "sound": "gunshot",
+      "source": "259758",
+      "at": 2.664,
+      "sixDbMs": null,
+      "endpoint20PctMs": null,
+      "sixDbWithBedMs": null
+    },
+    {
+      "scene": "artillery",
+      "sound": "explosion",
+      "source": "125348",
+      "at": 2.524,
+      "sixDbMs": 60,
+      "endpoint20PctMs": null,
+      "sixDbWithBedMs": 60
+    },
+    {
+      "scene": "artillery",
+      "sound": "fragment",
+      "source": "240273",
+      "at": 2.609,
+      "sixDbMs": null,
+      "endpoint20PctMs": null,
+      "sixDbWithBedMs": null
+    },
+    {
+      "scene": "isolated-cannon",
+      "sound": "explosion",
+      "source": "125348",
+      "at": 0.65,
+      "sixDbMs": 20,
+      "endpoint20PctMs": 90,
+      "sixDbWithBedMs": 20
+    },
+    {
+      "scene": "isolated-cannon",
+      "sound": "explosion",
+      "source": "125348",
+      "at": 1.512,
+      "sixDbMs": 30,
+      "endpoint20PctMs": 60,
+      "sixDbWithBedMs": 30
+    },
+    {
+      "scene": "isolated-cannon",
+      "sound": "explosion",
+      "source": "125348",
+      "at": 2.524,
+      "sixDbMs": 60,
+      "endpoint20PctMs": 70,
+      "sixDbWithBedMs": 60
+    },
+    {
+      "scene": "casings",
+      "sound": "gunshot",
+      "source": "259758",
+      "at": 0.79,
+      "sixDbMs": null,
+      "endpoint20PctMs": null,
+      "sixDbWithBedMs": null
+    },
+    {
+      "scene": "casings",
+      "sound": "explosion",
+      "source": "125348",
+      "at": 0.87,
+      "sixDbMs": null,
+      "endpoint20PctMs": null,
+      "sixDbWithBedMs": null
+    },
+    {
+      "scene": "casings",
+      "sound": "fragment",
+      "source": "240273",
+      "at": 0.65,
+      "sixDbMs": null,
+      "endpoint20PctMs": null,
+      "sixDbWithBedMs": null
+    },
+    {
+      "scene": "casings",
+      "sound": "gunshot",
+      "source": "259758",
+      "at": 1.6520000000000001,
+      "sixDbMs": null,
+      "endpoint20PctMs": null,
+      "sixDbWithBedMs": null
+    },
+    {
+      "scene": "casings",
+      "sound": "explosion",
+      "source": "125348",
+      "at": 1.732,
+      "sixDbMs": null,
+      "endpoint20PctMs": null,
+      "sixDbWithBedMs": null
+    },
+    {
+      "scene": "casings",
+      "sound": "fragment",
+      "source": "240273",
+      "at": 1.512,
+      "sixDbMs": null,
+      "endpoint20PctMs": null,
+      "sixDbWithBedMs": null
+    },
+    {
+      "scene": "casings",
+      "sound": "gunshot",
+      "source": "259758",
+      "at": 2.664,
+      "sixDbMs": null,
+      "endpoint20PctMs": null,
+      "sixDbWithBedMs": null
+    },
+    {
+      "scene": "casings",
+      "sound": "explosion",
+      "source": "125348",
+      "at": 2.744,
+      "sixDbMs": null,
+      "endpoint20PctMs": null,
+      "sixDbWithBedMs": null
+    },
+    {
+      "scene": "casings",
+      "sound": "fragment",
+      "source": "240273",
+      "at": 2.524,
+      "sixDbMs": null,
+      "endpoint20PctMs": null,
+      "sixDbWithBedMs": null
+    }
+  ]
+}

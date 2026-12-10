@@ -1,0 +1,123 @@
+{
+  "archive": "selective-hush.zip",
+  "sha256": "0769c1083387800b366a1485144a44a266dc850db23c1e5f86017bf2a9c893ac",
+  "inputManifestSha256": "847cd8b263ad0544aa49deba55e196850aa56875de285340b6f569549b9917ef",
+  "captures": [],
+  "profileSetup": {
+    "supported": false,
+    "failedRole": "gunshot",
+    "references": [
+      {
+        "name": "gunshot",
+        "enabled": true,
+        "level": 0,
+        "samples": 20159,
+        "storedPcm16Sha256": "8813eb680c13a9f739574d12e5047d53c84cb3a1adc6750570d663e088abd59d",
+        "editorTrimFrames": 1,
+        "expectedStoredPcm16Sha256": "c64b520ca6c82ca4c5ef9912fce8766ed56390b7b2a2dd1995617bd2c9260a95"
+      }
+    ],
+    "reason": "Stored waveform differs from the independently normalized PCM16 of the registered WAV."
+  },
+  "browser": "157.0.8103.79",
+  "initialState": {
+    "settings": {
+      "preset": "startle",
+      "rules": {
+        "scream": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.05,
+          "sensitivity": "med"
+        },
+        "gunshot": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.26171875000000006,
+          "sensitivity": "med"
+        },
+        "explosion": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.19921875000000003,
+          "sensitivity": "med"
+        },
+        "chewing": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.14843750000000003,
+          "sensitivity": "med"
+        },
+        "dog_bark": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.14843750000000003,
+          "sensitivity": "med"
+        },
+        "siren": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.10937500000000001,
+          "sensitivity": "med"
+        },
+        "baby_cry": {
+          "enabled": false,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.05,
+          "sensitivity": "med"
+        },
+        "glass_break": {
+          "enabled": true,
+          "action": "reduce",
+          "level": 0.15,
+          "threshold": 0.14843750000000003,
+          "sensitivity": "med"
+        }
+      },
+      "preDelayMs": 0,
+      "guard": true,
+      "overlay": true
+    },
+    "status": {
+      "active": true,
+      "reason": "pass",
+      "last": null,
+      "bypassed": false,
+      "counts": {},
+      "guardCount": 0,
+      "events": [],
+      "currentEvent": null,
+      "recoveryUntil": 0,
+      "ready": true,
+      "armed": true,
+      "editing": false,
+      "differenceRms": 0,
+      "levels": {
+        "gunshot": 0.15,
+        "explosion": 0.15,
+        "fragment": 0.15,
+        "glass_break": 1,
+        "dog_bark": 1,
+        "scream": 1,
+        "chewing": 1,
+        "siren": 1,
+        "baby_cry": 1
+      },
+      "latencySamples": 512,
+      "sampleRate": 48000,
+      "editedRuns": 0,
+      "exactWorker": null,
+      "exactWorkerError": "",
+      "sessionId": "56c39a6d-9d7e-4dd3-ba99-0dc82eecbb41"
+    }
+  },
+  "offlineDuringCapture": true,
+  "pageErrors": []
+}

@@ -1,0 +1,386 @@
+{
+  "newNaturalScenesRead": 0,
+  "trials": [
+    {
+      "option": {
+        "otherWindows": 1,
+        "spectral": "B",
+        "narrow": true,
+        "contextSupportOnly": true,
+        "loudException": true,
+        "loudFloor": -18,
+        "recentFamilyMs": 500,
+        "attackMs": 5
+      },
+      "oldMixed": {
+        "A4": {
+          "clips": 80,
+          "reached": 40,
+          "within150": 11,
+          "medianReachedMs": 735.5,
+          "medianAllMs": null
+        },
+        "newEndpoints": 39,
+        "strictTimely": 10,
+        "atTargetPercent": 21.527039137762692,
+        "classes": {
+          "scream": {
+            "rawHits": 16,
+            "clips": 20,
+            "reached": 11,
+            "within150": 0,
+            "medianReachedMs": 992,
+            "medianAllMs": 2983.5
+          },
+          "gunshot": {
+            "rawHits": 4,
+            "clips": 20,
+            "reached": 9,
+            "within150": 5,
+            "medianReachedMs": 79,
+            "medianAllMs": null
+          },
+          "explosion": {
+            "rawHits": 7,
+            "clips": 20,
+            "reached": 7,
+            "within150": 1,
+            "medianReachedMs": 2089,
+            "medianAllMs": null
+          },
+          "glass_break": {
+            "rawHits": 10,
+            "clips": 20,
+            "reached": 13,
+            "within150": 5,
+            "medianReachedMs": 661,
+            "medianAllMs": 1288
+          }
+        }
+      },
+      "newIsolated": {
+        "A4": {
+          "clips": 74,
+          "reached": 68,
+          "within150": 37,
+          "medianReachedMs": 125.5,
+          "medianAllMs": 150
+        },
+        "newEndpoints": 68,
+        "strictTimely": 37,
+        "atTargetPercent": 54.771622248946784,
+        "classes": {
+          "scream": {
+            "rawHits": 19,
+            "clips": 20,
+            "reached": 18,
+            "within150": 4,
+            "medianReachedMs": 308.5,
+            "medianAllMs": 407.5
+          },
+          "gunshot": {
+            "rawHits": 16,
+            "clips": 17,
+            "reached": 16,
+            "within150": 11,
+            "medianReachedMs": 32.5,
+            "medianAllMs": 35
+          },
+          "explosion": {
+            "rawHits": 14,
+            "clips": 18,
+            "reached": 16,
+            "within150": 12,
+            "medianReachedMs": 40.5,
+            "medianAllMs": 43.5
+          },
+          "chewing": {
+            "rawHits": 18,
+            "clips": 20,
+            "reached": 18,
+            "within150": 0,
+            "medianReachedMs": 900.5,
+            "medianAllMs": 976.5
+          },
+          "glass_break": {
+            "rawHits": 18,
+            "clips": 19,
+            "reached": 18,
+            "within150": 10,
+            "medianReachedMs": 109.5,
+            "medianAllMs": 129
+          }
+        }
+      },
+      "on": {
+        "reasons": {
+          "transient": 5,
+          "rule:baby_cry": 1
+        },
+        "episodes": 6,
+        "quiet": 13787.359034427742
+      },
+      "off": {
+        "reasons": {
+          "rule:baby_cry": 1
+        },
+        "episodes": 1,
+        "quiet": 1249.054633888831
+      }
+    },
+    {
+      "option": {
+        "otherWindows": 1,
+        "spectral": "B",
+        "narrow": true,
+        "contextSupportOnly": true,
+        "loudException": true,
+        "loudFloor": -15,
+        "recentFamilyMs": 500,
+        "attackMs": 5
+      },
+      "oldMixed": {
+        "A4": {
+          "clips": 80,
+          "reached": 40,
+          "within150": 11,
+          "medianReachedMs": 735.5,
+          "medianAllMs": null
+        },
+        "newEndpoints": 39,
+        "strictTimely": 10,
+        "atTargetPercent": 21.518238878044343,
+        "classes": {
+          "scream": {
+            "rawHits": 16,
+            "clips": 20,
+            "reached": 11,
+            "within150": 0,
+            "medianReachedMs": 992,
+            "medianAllMs": 2983.5
+          },
+          "gunshot": {
+            "rawHits": 4,
+            "clips": 20,
+            "reached": 9,
+            "within150": 5,
+            "medianReachedMs": 79,
+            "medianAllMs": null
+          },
+          "explosion": {
+            "rawHits": 7,
+            "clips": 20,
+            "reached": 7,
+            "within150": 1,
+            "medianReachedMs": 2089,
+            "medianAllMs": null
+          },
+          "glass_break": {
+            "rawHits": 10,
+            "clips": 20,
+            "reached": 13,
+            "within150": 5,
+            "medianReachedMs": 661,
+            "medianAllMs": 1288
+          }
+        }
+      },
+      "newIsolated": {
+        "A4": {
+          "clips": 74,
+          "reached": 68,
+          "within150": 37,
+          "medianReachedMs": 125.5,
+          "medianAllMs": 150
+        },
+        "newEndpoints": 68,
+        "strictTimely": 37,
+        "atTargetPercent": 54.771622248946784,
+        "classes": {
+          "scream": {
+            "rawHits": 19,
+            "clips": 20,
+            "reached": 18,
+            "within150": 4,
+            "medianReachedMs": 308.5,
+            "medianAllMs": 407.5
+          },
+          "gunshot": {
+            "rawHits": 16,
+            "clips": 17,
+            "reached": 16,
+            "within150": 11,
+            "medianReachedMs": 32.5,
+            "medianAllMs": 35
+          },
+          "explosion": {
+            "rawHits": 14,
+            "clips": 18,
+            "reached": 16,
+            "within150": 12,
+            "medianReachedMs": 40.5,
+            "medianAllMs": 43.5
+          },
+          "chewing": {
+            "rawHits": 18,
+            "clips": 20,
+            "reached": 18,
+            "within150": 0,
+            "medianReachedMs": 900.5,
+            "medianAllMs": 976.5
+          },
+          "glass_break": {
+            "rawHits": 18,
+            "clips": 19,
+            "reached": 18,
+            "within150": 10,
+            "medianReachedMs": 109.5,
+            "medianAllMs": 129
+          }
+        }
+      },
+      "on": {
+        "reasons": {
+          "transient": 4,
+          "rule:baby_cry": 1
+        },
+        "episodes": 5,
+        "quiet": 11817.69815431996
+      },
+      "off": {
+        "reasons": {
+          "rule:baby_cry": 1
+        },
+        "episodes": 1,
+        "quiet": 1249.054633888831
+      }
+    },
+    {
+      "option": {
+        "otherWindows": 1,
+        "spectral": "B",
+        "narrow": true,
+        "contextSupportOnly": true,
+        "loudException": true,
+        "loudFloor": -12,
+        "recentFamilyMs": 500,
+        "attackMs": 5
+      },
+      "oldMixed": {
+        "A4": {
+          "clips": 80,
+          "reached": 39,
+          "within150": 10,
+          "medianReachedMs": 759,
+          "medianAllMs": null
+        },
+        "newEndpoints": 38,
+        "strictTimely": 9,
+        "atTargetPercent": 20.86774964603409,
+        "classes": {
+          "scream": {
+            "rawHits": 16,
+            "clips": 20,
+            "reached": 11,
+            "within150": 0,
+            "medianReachedMs": 992,
+            "medianAllMs": 2983.5
+          },
+          "gunshot": {
+            "rawHits": 4,
+            "clips": 20,
+            "reached": 9,
+            "within150": 4,
+            "medianReachedMs": 216,
+            "medianAllMs": null
+          },
+          "explosion": {
+            "rawHits": 7,
+            "clips": 20,
+            "reached": 7,
+            "within150": 1,
+            "medianReachedMs": 2089,
+            "medianAllMs": null
+          },
+          "glass_break": {
+            "rawHits": 10,
+            "clips": 20,
+            "reached": 12,
+            "within150": 5,
+            "medianReachedMs": 449.5,
+            "medianAllMs": 1288
+          }
+        }
+      },
+      "newIsolated": {
+        "A4": {
+          "clips": 74,
+          "reached": 68,
+          "within150": 37,
+          "medianReachedMs": 125.5,
+          "medianAllMs": 150
+        },
+        "newEndpoints": 68,
+        "strictTimely": 37,
+        "atTargetPercent": 54.771622248946784,
+        "classes": {
+          "scream": {
+            "rawHits": 19,
+            "clips": 20,
+            "reached": 18,
+            "within150": 4,
+            "medianReachedMs": 308.5,
+            "medianAllMs": 407.5
+          },
+          "gunshot": {
+            "rawHits": 16,
+            "clips": 17,
+            "reached": 16,
+            "within150": 11,
+            "medianReachedMs": 32.5,
+            "medianAllMs": 35
+          },
+          "explosion": {
+            "rawHits": 14,
+            "clips": 18,
+            "reached": 16,
+            "within150": 12,
+            "medianReachedMs": 40.5,
+            "medianAllMs": 43.5
+          },
+          "chewing": {
+            "rawHits": 18,
+            "clips": 20,
+            "reached": 18,
+            "within150": 0,
+            "medianReachedMs": 900.5,
+            "medianAllMs": 976.5
+          },
+          "glass_break": {
+            "rawHits": 18,
+            "clips": 19,
+            "reached": 18,
+            "within150": 10,
+            "medianReachedMs": 109.5,
+            "medianAllMs": 129
+          }
+        }
+      },
+      "on": {
+        "reasons": {
+          "transient": 4,
+          "rule:baby_cry": 1
+        },
+        "episodes": 5,
+        "quiet": 11817.69815431996
+      },
+      "off": {
+        "reasons": {
+          "rule:baby_cry": 1
+        },
+        "episodes": 1,
+        "quiet": 1249.054633888831
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "@selective-hush/detector-yamnet",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": "./src/index.ts",
+  "dependencies": {
+    "@mediapipe/tasks-audio": "0.10.21",
+    "@selective-hush/engine": "workspace:*"
+  }
+}

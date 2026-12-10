@@ -1,0 +1,47 @@
+{
+  "OriginalUnderConcurrentLoad": {
+    "mode": "original",
+    "scene": "p90-full-auto",
+    "attempts": [
+      {
+        "tapFile": "original-p90-full-auto-1.npz",
+        "tapSha256": "da4d9f2596a6f8510d26bca87b94706ff23b85638508ee52974e6e0ad8e7c4d4",
+        "referenceCorrelation": 0.9117211118421946,
+        "referenceIntegerCorrelation": 0.9115941109206479,
+        "referenceDelaySamples": 0.036087593523791726,
+        "maxAbsWetDry": 0.0
+      },
+      {
+        "tapFile": "original-p90-full-auto-2.npz",
+        "tapSha256": "1be8550af66142a75d58e3b54fbd852a92217ab506316938ed1ea8892401beb6",
+        "referenceCorrelation": 0.9761594918208488,
+        "referenceIntegerCorrelation": 0.9743021021325857,
+        "referenceDelaySamples": 0.1183323521713446,
+        "maxAbsWetDry": 0.0
+      }
+    ]
+  },
+  "OriginalWithOneBrowserJob": {
+    "mode": "original",
+    "scene": "p90-full-auto",
+    "attempts": [
+      {
+        "tapFile": "original-p90-full-auto-1.npz",
+        "tapSha256": "1b43822061f387f890718cc4ba57af706b3019dc8da9ca38d12b0fdd1bc4cdd3",
+        "referenceCorrelation": 0.9536137971849187,
+        "referenceIntegerCorrelation": 0.9302019597572961,
+        "referenceDelaySamples": -0.4851901503423396,
+        "maxAbsWetDry": 0.0
+      },
+      {
+        "tapFile": "original-p90-full-auto-2.npz",
+        "tapSha256": "91b6d2b82c7d853250e6ce29b4126c1934e7c14b408aec4033a89f64b83f8541",
+        "referenceCorrelation": 0.8995368379102122,
+        "referenceIntegerCorrelation": 0.8992009597518912,
+        "referenceDelaySamples": 0.09857545756657138,
+        "maxAbsWetDry": 0.0
+      }
+    ]
+  },
+  "SubsequentlyAcceptedMethod": "Dry-only fractional clock registration. Both rejected quiet unity PCM traces have exact wet/dry match and pass the stronger per-block drift checks; fresh qualification uses new captures."
+}

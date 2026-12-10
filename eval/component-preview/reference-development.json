@@ -1,0 +1,79 @@
+{
+  "method": "Frozen hand-designed local example matcher; no built-in class selected. Same cropped recording as the example or a different author. Original material is summed at known levels; each inferred mixture mask is replayed on both isolated stems. No Chrome inference or independent population claim.",
+  "sampleRate": 48000,
+  "referenceSpectra": 4,
+  "sourceCredits": [
+    {
+      "source": "https://freesound.org/s/160590/",
+      "title": "Assault Rifle (Single Burst)",
+      "author": "Keatonmcq",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "validation",
+      "group": "gunshot",
+      "path": "tools/eval/.cache/dev/160590.wav",
+      "sha256": "b8b005f0e7555d28157f8b0368115ed094c36c41488538950e7bf27a2c86fe9e"
+    },
+    {
+      "source": "https://freesound.org/s/371548/",
+      "title": "RIFLE_GUN_TIKKA_T3_TACTICAL_SHOT_03.wav",
+      "author": "Mattix145",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "validation",
+      "group": "gunshot",
+      "path": "tools/eval/.cache/dev/371548.wav",
+      "sha256": "4fef606e621135893b25a4740fd7682742e1ad7dd25d9ef6f3ae8b2bb4e61c4a"
+    },
+    {
+      "source": "https://freesound.org/s/60689/",
+      "title": "Good Morning.wav",
+      "author": "barrigan",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "validation",
+      "group": "bed",
+      "path": "work/context-fullband/fsd-new-bed-60689.wav",
+      "sha256": "03268cbb39450fa0bdee7c89c67c831a1633befac2da6bc8daf19c00028ad319"
+    }
+  ],
+  "outputs": [
+    {
+      "source": "same",
+      "level": 0,
+      "thresholdOnsetOffsetMs": 19.125,
+      "first10msTargetDb": 0,
+      "first20msTargetDb": 9.849241743163404,
+      "targetDb": -1.6404265624247483,
+      "simultaneousBedDb": -0.6185806261043933,
+      "maxReconstructionError": 1.862645149230957e-8
+    },
+    {
+      "source": "same",
+      "level": 0.15,
+      "thresholdOnsetOffsetMs": 19.125,
+      "first10msTargetDb": 0,
+      "first20msTargetDb": 8.765892069240554,
+      "targetDb": -1.4025628566776762,
+      "simultaneousBedDb": -0.5391339665943178,
+      "maxReconstructionError": 1.862645149230957e-8
+    },
+    {
+      "source": "different",
+      "level": 0,
+      "thresholdOnsetOffsetMs": 0.6666666666666666,
+      "first10msTargetDb": -0.4385361423386077,
+      "first20msTargetDb": -0.7522557367801483,
+      "targetDb": -0.4868432157551655,
+      "simultaneousBedDb": -0.27086561256022856,
+      "maxReconstructionError": 2.2351741790771484e-8
+    },
+    {
+      "source": "different",
+      "level": 0.15,
+      "thresholdOnsetOffsetMs": 0.6666666666666666,
+      "first10msTargetDb": -0.37452606314568027,
+      "first20msTargetDb": -0.6422624289922156,
+      "targetDb": -0.41643069342492706,
+      "simultaneousBedDb": -0.2318188605063329,
+      "maxReconstructionError": 1.5832483768463135e-8
+    }
+  ]
+}

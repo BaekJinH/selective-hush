@@ -1,0 +1,104 @@
+{
+  "method": "Nonoverlapping 10 ms frames of simultaneously recorded dry and wet mixed output. Input RMS at least -45 dBFS, new near-silence below -70 dBFS; separately count gain dips of at least 20 dB. This does not measure listener-rated naturalness, individual background stems, or all possible clicks.",
+  "rows": [
+    {
+      "variant": "legacy",
+      "mode": "legacy",
+      "scene": "quiet-rifle",
+      "alignedFinalTake": "legacy-quiet-rifle-1.npz",
+      "inputActiveFrames": 477,
+      "framesAttenuated20dB": 0,
+      "maxConsecutiveDeepMs": 0,
+      "newNearSilentFrames": 0,
+      "maxConsecutiveNewNearSilentMs": 0
+    },
+    {
+      "variant": "legacy",
+      "mode": "legacy",
+      "scene": "clean-bed",
+      "alignedFinalTake": "legacy-clean-bed-1.npz",
+      "inputActiveFrames": 476,
+      "framesAttenuated20dB": 0,
+      "maxConsecutiveDeepMs": 0,
+      "newNearSilentFrames": 0,
+      "maxConsecutiveNewNearSilentMs": 0
+    },
+    {
+      "variant": "legacy",
+      "mode": "legacy",
+      "scene": "barrage",
+      "alignedFinalTake": "legacy-barrage-1.npz",
+      "inputActiveFrames": 500,
+      "framesAttenuated20dB": 0,
+      "maxConsecutiveDeepMs": 0,
+      "newNearSilentFrames": 0,
+      "maxConsecutiveNewNearSilentMs": 0
+    },
+    {
+      "variant": "component",
+      "mode": "reduce",
+      "scene": "quiet-rifle",
+      "alignedFinalTake": "reduce-quiet-rifle-2.npz",
+      "inputActiveFrames": 477,
+      "framesAttenuated20dB": 0,
+      "maxConsecutiveDeepMs": 0,
+      "newNearSilentFrames": 0,
+      "maxConsecutiveNewNearSilentMs": 0
+    },
+    {
+      "variant": "component",
+      "mode": "reduce",
+      "scene": "clean-bed",
+      "alignedFinalTake": "reduce-clean-bed-1.npz",
+      "inputActiveFrames": 477,
+      "framesAttenuated20dB": 0,
+      "maxConsecutiveDeepMs": 0,
+      "newNearSilentFrames": 0,
+      "maxConsecutiveNewNearSilentMs": 0
+    },
+    {
+      "variant": "component",
+      "mode": "reduce",
+      "scene": "barrage",
+      "alignedFinalTake": "reduce-barrage-1.npz",
+      "inputActiveFrames": 500,
+      "framesAttenuated20dB": 0,
+      "maxConsecutiveDeepMs": 0,
+      "newNearSilentFrames": 0,
+      "maxConsecutiveNewNearSilentMs": 0
+    },
+    {
+      "variant": "component",
+      "mode": "mute",
+      "scene": "quiet-rifle",
+      "alignedFinalTake": "mute-quiet-rifle-1.npz",
+      "inputActiveFrames": 477,
+      "framesAttenuated20dB": 0,
+      "maxConsecutiveDeepMs": 0,
+      "newNearSilentFrames": 0,
+      "maxConsecutiveNewNearSilentMs": 0
+    },
+    {
+      "variant": "component",
+      "mode": "mute",
+      "scene": "clean-bed",
+      "alignedFinalTake": "mute-clean-bed-1.npz",
+      "inputActiveFrames": 477,
+      "framesAttenuated20dB": 0,
+      "maxConsecutiveDeepMs": 0,
+      "newNearSilentFrames": 0,
+      "maxConsecutiveNewNearSilentMs": 0
+    },
+    {
+      "variant": "component",
+      "mode": "mute",
+      "scene": "barrage",
+      "alignedFinalTake": "mute-barrage-1.npz",
+      "inputActiveFrames": 500,
+      "framesAttenuated20dB": 0,
+      "maxConsecutiveDeepMs": 0,
+      "newNearSilentFrames": 0,
+      "maxConsecutiveNewNearSilentMs": 0
+    }
+  ]
+}

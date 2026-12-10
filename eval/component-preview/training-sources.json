@@ -1,0 +1,3280 @@
+{
+  "roster": [
+    {
+      "source": "https://freesound.org/s/220368/",
+      "title": "Scream 06.wav",
+      "author": "AlSarcoli007",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "scream",
+      "path": "tools/eval/.cache/dev/220368.wav",
+      "sha256": "aee772b6eb969793c5a75b3b460d521dad076cf1b433f41859fde21b6baff0c2"
+    },
+    {
+      "source": "https://freesound.org/s/139087/",
+      "title": "Young Girl Screaming (2)",
+      "author": "arjanvanhoorn0181",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "validation",
+      "group": "scream",
+      "path": "tools/eval/.cache/dev/139087.wav",
+      "sha256": "ac2541747f25dc8491f64f4d3e8439b1a49609cbf5e7ffe36a61a05899ee816e"
+    },
+    {
+      "source": "https://freesound.org/s/180309/",
+      "title": "Sad cry 10",
+      "author": "jorickhoofd",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "scream",
+      "path": "tools/eval/.cache/dev/180309.wav",
+      "sha256": "57659403e06cdbab68b95e26afa8e5da1dab2a432cfb2bd70ed818fe90db710d"
+    },
+    {
+      "source": "https://freesound.org/s/9434/",
+      "title": "woman_Susanne_screams_AAH.aiff",
+      "author": "thanvannispen",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "scream",
+      "path": "tools/eval/.cache/dev/9434.wav",
+      "sha256": "8d401c1194de0c5f464cad25667eedbcfce00f4f8e25a77d1b9ad30911c29c7d"
+    },
+    {
+      "source": "https://freesound.org/s/110142/",
+      "title": "Scary scream 4.wav",
+      "author": "Ryding",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "scream",
+      "path": "tools/eval/.cache/dev/110142.wav",
+      "sha256": "2dbd68f0c70fe59b7000f1f2c40d8a749142f4fd9aa685090e5857aa3c130e09"
+    },
+    {
+      "source": "https://freesound.org/s/169628/",
+      "title": "Male voice screaming loudly",
+      "author": "Dinsfire",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "validation",
+      "group": "scream",
+      "path": "tools/eval/.cache/dev/169628.wav",
+      "sha256": "61046ca1a632fff807d27d28c6447e1edaab64e23660d81d376e396b861dbaee"
+    },
+    {
+      "source": "https://freesound.org/s/316416/",
+      "title": "Dinosaur_14.wav",
+      "author": "LittleRobotSoundFactory",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "scream",
+      "path": "tools/eval/.cache/dev/316416.wav",
+      "sha256": "7b49874e5a643dde9f9335b1ae0557dd0f6ed6afce48e71741b467e99be3c660"
+    },
+    {
+      "source": "https://freesound.org/s/104035/",
+      "title": "Scream_aaa_shorter-1.aif",
+      "author": "RutgerMuller",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "scream",
+      "path": "tools/eval/.cache/dev/104035.wav",
+      "sha256": "583cea083b7aea40b9e78ec02e2a039e93952cfaaea0940c3dbd78f5b9445122"
+    },
+    {
+      "source": "https://freesound.org/s/163729/",
+      "title": "yell 1.wav",
+      "author": "Corsica_S",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "validation",
+      "group": "scream",
+      "path": "tools/eval/.cache/dev/163729.wav",
+      "sha256": "77074668cf858f041c77c80b55615273f97bbe504549a627977bd7cf710351dc"
+    },
+    {
+      "source": "https://freesound.org/s/178105/",
+      "title": "High Scream",
+      "author": "retropttam",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "scream",
+      "path": "tools/eval/.cache/dev/178105.wav",
+      "sha256": "36e954113d2e79a6f051bfbe570c8bda7eabffff85b5dba56095cfb45a29f898"
+    },
+    {
+      "source": "https://freesound.org/s/160590/",
+      "title": "Assault Rifle (Single Burst)",
+      "author": "Keatonmcq",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "validation",
+      "group": "gunshot",
+      "path": "tools/eval/.cache/dev/160590.wav",
+      "sha256": "b8b005f0e7555d28157f8b0368115ed094c36c41488538950e7bf27a2c86fe9e"
+    },
+    {
+      "source": "https://freesound.org/s/255216/",
+      "title": "Real Colt 45 M1911 (shot)",
+      "author": "Carmelomike",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "tools/eval/.cache/dev/255216.wav",
+      "sha256": "d967061edff6270cec51114abb5a61ee87ec1bb1c1321faefd3e1609add65a4f"
+    },
+    {
+      "source": "https://freesound.org/s/371548/",
+      "title": "RIFLE_GUN_TIKKA_T3_TACTICAL_SHOT_03.wav",
+      "author": "Mattix145",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "validation",
+      "group": "gunshot",
+      "path": "tools/eval/.cache/dev/371548.wav",
+      "sha256": "4fef606e621135893b25a4740fd7682742e1ad7dd25d9ef6f3ae8b2bb4e61c4a"
+    },
+    {
+      "source": "https://freesound.org/s/184275/",
+      "title": "Distant Tank Shots.flac",
+      "author": "qubodup",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "tools/eval/.cache/dev/184275.wav",
+      "sha256": "6efc093fca06ce7289b08caa05a51111bfa5232cc7db09c626d9829e247a74a1"
+    },
+    {
+      "source": "https://freesound.org/s/396276/",
+      "title": "SMG Firing 04.wav",
+      "author": "GreenFireSound",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "tools/eval/.cache/dev/396276.wav",
+      "sha256": "3ad92abe5ac7d28c8b99e35061c4fed95ccefbaccc424531644ba1e5ecc6674f"
+    },
+    {
+      "source": "https://freesound.org/s/266105/",
+      "title": "shotgun.wav",
+      "author": "Marregheriti",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "validation",
+      "group": "gunshot",
+      "path": "tools/eval/.cache/dev/266105.wav",
+      "sha256": "967b47fb33aae4771d527cd1808b8a139b314f606d9d7ccf2b85f9716299f682"
+    },
+    {
+      "source": "https://freesound.org/s/378563/",
+      "title": "Single Gunshot 5.wav",
+      "author": "morganpurkis",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "validation",
+      "group": "gunshot",
+      "path": "tools/eval/.cache/dev/378563.wav",
+      "sha256": "9f85eb20bd93453c196e0f9f9ab7387c3dc7f1710532fa6cbfa3fdd8cfa4bea4"
+    },
+    {
+      "source": "https://freesound.org/s/216315/",
+      "title": "Gunshot_03.wav",
+      "author": "RSilveira_88",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "tools/eval/.cache/dev/216315.wav",
+      "sha256": "6c1d142922ef309dd6c356eeb0a00d772062eca08d25d0250778a31d639a2587"
+    },
+    {
+      "source": "https://freesound.org/s/108045/",
+      "title": "20101031.shots.far.02.wav",
+      "author": "dobroide",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "tools/eval/.cache/dev/108045.wav",
+      "sha256": "a413956061341b6eec9a07aaa132f1e1d89daf92c47ceb8d3b19d8b7e2a10830"
+    },
+    {
+      "source": "https://freesound.org/s/159706/",
+      "title": "Mossberg 500A - 1  shot and echo",
+      "author": "AnthonyChan0",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "tools/eval/.cache/dev/159706.wav",
+      "sha256": "743f5d451ca6aa215620d9f63a18d23ce96191df7a212d0c7238422bddce6a8a"
+    },
+    {
+      "source": "https://freesound.org/s/316926/",
+      "title": "Bite potato chips",
+      "author": "sammy214",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "validation",
+      "group": "chewing",
+      "path": "tools/eval/.cache/dev/316926.wav",
+      "sha256": "601258c0d7a779293d031b874f4f6c9a5c04520051f8edbbb508363093662f2d"
+    },
+    {
+      "source": "https://freesound.org/s/91980/",
+      "title": "chewing gum 2.mp3",
+      "author": "jontahontas",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "validation",
+      "group": "chewing",
+      "path": "tools/eval/.cache/dev/91980.wav",
+      "sha256": "bfd27c543cc70adf90f71cf2510a83ffc056aed16c2e769fa9bc80f08a448c88"
+    },
+    {
+      "source": "https://freesound.org/s/428933/",
+      "title": "MACA.wav",
+      "author": "PauloSilva1",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "chewing",
+      "path": "tools/eval/.cache/dev/428933.wav",
+      "sha256": "99c352b10c82e61c9ae552727d04851d37281cb9bd53387e01fc10e423d7b29f"
+    },
+    {
+      "source": "https://freesound.org/s/18322/",
+      "title": "mouth enzymes4.wav",
+      "author": "luffy",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "chewing",
+      "path": "tools/eval/.cache/dev/18322.wav",
+      "sha256": "677416319a2d179918113c93e17dff68827ab02045bc6c252ecc63e06dc09a77"
+    },
+    {
+      "source": "https://freesound.org/s/324767/",
+      "title": "crunch.wav",
+      "author": "efeberton",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "chewing",
+      "path": "tools/eval/.cache/dev/324767.wav",
+      "sha256": "33b2b1d255004a61af998418886380fece26d3d1fe2f7852b171f09528257550"
+    },
+    {
+      "source": "https://freesound.org/s/324240/",
+      "title": "Eating",
+      "author": "soundatADM",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "chewing",
+      "path": "tools/eval/.cache/dev/324240.wav",
+      "sha256": "77007d46344b29773906e0da109f9c419b9e6bc5164d9f67cffa5058e734bc3a"
+    },
+    {
+      "source": "https://freesound.org/s/393774/",
+      "title": "seaweed (g).wav",
+      "author": "Chrisztyo",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "chewing",
+      "path": "tools/eval/.cache/dev/393774.wav",
+      "sha256": "514904da01754a358792f38a63ff3418ce3c57be691480cbcf3029a2873a8999"
+    },
+    {
+      "source": "https://freesound.org/s/251484/",
+      "title": "Chips eating",
+      "author": "Tristan_Lohengrin",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "chewing",
+      "path": "tools/eval/.cache/dev/251484.wav",
+      "sha256": "7b637ba903ddf0fea976c7758680f6c8a0a75a3b2e3276ccfa9be9f696041ec2"
+    },
+    {
+      "source": "https://freesound.org/s/400926/",
+      "title": "Eating Apple.mp3",
+      "author": "150112",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "chewing",
+      "path": "tools/eval/.cache/dev/400926.wav",
+      "sha256": "caf86f12f57844894ec233efbc9de6a88d1366a7eb4b4f6468fcc7afea853125"
+    },
+    {
+      "source": "https://freesound.org/s/414416/",
+      "title": "Eating Flour",
+      "author": "sonicmower",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "chewing",
+      "path": "tools/eval/.cache/dev/414416.wav",
+      "sha256": "994edc5b861a7c9a98de7e5617d0d0eda9f8518cd3715f5ab5f967ee8994e3b0"
+    },
+    {
+      "source": "https://freesound.org/s/410555/",
+      "title": "Dog barking.wav",
+      "author": "MichelleGrobler",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "validation",
+      "group": "dog_bark",
+      "path": "tools/eval/.cache/dev/410555.wav",
+      "sha256": "4edb85fb0df204fd446fae1f351ee0c9710661cdc58bfd34736a1c5951c339e7"
+    },
+    {
+      "source": "https://freesound.org/s/372571/",
+      "title": "Dog Shih Tzu Bark Series 01.wav",
+      "author": "Glitchedtones",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "dog_bark",
+      "path": "tools/eval/.cache/dev/372571.wav",
+      "sha256": "122bd6b798f5fb8a398ae4139a393a921ae9f6fe9e0208401efbda0b5f45a4ed"
+    },
+    {
+      "source": "https://freesound.org/s/180052/",
+      "title": "big dog barks closed.wav",
+      "author": "Saint Sinner",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "dog_bark",
+      "path": "tools/eval/.cache/dev/180052.wav",
+      "sha256": "47afde26d17cd3793e76c5ca6b47259d42d94c3ee8dd43f51c4080038a350c46"
+    },
+    {
+      "source": "https://freesound.org/s/221207/",
+      "title": "DOG-Small-1 (7sec Loop).wav",
+      "author": "rickdenny",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "validation",
+      "group": "dog_bark",
+      "path": "tools/eval/.cache/dev/221207.wav",
+      "sha256": "7330cfc7df3dbc33b962f27d5fd7a202903f21296beab807bc0fae5109dc3f47"
+    },
+    {
+      "source": "https://freesound.org/s/387686/",
+      "title": "Dogs barking 1",
+      "author": "Jagadamba",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "dog_bark",
+      "path": "tools/eval/.cache/dev/387686.wav",
+      "sha256": "92e927ecf58e67b38de48157b85f89b4d7bfbd57fedf03a4885ce27e47c377e4"
+    },
+    {
+      "source": "https://freesound.org/s/325481/",
+      "title": "Beagle_Bark_Interior_Hard_Walls 08.wav",
+      "author": "n_audioman",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "dog_bark",
+      "path": "tools/eval/.cache/dev/325481.wav",
+      "sha256": "1e465d231489071d94b70deebe34a25da73d278425adc72c6f1a12ee04739f35"
+    },
+    {
+      "source": "https://freesound.org/s/351876/",
+      "title": "Small dog.wav",
+      "author": "apolloaiello",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "dog_bark",
+      "path": "tools/eval/.cache/dev/351876.wav",
+      "sha256": "cb20f33c10176eaab522d144bc844189cf4edd214c80c3777c5c45456368b5e8"
+    },
+    {
+      "source": "https://freesound.org/s/160092/",
+      "title": "Dog bark 1",
+      "author": "jorickhoofd",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "dog_bark",
+      "path": "tools/eval/.cache/dev/160092.wav",
+      "sha256": "f2d1b7630210ef30df47144303f194bc04899c296914df830970f40bd28f07fa"
+    },
+    {
+      "source": "https://freesound.org/s/193394/",
+      "title": "CC-BY 3.0 Excited Dog.flac",
+      "author": "qubodup",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "dog_bark",
+      "path": "tools/eval/.cache/dev/193394.wav",
+      "sha256": "c0fc5f2a192b4bc692d3b3ce945e4f650bf1c15cfb1bccc3ace6440a2180db46"
+    },
+    {
+      "source": "https://freesound.org/s/147672/",
+      "title": "pollyBarking.mp3",
+      "author": "bluemaloney",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "dog_bark",
+      "path": "tools/eval/.cache/dev/147672.wav",
+      "sha256": "b2681aa50b616bc6718d7264eb21819eb4e0df22447b95578154e28f4196eb11"
+    },
+    {
+      "source": "https://freesound.org/s/393665/",
+      "title": "SIREN BLIPS.wav",
+      "author": "chripei",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "validation",
+      "group": "siren",
+      "path": "tools/eval/.cache/dev/393665.wav",
+      "sha256": "34f8d2366bb16624255d423c91780ffcc88ce9433d090b1be2fcbf815ee282e0"
+    },
+    {
+      "source": "https://freesound.org/s/320767/",
+      "title": "NYC Ambience.wav",
+      "author": "wittte",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "siren",
+      "path": "tools/eval/.cache/dev/320767.wav",
+      "sha256": "a8c276c982aeeb1043347b5a48e18378fee74078c1692d6ebebb9c0a6c545d3b"
+    },
+    {
+      "source": "https://freesound.org/s/67359/",
+      "title": "Siren.wav",
+      "author": "Benboncan",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "siren",
+      "path": "tools/eval/.cache/dev/67359.wav",
+      "sha256": "b4c5f71ec7d7b9bdbd857a7d10230460d491488cc86969e8125c771ed33f2319"
+    },
+    {
+      "source": "https://freesound.org/s/324579/",
+      "title": "DE_LIMA_LUCIO_Romain_2015_2016_revolving_light.wav",
+      "author": "univ_lyon3",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "siren",
+      "path": "tools/eval/.cache/dev/324579.wav",
+      "sha256": "bb332adce73099d22e83105e6447476283932be1dfd72023bf801a353d68026b"
+    },
+    {
+      "source": "https://freesound.org/s/338973/",
+      "title": "Polizeisirene.wav",
+      "author": "lenja.g",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "siren",
+      "path": "tools/eval/.cache/dev/338973.wav",
+      "sha256": "7e845d9a4c1cbdca3e671c15db34029dcc4c5dcc037715f8234c719bbf29ebe9"
+    },
+    {
+      "source": "https://freesound.org/s/168621/",
+      "title": "Japanese Ambulance",
+      "author": "MrAuralization",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "siren",
+      "path": "tools/eval/.cache/dev/168621.wav",
+      "sha256": "fa30d421873f5bc01f79c10641aaebfd12126d9fb0b322828d99b0d2d5bc53d5"
+    },
+    {
+      "source": "https://freesound.org/s/89682/",
+      "title": "20100129.ambulance.01.wav",
+      "author": "dobroide",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "siren",
+      "path": "tools/eval/.cache/dev/89682.wav",
+      "sha256": "dcce197c2068fdd382ee4a2233185a3bea236b12d0ccc947bd72a270d954fb7a"
+    },
+    {
+      "source": "https://freesound.org/s/159743/",
+      "title": "AMB_Siren_Police_Misc_Stationary_001.wav",
+      "author": "conleec",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "siren",
+      "path": "tools/eval/.cache/dev/159743.wav",
+      "sha256": "661b761989e75a2aed2da5f1d3217fe406030ea4628f06329119e46cd629960d"
+    },
+    {
+      "source": "https://freesound.org/s/353956/",
+      "title": "Futuristic_Alarm4.mp3",
+      "author": "13NHarri",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "siren",
+      "path": "tools/eval/.cache/dev/353956.wav",
+      "sha256": "33a1c6cbe7e7b7d527aebc8ee404be16c5a6be7d94a7c459a756f430661abc94"
+    },
+    {
+      "source": "https://freesound.org/s/46092/",
+      "title": "siren.wav",
+      "author": "IFartInUrGeneralDirection",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "siren",
+      "path": "tools/eval/.cache/dev/46092.wav",
+      "sha256": "dbba2caff278be10dac6c4e1c97733fae90eb2510426c103366463017a7809f5"
+    },
+    {
+      "source": "https://freesound.org/s/389774/",
+      "title": "Vauva itkee / Baby, newborn, crying.",
+      "author": "YleArkisto",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "baby_cry",
+      "path": "tools/eval/.cache/dev/389774.wav",
+      "sha256": "1f9e6d4bd4c21d20dad74d4e6abbd03b1125ec785b3d40f491ee2baa00d338d4"
+    },
+    {
+      "source": "https://freesound.org/s/197718/",
+      "title": "Neighbour's Baby Crying.flac",
+      "author": "qubodup",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "baby_cry",
+      "path": "tools/eval/.cache/dev/197718.wav",
+      "sha256": "6e3954af85ac5b939fc55bee3247ba8f9b80d44a094bea3dd4c91a1e5762b2b0"
+    },
+    {
+      "source": "https://freesound.org/s/346663/",
+      "title": "Baby Cry.wav",
+      "author": "Adam_N",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "baby_cry",
+      "path": "tools/eval/.cache/dev/346663.wav",
+      "sha256": "5134efd2034a279f953ec3e158611e77c0d08ef54bbf68e4a0982abc50c848d0"
+    },
+    {
+      "source": "https://freesound.org/s/33670/",
+      "title": "baby_crying_2.wav",
+      "author": "reinsamba",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "validation",
+      "group": "baby_cry",
+      "path": "tools/eval/.cache/dev/33670.wav",
+      "sha256": "fc861ea8d4d68676832e694a5222bc81297df1117492552aedc67ac1567c3762"
+    },
+    {
+      "source": "https://freesound.org/s/259610/",
+      "title": "Baby Monitor Scream.wav",
+      "author": "Stevious42",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "baby_cry",
+      "path": "tools/eval/.cache/dev/259610.wav",
+      "sha256": "21ebdb24ee493cae629f0e6e0d33b0711a8afc11377d05215a92902e1a725a7c"
+    },
+    {
+      "source": "https://freesound.org/s/107351/",
+      "title": "baby-crying-1_(sounds-AT-ermfilm_pl).wav",
+      "author": "ermfilm",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "baby_cry",
+      "path": "tools/eval/.cache/dev/107351.wav",
+      "sha256": "6c01371ade47c69a29c65a1aba2eaf8a35b4810a36d2c38412f736b2fc10c8b2"
+    },
+    {
+      "source": "https://freesound.org/s/18284/",
+      "title": "in_crib_2.aif",
+      "author": "Corsica_S",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "validation",
+      "group": "baby_cry",
+      "path": "tools/eval/.cache/dev/18284.wav",
+      "sha256": "752bb234d2139ba23dc138b994bc9a9a29170f4edbd1bd4a00b507def3f83b37"
+    },
+    {
+      "source": "https://freesound.org/s/179393/",
+      "title": "בכי. בית. בת 3.5 חודשים.3gp.mp3",
+      "author": "m3fuss",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "baby_cry",
+      "path": "tools/eval/.cache/dev/179393.wav",
+      "sha256": "2625b96328f14b19aa805554b2c90f2bfa1020a972a39c6c653e09df5ef0fcab"
+    },
+    {
+      "source": "https://freesound.org/s/80482/",
+      "title": "bebe_32_Iz.aif",
+      "author": "stevelalonde",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "baby_cry",
+      "path": "tools/eval/.cache/dev/80482.wav",
+      "sha256": "f2bf475c436f4a37ffdda0e04af2d4c7909195201073089eb7e8dfbdf427cee9"
+    },
+    {
+      "source": "https://freesound.org/s/254475/",
+      "title": "marvie_screech1.flac",
+      "author": "wjoojoo",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "baby_cry",
+      "path": "tools/eval/.cache/dev/254475.wav",
+      "sha256": "8cc9d840d19f5530349c79d2e44ba18d460411bc1ed843ea32f2611cd344bc59"
+    },
+    {
+      "source": "https://freesound.org/s/88944/",
+      "title": "los29.aif",
+      "author": "lsprice",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "glass_break",
+      "path": "tools/eval/.cache/dev/88944.wav",
+      "sha256": "ec7470a3ba04097cdd6877dddc5f86d0c44fa590a4d0b67d644451112dfb8999"
+    },
+    {
+      "source": "https://freesound.org/s/173576/",
+      "title": "006.wav",
+      "author": "gevaroy",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "glass_break",
+      "path": "tools/eval/.cache/dev/173576.wav",
+      "sha256": "266ab1d1fcb8db411c8d0da52e26b6cf75feb6c9697849bc0fe7e72da5ca30e4"
+    },
+    {
+      "source": "https://freesound.org/s/156578/",
+      "title": "Picture frame dropped on wood floor, shatters.wav",
+      "author": "SpliceSound",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "glass_break",
+      "path": "tools/eval/.cache/dev/156578.wav",
+      "sha256": "dc9a4d58173f633d58d8b2fddb60e85fa1cf7aebf670f4b779ba095dd00b11b9"
+    },
+    {
+      "source": "https://freesound.org/s/164330/",
+      "title": "Bottle Smashes Hammer Hits Finale FF229.aif",
+      "author": "martinimeniscus",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "glass_break",
+      "path": "tools/eval/.cache/dev/164330.wav",
+      "sha256": "2518a46355eedcd338ee3db97b81a2766a5d292ce080eaf3c5e0ed13cb95048d"
+    },
+    {
+      "source": "https://freesound.org/s/221531/",
+      "title": "Glass Break 3",
+      "author": "unfa",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "validation",
+      "group": "glass_break",
+      "path": "tools/eval/.cache/dev/221531.wav",
+      "sha256": "4b608566017f89049351085f75f1bfa21eb3f18381a1755e08903a8c6a4f824f"
+    },
+    {
+      "source": "https://freesound.org/s/145562/",
+      "title": "Glass Smash.wav",
+      "author": "Black Snow",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "glass_break",
+      "path": "tools/eval/.cache/dev/145562.wav",
+      "sha256": "6c1ffa0c1dc9d101fd331b632846c99a6ea6e607fd627cd3c413c7f6b0a96b0d"
+    },
+    {
+      "source": "https://freesound.org/s/376197/",
+      "title": "BottleDump1b.wav",
+      "author": "AlanCat",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "glass_break",
+      "path": "tools/eval/.cache/dev/376197.wav",
+      "sha256": "14404d3cd70f9ffcd41a503c314ab57144ef31dfaf80c6b5143c777738500eb9"
+    },
+    {
+      "source": "https://freesound.org/s/118198/",
+      "title": "Bottle Smash.aif",
+      "author": "MegaPenguin13",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "glass_break",
+      "path": "tools/eval/.cache/dev/118198.wav",
+      "sha256": "a7ef01c64dc5de8649fcd9be712e7549376221d08381ae4d0e7da2c810efc46b"
+    },
+    {
+      "source": "https://freesound.org/s/42906/",
+      "title": "large light bulb break.wav",
+      "author": "FreqMan",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "validation",
+      "group": "glass_break",
+      "path": "tools/eval/.cache/dev/42906.wav",
+      "sha256": "7ea5d22883c76090dfa215057150e13cff78def6eee5a8861ffdb68557da210b"
+    },
+    {
+      "source": "https://freesound.org/s/368328/",
+      "title": "Glass Hit (16).wav",
+      "author": "JohanDeecke",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "validation",
+      "group": "glass_break",
+      "path": "tools/eval/.cache/dev/368328.wav",
+      "sha256": "145d99869bf8e7e8f3ee535634e984dab89aa9b66f67b87d96748512d0d8ee8c"
+    },
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:Frederic_Chopin_Piano_Sonata_No.2_in_B_flat_minor_Op35_-_I_Grave_Doppio_Movimento.ogg",
+      "title": "Frederic Chopin Piano Sonata No.2 in B flat minor Op35 - I Grave Doppio Movimento.ogg",
+      "author": "Frédéric Chopin; Musopen recording (full recording credits on source page)",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "partition": "train",
+      "group": "bed",
+      "path": "fixtures/dev/audio/music-chopin-30.wav",
+      "sha256": "49b436aff2e9a42a63cd96975b9ee21a87e52dc7b3500fad44d65977d6737dfd"
+    },
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:Frederic_Chopin_Piano_Sonata_No.2_in_B_flat_minor_Op35_-_I_Grave_Doppio_Movimento.ogg",
+      "title": "Frederic Chopin Piano Sonata No.2 in B flat minor Op35 - I Grave Doppio Movimento.ogg",
+      "author": "Frédéric Chopin; Musopen recording (full recording credits on source page)",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "partition": "train",
+      "group": "bed",
+      "path": "fixtures/dev/audio/music-chopin-165.wav",
+      "sha256": "ad3626ec39367cc26db0699b3605ba5dc9932d720b3fd32f5bbb12dddb1ce64f"
+    },
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:FUNNIEST_Pakistani_Village_Life_Experience.webm",
+      "title": "FUNNIEST Pakistani Village Life Experience.webm",
+      "author": "Peace Travels",
+      "license": "https://creativecommons.org/licenses/by/3.0",
+      "partition": "train",
+      "group": "bed",
+      "path": "fixtures/dev/audio/vlog-pakistan-40.wav",
+      "sha256": "4ee8cd178b0158b4df586797085460732be9985807a80a7d276747ad9ed65aee"
+    },
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:FUNNIEST_Pakistani_Village_Life_Experience.webm",
+      "title": "FUNNIEST Pakistani Village Life Experience.webm",
+      "author": "Peace Travels",
+      "license": "https://creativecommons.org/licenses/by/3.0",
+      "partition": "train",
+      "group": "bed",
+      "path": "fixtures/dev/audio/vlog-pakistan-170.wav",
+      "sha256": "6f10270554adaa67375f3075999d456d2df2d5890c11ad5c7ad097614b8c098c"
+    },
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:Keynote_from_the_Wikimedia_Foundation_Executive_Director_-_Wikimania_2013_Hong_Kong.webm",
+      "title": "Keynote from the Wikimedia Foundation Executive Director - Wikimania 2013 Hong Kong.webm",
+      "author": "Wikimedia Hong Kong",
+      "license": "https://creativecommons.org/licenses/by/3.0",
+      "partition": "train",
+      "group": "bed",
+      "path": "fixtures/dev/audio/lecture-hong-kong-80.wav",
+      "sha256": "c4658c193a385b9903b8ce46d12d7296fa166d7deed70e4eb66e2e1e7566e86a"
+    },
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:Keynote_from_the_Wikimedia_Foundation_Executive_Director_-_Wikimania_2013_Hong_Kong.webm",
+      "title": "Keynote from the Wikimedia Foundation Executive Director - Wikimania 2013 Hong Kong.webm",
+      "author": "Wikimedia Hong Kong",
+      "license": "https://creativecommons.org/licenses/by/3.0",
+      "partition": "train",
+      "group": "bed",
+      "path": "fixtures/dev/audio/lecture-hong-kong-230.wav",
+      "sha256": "6bd7eaeee7beb1e673d85f3c292e1f7042b1743fed38ef2b6468469cfe04ae18"
+    },
+    {
+      "source": "https://freesound.org/s/355741/",
+      "title": "woman scream",
+      "author": "Supercolio",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "scream",
+      "path": "tools/eval/.cache/r4/original-355741.wav",
+      "sha256": "c6b5f0c74896988b4ef5b2078f580ae5edb42bc0dc2bb01fd93ee414635e1153"
+    },
+    {
+      "source": "https://freesound.org/s/420018/",
+      "title": "Crit Claudia Vila #666moviescreams.m4a",
+      "author": "cvila24",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "scream",
+      "path": "tools/eval/.cache/r4/original-420018.wav",
+      "sha256": "fa6118875480841f5d2f7130dc72e7cff294ebc5050c4ca9e65a9f2cc8664efc"
+    },
+    {
+      "source": "https://freesound.org/s/220694/",
+      "title": "Loud scream.mp3",
+      "author": "Pep_Molina",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "scream",
+      "path": "tools/eval/.cache/r4/original-220694.wav",
+      "sha256": "ca3bc96df86dcc2809989530488b3e73932ccac3b290921353a218b179de1c0d"
+    },
+    {
+      "source": "https://freesound.org/s/340366/",
+      "title": "Male \"Yeah\" (Elongated)",
+      "author": "daehedon",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "scream",
+      "path": "tools/eval/.cache/r4/original-340366.wav",
+      "sha256": "4273f1b3cb72578454d9e6a52d354c50b89af67f54d72d23b8adc6f9ee1a0986"
+    },
+    {
+      "source": "https://freesound.org/s/384213/",
+      "title": "Woman scream.wav",
+      "author": "Vidrik",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "scream",
+      "path": "tools/eval/.cache/r4/original-384213.wav",
+      "sha256": "55b69471d1bd589934299c7a966da2faa923a64fbd39744b1b1f9839bd9a7e54"
+    },
+    {
+      "source": "https://freesound.org/s/381895/",
+      "title": "Scared Group Of Screaming People",
+      "author": "marsebastia",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "scream",
+      "path": "tools/eval/.cache/r4/original-381895.wav",
+      "sha256": "41cd41d53d3581e7099b8ac24fce93fa023e433b3150cfa103381759eac6dbf2"
+    },
+    {
+      "source": "https://freesound.org/s/396799/",
+      "title": "Male Death 2",
+      "author": "scorpion67890",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "scream",
+      "path": "tools/eval/.cache/r4/original-396799.wav",
+      "sha256": "96007319c537bd430c986994dee19862b65ffc51accfbc78f50f20f8c8f5fc32"
+    },
+    {
+      "source": "https://freesound.org/s/219663/",
+      "title": "high-pitched scream.wav",
+      "author": "saraonsins",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "validation",
+      "group": "scream",
+      "path": "tools/eval/.cache/r4/original-219663.wav",
+      "sha256": "568670ad3dd18ad524401af37a07dbb62ea4c4da78667528916c53dfc809d690"
+    },
+    {
+      "source": "https://freesound.org/s/222589/",
+      "title": "MAN SCREAM",
+      "author": "queen_westeros",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "scream",
+      "path": "tools/eval/.cache/r4/original-222589.wav",
+      "sha256": "b3e8c9d097939c579c5826e5677a39c76cf99851df61a6a6e4e96b86fca2609a"
+    },
+    {
+      "source": "https://freesound.org/s/402861/",
+      "title": "Gurgled Scream",
+      "author": "jacksonacademyashmore",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "scream",
+      "path": "tools/eval/.cache/r4/original-402861.wav",
+      "sha256": "b98abf339792bb3ccd118200c4f04b458a5d77218d8710e027c3d78cf3f47967"
+    },
+    {
+      "source": "https://freesound.org/s/391358/",
+      "title": "Scream NO - Female.wav",
+      "author": "guamorims",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "validation",
+      "group": "scream",
+      "path": "tools/eval/.cache/r4/original-391358.wav",
+      "sha256": "91b72ce7ab7ee6aec233f27aa8e37bed4edd21e6d695200cbd8a1fead70a5258"
+    },
+    {
+      "source": "https://freesound.org/s/144337/",
+      "title": "warcry.wav",
+      "author": "JPolito",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "scream",
+      "path": "tools/eval/.cache/r4/original-144337.wav",
+      "sha256": "9002da5d0ce06dd91a753554f2fc27a7d53efea06a9c6fcbb95442d2024a36f9"
+    },
+    {
+      "source": "https://freesound.org/s/71139/",
+      "title": "PrimalScream.aif",
+      "author": "HolyGhostParty",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "validation",
+      "group": "scream",
+      "path": "tools/eval/.cache/r4/original-71139.wav",
+      "sha256": "e3e350246bb34c70944f5b5f211643031518026776f2b1a3c51f24601a55d985"
+    },
+    {
+      "source": "https://freesound.org/s/220306/",
+      "title": "twopeoplescreaming.wav",
+      "author": "Ellenskellington",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "validation",
+      "group": "scream",
+      "path": "tools/eval/.cache/r4/original-220306.wav",
+      "sha256": "cc73ccc82089225366e04cbfed9cb67b3bf09eeaaf1807f124550d1c187fed10"
+    },
+    {
+      "source": "https://freesound.org/s/241591/",
+      "title": "pandoramachineannalisaloefflerscreams_03.flac",
+      "author": "pushkin",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "validation",
+      "group": "scream",
+      "path": "tools/eval/.cache/r4/original-241591.wav",
+      "sha256": "a1786a8fadd83d9c9b2d5ced8373f64d642c3bd14a62b27456e60b9cbf1b0a5a"
+    },
+    {
+      "source": "https://freesound.org/s/219871/",
+      "title": "high pitch horror scream.mp3",
+      "author": "polmdx",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "scream",
+      "path": "tools/eval/.cache/r4/original-219871.wav",
+      "sha256": "5816e67f204acaa2808ccd5ba0028c4cbdcdf41af97affb7eebe95a80271a7c1"
+    },
+    {
+      "source": "https://freesound.org/s/220617/",
+      "title": "Boys Pleasure Scream.mp3",
+      "author": "pablocandel",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "scream",
+      "path": "tools/eval/.cache/r4/original-220617.wav",
+      "sha256": "9bdd4cbfb9469e28756aa8a328c231505a13619dcdd36266e66c28a99daa047f"
+    },
+    {
+      "source": "https://freesound.org/s/30988/",
+      "title": "ahhh.wav",
+      "author": "UncleSigmund",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "scream",
+      "path": "tools/eval/.cache/r4/original-30988.wav",
+      "sha256": "718fa247c62cb80d356f73be9711749ec4e55a8e3bd81042682d299221899a21"
+    },
+    {
+      "source": "https://freesound.org/s/321230/",
+      "title": "Screamer Test",
+      "author": "UniqueMAX",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "validation",
+      "group": "scream",
+      "path": "tools/eval/.cache/r4/original-321230.wav",
+      "sha256": "632c9e633e4e4b6dc78870c9e00a5b5dcc1a38ff60accbbf273d0a5643a757cc"
+    },
+    {
+      "source": "https://freesound.org/s/219658/",
+      "title": "Little Girl Scream",
+      "author": "annatabernero",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "validation",
+      "group": "scream",
+      "path": "tools/eval/.cache/r4/original-219658.wav",
+      "sha256": "34e7b62d0691ffd7a8415ac229d27dfa239d4a8ea633f273fbde80d06275fa53"
+    },
+    {
+      "source": "https://freesound.org/s/368736/",
+      "title": "shoot 5",
+      "author": "fins",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "tools/eval/.cache/r4/original-368736.wav",
+      "sha256": "75d9f9edeb5dbd6cb7852e23d0466f22c829fe3aee131cc7073de8d18bebaae0"
+    },
+    {
+      "source": "https://freesound.org/s/128979/",
+      "title": "aaronsiler_musket 3.wav",
+      "author": "aaronsiler",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "tools/eval/.cache/r4/original-128979.wav",
+      "sha256": "07494ea68e33eeb25f485ebcba2d8eb23e0712de750756d8da94f307f3053e13"
+    },
+    {
+      "source": "https://freesound.org/s/408099/",
+      "title": "SHOTGUN_BERETTA_SHOT_02.wav",
+      "author": "Mattix",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "tools/eval/.cache/r4/original-408099.wav",
+      "sha256": "770d2b3751199f594717eb073de75fdfa45a9446be8bfcc1e42006be4508a19f"
+    },
+    {
+      "source": "https://freesound.org/s/402010/",
+      "title": "gunshot__high_1.wav",
+      "author": "eardeer",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "tools/eval/.cache/r4/original-402010.wav",
+      "sha256": "d186266993973016bb7370f3a5f33e3bbadb4af42b909c9c97fcfe266dc8faef"
+    },
+    {
+      "source": "https://freesound.org/s/162455/",
+      "title": "Cannonball.mp3",
+      "author": "Kastenfrosch",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "tools/eval/.cache/r4/original-162455.wav",
+      "sha256": "8289a4994ed76ace6e07548fdb3ef0958cb508544e16bc50ed18c9aff9f38ae1"
+    },
+    {
+      "source": "https://freesound.org/s/148828/",
+      "title": ".22pistol targetside.mp3",
+      "author": "cedarstudios",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "tools/eval/.cache/r4/original-148828.wav",
+      "sha256": "bdf7dd38d1f99ebcaf1d66ac71ad6f2d11bef668b270bb3303c7da19f3e55538"
+    },
+    {
+      "source": "https://freesound.org/s/431822/",
+      "title": "Distant shotgun 1.wav",
+      "author": "moosegravy",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "tools/eval/.cache/r4/original-431822.wav",
+      "sha256": "79a9ee76ca74e143cab3a75caceb808132ae38cfc677bf387f9a7f52014c7b8a"
+    },
+    {
+      "source": "https://freesound.org/s/198952/",
+      "title": "Airsoft GBB-r M4",
+      "author": "IlDucci",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "tools/eval/.cache/r4/original-198952.wav",
+      "sha256": "fb7b96ca4ed26ce94d7eb3dca95d0d49307d7957252695cef5312721a1804d16"
+    },
+    {
+      "source": "https://freesound.org/s/217805/",
+      "title": "9mm short reverb.wav",
+      "author": "gattoangus",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "tools/eval/.cache/r4/original-217805.wav",
+      "sha256": "5d1c2aec3e0f05cad6b4fd9cf5c263fa006bfa49d07596933b6cdd1677070f86"
+    },
+    {
+      "source": "https://freesound.org/s/127846/",
+      "title": "Slow-mo gunshot.wav",
+      "author": "Cyberkineticfilms",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "tools/eval/.cache/r4/original-127846.wav",
+      "sha256": "529f7862233915bab90e4543228187e489c56ccba2b2ee18facdaaf8b5a41e61"
+    },
+    {
+      "source": "https://freesound.org/s/137034/",
+      "title": "DSSHOTGN.wav",
+      "author": "Pyrocamancer",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "tools/eval/.cache/r4/original-137034.wav",
+      "sha256": "5c4eabe3817e0ca036c97eb869da8393edb3a0ceb042347f010d6ded28a61dcc"
+    },
+    {
+      "source": "https://freesound.org/s/187534/",
+      "title": "mp40 Near and far.wav",
+      "author": "rakurka",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "tools/eval/.cache/r4/original-187534.wav",
+      "sha256": "765603e8f8be0c709d1709178d05a3cd6293882ff72931489f2493b5af063a7e"
+    },
+    {
+      "source": "https://freesound.org/s/30185/",
+      "title": "GunshotsSynthesized.wav",
+      "author": "HerbertBoland",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "tools/eval/.cache/r4/original-30185.wav",
+      "sha256": "d17bbe4942ccbc450ec5f17959c23097e1c9e7dcf02d05f9f564b171714d6aec"
+    },
+    {
+      "source": "https://freesound.org/s/319400/",
+      "title": "22multpl2.wav",
+      "author": "Tito Lahaye",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "tools/eval/.cache/r4/original-319400.wav",
+      "sha256": "06fc50ebe36c804b68c0677456655689784ccf5af108d010a7ffbcc5487381a3"
+    },
+    {
+      "source": "https://freesound.org/s/90966/",
+      "title": "gun_in_small_room_01.wav",
+      "author": "Department64",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "tools/eval/.cache/r4/original-90966.wav",
+      "sha256": "658c7b0bf3c1dc6da0750c5046e94d1ac22a95f8916d1a1b94389ee036b50bb2"
+    },
+    {
+      "source": "https://freesound.org/s/118450/",
+      "title": "gunshot.mp3",
+      "author": "Omar Alvarado",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "tools/eval/.cache/r4/original-118450.wav",
+      "sha256": "c7e625f0db9cd6e11d29f3c4846c0d064b31f5d4c9730e1c5e9d8a468d785a7e"
+    },
+    {
+      "source": "https://freesound.org/s/165795/",
+      "title": "Gunnyjack-1.wav",
+      "author": "ceeqwa",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "validation",
+      "group": "gunshot",
+      "path": "tools/eval/.cache/r4/original-165795.wav",
+      "sha256": "27b3c814cf2b43a98549563c788092438ecc4ee5d87e10581e833c65d8fc06b5"
+    },
+    {
+      "source": "https://freesound.org/s/260939/",
+      "title": "antiair.ogg",
+      "author": "PicassoCT",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "validation",
+      "group": "gunshot",
+      "path": "tools/eval/.cache/r4/original-260939.wav",
+      "sha256": "ce4912867a9e9949ac08d3bd9adeb685892e57ae1790be88295ce9f6d9a258cb"
+    },
+    {
+      "source": "https://freesound.org/s/78776/",
+      "title": "Rifle-223 cal (take 2)",
+      "author": "knufds",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "tools/eval/.cache/r4/original-78776.wav",
+      "sha256": "93089aac23e59b9fd56beba1db107eb988594b6900a48c3decbe281d6d8d3b1f"
+    },
+    {
+      "source": "https://freesound.org/s/419991/",
+      "title": "Pepper mill",
+      "author": "14G_Panska_Kaminkova_A",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "chewing",
+      "path": "tools/eval/.cache/r4/original-419991.wav",
+      "sha256": "ed2eaaae2dcb6f970aecbe740963c7b1f192410246f4d2d6401038d4122903fc"
+    },
+    {
+      "source": "https://freesound.org/s/320674/",
+      "title": "eating a croissant 02.wav",
+      "author": "inbeeld",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "chewing",
+      "path": "tools/eval/.cache/r4/original-320674.wav",
+      "sha256": "aaa9d04dd91c4e7000be073f38f51146b94427fb4a2f131a13f36b6026c91f10"
+    },
+    {
+      "source": "https://freesound.org/s/168249/",
+      "title": "Munching Snack",
+      "author": "gmarchisio",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "chewing",
+      "path": "tools/eval/.cache/r4/original-168249.wav",
+      "sha256": "2b185594fc791269cd0b550778c3b82820bfb1eaa8fb42b7c2f4a0395648bed3"
+    },
+    {
+      "source": "https://freesound.org/s/400504/",
+      "title": "very noisey apple eating 1",
+      "author": "swordofkings128",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "chewing",
+      "path": "tools/eval/.cache/r4/original-400504.wav",
+      "sha256": "e40da4cb028792ebe8c0f7a72fce6a107db0adc416cb885af621c088b52f10ba"
+    },
+    {
+      "source": "https://freesound.org/s/181271/",
+      "title": "Eating a Carrot",
+      "author": "iamshort",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "chewing",
+      "path": "tools/eval/.cache/r4/original-181271.wav",
+      "sha256": "63466d052678213114eaf725f2f247e43a51fcf7d6c3fb8f0050d8519de370af"
+    },
+    {
+      "source": "https://freesound.org/s/253619/",
+      "title": "POTATO CHIP CRUNCH 2.wav",
+      "author": "xtrgamr",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "validation",
+      "group": "chewing",
+      "path": "tools/eval/.cache/r4/original-253619.wav",
+      "sha256": "d0bb2925f9cb9af2cb495d78f300fc001f62b9ad09c960e0eceac8b01201e247"
+    },
+    {
+      "source": "https://freesound.org/s/381726/",
+      "title": "Biting hard on a crunch carrot",
+      "author": "pfranzen",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "chewing",
+      "path": "tools/eval/.cache/r4/original-381726.wav",
+      "sha256": "13a5457767f72f493249f153fc5da1d17e8dfdea1424f418070924ba60ff0381"
+    },
+    {
+      "source": "https://freesound.org/s/87085/",
+      "title": "chips.wav",
+      "author": "Miki_Loz",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "chewing",
+      "path": "tools/eval/.cache/r4/original-87085.wav",
+      "sha256": "5f02875237ecdebc0a079c5cdce91f9f07a8146b1422d0df5d814783022d1b94"
+    },
+    {
+      "source": "https://freesound.org/s/270457/",
+      "title": "얼음씹어먹는소리.mp3",
+      "author": "ekdhs0115",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "chewing",
+      "path": "tools/eval/.cache/r4/original-270457.wav",
+      "sha256": "a27f50179c088cbc26fd0a7aa53372ecf5cc26d066f6f99f3057ea1f153a1643"
+    },
+    {
+      "source": "https://freesound.org/s/169188/",
+      "title": "apple.wav",
+      "author": "Gorky173",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "chewing",
+      "path": "tools/eval/.cache/r4/original-169188.wav",
+      "sha256": "dd036205f4d6f8ba55077fb435c5af99e4c322300164f7bd8da4fda876096f11"
+    },
+    {
+      "source": "https://freesound.org/s/20275/",
+      "title": "Apple_Crunch_12.wav",
+      "author": "Koops",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "validation",
+      "group": "chewing",
+      "path": "tools/eval/.cache/r4/original-20275.wav",
+      "sha256": "b7ae32733475c1bd6750546627910e83fc9ab29910a30986c5a8980e37329af7"
+    },
+    {
+      "source": "https://freesound.org/s/365009/",
+      "title": "MASCAR_MANZANA.wav",
+      "author": "SAUL92",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "chewing",
+      "path": "tools/eval/.cache/r4/original-365009.wav",
+      "sha256": "b659ff07d5ed80117afb1f2b72ecaf4457463afcb5bc175cf7d96888ade1fa09"
+    },
+    {
+      "source": "https://freesound.org/s/265636/",
+      "title": "Human crunching on crackers",
+      "author": "mewpudding101",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "validation",
+      "group": "chewing",
+      "path": "tools/eval/.cache/r4/original-265636.wav",
+      "sha256": "67bf64d511005038c847d87b377ded5fff9b5dce7d596833ce9de6bfd8e691f8"
+    },
+    {
+      "source": "https://freesound.org/s/48933/",
+      "title": "eating_chips_by_fresco.wav",
+      "author": "fresco",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "validation",
+      "group": "chewing",
+      "path": "tools/eval/.cache/r4/original-48933.wav",
+      "sha256": "628b03d53d72da44d6a93a2fe106e01ba7683fc144ff2f9989f7066fbdc18773"
+    },
+    {
+      "source": "https://freesound.org/s/370214/",
+      "title": "sandwich sounds volume 1 fixed.wav",
+      "author": "vedm",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "chewing",
+      "path": "tools/eval/.cache/r4/original-370214.wav",
+      "sha256": "bc18b71d842899840e9134e7c510724adc9f93c1e812ff34f8e0dc4d99ba541d"
+    },
+    {
+      "source": "https://freesound.org/s/381328/",
+      "title": "CerealEating_ComiendoCereal.wav",
+      "author": "rimolvo",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "chewing",
+      "path": "tools/eval/.cache/r4/original-381328.wav",
+      "sha256": "279122f5619d6991c6ab682ae39c2c427ce9df5c3b99d5bc11621cda55aa6327"
+    },
+    {
+      "source": "https://freesound.org/s/215639/",
+      "title": "Eating a cracker.mp3",
+      "author": "Thedust82",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "chewing",
+      "path": "tools/eval/.cache/r4/original-215639.wav",
+      "sha256": "0d62da1cd20bf94d999a92cc1ffb2afc5656a01797a77584f8b61bc556836124"
+    },
+    {
+      "source": "https://freesound.org/s/192091/",
+      "title": "Eating a KitKat.wav",
+      "author": "Lonewolf239",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "chewing",
+      "path": "tools/eval/.cache/r4/original-192091.wav",
+      "sha256": "e673aa3f2694e7e9780b644388d11bf538ee6a9c9da5f869b882317619e833a0"
+    },
+    {
+      "source": "https://freesound.org/s/262595/",
+      "title": "chew.wav",
+      "author": "nathannorby",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "chewing",
+      "path": "tools/eval/.cache/r4/original-262595.wav",
+      "sha256": "69d092e7ff8195c4405a91ee60cbac9413abd3b52033449302437606d4170717"
+    },
+    {
+      "source": "https://freesound.org/s/269581/",
+      "title": "Eating chips.wav",
+      "author": "DeadAge",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "chewing",
+      "path": "tools/eval/.cache/r4/original-269581.wav",
+      "sha256": "0bd59ac298fcacc576e1dacff6861557cc1b77f5ad8fc3bb07f8c7b85b2481e3"
+    },
+    {
+      "source": "https://freesound.org/s/420447/",
+      "title": "Barking 4.wav",
+      "author": "Mrthenoronha",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "dog_bark",
+      "path": "tools/eval/.cache/r4/original-420447.wav",
+      "sha256": "c301d7c6119c848255fc5e0a1ab6c5ac42be119c5524977a973aae870281f41d"
+    },
+    {
+      "source": "https://freesound.org/s/131258/",
+      "title": "dog barks & bells toll.wav",
+      "author": "jcgd2",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "dog_bark",
+      "path": "tools/eval/.cache/r4/original-131258.wav",
+      "sha256": "45e8fffbf16f01f0c380d1c0d34fb6d2e8076353046275d489b267ee38b2a1d7"
+    },
+    {
+      "source": "https://freesound.org/s/72579/",
+      "title": "whimpering and barking.mp3",
+      "author": "moffet",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "dog_bark",
+      "path": "tools/eval/.cache/r4/original-72579.wav",
+      "sha256": "bc84677201f5974b9626aded955cfcca998f0870d31386da44b307292ed37367"
+    },
+    {
+      "source": "https://freesound.org/s/36902/",
+      "title": "dog barking 03.wav",
+      "author": "oen",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "dog_bark",
+      "path": "tools/eval/.cache/r4/original-36902.wav",
+      "sha256": "0c29901dd847ff94a82d3a57ab65473c934790a456ca8c57354b24165aa3ea97"
+    },
+    {
+      "source": "https://freesound.org/s/342250/",
+      "title": "Ladrido de perro (Karel y David).",
+      "author": "Baldirideltasona",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "dog_bark",
+      "path": "tools/eval/.cache/r4/original-342250.wav",
+      "sha256": "2cc19e2e1bf19a911fda1ecf839ecf609c3acaf9a3342f69a1d94f9a801d0c97"
+    },
+    {
+      "source": "https://freesound.org/s/170015/",
+      "title": "one bark of a poodle dog",
+      "author": "fabiopx",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "dog_bark",
+      "path": "tools/eval/.cache/r4/original-170015.wav",
+      "sha256": "8ce66263ef7b5f5b3ebb82f10198ce3e4a41b9853b3874a81da4febd18ad4ca7"
+    },
+    {
+      "source": "https://freesound.org/s/381434/",
+      "title": "caes a ladrar.wav",
+      "author": "dianalsousa310599",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "dog_bark",
+      "path": "tools/eval/.cache/r4/original-381434.wav",
+      "sha256": "5967df580e36f90ed32e88382e440bb7e4725b3f6aec7e896aa0d7bccf934d5b"
+    },
+    {
+      "source": "https://freesound.org/s/266603/",
+      "title": "Dogs Barking.wav",
+      "author": "SocializedArtist45",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "dog_bark",
+      "path": "tools/eval/.cache/r4/original-266603.wav",
+      "sha256": "99b479a95a1b170fe8966a7964161c9cd8e6f12ef8810b080292a3e16ab5486f"
+    },
+    {
+      "source": "https://freesound.org/s/118072/",
+      "title": "dogbark.wav",
+      "author": "ipears1",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "dog_bark",
+      "path": "tools/eval/.cache/r4/original-118072.wav",
+      "sha256": "96a3d187d715eac97814d56753144fd15677bf76f1675300c967620578c6cf1f"
+    },
+    {
+      "source": "https://freesound.org/s/117271/",
+      "title": "angry_dogs.wav",
+      "author": "polipa",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "dog_bark",
+      "path": "tools/eval/.cache/r4/original-117271.wav",
+      "sha256": "06b290b051dc163fc6a2c3d00b942923079b83967e1c023dc18dea1c65f7a3a8"
+    },
+    {
+      "source": "https://freesound.org/s/118963/",
+      "title": "Dog Bark 3.wav",
+      "author": "esperri",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "dog_bark",
+      "path": "tools/eval/.cache/r4/original-118963.wav",
+      "sha256": "21e5b66ad5f75f916c23ac6af5005bb0f96a0241688be3a6686c1cdf36bd170d"
+    },
+    {
+      "source": "https://freesound.org/s/418154/",
+      "title": "Barking s dog.wav",
+      "author": "14FPanskaZummer_Jakub",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "dog_bark",
+      "path": "tools/eval/.cache/r4/original-418154.wav",
+      "sha256": "cd2065c1e0ebba79d3080f1a634019a62b1ece6161320348ba347c32fd3b412a"
+    },
+    {
+      "source": "https://freesound.org/s/196127/",
+      "title": "barking across street.wav",
+      "author": "Yuval",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "dog_bark",
+      "path": "tools/eval/.cache/r4/original-196127.wav",
+      "sha256": "ad6767215da2e23699fa7878d770b3c8cd47c43b4c134f5b857efaba5af3fa24"
+    },
+    {
+      "source": "https://freesound.org/s/32318/",
+      "title": "MABEL 1.aif",
+      "author": "Bobby Beck",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "dog_bark",
+      "path": "tools/eval/.cache/r4/original-32318.wav",
+      "sha256": "2814664bac06855540c9ef43c02ce1810dd4de0a2b9da6058d02a80c24d4e6f1"
+    },
+    {
+      "source": "https://freesound.org/s/428860/",
+      "title": "big_dog_barking.wav",
+      "author": "buzzmsc",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "validation",
+      "group": "dog_bark",
+      "path": "tools/eval/.cache/r4/original-428860.wav",
+      "sha256": "b42c150a45d5fac147acf473df9741069db441efcd1a8c7c1f3fe936492a08c6"
+    },
+    {
+      "source": "https://freesound.org/s/381692/",
+      "title": "Dog barking London Fields",
+      "author": "bengomori",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "validation",
+      "group": "dog_bark",
+      "path": "tools/eval/.cache/r4/original-381692.wav",
+      "sha256": "ffb3c5dfcb9af906283825e7b885292c34d0958e4f4d3d9b5baf51dcb27b4352"
+    },
+    {
+      "source": "https://freesound.org/s/253754/",
+      "title": "Dog Barking",
+      "author": "arightwizard",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "dog_bark",
+      "path": "tools/eval/.cache/r4/original-253754.wav",
+      "sha256": "1dc08cc80dde5f01718ec12e1b35a41d911a2566852b73e6230231b00168af04"
+    },
+    {
+      "source": "https://freesound.org/s/236967/",
+      "title": "Dog bark.wav",
+      "author": "sadc0415",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "dog_bark",
+      "path": "tools/eval/.cache/r4/original-236967.wav",
+      "sha256": "9f06f2f15106b7614d08edbfe16212a36bfa9fdc0275ce3d514e97ff4af8c345"
+    },
+    {
+      "source": "https://freesound.org/s/264332/",
+      "title": "Golden_Retriever.mp3",
+      "author": "RafaStone",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "dog_bark",
+      "path": "tools/eval/.cache/r4/original-264332.wav",
+      "sha256": "16c5af7e4cbdc483f41a539c36ac5cb10c728860ca70ae4684858b3be1c8f4de"
+    },
+    {
+      "source": "https://freesound.org/s/268221/",
+      "title": "police siren one loop loop able",
+      "author": "szpury",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "siren",
+      "path": "tools/eval/.cache/r4/original-268221.wav",
+      "sha256": "e638ae9757afc6f31756940c3d9ce3716d9559095c2fb98cd826ae0441386eed"
+    },
+    {
+      "source": "https://freesound.org/s/34733/",
+      "title": "Door Alarm.wav",
+      "author": "caesar2164",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "siren",
+      "path": "tools/eval/.cache/r4/original-34733.wav",
+      "sha256": "48c46d9b7a5a7c032065b527a53e645f7dcf292b9e145ba697c7f4c140c2497e"
+    },
+    {
+      "source": "https://freesound.org/s/156868/",
+      "title": "Police Siren Yelp.mp3",
+      "author": "MultiMax2121",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "siren",
+      "path": "tools/eval/.cache/r4/original-156868.wav",
+      "sha256": "f52e7530b62496a8a630082405e30b8bedf4edf27a1652f07482f45ed93760fa"
+    },
+    {
+      "source": "https://freesound.org/s/372251/",
+      "title": "Standard Emergency Warning Signal (SEWS)",
+      "author": "mpaol2023",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "siren",
+      "path": "tools/eval/.cache/r4/original-372251.wav",
+      "sha256": "ecd652959a794ca56adc284a1c98376eb1ad69e8824083c108e8778f76c59893"
+    },
+    {
+      "source": "https://freesound.org/s/378257/",
+      "title": "ambulance passing on riverside.wav",
+      "author": "13GPanska_Kubinova_Karolina",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "siren",
+      "path": "tools/eval/.cache/r4/original-378257.wav",
+      "sha256": "4e151b91979cdbf540911e378e688a9e980911d4bd44b7645071cd761b631f19"
+    },
+    {
+      "source": "https://freesound.org/s/420661/",
+      "title": "Alarm Siren, Fast Oscillations",
+      "author": "Kinoton",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "siren",
+      "path": "tools/eval/.cache/r4/original-420661.wav",
+      "sha256": "b647f2a09fcb1325dbc55d35cd7db4c865c50aec0d51d8b36e9fb3c7c6491543"
+    },
+    {
+      "source": "https://freesound.org/s/184623/",
+      "title": "Ambulance Siren",
+      "author": "LanDub",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "siren",
+      "path": "tools/eval/.cache/r4/original-184623.wav",
+      "sha256": "0b33dda5980f3bdcb610953b3400889b89326d357b313cf0a30d3dafac93d008"
+    },
+    {
+      "source": "https://freesound.org/s/334084/",
+      "title": "000 - Vocal Siren",
+      "author": "madnessxd",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "siren",
+      "path": "tools/eval/.cache/r4/original-334084.wav",
+      "sha256": "01b46ec98d20d094a32b49452d931d27e19134baa145e89049a479ab67feac23"
+    },
+    {
+      "source": "https://freesound.org/s/353265/",
+      "title": "Emergency Vehicles",
+      "author": "TheSpiderWriter",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "validation",
+      "group": "siren",
+      "path": "tools/eval/.cache/r4/original-353265.wav",
+      "sha256": "17dec161eff6a88c0b6a2ab4ddb87a20f8f4ad25ceb68002709a628a3eb66888"
+    },
+    {
+      "source": "https://freesound.org/s/26217/",
+      "title": "two tone fart.wav",
+      "author": "Walter_Odington",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "siren",
+      "path": "tools/eval/.cache/r4/original-26217.wav",
+      "sha256": "bd8a1af2c11fa8396189889dc839c1573b75c0bc2b612dc993779712ac675e66"
+    },
+    {
+      "source": "https://freesound.org/s/208652/",
+      "title": "doghowlswithsirens.wav",
+      "author": "luckylittleraven",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "siren",
+      "path": "tools/eval/.cache/r4/original-208652.wav",
+      "sha256": "beca824fe3d11a11cef02c76a9ef1c735d2ea48fe6470bd94e38bc3cd41762eb"
+    },
+    {
+      "source": "https://freesound.org/s/168258/",
+      "title": "Footsteps on Wood",
+      "author": "gmarchisio",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "siren",
+      "path": "tools/eval/.cache/r4/original-168258.wav",
+      "sha256": "7a92887af1457ea7db7078842ed9b14725186e9394473777c10f513307d7bb24"
+    },
+    {
+      "source": "https://freesound.org/s/30823/",
+      "title": "highway_patrol.aif",
+      "author": "Heigh-hoo",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "validation",
+      "group": "siren",
+      "path": "tools/eval/.cache/r4/original-30823.wav",
+      "sha256": "8fa21305f051c2ca4608daddcdad3233559a5debbf7b27d9b96a92277085e62b"
+    },
+    {
+      "source": "https://freesound.org/s/348325/",
+      "title": "RingsFromBicycle.wav",
+      "author": "BlackNeon1234",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "siren",
+      "path": "tools/eval/.cache/r4/original-348325.wav",
+      "sha256": "37507408dbfc39f460903e212faae9b872b7560dbd509d2bb4cc9f1b1900be5b"
+    },
+    {
+      "source": "https://freesound.org/s/380664/",
+      "title": "13GVomackovaK_ambulance.wav",
+      "author": "kristynavom98",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "siren",
+      "path": "tools/eval/.cache/r4/original-380664.wav",
+      "sha256": "6b10d3f82d9f801274d5ba5bba0f30db9fd905879b66fc8617ce2b899b53bab7"
+    },
+    {
+      "source": "https://freesound.org/s/135718/",
+      "title": "police motorcycle drives by.WAV",
+      "author": "ikbenraar",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "siren",
+      "path": "tools/eval/.cache/r4/original-135718.wav",
+      "sha256": "aba871f4ad2e33da9f2c167e3c23dfd35500d2440b601d5b1a09c48e00083cec"
+    },
+    {
+      "source": "https://freesound.org/s/115239/",
+      "title": "Warsaw-street-musicians-1.wav",
+      "author": "xserra",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "siren",
+      "path": "tools/eval/.cache/r4/original-115239.wav",
+      "sha256": "2b5f1fef4961deab74ade2ed0b7f47ab435f0a771526b223b512b22f03edcaaf"
+    },
+    {
+      "source": "https://freesound.org/s/43806/",
+      "title": "Siren.wav",
+      "author": "daveincamas",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "siren",
+      "path": "tools/eval/.cache/r4/original-43806.wav",
+      "sha256": "5dba0b6ad6bd51fc5446d055dc4a0f1ed232d99aef75144c5dc04bb19149999c"
+    },
+    {
+      "source": "https://freesound.org/s/238228/",
+      "title": "Ambulence - WARNING LOUD",
+      "author": "eaglechopper",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "siren",
+      "path": "tools/eval/.cache/r4/original-238228.wav",
+      "sha256": "4ee0f73ff18881cddd364fa88a912faaee388a6547a3be786b649982fcf9ef19"
+    },
+    {
+      "source": "https://freesound.org/s/321753/",
+      "title": "City Street Ambience Daytime w/ Ambulance Siren Doppler [Florence - Italy] 02",
+      "author": "Skjor1",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "siren",
+      "path": "tools/eval/.cache/r4/original-321753.wav",
+      "sha256": "4f7f2b49b58e65afd8a93e1e00f115a99557482aad59f6698fff5eb209988aba"
+    },
+    {
+      "source": "https://freesound.org/s/276938/",
+      "title": "breaking_glass_mirror_Rode_NTG3.wav",
+      "author": "gladkiy",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "glass_break",
+      "path": "tools/eval/.cache/r4/original-276938.wav",
+      "sha256": "f4baad4cb400921a17ef0ae9e8dd415adfd29cda7259b2db26d7dfbd119d7637"
+    },
+    {
+      "source": "https://freesound.org/s/321139/",
+      "title": "Breaking glass",
+      "author": "jsbarrett",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "validation",
+      "group": "glass_break",
+      "path": "tools/eval/.cache/r4/original-321139.wav",
+      "sha256": "b900bc1f0df6d0290d23ced4ca51638404b8ac122e915541197a156ebd76d2f6"
+    },
+    {
+      "source": "https://freesound.org/s/161309/",
+      "title": "Bottle breaking.aif",
+      "author": "Chela Sivesta",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "glass_break",
+      "path": "tools/eval/.cache/r4/original-161309.wav",
+      "sha256": "8831c8472702a43f82b199b2247286e44560977b377878b16be07cb77f6e6912"
+    },
+    {
+      "source": "https://freesound.org/s/30368/",
+      "title": "Hostess Drops Glass.mp3",
+      "author": "digifishmusic",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "glass_break",
+      "path": "tools/eval/.cache/r4/original-30368.wav",
+      "sha256": "07bdfe73fb065db6e854818c92a7fea81cf974ff9ff94283f2c696267bef0e39"
+    },
+    {
+      "source": "https://freesound.org/s/367624/",
+      "title": "Crash.wav",
+      "author": "FxKid2",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "glass_break",
+      "path": "tools/eval/.cache/r4/original-367624.wav",
+      "sha256": "ab600b92430efc9952cc59305f02d88ca93a76a657425c5791d01a42b2698cfd"
+    },
+    {
+      "source": "https://freesound.org/s/383988/",
+      "title": "glass and scrap metal trash hit",
+      "author": "ChrisReierson",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "validation",
+      "group": "glass_break",
+      "path": "tools/eval/.cache/r4/original-383988.wav",
+      "sha256": "9f606e48213e49b4573d15f652d17aff2eb11f7fb0f9c603a8d0ae02b74283c9"
+    },
+    {
+      "source": "https://freesound.org/s/144321/",
+      "title": "crash.mp3",
+      "author": "fumiya112",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "glass_break",
+      "path": "tools/eval/.cache/r4/original-144321.wav",
+      "sha256": "ba0de9a4f466f17c66f44a74fc3fbc14e51487701fe558d3a59b096562958487"
+    },
+    {
+      "source": "https://freesound.org/s/355340/",
+      "title": "Glass breaking",
+      "author": "Samgd14",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "glass_break",
+      "path": "tools/eval/.cache/r4/original-355340.wav",
+      "sha256": "fecac7839ab73422016a1732f1615c51be511aa4a2374ac8357a932995b57e0e"
+    },
+    {
+      "source": "https://freesound.org/s/250709/",
+      "title": "Glass break 2",
+      "author": "Aiwha",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "glass_break",
+      "path": "tools/eval/.cache/r4/original-250709.wav",
+      "sha256": "c2db8bfdc93d4fa23677ea37af814a26c4ce3a7c9a7569990774e650358780d0"
+    },
+    {
+      "source": "https://freesound.org/s/272065/",
+      "title": "Thrown Object",
+      "author": "Bexhillcollege",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "glass_break",
+      "path": "tools/eval/.cache/r4/original-272065.wav",
+      "sha256": "6714a8bb1ba5625a0c25ae830c063665099da9e426b9e9fe5fd963679b6f9a89"
+    },
+    {
+      "source": "https://freesound.org/s/189575/",
+      "title": "Breaking Glass.wav",
+      "author": "Unopiate",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "glass_break",
+      "path": "tools/eval/.cache/r4/original-189575.wav",
+      "sha256": "926baf37ec7ae71ed02209594f619a9817b4680dd565821a76e5919f1f50a78e"
+    },
+    {
+      "source": "https://freesound.org/s/401619/",
+      "title": "Bottle Smash",
+      "author": "Roxis_Boy",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "glass_break",
+      "path": "tools/eval/.cache/r4/original-401619.wav",
+      "sha256": "4e28b25bed7635b39bcad3f729ac76c304accfb0fd28787313576a44356f15ab"
+    },
+    {
+      "source": "https://freesound.org/s/186767/",
+      "title": "Bottleandsmallglassbreak.wav",
+      "author": "mshahen",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "validation",
+      "group": "glass_break",
+      "path": "tools/eval/.cache/r4/original-186767.wav",
+      "sha256": "b9a6b24891d33d34a347d7852684a25552fe8a5ca74db9e8755485d189548fcc"
+    },
+    {
+      "source": "https://freesound.org/s/112213/",
+      "title": "Window breaking.MP3",
+      "author": "m1a2t3z4",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "glass_break",
+      "path": "tools/eval/.cache/r4/original-112213.wav",
+      "sha256": "ef368c93e39f2ee22ac2ddef85e2d66a7289037ef6953415f3487bf945187b98"
+    },
+    {
+      "source": "https://freesound.org/s/216748/",
+      "title": "Chemistry table crash.wav",
+      "author": "CastIronCarousel",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "glass_break",
+      "path": "tools/eval/.cache/r4/original-216748.wav",
+      "sha256": "62414e0a72178b0e6ae0d45a0f35d3e29372337fd5b8e928001daa04008be655"
+    },
+    {
+      "source": "https://freesound.org/s/223552/",
+      "title": "Glass Bottle Break.wav",
+      "author": "captainvince",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "validation",
+      "group": "glass_break",
+      "path": "tools/eval/.cache/r4/original-223552.wav",
+      "sha256": "e6106d967cf730e43ff86b331b6b7ac981fbc554f3e6f73e985ddd9ce7bb3c56"
+    },
+    {
+      "source": "https://freesound.org/s/343756/",
+      "title": "Glass_Smash.wav",
+      "author": "Brokenphono",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "glass_break",
+      "path": "tools/eval/.cache/r4/original-343756.wav",
+      "sha256": "9ff3fa9d1bbcb8f90fe196e70c5baa68ebfb589ec6109476f0339e6c56a52ce0"
+    },
+    {
+      "source": "https://freesound.org/s/159197/",
+      "title": "Glass breaking.mp3",
+      "author": "justBrando",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "glass_break",
+      "path": "tools/eval/.cache/r4/original-159197.wav",
+      "sha256": "eaf5d0ceb0ad3eebb7b5374ba2abad29b66ce6d19675b18371325dac7a98b8ed"
+    },
+    {
+      "source": "https://freesound.org/s/434451/",
+      "title": "Glass Smash 9",
+      "author": "MysteryPancake",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "glass_break",
+      "path": "tools/eval/.cache/r4/original-434451.wav",
+      "sha256": "8c4709117924424881e1cf41baed4a0bc1a0b0f28f9740a2950af4ae1046b9f9"
+    },
+    {
+      "source": "https://freesound.org/s/203380/",
+      "title": "glass_shard_bounce_3.ogg",
+      "author": "C_Rogers",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "glass_break",
+      "path": "tools/eval/.cache/r4/original-203380.wav",
+      "sha256": "cff8b2ce2597720d926f28f2a9097621f013b5c17da218d3729a6c4077240833"
+    },
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:VLOG_-11_Bij_de_kinderombudsvrouw_.webm",
+      "title": "VLOG -11 Bij de kinderombudsvrouw .webm",
+      "author": "Kindercorrespondent",
+      "license": "https://creativecommons.org/licenses/by/3.0",
+      "partition": "train",
+      "group": "bed",
+      "path": "fixtures/r4-dev/audio/negative-vlog-ombudsman-10.wav",
+      "sha256": "108f6c1b69f0ae7b13fe2f1d37265de95cb9a835f7b7f8d0e08b5e7f6aae678b"
+    },
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:VLOG_-11_Bij_de_kinderombudsvrouw_.webm",
+      "title": "VLOG -11 Bij de kinderombudsvrouw .webm",
+      "author": "Kindercorrespondent",
+      "license": "https://creativecommons.org/licenses/by/3.0",
+      "partition": "train",
+      "group": "bed",
+      "path": "fixtures/r4-dev/audio/negative-vlog-ombudsman-115.wav",
+      "sha256": "f062f7cfeb85210aa35dae35c39c885d1305d637a6a9f0dc5068ee49dca05b95"
+    },
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:Keynote_-_Blender_Conference_2022.webm",
+      "title": "Keynote - Blender Conference 2022.webm",
+      "author": "Blender Foundation , Ton Roosendaal",
+      "license": "https://creativecommons.org/licenses/by/3.0",
+      "partition": "train",
+      "group": "bed",
+      "path": "fixtures/r4-dev/audio/negative-lecture-blender-10.wav",
+      "sha256": "b49b36d2522ddc7adb1e65ff7f48cb6740e78af53aa6669b2d45133090546b4b"
+    },
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:Keynote_-_Blender_Conference_2022.webm",
+      "title": "Keynote - Blender Conference 2022.webm",
+      "author": "Blender Foundation , Ton Roosendaal",
+      "license": "https://creativecommons.org/licenses/by/3.0",
+      "partition": "train",
+      "group": "bed",
+      "path": "fixtures/r4-dev/audio/negative-lecture-blender-115.wav",
+      "sha256": "2ac5fc7d3d0b5b127f22dbb88b05c0c53cb421612e91e0c45c4987cf7c137d16"
+    },
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:2020_Soil_Health_Conference_Keynote_Speaker-_Tom_Cannon,_Blackwell,_OK.webm",
+      "title": "2020 Soil Health Conference Keynote Speaker- Tom Cannon, Blackwell, OK.webm",
+      "author": "USDA NRCS South Dakota",
+      "license": "https://creativecommons.org/licenses/by/3.0",
+      "partition": "validation",
+      "group": "bed",
+      "path": "fixtures/r4-dev/audio/negative-lecture-soil-10.wav",
+      "sha256": "e7e02590937a2fc3246a8ea6e2e24ad3bf201bb650f5c8b9a8c0e58cd8061289"
+    },
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:2020_Soil_Health_Conference_Keynote_Speaker-_Tom_Cannon,_Blackwell,_OK.webm",
+      "title": "2020 Soil Health Conference Keynote Speaker- Tom Cannon, Blackwell, OK.webm",
+      "author": "USDA NRCS South Dakota",
+      "license": "https://creativecommons.org/licenses/by/3.0",
+      "partition": "validation",
+      "group": "bed",
+      "path": "fixtures/r4-dev/audio/negative-lecture-soil-115.wav",
+      "sha256": "f9f10393fa676fc1567d9b4b5fa449f3533479ba3cce54e753761cd1ac8287c7"
+    },
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:(%EC%9D%B8%ED%84%B0%EB%B7%B0)_%EB%8C%80%ED%95%99%EB%A1%9C_%EC%97%B0%EA%B7%B9_%EB%81%9D%EC%97%90%EC%84%9C_%EB%81%9D%EA%B9%8C%EC%A7%80.webm",
+      "title": "(인터뷰) 대학로 연극 끝에서 끝까지.webm",
+      "author": "뉴스패치[E1•NEWS ]",
+      "license": "https://creativecommons.org/licenses/by/3.0",
+      "partition": "train",
+      "group": "bed",
+      "path": "fixtures/r4-dev/audio/negative-korean-talk-theatre-10.wav",
+      "sha256": "71144cf90a2e3d07408d7e1739602f3c4502487512aeb69abc105e9691e269bf"
+    },
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:(%EC%9D%B8%ED%84%B0%EB%B7%B0)_%EB%8C%80%ED%95%99%EB%A1%9C_%EC%97%B0%EA%B7%B9_%EB%81%9D%EC%97%90%EC%84%9C_%EB%81%9D%EA%B9%8C%EC%A7%80.webm",
+      "title": "(인터뷰) 대학로 연극 끝에서 끝까지.webm",
+      "author": "뉴스패치[E1•NEWS ]",
+      "license": "https://creativecommons.org/licenses/by/3.0",
+      "partition": "train",
+      "group": "bed",
+      "path": "fixtures/r4-dev/audio/negative-korean-talk-theatre-115.wav",
+      "sha256": "fea6b70869f2781d1e43b2d96700b418ed9ddf05a686faf5f7cf903c72e65f67"
+    },
+    {
+      "source": "https://freesound.org/s/120955/",
+      "title": "ExplosionBombBlastDistantMuffled_LikeCinematicBoom_2.wav",
+      "author": "zimbot",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "tools/eval/.cache/dev/120955.wav",
+      "sha256": "73e3581ba5b3642e1ccc6f8da6727d60a3579ca387c26d0968e13d370df116a0"
+    },
+    {
+      "source": "https://freesound.org/s/165910/",
+      "title": "Explosion 2.wav",
+      "author": "Deganoth",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "tools/eval/.cache/dev/165910.wav",
+      "sha256": "8d9c16b0953c6a8e6674dcf3699427174c201c9414a1a4f87a42a05e20dcdc6f"
+    },
+    {
+      "source": "https://freesound.org/s/183870/",
+      "title": "DarkDetonation01.wav",
+      "author": "M-RED",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "tools/eval/.cache/dev/183870.wav",
+      "sha256": "04e4c0109dfec29fa13d61557305d20b81fbf52c3c164052394a0c79acb74652"
+    },
+    {
+      "source": "https://freesound.org/s/323316/",
+      "title": "Explosión 1.wav",
+      "author": "alfrodou",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "tools/eval/.cache/dev/323316.wav",
+      "sha256": "776627416f6d75b4d044a243c23f018496a2373aa40d8381952172fde2f5e996"
+    },
+    {
+      "source": "https://freesound.org/s/80498/",
+      "title": "exp_obj_large01.wav",
+      "author": "ggctuk",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "tools/eval/.cache/dev/80498.wav",
+      "sha256": "b43595628ba597cbe31212f658ea3a788154901d33573f92e5526f63d925bf80"
+    },
+    {
+      "source": "https://freesound.org/s/80401/",
+      "title": "Explosion2.wav",
+      "author": "steveygos93",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "validation",
+      "group": "explosion",
+      "path": "tools/eval/.cache/dev/80401.wav",
+      "sha256": "d8aa447bbc43510cac99f3946c1389fa7b4e9b66edd01f8db46c383c48a07b53"
+    },
+    {
+      "source": "https://freesound.org/s/366088/",
+      "title": "Huge Explosion Part 2 - Impact",
+      "author": "benjaminharveydesign",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "tools/eval/.cache/dev/366088.wav",
+      "sha256": "533e5215c1994e8c6a822ea6fa87f27a03211eb11f42f801d79ab26af7091d92"
+    },
+    {
+      "source": "https://freesound.org/s/388329/",
+      "title": "Explosion.wav",
+      "author": "morganpurkis",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "validation",
+      "group": "explosion",
+      "path": "tools/eval/.cache/dev/388329.wav",
+      "sha256": "3dbf6b2741c268d322c13439f68af64dce1298aa8122bdacda40935d9a273789"
+    },
+    {
+      "source": "https://freesound.org/s/268557/",
+      "title": "Explosion_001.mp3",
+      "author": "cydon",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "tools/eval/.cache/dev/268557.wav",
+      "sha256": "0649f349768fcfd1de1e4b7c7f28e98526f4ec77eac83303c54c75371a8cca46"
+    },
+    {
+      "source": "https://freesound.org/s/331369/",
+      "title": "Explosion2a-b.wav",
+      "author": "usernamenumber",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "tools/eval/.cache/dev/331369.wav",
+      "sha256": "f4f8698bfe52790e039435e1309d3a35b1892277fe23e068992ca07973903f95"
+    },
+    {
+      "source": "https://freesound.org/s/97966/",
+      "title": "ShotThree.wav",
+      "author": "apeiron",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "tools/eval/.cache/r4/original-97966.wav",
+      "sha256": "f2cf4cbff7bf2593fb7d138976aa59cbe4577f3e7d65af0c558e5aeca37f61a5"
+    },
+    {
+      "source": "https://freesound.org/s/378174/",
+      "title": "windexplode reverse.wav",
+      "author": "ghettovan",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "tools/eval/.cache/r4/original-378174.wav",
+      "sha256": "9324b11b4b1a34800e8675cbf65e895a4f8cc6374bbf89a0f8d665d2a0d8d574"
+    },
+    {
+      "source": "https://freesound.org/s/408122/",
+      "title": "Super Mechanic Shot",
+      "author": "DokZau",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "tools/eval/.cache/r4/original-408122.wav",
+      "sha256": "f5674086e8ec61e519c3501d6ca7be4000bd58739fb8e2e728adbce009357d74"
+    },
+    {
+      "source": "https://freesound.org/s/204171/",
+      "title": "Another Bomb (modal).wav",
+      "author": "pcruzn",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "tools/eval/.cache/r4/original-204171.wav",
+      "sha256": "2c17d33670cd7419f3333df5050d9bbb557f945a10189edb2192b458c6e2e533"
+    },
+    {
+      "source": "https://freesound.org/s/127845/",
+      "title": "Tank fire Mixed.wav",
+      "author": "Cyberkineticfilms",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "tools/eval/.cache/r4/original-127845.wav",
+      "sha256": "83ad7c8786411e378be86fe3f696b7923b0e7aa748a3456552ed8a7f71142ceb"
+    },
+    {
+      "source": "https://freesound.org/s/369935/",
+      "title": "Sci-Fi Explosion 1.wav",
+      "author": "Tazy",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "tools/eval/.cache/r4/original-369935.wav",
+      "sha256": "93037d766809196f3718eff8fcad6e9e752e04fda2a6166b45350029ed2a15d5"
+    },
+    {
+      "source": "https://freesound.org/s/276968/",
+      "title": "My First Recorded Explosion.wav",
+      "author": "hoffy1138",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "tools/eval/.cache/r4/original-276968.wav",
+      "sha256": "09491395da9b7be2339df1efc60b648d6b3567832a802757cddf9aea90be08f7"
+    },
+    {
+      "source": "https://freesound.org/s/390182/",
+      "title": "Explosion.wav",
+      "author": "eardeer",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "tools/eval/.cache/r4/original-390182.wav",
+      "sha256": "583e7a7ff38da9bdf0c67a4a90a504234b89776d5946903eeccf9ff5af64c8a7"
+    },
+    {
+      "source": "https://freesound.org/s/156896/",
+      "title": "grenade sound effect.mp3",
+      "author": "MultiMax2121",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "tools/eval/.cache/r4/original-156896.wav",
+      "sha256": "3680e7fee6f1ba5897147fd0c3da200863cd5bc6159510fbff6d888887fca79a"
+    },
+    {
+      "source": "https://freesound.org/s/350604/",
+      "title": "2Ship_Hit_Shields.wav",
+      "author": "Lambich",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "tools/eval/.cache/r4/original-350604.wav",
+      "sha256": "976b666684af596d725ef71b055698aa9eccfb7c2095ce06389716380a446277"
+    },
+    {
+      "source": "https://freesound.org/s/110818/",
+      "title": "HUGE Explosion.mp3",
+      "author": "TristanLuigi",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "validation",
+      "group": "explosion",
+      "path": "tools/eval/.cache/r4/original-110818.wav",
+      "sha256": "bbb15994a0c5caff47cdccddc23bf242b927969f28e06d9ad992c45cc14afaeb"
+    },
+    {
+      "source": "https://freesound.org/s/264031/",
+      "title": "low mid afar explosion 1.wav",
+      "author": "Veiler",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "validation",
+      "group": "explosion",
+      "path": "tools/eval/.cache/r4/original-264031.wav",
+      "sha256": "54a90d493c132c2b07b7148a5dd4aa4ee28f56e3ff5e034d1e9a2afe035f7ebb"
+    },
+    {
+      "source": "https://freesound.org/s/389706/",
+      "title": "Sci Fi Explosion 1.wav",
+      "author": "suspensiondigital",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "validation",
+      "group": "explosion",
+      "path": "tools/eval/.cache/r4/original-389706.wav",
+      "sha256": "fd77e10cd05f789d135810788407f4b941da4557889e54ab5f724c1cfa87c6d3"
+    },
+    {
+      "source": "https://freesound.org/s/332602/",
+      "title": "Smoke Bomb",
+      "author": "vckhaze",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "tools/eval/.cache/r4/original-332602.wav",
+      "sha256": "0035e026eeb20a9622bcdc7694382043d59383e6ec3cad694ba61346ff4e7484"
+    },
+    {
+      "source": "https://freesound.org/s/177556/",
+      "title": "massive explosion",
+      "author": "Hugofski",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "tools/eval/.cache/r4/original-177556.wav",
+      "sha256": "aaec3c21c7b73c651fb72bf918669559d4cfdb0ed3e8367e018993739ed72c22"
+    },
+    {
+      "source": "https://freesound.org/s/367622/",
+      "title": "Explosion with Debris.wav",
+      "author": "FxKid2",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "tools/eval/.cache/r4/original-367622.wav",
+      "sha256": "1dfaa0f25bd1cea6ef847d7eff96f76eecc1d69f1a6b27cf2066dbde742bc7d9"
+    },
+    {
+      "source": "https://freesound.org/s/145788/",
+      "title": "Small Explosion",
+      "author": "Cyberios",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "validation",
+      "group": "explosion",
+      "path": "tools/eval/.cache/r4/original-145788.wav",
+      "sha256": "a40cee227c641d353dcd16e8988997b7e131a44771b400b74355ef32606d6cf1"
+    },
+    {
+      "source": "https://freesound.org/s/191583/",
+      "title": "semtex grenade.wav",
+      "author": "superfreq",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "tools/eval/.cache/r4/original-191583.wav",
+      "sha256": "4f3bd2a95559af80a717631c1266b6c63f9f005fc1bd9ed17abb644f426e83c6"
+    },
+    {
+      "source": "https://freesound.org/s/255111/",
+      "title": "CinematicBoom_Re-created_Rhapsodize.wav",
+      "author": "rhapsodize",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "tools/eval/.cache/r4/original-255111.wav",
+      "sha256": "92483ddead12fabb93a23f64e2def5a9d1486b2dba51a843c4237b2573407184"
+    },
+    {
+      "source": "https://freesound.org/s/103390/",
+      "title": "talk about compensation220810.mp3",
+      "author": "miastodzwiekow",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "bed",
+      "path": "work/context-fullband/fsd-new-bed-103390.wav",
+      "sha256": "f61a7dffc724cc34e965e7f7cee80466945d8db0363a2e1d5f13908af7f8263f"
+    },
+    {
+      "source": "https://freesound.org/s/30622/",
+      "title": "deputies backed off.wav",
+      "author": "ERH",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "bed",
+      "path": "work/context-fullband/fsd-new-bed-30622.wav",
+      "sha256": "270ebcb2148a528dd61ae2b0b4d95c98980b1785258eed29582ea430685c9859"
+    },
+    {
+      "source": "https://freesound.org/s/60689/",
+      "title": "Good Morning.wav",
+      "author": "barrigan",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "validation",
+      "group": "bed",
+      "path": "work/context-fullband/fsd-new-bed-60689.wav",
+      "sha256": "03268cbb39450fa0bdee7c89c67c831a1633befac2da6bc8daf19c00028ad319"
+    },
+    {
+      "source": "https://freesound.org/s/348837/",
+      "title": "Art museum conversation.mp3",
+      "author": "ShyBlue",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "bed",
+      "path": "work/context-fullband/fsd-new-bed-348837.wav",
+      "sha256": "2bbefc1542424422c38245d2c76dfd438074c82b8c54637e7f6b04f9848ab9cc"
+    },
+    {
+      "source": "https://freesound.org/s/233766/",
+      "title": "Chinese Bus",
+      "author": "TheWorkingBamboo",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "bed",
+      "path": "work/context-fullband/fsd-new-bed-233766.wav",
+      "sha256": "223f7568ed14da5f19ecac7a627c3592677b761df09569920ad8d08e105e8f79"
+    },
+    {
+      "source": "https://freesound.org/s/243820/",
+      "title": "unknown language_Part2.wav",
+      "author": "AlienXXX",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "validation",
+      "group": "bed",
+      "path": "work/context-fullband/fsd-new-bed-243820.wav",
+      "sha256": "0ce3e764b4e1eaa62ffacde8ac6dde04bf4aca2082486e08a71c6781c9249781"
+    },
+    {
+      "source": "https://freesound.org/s/84572/",
+      "title": "Orgelmusic_j008b.wav",
+      "author": "j008b",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "bed",
+      "path": "work/context-fullband/fsd-new-bed-84572.wav",
+      "sha256": "c63a1fc00d5e520991346b6c51e0fb36aee9a272a4b5a31b314603f1529675eb"
+    },
+    {
+      "source": "https://freesound.org/s/51319/",
+      "title": "wah guitar 1.wav",
+      "author": "marvman",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "bed",
+      "path": "work/context-fullband/fsd-new-bed-51319.wav",
+      "sha256": "324a8876ccffcd1c2558f542586f6349bf6beacb1b828e2a7486af8b096eb490"
+    },
+    {
+      "source": "https://freesound.org/s/373699/",
+      "title": "Organ - loud - C3 (Rode_Pedal_13.wav)",
+      "author": "Samulis",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "validation",
+      "group": "bed",
+      "path": "work/context-fullband/fsd-new-bed-373699.wav",
+      "sha256": "a33743fc90f69ef91e388f5f69bb3d82c864c267d408e7b6ce5c24c06fd98e5c"
+    },
+    {
+      "source": "https://freesound.org/s/415376/",
+      "title": "Losing Mind",
+      "author": "Smukey9",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "bed",
+      "path": "work/context-fullband/fsd-new-bed-415376.wav",
+      "sha256": "bb0c37a7b177b92f7390f168f40abecbb09cc2c486546de3fc284d574a4b99a5"
+    },
+    {
+      "source": "https://freesound.org/s/193894/",
+      "title": "beat on keys with hammer.wav",
+      "author": "dcolvin",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "bed",
+      "path": "work/context-fullband/fsd-new-bed-193894.wav",
+      "sha256": "81d7a96110f38dfd2e4c76c2954a33bbcf1aae056bb7bfc2819b2fcec1b661d1"
+    },
+    {
+      "source": "https://freesound.org/s/160826/",
+      "title": "overdriven guitar.wav",
+      "author": "Snapper4298",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "bed",
+      "path": "work/context-fullband/fsd-new-bed-160826.wav",
+      "sha256": "e717d12a4864611f59150cec88f8af0e4c15d1dc83c035f5892d90b29590dcac"
+    },
+    {
+      "source": "https://freesound.org/s/252366/",
+      "title": "FALL APART_Guitar.mp3",
+      "author": "GrowingUp",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "validation",
+      "group": "bed",
+      "path": "work/context-fullband/fsd-new-bed-252366.wav",
+      "sha256": "4e0632e083a18ad9a95d4e55bec9b85d1c3c4e37364e7374fa5b13caf0f17081"
+    },
+    {
+      "source": "https://freesound.org/s/277083/",
+      "title": "96 - C7.aif",
+      "author": "beskhu",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "bed",
+      "path": "work/context-fullband/fsd-new-bed-277083.wav",
+      "sha256": "b0aeef90d1ba904e7933b0328e94bd4f78a2878563c625cd6b0511f441c36322"
+    },
+    {
+      "source": "https://freesound.org/s/25037/",
+      "title": "20061105.gunshot.01.wav",
+      "author": "dobroide",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "work/context-fullband/expanded/25037.wav",
+      "sha256": "8798b2ebfacd73b7ae1ec91fa07613f707ae10b92bfa28b52229e9c473846c83"
+    },
+    {
+      "source": "https://freesound.org/s/319399/",
+      "title": "22multpl3.wav",
+      "author": "Tito Lahaye",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "work/context-fullband/expanded/319399.wav",
+      "sha256": "a271baf4f9c2616e1db8c2571af488a7f58812099a650b7f048cd79fa9527659"
+    },
+    {
+      "source": "https://freesound.org/s/387336/",
+      "title": "SHOTGUN_BERETTA_687_EELL_DIAMOND_PIGEON_SHOT_01.wav",
+      "author": "Mattix",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "work/context-fullband/expanded/387336.wav",
+      "sha256": "3f21de2e11db3b0f958394c3c7f37e8c8c57ab6d735f028bd3934610a2d23c69"
+    },
+    {
+      "source": "https://freesound.org/s/216319/",
+      "title": "Gunshot_07.wav",
+      "author": "RSilveira_88",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "work/context-fullband/expanded/216319.wav",
+      "sha256": "2fb53602f7052e8ab5338975c389d10d7d3333ec08ff4eb0e3276bc5d04270bb"
+    },
+    {
+      "source": "https://freesound.org/s/320136/",
+      "title": "Pistooli, laukaus sisällä / Pistol, shot, echoing gunshot, interior",
+      "author": "YleArkisto",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "work/context-fullband/expanded/320136.wav",
+      "sha256": "96f46e9c7f3eab3dab17c4c7c2504fe323c18df9dddeb4084f286c2f91bb01c6"
+    },
+    {
+      "source": "https://freesound.org/s/67563/",
+      "title": "m230_chain_gun_burst_4.flac",
+      "author": "qubodup",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "work/context-fullband/expanded/67563.wav",
+      "sha256": "915b007c11fce4b7191750e310b34e93c78ae387466c5eece0307b13f284521e"
+    },
+    {
+      "source": "https://freesound.org/s/431825/",
+      "title": "Medium distance shotgun 1.wav",
+      "author": "moosegravy",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "work/context-fullband/expanded/431825.wav",
+      "sha256": "1c90cbd98aaa4a5c696d1e2cf5de24cb1ab42b93b8c93faaa3535ce8dc0173fc"
+    },
+    {
+      "source": "https://freesound.org/s/364976/",
+      "title": "PARVY_Lucas_2016_2017_Weapon.wav",
+      "author": "univ_lyon3",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "work/context-fullband/expanded/364976.wav",
+      "sha256": "05462c09d62e146d53bf46b2592d01fb445d2c83ddb4f9d5903fae9372af7945"
+    },
+    {
+      "source": "https://freesound.org/s/148832/",
+      "title": ".45 gunside.mp3",
+      "author": "cedarstudios",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "work/context-fullband/expanded/148832.wav",
+      "sha256": "b577e90072e3ab8d1a75146e79557b90f08eb70662e8f26ee7e7094c6c1da378"
+    },
+    {
+      "source": "https://freesound.org/s/162436/",
+      "title": "Uzi-serial-fire_96kHz-24bit.wav",
+      "author": "ermfilm",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "work/context-fullband/expanded/162436.wav",
+      "sha256": "b95bfbfb98a58035d5ff842e161a6c946c0673f20f4e78817afe822f66a59bf4"
+    },
+    {
+      "source": "https://freesound.org/s/396274/",
+      "title": "SMG Firing 01.wav",
+      "author": "GreenFireSound",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "work/context-fullband/expanded/396274.wav",
+      "sha256": "c2c905767c324506ad510a42903b6577863fba037f870195839c251ed6b6dc90"
+    },
+    {
+      "source": "https://freesound.org/s/348663/",
+      "title": "CG_Full_Single.wav",
+      "author": "Deganoth",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "work/context-fullband/expanded/348663.wav",
+      "sha256": "b3975b68365c36ab647b003b12fe83f35a96915f7caac67c84ad5718220df2a9"
+    },
+    {
+      "source": "https://freesound.org/s/128981/",
+      "title": "aaronsiler_Musket-Battle.wav",
+      "author": "aaronsiler",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "work/context-fullband/expanded/128981.wav",
+      "sha256": "596b74f07db97c2d7db58ac18fd7f67fa4776ba18bb607737d63d64d0a5269b5"
+    },
+    {
+      "source": "https://freesound.org/s/344142/",
+      "title": "Gunshot_002.wav",
+      "author": "Brokenphono",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "work/context-fullband/expanded/344142.wav",
+      "sha256": "e79591a2b0b3dbe0af7026ef698e57bce2175b07b801a9934d8d1e41e165fe85"
+    },
+    {
+      "source": "https://freesound.org/s/87562/",
+      "title": "Rifle-223 cal (take 1)",
+      "author": "knufds",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "work/context-fullband/expanded/87562.wav",
+      "sha256": "3fb5b81310f162d44fb3620a512ec74d052673616a9f0db623c28f2a21c7b89e"
+    },
+    {
+      "source": "https://freesound.org/s/402012/",
+      "title": "gunshot__high_5.wav",
+      "author": "eardeer",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "work/context-fullband/expanded/402012.wav",
+      "sha256": "8d62de1fa2b0c3c0c9097539f9200ce0417eb5ade26b750c806827a37535f8ef"
+    },
+    {
+      "source": "https://freesound.org/s/159710/",
+      "title": "Mossberg 500A - 1 shot and pump",
+      "author": "AnthonyChan0",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "work/context-fullband/expanded/159710.wav",
+      "sha256": "b4cb9f8c4ca696471e45da130d5ca5a855cc3ce03fbfb03666230e1f81a9cf0d"
+    },
+    {
+      "source": "https://freesound.org/s/164646/",
+      "title": "Gunshot 2.wav",
+      "author": "Adam_N",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "work/context-fullband/expanded/164646.wav",
+      "sha256": "ba6a8260714de813cab747b156aa122635eb757db70291419c7d3389878e94ac"
+    },
+    {
+      "source": "https://freesound.org/s/25038/",
+      "title": "20061105.gunshot.02.wav",
+      "author": "dobroide",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "work/context-fullband/expanded/25038.wav",
+      "sha256": "cb18b20af4162d76b5b4d343bb9f2c507c4e0719a9a2996d7a156587e8db7f02"
+    },
+    {
+      "source": "https://freesound.org/s/200460/",
+      "title": "22 multiple shots",
+      "author": "Tito Lahaye",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "work/context-fullband/expanded/200460.wav",
+      "sha256": "ec22a77fd816dd9193de61d68f380260baff5aaee0f60373b6fb8ed8391ec1d4"
+    },
+    {
+      "source": "https://freesound.org/s/387337/",
+      "title": "SHOTGUN_BERETTA_687_EELL_DIAMOND_PIGEON_SHOT_02.wav",
+      "author": "Mattix",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "work/context-fullband/expanded/387337.wav",
+      "sha256": "a614a2756859d6d22e6383be95852587b86e06cfc4ff4081396883f14146f9a8"
+    },
+    {
+      "source": "https://freesound.org/s/216318/",
+      "title": "Gunshot_06.wav",
+      "author": "RSilveira_88",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "work/context-fullband/expanded/216318.wav",
+      "sha256": "370a7051c2282c51ece04b9eb353e6f2aa686c109967d1c7bb9c555b72950f6e"
+    },
+    {
+      "source": "https://freesound.org/s/255272/",
+      "title": "Revolveri, (pistooli), laukaus / A revolver (pistol), Smith & Wesson 38, two echoing single shots, exterior",
+      "author": "YleArkisto",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "work/context-fullband/expanded/255272.wav",
+      "sha256": "c4b4c796fc370b45616e6a1e7e9e8cdadbde82f2c679422757adebb02288b7a8"
+    },
+    {
+      "source": "https://freesound.org/s/67575/",
+      "title": "m240h_machine_gun_burst_recorded_behind_glass_3.flac",
+      "author": "qubodup",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "work/context-fullband/expanded/67575.wav",
+      "sha256": "cf3ca35f2cb7a0cdbecd363daf7b7c39b0e8d656556558d346e554c2ef705cd9"
+    },
+    {
+      "source": "https://freesound.org/s/431831/",
+      "title": "Sauer 404 close shot 3.wav",
+      "author": "moosegravy",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "work/context-fullband/expanded/431831.wav",
+      "sha256": "c4b6453b8a00274f142a27007a719791f8e7a8b40e4fd11cce5841a9aaf877a6"
+    },
+    {
+      "source": "https://freesound.org/s/324585/",
+      "title": "MALFOY_Florian_2015_2016_Gunshot.wav",
+      "author": "univ_lyon3",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "work/context-fullband/expanded/324585.wav",
+      "sha256": "364f778cc02dcae5c1beaeb362c2af309c50b8eb2b92ac31ee42bac0fb2db9c6"
+    },
+    {
+      "source": "https://freesound.org/s/148831/",
+      "title": ".223 gunside automatic.mp3",
+      "author": "cedarstudios",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "work/context-fullband/expanded/148831.wav",
+      "sha256": "3a006056e431e62ef9e371cbe6d5844c372356d59232c93113987a6b74cd7e3a"
+    },
+    {
+      "source": "https://freesound.org/s/162434/",
+      "title": "Walter_P99_96kHz-24bit.wav",
+      "author": "ermfilm",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "work/context-fullband/expanded/162434.wav",
+      "sha256": "48c1d185e33f0dd987b94bfaa17d3246534d1e2e5daa36eb64b10f6c5832e36e"
+    },
+    {
+      "source": "https://freesound.org/s/348664/",
+      "title": "CG_Full_Short.wav",
+      "author": "Deganoth",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "work/context-fullband/expanded/348664.wav",
+      "sha256": "1c25f0cf1a42ea1761e920b138361f6f292d3c793f609c3987556eb2b5ab6680"
+    },
+    {
+      "source": "https://freesound.org/s/159703/",
+      "title": "Bryco Arms Model 38 - 1 shot",
+      "author": "AnthonyChan0",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "work/context-fullband/expanded/159703.wav",
+      "sha256": "6660c5b2eef9a5d261d9809bc998efc17108c01a5cc8ef2e2aafe77c82efcbb0"
+    },
+    {
+      "source": "https://freesound.org/s/164667/",
+      "title": "Gunshot 1.wav",
+      "author": "Adam_N",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "work/context-fullband/expanded/164667.wav",
+      "sha256": "1f2c504f1bb4a354c449ef9204083a3423b55a92fa122cf8fe61e5eb6ebc8757"
+    },
+    {
+      "source": "https://freesound.org/s/332479/",
+      "title": "20160102_shot.wav",
+      "author": "dobroide",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "work/context-fullband/expanded/332479.wav",
+      "sha256": "014c7fa2f9ffbd726683ab24fd93fd71ab069ae54c97456e638a7d4c683d3a46"
+    },
+    {
+      "source": "https://freesound.org/s/319401/",
+      "title": "22multpl.wav",
+      "author": "Tito Lahaye",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "work/context-fullband/expanded/319401.wav",
+      "sha256": "c9fa13bb8924af0cbdbd88f39febad88c2006381aeba9929aaa7a2474834a149"
+    },
+    {
+      "source": "https://freesound.org/s/405504/",
+      "title": "SHOTGUN_BERETTA_SHOT_01.wav",
+      "author": "Mattix",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "work/context-fullband/expanded/405504.wav",
+      "sha256": "9f37eda56d70e35a9a1dbd5dffb2cda116de6b4d49d3c747ff95df599beebace"
+    },
+    {
+      "source": "https://freesound.org/s/216317/",
+      "title": "Gunshot_09.wav",
+      "author": "RSilveira_88",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "work/context-fullband/expanded/216317.wav",
+      "sha256": "66c7f275ebfd78cdac64433fe1049f1d117f19690e4e994ad4fc46e793cfbc05"
+    },
+    {
+      "source": "https://freesound.org/s/320135/",
+      "title": "Pistooli, laukaus sisällä / Pistol, Mauser 7.65, shot, two gunshots, interior",
+      "author": "YleArkisto",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "work/context-fullband/expanded/320135.wav",
+      "sha256": "0c6eeca98b25dda1e74e48be4217e75c0bcab51f53cb1e1b56d425e1984b9d02"
+    },
+    {
+      "source": "https://freesound.org/s/67560/",
+      "title": "m230_chain_gun_burst_1.flac",
+      "author": "qubodup",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "work/context-fullband/expanded/67560.wav",
+      "sha256": "560282f517e9f096a98d6da04b408925b3995f97f285de3a0a2c834bcfdc9b18"
+    },
+    {
+      "source": "https://freesound.org/s/431828/",
+      "title": "Very distant shot.wav",
+      "author": "moosegravy",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "work/context-fullband/expanded/431828.wav",
+      "sha256": "41267e29d5d87b1c6d9b7c499293d2ec8d85d568e60c832faaf45a02645440be"
+    },
+    {
+      "source": "https://freesound.org/s/148836/",
+      "title": "12gauge gunside.mp3",
+      "author": "cedarstudios",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "work/context-fullband/expanded/148836.wav",
+      "sha256": "5b0857a8fb9717d0351b590bd043991f1b1b25e9f5d844b45b7e86d3e018603f"
+    },
+    {
+      "source": "https://freesound.org/s/162431/",
+      "title": "Shotgun_96kHz-24bit.wav",
+      "author": "ermfilm",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "gunshot",
+      "path": "work/context-fullband/expanded/162431.wav",
+      "sha256": "4814ce35192e6d7570b4b69fee7258b4a8279ea6e2b3e9dfb2205d966972b97d"
+    },
+    {
+      "source": "https://freesound.org/s/402007/",
+      "title": "explosion_high_fuse_1.wav",
+      "author": "eardeer",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "work/context-fullband/expanded/402007.wav",
+      "sha256": "64fc5078cfd8ad70ac6dce3f03b0465b38dc32ef7212d6f6ea51b9a530f106aa"
+    },
+    {
+      "source": "https://freesound.org/s/99198/",
+      "title": "20100612.blackbird.fireworks.wav",
+      "author": "dobroide",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "work/context-fullband/expanded/99198.wav",
+      "sha256": "eb000bbe6511bb0694525e5cbb013c329eb636879fce0d5690746502f0c23e06"
+    },
+    {
+      "source": "https://freesound.org/s/81103/",
+      "title": "Blast Revisited.wav",
+      "author": "Benboncan",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "work/context-fullband/expanded/81103.wav",
+      "sha256": "794e5c5d8fa941779b68ab5aae76e04bc8808291012a51a0591f24c9a0c0de9d"
+    },
+    {
+      "source": "https://freesound.org/s/324384/",
+      "title": "LAURENT_Tiphany_2015_2016_explosion.wav",
+      "author": "univ_lyon3",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "work/context-fullband/expanded/324384.wav",
+      "sha256": "dd42b0c46e05f5af1e4f2b39ae5f56a630506150f70e582fd9df10010f14152d"
+    },
+    {
+      "source": "https://freesound.org/s/67510/",
+      "title": "howitzer_gun_shot_4.flac",
+      "author": "qubodup",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "work/context-fullband/expanded/67510.wav",
+      "sha256": "64c114b399a9fe59b29e3db6d4f89a346bba95c6f36ce317d63ddf4bedeaf655"
+    },
+    {
+      "source": "https://freesound.org/s/342568/",
+      "title": "TattoodGlass.wav",
+      "author": "Sllarson",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "work/context-fullband/expanded/342568.wav",
+      "sha256": "1c6cb954e9f2302a4a04158fd670340c312e7b0b5faa3a897e8f512af3430979"
+    },
+    {
+      "source": "https://freesound.org/s/80499/",
+      "title": "exp_obj_large02.wav",
+      "author": "ggctuk",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "work/context-fullband/expanded/80499.wav",
+      "sha256": "8f8dc2a98170f39bde6d4a4b84e2b2e5ac816908077578201f08f1873a1a8f6a"
+    },
+    {
+      "source": "https://freesound.org/s/268553/",
+      "title": "Bang_001.mp3",
+      "author": "cydon",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "work/context-fullband/expanded/268553.wav",
+      "sha256": "9a463f632dbdc54585e574fe09470120effb9a7b7394c2d3c375e8fc9e3be3c6"
+    },
+    {
+      "source": "https://freesound.org/s/216274/",
+      "title": "Synthesized_Explosion_09.wav",
+      "author": "RSilveira_88",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "work/context-fullband/expanded/216274.wav",
+      "sha256": "de27721876c49899784d90102a8e1e01a045708850fdfb3a5e90c4c6f36257f6"
+    },
+    {
+      "source": "https://freesound.org/s/366090/",
+      "title": "Tectonic Plates Collide",
+      "author": "benjaminharveydesign",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "work/context-fullband/expanded/366090.wav",
+      "sha256": "0a52093ce86e36ab85224670b515d32d03b7f04989e4ba54b1b842c89722eb77"
+    },
+    {
+      "source": "https://freesound.org/s/353928/",
+      "title": "Explosion",
+      "author": "frolickingdp1",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "work/context-fullband/expanded/353928.wav",
+      "sha256": "582b623bdf97242f947cc92171dee864b703ffb6aeecb37fd37bdb78044135fa"
+    },
+    {
+      "source": "https://freesound.org/s/120956/",
+      "title": "ExplosionBombBlastDistantMuffled_LikeCinematicBoom_3.wav",
+      "author": "zimbot",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "work/context-fullband/expanded/120956.wav",
+      "sha256": "e281ea8a4e90f6fea77580bc407a617f1dfdbc1d05497701535256ca2cd30af3"
+    },
+    {
+      "source": "https://freesound.org/s/385946/",
+      "title": "Multiple Interior Explosions Grenade Toss Debris.mp3",
+      "author": "DudeAwesome",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "work/context-fullband/expanded/385946.wav",
+      "sha256": "a619ebfa475bc6a8af06b9e1b134e5a54406a9352c0a36666db4bb82169c8cf1"
+    },
+    {
+      "source": "https://freesound.org/s/256296/",
+      "title": "Räjähdys maastossa / Explosion in the woods little further away, echoing",
+      "author": "YleArkisto",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "work/context-fullband/expanded/256296.wav",
+      "sha256": "862eb2cf37fb28e66900f6fd4521ef6dc6d67f145a9365281485f0c21fba2c67"
+    },
+    {
+      "source": "https://freesound.org/s/250712/",
+      "title": "Explosion",
+      "author": "Aiwha",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "work/context-fullband/expanded/250712.wav",
+      "sha256": "63c070ac093a0847f9fe7b495ebe22c9eec5f23b480399cf9233528979556a88"
+    },
+    {
+      "source": "https://freesound.org/s/350602/",
+      "title": "Ship_Hit_Shields.wav",
+      "author": "Lambich",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "work/context-fullband/expanded/350602.wav",
+      "sha256": "e7deb1785b7d4b80f814ba244212262c7ea8bf791392b9fa5e7156d5d996a372"
+    },
+    {
+      "source": "https://freesound.org/s/183869/",
+      "title": "DarkDetonation02.wav",
+      "author": "M-RED",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "work/context-fullband/expanded/183869.wav",
+      "sha256": "6b4d01bd81e5d753268a37f0873b86064bb400167f1702ad1f7d72c96f5abb1a"
+    },
+    {
+      "source": "https://freesound.org/s/165911/",
+      "title": "Explosion 1.wav",
+      "author": "Deganoth",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "work/context-fullband/expanded/165911.wav",
+      "sha256": "1d75d0482c8051414ad452dee0f962df86115c9a96c7f4b7aea7e2b5370e49be"
+    },
+    {
+      "source": "https://freesound.org/s/73005/",
+      "title": "Blast.wav",
+      "author": "Benboncan",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "work/context-fullband/expanded/73005.wav",
+      "sha256": "ea9e2c32d51b01c12aaf5d36c96113b0ba5cbd31bc58f6e8d342e191e216181a"
+    },
+    {
+      "source": "https://freesound.org/s/367093/",
+      "title": "CHATEL_Florian_2016_2017_meteorite.wav.wav",
+      "author": "univ_lyon3",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "work/context-fullband/expanded/367093.wav",
+      "sha256": "2ebaff1d907a6a3a3d8fa4f39aeeda2689ae54adf6e81027d724fbe287325c97"
+    },
+    {
+      "source": "https://freesound.org/s/67518/",
+      "title": "howitzer_gun_shots_3.flac",
+      "author": "qubodup",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "work/context-fullband/expanded/67518.wav",
+      "sha256": "f3560b95b062d9c35325b3c24f2ce8b55493afbcbfadb3aa64476daca6138476"
+    },
+    {
+      "source": "https://freesound.org/s/343391/",
+      "title": "TattooedGlassExplosion2.wav",
+      "author": "Sllarson",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "work/context-fullband/expanded/343391.wav",
+      "sha256": "9989c68bca9359b3bb8d015653a43202d469d71407db51c9c168ccc873d129b9"
+    },
+    {
+      "source": "https://freesound.org/s/80500/",
+      "title": "exp_obj_large03.wav",
+      "author": "ggctuk",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "work/context-fullband/expanded/80500.wav",
+      "sha256": "3c1cc8bcfc9ee4ae4a96103b45197ac57c36b2362e42a41f0e882bd15f4e18cf"
+    },
+    {
+      "source": "https://freesound.org/s/268554/",
+      "title": "Explosion_004.mp3",
+      "author": "cydon",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "work/context-fullband/expanded/268554.wav",
+      "sha256": "db5526a1a73ca1a0544e768bfc1a434dd2c6d43d7e131293c33c28d0c1d9f14c"
+    },
+    {
+      "source": "https://freesound.org/s/216278/",
+      "title": "Synthesized_Explosion_01.wav",
+      "author": "RSilveira_88",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "work/context-fullband/expanded/216278.wav",
+      "sha256": "b98a875f4cfac4cd2a152426412c42a0252a4f1e514dfc25be631ee7157d7d4a"
+    },
+    {
+      "source": "https://freesound.org/s/315826/",
+      "title": "small explosion",
+      "author": "benjaminharveydesign",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "work/context-fullband/expanded/315826.wav",
+      "sha256": "fd4929ee4cc7d810528afc3f694f33eb6822ac2f351f67ddd15e1e8e5bf82cee"
+    },
+    {
+      "source": "https://freesound.org/s/120954/",
+      "title": "ExplosionBombBlastDistantMuffled_LikeCinematicBoom_1.wav",
+      "author": "zimbot",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "work/context-fullband/expanded/120954.wav",
+      "sha256": "f0fa0fe9590f37534e72050ecf288243f4daf470f48f0f70b6cdd81b08276306"
+    },
+    {
+      "source": "https://freesound.org/s/256300/",
+      "title": "Räjähdys, käsikranaatti / Explosion, hand grenade, an echoing explosion, exterior",
+      "author": "YleArkisto",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "work/context-fullband/expanded/256300.wav",
+      "sha256": "cbf03c361652b1f0cfdf342b67367a2f21e37903fdd7d1624e5a04c52a954367"
+    },
+    {
+      "source": "https://freesound.org/s/183868/",
+      "title": "DarkDetonation03.wav",
+      "author": "M-RED",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "work/context-fullband/expanded/183868.wav",
+      "sha256": "047172d6effd30e92617ecc4b5c0f793d057f095e18fc14c8100930041e81e99"
+    },
+    {
+      "source": "https://freesound.org/s/349131/",
+      "title": "Impact_2_full.wav",
+      "author": "Deganoth",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "work/context-fullband/expanded/349131.wav",
+      "sha256": "9ac3fd1610d805dd71932a6aed888e35f8dc892f4c7910f89ec25295db2cfa8a"
+    },
+    {
+      "source": "https://freesound.org/s/63831/",
+      "title": "Bang.wav",
+      "author": "Benboncan",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "work/context-fullband/expanded/63831.wav",
+      "sha256": "538df921bf10e9d54a51c7812e4088fa013443abe06eacd66b4921defaab78b4"
+    },
+    {
+      "source": "https://freesound.org/s/67465/",
+      "title": "explosion_7_no_echo.flac",
+      "author": "qubodup",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "work/context-fullband/expanded/67465.wav",
+      "sha256": "32f18dc7b9da21b63b43c8e34d2243959a6589439a8e5d3bd7c1c1b6833fe309"
+    },
+    {
+      "source": "https://freesound.org/s/80501/",
+      "title": "exp_obj_large05.wav",
+      "author": "ggctuk",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "work/context-fullband/expanded/80501.wav",
+      "sha256": "f2a9007f1f7275e89d47ccd0afe7ba4fc419a270e0b79247f0ed429a426fb73a"
+    },
+    {
+      "source": "https://freesound.org/s/268550/",
+      "title": "Bang_004.mp3",
+      "author": "cydon",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "work/context-fullband/expanded/268550.wav",
+      "sha256": "60ebe589996724e4db6d842e108e9d66473ab4976d90eb8d804af3ffa460b615"
+    },
+    {
+      "source": "https://freesound.org/s/216275/",
+      "title": "Synthesized_Explosion_04.wav",
+      "author": "RSilveira_88",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "work/context-fullband/expanded/216275.wav",
+      "sha256": "8428113653f39c5e5907bcbc592e3794070e8ad7ac3dd7e3fd567c33f888ea56"
+    },
+    {
+      "source": "https://freesound.org/s/366086/",
+      "title": "Huge Explosion Part 3 - Long Crash",
+      "author": "benjaminharveydesign",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "work/context-fullband/expanded/366086.wav",
+      "sha256": "9db4be13599776f0bc4dc9e0652e5a608880d9041820752730464187a09be24a"
+    },
+    {
+      "source": "https://freesound.org/s/121371/",
+      "title": "ExplosionBombBlastDistantMuffled_LikeCinematicBoom_4_48k32bit.wav",
+      "author": "zimbot",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "work/context-fullband/expanded/121371.wav",
+      "sha256": "891ea348bd423429e4f964c5828e3c8d9c8a4ba30667cc892b6b07686bedf429"
+    },
+    {
+      "source": "https://freesound.org/s/347758/",
+      "title": "Räjähdys sisällä / Explosion, hollow, echoing, edit, interior",
+      "author": "YleArkisto",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "work/context-fullband/expanded/347758.wav",
+      "sha256": "8444f03f832885971c4874e6712695cf6355c96e66c35288930177fb58f313fe"
+    },
+    {
+      "source": "https://freesound.org/s/165909/",
+      "title": "Explosion 3.wav",
+      "author": "Deganoth",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "work/context-fullband/expanded/165909.wav",
+      "sha256": "62c5087d5620670aa1a10a6ddc7331c94d62bf40c25d795273addbc1495c700b"
+    },
+    {
+      "source": "https://freesound.org/s/171971/",
+      "title": "Explosion, short [sidohzen 165808]",
+      "author": "qubodup",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "partition": "train",
+      "group": "explosion",
+      "path": "work/context-fullband/expanded/171971.wav",
+      "sha256": "87987399bcadcef3afe3c8f77b46cd3fdf42abb61f802ac6c2eb08fad6d3c0be"
+    }
+  ],
+  "sourceManifest": "fixtures/selective-context-dev/sources-expanded.json",
+  "generated": [
+    "Synthetic resonant metal impacts with several band-limited noise components, onset spacings and decay times for fragment. No source-isolated real fragment stems used.",
+    "Original synthesized music and percussive negative controls from previous development generators."
+  ],
+  "excludedChromeIds": [
+    "210102",
+    "330847",
+    "351963",
+    "364662",
+    "519623",
+    "67307",
+    "811927",
+    "855654"
+  ],
+  "excludedChromeAuthors": [
+    "claforet",
+    "claywh",
+    "grayjoy",
+    "nathanchurchyard",
+    "nicstage",
+    "serøutōnin//deprivəd",
+    "thatjeffcarter",
+    "toc1"
+  ],
+  "protectedAudioOpened": false
+}

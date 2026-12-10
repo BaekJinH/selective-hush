@@ -1,0 +1,21 @@
+{
+  "protocol": "selective-hush-r3-holdout-1",
+  "freeze": "cdb6c7483f36cd7b6885fbc40b0e9abdbfe0cb7e",
+  "freezeTree": "16d8262ec958ecc1c15155e2e0d4b25b563949ed",
+  "baseline": "4f51a609becba4f420730d8408547920df1c3eed",
+  "modelSha256": "4d8b4a53282dc83ef04e3e7dbc4fbc98082e34e44ed798e16c3a0cdd4c584faf",
+  "devResultsSha256LF": "9d69e9ba8bcb51c34f082a2c5e043e91ff32896cee430bdaccdbdb598c824029",
+  "sourcesSha256LF": "992a993fa32b8232c1ac541ed4a34c3ad84117d69a321d451a6b7951c2244051",
+  "auditSha256LF": "4edf34ba72d13a630cec6e88dc1e7591a6fbe73296dd161f7c30d038abf2b928",
+  "policySha256LF": "3b1e1ba4b11c9221e612270eb87041084a20dd07f0a9b8514c4ac129978e79de",
+  "protocolSha256LF": "a3f230c98646df53780c06b5fe7a9c47d210b4c2d6be4c15fa7e5ee07ad89a4e",
+  "labelsSha256": "aef65156df4138469e2a79b817827e4196e0d9f8d18511ad97f545bfa6940278",
+  "fileCount": 183,
+  "status": "complete",
+  "startedAt": "2026-11-06T04:09:34.519Z",
+  "completedFiles": 183,
+  "modelWindows": 29578,
+  "completedAt": "2026-11-06T04:12:10.964Z",
+  "heldoutPasses": 1,
+  "outputSha256": "8ea1b53f780aee6fdc920b69fa50470e25637660bd8fed7c827382639dc1ee2b"
+}

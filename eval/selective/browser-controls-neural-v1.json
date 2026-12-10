@@ -1,0 +1,30 @@
+{
+  "archiveSha256": "ada9405d34bd14fe2045e6cdc09c22487270e0a8bf7566745645cf06ece2505c",
+  "input": "Locally generated continuous 305 Hz sine, peak 0.05. Two isolated profiles.",
+  "controls": {
+    "chromium": "156.0.8078.4",
+    "sampleRate": 48000,
+    "latencySamples": 1024,
+    "defaultGain": 0.15,
+    "defaultLanguage": "ko",
+    "presetPercent": [
+      0,
+      15,
+      100,
+      150
+    ],
+    "maxPercent": 200,
+    "comparePressedAndReleased": true,
+    "englishSwitch": true,
+    "stopReleasesCapture": true
+  },
+  "forcedWorkletException": {
+    "chromium": "156.0.8078.4",
+    "sampleRate": 48000,
+    "latencySamples": 1024,
+    "defaultGain": 0.15,
+    "fault": "selectiveProcessorError",
+    "dryPlaybackRmsAfterFault": 0.03536716666774646,
+    "generatorPeak": 0.05
+  }
+}

@@ -1,0 +1,410 @@
+{
+  "sampleRate": 48000,
+  "baseline": "0.8.1.0",
+  "sourceRevision": "ccf1acaff12f3f4a4c10052dddafbb6d22152c9b",
+  "sources": {
+    "383796": {
+      "title": "Machine Gun Shooting",
+      "author": "deleted_user_7146007",
+      "role": "gunshot",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://freesound.org/s/383796/",
+      "download": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/383796.wav",
+      "sha256": "150656170088e9bbb8b96ae38973acaef8e00a926d8b675ba459387dcb89fa14",
+      "original": "work/components-r3-qa/originals/383796.wav",
+      "cropStart48k": 9372,
+      "cropFrames": 26400
+    },
+    "259758": {
+      "title": "M4 Assault rifle firing.wav",
+      "author": "mnslugger20",
+      "role": "gunshot",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://freesound.org/s/259758/",
+      "download": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/259758.wav",
+      "sha256": "fd7c5425b2332f8567abed629e15ab677d67b8fbacd46f7fb5edd0b2d5fdd865",
+      "original": "work/components-r3-qa/originals/259758.wav",
+      "cropStart48k": 3360,
+      "cropFrames": 26400
+    },
+    "340534": {
+      "title": "Metallic_Chain_Dropping_Onto_Wood.wav",
+      "author": "mickyman5000",
+      "role": "fragment",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://freesound.org/s/340534/",
+      "download": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/340534.wav",
+      "sha256": "7be5a14b435cc54838b9472d49ddf1ebdcc16f769b7b1085b879ea24609c5fad",
+      "original": "work/components-r3-qa/originals/340534.wav",
+      "cropStart48k": 6493,
+      "cropFrames": 14913
+    },
+    "240273": {
+      "title": "metal drops.wav",
+      "author": "kgatto",
+      "role": "fragment",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "source": "https://freesound.org/s/240273/",
+      "download": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/240273.wav",
+      "sha256": "61429ac74bdb84b34c84518b15a87df279c0128c93c0803c099f13c97d3d39cd",
+      "original": "work/components-r3-qa/originals/240273.wav",
+      "cropStart48k": 37243,
+      "cropFrames": 21600
+    },
+    "277596": {
+      "title": "Adult Woman Phone Conversation 'That is so funny' Tickled.mp3",
+      "author": "Coral_Island_Studios",
+      "role": "speech",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "source": "https://freesound.org/s/277596/",
+      "download": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/277596.wav",
+      "sha256": "43e6f9438c2049b2a782782f89f4e850502e3383c7e4fe7478d247d3897f82cf",
+      "original": "work/components-r3-qa/originals/277596.wav"
+    },
+    "411542": {
+      "title": "group talking.wav",
+      "author": "myak12",
+      "role": "speech",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://freesound.org/s/411542/",
+      "download": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/411542.wav",
+      "sha256": "633845c04e3e9e38b3dc47fdcf7a43b6a669c9cc7aec304d11b87e53341e0506",
+      "original": "work/components-r3-qa/originals/411542.wav"
+    },
+    "54253": {
+      "title": "guitar riff 1.wav",
+      "author": "kaponja",
+      "role": "music",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "source": "https://freesound.org/s/54253/",
+      "download": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/54253.wav",
+      "sha256": "2026103b0c0fbc62c2418555b892193f7c12a92d54b859321f691139922df89d",
+      "original": "work/components-r3-qa/originals/54253.wav"
+    },
+    "151178": {
+      "title": "Guitar Melody Arpeggio.wav",
+      "author": "afleetingspeck",
+      "role": "music",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://freesound.org/s/151178/",
+      "download": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/151178.wav",
+      "sha256": "06118ec55fc6ad4d3535d493a6e4eff75807e7012c77ab6a5ba9c9c795eaf175",
+      "original": "work/components-r3-qa/originals/151178.wav"
+    },
+    "125348": {
+      "title": "civl war canon fire.wav",
+      "author": "adeluc4",
+      "role": "explosion",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://freesound.org/people/adeluc4/sounds/125348/",
+      "download": "https://cdn.freesound.org/previews/125/125348_2266204-hq.mp3",
+      "provenance": "Public high-quality preview of a 2.502 s recording of a historic cannon fired at a US Civil War reenactment, specified by the Freesound author. No YouTube media.",
+      "sha256": "317ba8f10b2a00f2becb05ebd131a8585abba7c65d81e1966696911d4d8b90ba",
+      "original": "work/components-r3-qa/originals/125348.mp3",
+      "cropStart48k": 12326,
+      "cropFrames": 40320
+    }
+  },
+  "cases": [
+    {
+      "name": "burst",
+      "durationSec": 4.0,
+      "inputSha256": "618e3239aa3aeaeecc5162f982fdd1f35428ec14fa1ef27d52aa6621c0a08814",
+      "events": [
+        {
+          "sourceId": "383796",
+          "class": "gunshot",
+          "start": 0.65,
+          "end": 1.2000000000000002
+        },
+        {
+          "sourceId": "125348",
+          "class": "explosion",
+          "start": 0.87,
+          "end": 1.71
+        },
+        {
+          "sourceId": "340534",
+          "class": "fragment",
+          "start": 0.735,
+          "end": 1.0456875
+        },
+        {
+          "sourceId": "383796",
+          "class": "gunshot",
+          "start": 1.512,
+          "end": 2.0620000000000003
+        },
+        {
+          "sourceId": "125348",
+          "class": "explosion",
+          "start": 1.732,
+          "end": 2.572
+        },
+        {
+          "sourceId": "340534",
+          "class": "fragment",
+          "start": 1.597,
+          "end": 1.9076875
+        },
+        {
+          "sourceId": "383796",
+          "class": "gunshot",
+          "start": 2.524,
+          "end": 3.074
+        },
+        {
+          "sourceId": "125348",
+          "class": "explosion",
+          "start": 2.744,
+          "end": 3.584
+        },
+        {
+          "sourceId": "340534",
+          "class": "fragment",
+          "start": 2.609,
+          "end": 2.9196875
+        }
+      ],
+      "modes": [
+        "reduce",
+        "mute",
+        "gun-only",
+        "unselected"
+      ],
+      "stemPeaks": {
+        "speech": 0.21,
+        "music": 0.15,
+        "gunshot": 0.09,
+        "explosion": 0.11,
+        "fragment": 0.065
+      }
+    },
+    {
+      "name": "clean-bed",
+      "durationSec": 4.0,
+      "inputSha256": "51b91db78e0a0b2cb5419dd383f07ed68f90f9cdb46ccd2140f6f0995d6d1887",
+      "events": [],
+      "modes": [
+        "reduce",
+        "mute",
+        "unselected"
+      ],
+      "stemPeaks": {
+        "speech": 0.21,
+        "music": 0.15
+      }
+    },
+    {
+      "name": "isolated-burst",
+      "durationSec": 4.0,
+      "inputSha256": "144214aec7f202c0483b8c10230ef4975bb3acdcbfba1ffb05eaef92c1e77071",
+      "events": [
+        {
+          "sourceId": "383796",
+          "class": "gunshot",
+          "start": 0.65,
+          "end": 1.2000000000000002
+        },
+        {
+          "sourceId": "383796",
+          "class": "gunshot",
+          "start": 1.512,
+          "end": 2.0620000000000003
+        },
+        {
+          "sourceId": "383796",
+          "class": "gunshot",
+          "start": 2.524,
+          "end": 3.074
+        }
+      ],
+      "modes": [
+        "reduce",
+        "mute"
+      ],
+      "stemPeaks": {
+        "gunshot": 0.09
+      }
+    },
+    {
+      "name": "artillery",
+      "durationSec": 4.0,
+      "inputSha256": "77dbe63c4542e2a24c3e9281788ca901c2fbd9da0773f65390800fc382ea2604",
+      "events": [
+        {
+          "sourceId": "259758",
+          "class": "gunshot",
+          "start": 0.79,
+          "end": 1.34
+        },
+        {
+          "sourceId": "125348",
+          "class": "explosion",
+          "start": 0.65,
+          "end": 1.49
+        },
+        {
+          "sourceId": "240273",
+          "class": "fragment",
+          "start": 0.735,
+          "end": 1.185
+        },
+        {
+          "sourceId": "259758",
+          "class": "gunshot",
+          "start": 1.6520000000000001,
+          "end": 2.202
+        },
+        {
+          "sourceId": "125348",
+          "class": "explosion",
+          "start": 1.512,
+          "end": 2.352
+        },
+        {
+          "sourceId": "240273",
+          "class": "fragment",
+          "start": 1.597,
+          "end": 2.047
+        },
+        {
+          "sourceId": "259758",
+          "class": "gunshot",
+          "start": 2.664,
+          "end": 3.2140000000000004
+        },
+        {
+          "sourceId": "125348",
+          "class": "explosion",
+          "start": 2.524,
+          "end": 3.364
+        },
+        {
+          "sourceId": "240273",
+          "class": "fragment",
+          "start": 2.609,
+          "end": 3.059
+        }
+      ],
+      "modes": [
+        "reduce",
+        "mute"
+      ],
+      "stemPeaks": {
+        "speech": 0.21,
+        "music": 0.15,
+        "gunshot": 0.09,
+        "explosion": 0.11,
+        "fragment": 0.065
+      }
+    },
+    {
+      "name": "isolated-cannon",
+      "durationSec": 4.0,
+      "inputSha256": "48a0d45b84abdffd577328fe9d85254f488b6eb2021b51c3794fb8eab185e303",
+      "events": [
+        {
+          "sourceId": "125348",
+          "class": "explosion",
+          "start": 0.65,
+          "end": 1.49
+        },
+        {
+          "sourceId": "125348",
+          "class": "explosion",
+          "start": 1.512,
+          "end": 2.352
+        },
+        {
+          "sourceId": "125348",
+          "class": "explosion",
+          "start": 2.524,
+          "end": 3.364
+        }
+      ],
+      "modes": [
+        "reduce",
+        "mute"
+      ],
+      "stemPeaks": {
+        "explosion": 0.11
+      }
+    },
+    {
+      "name": "casings",
+      "durationSec": 4.0,
+      "inputSha256": "a85c90c2e57b9dbc59dbb6026eace97faf958b501fb412773ca3ea1af15b9fb1",
+      "events": [
+        {
+          "sourceId": "259758",
+          "class": "gunshot",
+          "start": 0.79,
+          "end": 1.34
+        },
+        {
+          "sourceId": "125348",
+          "class": "explosion",
+          "start": 0.87,
+          "end": 1.71
+        },
+        {
+          "sourceId": "240273",
+          "class": "fragment",
+          "start": 0.65,
+          "end": 1.1
+        },
+        {
+          "sourceId": "259758",
+          "class": "gunshot",
+          "start": 1.6520000000000001,
+          "end": 2.202
+        },
+        {
+          "sourceId": "125348",
+          "class": "explosion",
+          "start": 1.732,
+          "end": 2.572
+        },
+        {
+          "sourceId": "240273",
+          "class": "fragment",
+          "start": 1.512,
+          "end": 1.962
+        },
+        {
+          "sourceId": "259758",
+          "class": "gunshot",
+          "start": 2.664,
+          "end": 3.2140000000000004
+        },
+        {
+          "sourceId": "125348",
+          "class": "explosion",
+          "start": 2.744,
+          "end": 3.584
+        },
+        {
+          "sourceId": "240273",
+          "class": "fragment",
+          "start": 2.524,
+          "end": 2.974
+        }
+      ],
+      "modes": [
+        "reduce",
+        "mute"
+      ],
+      "stemPeaks": {
+        "speech": 0.21,
+        "music": 0.15,
+        "gunshot": 0.09,
+        "explosion": 0.11,
+        "fragment": 0.065
+      }
+    }
+  ],
+  "protectedAudioOpened": 0,
+  "sourceAudit": "Prior fixture JSON IDs and uploader/author spellings, original MVP credits, 0.8 model roster and 0.8 Chrome sources excluded. Metadata-only veto. Both partitions of the component training roster excluded. This reservation is independent of published performance.",
+  "edits": "First distinct dry attack from 5 ms RMS exceeding -12 dB relative to its recording maximum, tracing back at most 40 ms to -25 dB and scanning the preceding 5 ms for a 1.5%-local-peak sample. 0.15 ms edge fade, common comparison scale. Source speech/music center 4 s or deterministic 15 ms crossfade loop. Input mono 48 kHz. All three requested effects present in every complex scene."
+}

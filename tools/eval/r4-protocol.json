@@ -1,0 +1,37 @@
+{
+  "id": "selective-hush-r4-holdout-1",
+  "baselineCommit": "c3b288156f81e3fca91d8dbd734eced6dc8fc0d8",
+  "splitRoot": "fixtures/r4-holdout",
+  "devRoot": "fixtures/r4-dev",
+  "devResults": "eval/r4/dev-results.json",
+  "minPositivesPerClass": 10,
+  "minNegativeMinutes": 30,
+  "minNegativeWorks": 12,
+  "minNegativeGenres": 6,
+  "requiredRecallClasses": [
+    "scream",
+    "gunshot",
+    "explosion",
+    "chewing"
+  ],
+  "transientClasses": [
+    "scream",
+    "gunshot",
+    "explosion",
+    "glass_break"
+  ],
+  "minRecallEach": 0.7,
+  "maxFalseDucksPer10Min": 2,
+  "maxMedianLeakMs": 150,
+  "reduceTo": 0.15,
+  "gainEndpoint": 0.2,
+  "preDelayMs": 0,
+  "renderTickMs": 5,
+  "inputSampleRate": 16000,
+  "windowSamples": 15600,
+  "hopSamples": 1600,
+  "negativeDuckBoundary": 0.95,
+  "metrics": "A2 counts positives with an overlapping window at or above frozen Med. A3 counts each crossing below gain 0.95 after recovery on all-rule negatives. Also report time attenuated and longest continuous attenuation. On each positive enable just its labeled rule. A4 pools all four transient classes, measuring from annotated onset to smoothed gain <=0.20 by labeled offset. Endpoints missed during the foreground sort last, including infinity for an unreached group median. Report reached-only medians separately. A5 uses the other classes. Overrun ends at 0.95, counts already recovered as zero, and excludes no in-event attenuation and right-censored tails.",
+  "decision": "Use only the locked new dev and previously designated development material for changes. On new dev measure pinned r3 first and distinguish guard-initiated (bright / impact) from classifier-initiated episodes. Preserve or increase per-class classifier recall versus r3, with absolute recall >=0.70 per required class, ON false ducks <=2/10 min and pooled transient A4 <=150 ms. Record achieved in-event endpoint counts and attenuation duration. Keep r3 Med unless a required dev recall falls below 0.70, in which case only a lower threshold selected on dev is admissible. Keep default guard ON.",
+  "testPolicy": "Freeze production, both manifests and evaluator before scoring. Each new waveform goes through native YAMNet once in manifest order. Replay the same window stream through r4 and pinned r3 ON/OFF. Old holdout inputs and per-recording outcomes are excluded from tuning. An interrupted receipt remains consumed. The new guard-ON A3 gate is mandatory, alongside A2 absolute and paired retention and the pooled A4 gate."
+}

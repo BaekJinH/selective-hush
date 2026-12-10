@@ -1,0 +1,10 @@
+# Fast Chrome comparison audio
+
+| Chrome WAVs | Sources and license | Edits |
+| --- | --- | --- |
+| `chrome/compound-default-{original,output}.wav`, `chrome/compound-mute-{original,output}.wav` | “Gunshot” by paulnorthyorks ([recording](https://freesound.org/s/234305/), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)), “Explosion and Rubble/Debris” by CkSned ([recording](https://freesound.org/s/132929/), [CC0](https://creativecommons.org/publicdomain/zero/1.0/)), speech by bsumusictech ([recording](https://freesound.org/s/62333/), [CC0](https://creativecommons.org/publicdomain/zero/1.0/)) and the project's generated music | Excerpts at adjusted levels, repeated and mixed, captured in Chrome. Original and output from each play use identical PCM scale. |
+| `chrome/cannon-default-{original,output}.wav` | “CannonFireFromAlamance.wav” by CLaforet ([recording](https://freesound.org/s/351963/), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)) | Excerpt of a historic cannon recording repeated three times, scaled to an input peak of 0.85 and captured in Chrome. |
+
+The [per-file stimulus manifest](inputs.json) gives title, author, original link, source license, development path and SHA-256 for each of the eleven recordings used across all thirteen local diagnostic scenes. The generated controls and quiet examples are evaluated locally. The extension ZIP contains no fixture audio.
+
+The peak-only pair in `compound-paths/compound-peak-only-{original,output}.wav` uses the same compound sources and licenses in the first row. The listening files concatenate native Chrome captures at their recorded scale, with 750 ms of digital silence between sections. [comparison-burst.wav](comparison-burst.wav) uses compound-default-original, compound-peak-only-output, compound-default-output and compound-mute-output, in that order. [comparison-cannon.wav](comparison-cannon.wav) uses cannon-default-original and cannon-default-output. They retain the credits and licenses of the corresponding rows above.

@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "strict": true, "target": "ES2022", "module": "ESNext", "moduleResolution": "Bundler",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"], "types": ["chrome"], "skipLibCheck": true,
+    "resolveJsonModule": true, "noEmit": true, "paths": {"@selective-hush/engine": ["./packages/engine/src/index.ts"]}
+  },
+  "include": ["apps/extension/src/**/*.ts", "packages/detector-yamnet/src/**/*.ts"]
+}
+

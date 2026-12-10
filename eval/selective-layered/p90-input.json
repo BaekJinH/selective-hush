@@ -1,0 +1,18 @@
+{
+  "sources": {
+    "shotSha256": "328d70034d5bc3fcbd9b3dcdcd86129d06e1294690cd8749f9f26d17b16962b2",
+    "speechSha256": "d4b282e16a5d41abadb2ffa2451b3a762bdac2f6933ef1dc255415df41396ab4",
+    "music": "layered_stems.music(0, 264000); original procedural"
+  },
+  "sampleRate": 48000,
+  "frames": 264000,
+  "wholeTakeStart": 36000,
+  "wholeTakeEnd": 211933,
+  "commonPeakFactor": 0.36054166875950927,
+  "cases": [
+    {
+      "name": "p90-full-auto",
+      "inputSha256": "1168173628a1229fcc573dbff223cb50a04930cff91ecc5d0afdfae5fba3f458"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "passed": 48,
+  "failed": 0,
+  "goldenVectors": 12,
+  "files": {
+    "compare-port.test.ts": [
+      "binds comparison to the active tab, releases on tab/window exit and popup disconnect, and rejects stale renewals"
+    ],
+    "feedback-events.test.ts": [
+      "captured tab event journal promotes a guard once and retains actual rule gain and first media time",
+      "captured tab event journal records distinct rule transitions and only the last five rows",
+      "captured tab event journal ignores unity gain, bypass-only detections and safe-level interventions",
+      "captured tab event journal releasing comparison restores the latest rule without duplicating an ongoing event",
+      "captured tab event journal keeps event IDs, counters and media times isolated by capture",
+      "toolbar badge and visual preference covers short hits for 400ms after painting and the entire audible release",
+      "toolbar badge and visual preference fault and stop take precedence over amber persistence and clear separately",
+      "toolbar badge and visual preference defaults the page feedback on and migrates a saved explicit off"
+    ],
+    "settings.test.ts": [
+      "saved sensitivity settings migrates the old 0.3 cutoff to the high tier for each class",
+      "saved sensitivity settings migrates the old 0.45 cutoff to the med tier for each class",
+      "saved sensitivity settings migrates the old 0.6 cutoff to the low tier for each class",
+      "saved sensitivity settings uses the named tier across builds and the release guard default on fresh installs"
+    ],
+    "window.test.ts": [
+      "YAMNet adapter uses a full first window, then exact overlapping hops across chunk boundaries",
+      "YAMNet adapter finds the global top class 2 in the full ontology and breaks ties by lower index",
+      "YAMNet adapter finds the global top class 137 in the full ontology and breaks ties by lower index",
+      "YAMNet adapter finds the global top class 11 in the full ontology and breaks ties by lower index",
+      "YAMNet adapter waits for a fresh complete window after dropped audio",
+      "YAMNet adapter uses the maximum mapped category in both sparse and dense outputs"
+    ],
+    "engine.test.ts": [
+      "portable 10 ms gain vectors causal-window-end.json",
+      "portable 10 ms gain vectors confirmed-onset.json",
+      "portable 10 ms gain vectors guard-conjunction.json",
+      "portable 10 ms gain vectors guard-inactive.json",
+      "portable 10 ms gain vectors guard-median.json",
+      "portable 10 ms gain vectors guard-mute-minimum.json",
+      "portable 10 ms gain vectors guard-speech-music.json",
+      "portable 10 ms gain vectors overlapping-rules.json",
+      "portable 10 ms gain vectors quiet-input.json",
+      "portable 10 ms gain vectors unconfirmed-onset.json",
+      "portable 10 ms gain vectors watchdog-and-recovery.json",
+      "portable 10 ms gain vectors worker-error.json",
+      "native guard features computes the rise from a background quieter than the fault-watchdog floor",
+      "native guard features enters guard when a continuous speech onset crosses the stronger rise threshold",
+      "native guard features preserves 10 ms frames across arbitrary chunks at 16000 Hz",
+      "native guard features preserves 10 ms frames across arbitrary chunks at 22050 Hz",
+      "native guard features preserves 10 ms frames across arbitrary chunks at 44100 Hz",
+      "native guard features preserves 10 ms frames across arbitrary chunks at 48000 Hz",
+      "native guard features replays cached features with the same targets and reasons as streaming PCM",
+      "derives each sensitivity from the calibrated class threshold and clamps the endpoints",
+      "16 kHz classifier stream preserves sample count and phase across chunks at 8000 Hz",
+      "16 kHz classifier stream preserves sample count and phase across chunks at 16000 Hz",
+      "16 kHz classifier stream preserves sample count and phase across chunks at 44100 Hz",
+      "16 kHz classifier stream preserves sample count and phase across chunks at 48000 Hz",
+      "16 kHz classifier stream preserves sample count and phase across chunks at 96000 Hz",
+      "16 kHz classifier stream attenuates 12 kHz energy before decimation",
+      "applies live configuration immediately to held rules",
+      "reaches the safe level within 0.02 after a worker error before 1.5 seconds",
+      "also approaches the safe level promptly when the worker dies during a mute"
+    ]
+  }
+}

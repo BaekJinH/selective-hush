@@ -1,0 +1,2389 @@
+{
+  "scope": "auxiliary development conversation only",
+  "startedAt": "2026-11-06T06:54:13.657Z",
+  "sourceLockSha256LF": "cefa1e12c685adaaf6c1f4da6f1d5ef7155fe81c9335d764638bf1cce5c51ae8",
+  "secondaryLockSha256LF": "461fc8c9739edc1b9ec53e13603790c6f3ab0f5c1ebd3fd8e21690aa639e9fc8",
+  "reference": "77bd3caddcebac4550f5e6db01bcd8ffb889d9ab",
+  "engineSourceSha256": "da26f6f4ca407e71bc0ab39740739bd13caf3f82ea3b5d67e0a927ce40e17800",
+  "candidateB": {
+    "spectralImpulse": {
+      "minDbfs": -24,
+      "immediateShare": 0.9,
+      "decayShare": 0.7,
+      "decayDb": 6
+    },
+    "priorSupport": {
+      "fraction": 0.5,
+      "required": 5
+    }
+  },
+  "candidateCConfig": {
+    "rules": {
+      "scream": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.05
+      },
+      "gunshot": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.26171875000000006
+      },
+      "explosion": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.19921875000000003
+      },
+      "chewing": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.14843750000000003
+      },
+      "dog_bark": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.14843750000000003
+      },
+      "siren": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.10937500000000001
+      },
+      "baby_cry": {
+        "enabled": false,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.05
+      },
+      "glass_break": {
+        "enabled": true,
+        "action": "reduce",
+        "level": 0.15,
+        "threshold": 0.14843750000000003
+      }
+    },
+    "transientGuard": {
+      "enabled": true,
+      "riseDb": 24,
+      "hfRatio": 0.55,
+      "minDbfs": -18,
+      "holdUntilClassifiedMs": 1100,
+      "impact": {
+        "minDbfs": -18,
+        "riseDb": 15,
+        "corroboration": {
+          "localRiseDb": 27,
+          "highRiseDb": 18
+        }
+      },
+      "attackMs": 5,
+      "spectralImpulse": {
+        "minDbfs": -24,
+        "immediateShare": 0.9,
+        "decayShare": 0.7,
+        "decayDb": 6,
+        "loud": {
+          "minDbfs": -15,
+          "share": 0.75
+        }
+      },
+      "contextEvidence": {
+        "brightHighRiseDb": 12,
+        "impactNovelShare": 0.25
+      }
+    },
+    "confirmation": {
+      "otherWindows": 1,
+      "familyWindows": 5,
+      "instantMargin": 0.2,
+      "maxGapMs": 150,
+      "contextHoldMs": 500,
+      "priorSupport": {
+        "fraction": 0.5,
+        "required": 5,
+        "contextOnly": true
+      }
+    },
+    "attackMs": 15,
+    "holdMs": 250,
+    "detectionEndOffsetMs": 500,
+    "releaseMs": 300,
+    "safeLevel": 0.2
+  },
+  "candidateCSourceSha256LF": "81d63f7c64fe588cbb7f7a08fecc641f2f066455a32b433be07f7ec23510ed38",
+  "modelSha256": "4d8b4a53282dc83ef04e3e7dbc4fbc98082e34e44ed798e16c3a0cdd4c584faf",
+  "finishedAt": "2026-11-06T06:55:17.710Z",
+  "primary": {
+    "strata": {
+      "clean": {
+        "clips": 7,
+        "seconds": 125.39968750000001
+      },
+      "present": {
+        "clips": 0,
+        "seconds": 0
+      },
+      "unknown": {
+        "clips": 12,
+        "seconds": 243.1789375
+      }
+    },
+    "summary": {
+      "r4": {
+        "on": {
+          "cleanFiles": 7,
+          "cleanMinutes": 2.089994791666667,
+          "cleanFalseStarts": 2,
+          "per10min": 9.569401837624197,
+          "cause": {
+            "guard": 1,
+            "classifier": 1,
+            "fault": 0
+          },
+          "byReason": {
+            "rule:dog_bark": 1,
+            "transient": 1
+          },
+          "cleanReducedMs": 2890,
+          "longestCleanDuckMs": 1945,
+          "unresolvedStarts": 4,
+          "allInventoryPossibleFalseCount": [
+            2,
+            6
+          ],
+          "excludedClipStarts": {
+            "present": 0,
+            "unknown": 4
+          }
+        },
+        "off": {
+          "cleanFiles": 7,
+          "cleanMinutes": 2.089994791666667,
+          "cleanFalseStarts": 1,
+          "per10min": 4.784700918812098,
+          "cause": {
+            "guard": 0,
+            "classifier": 1,
+            "fault": 0
+          },
+          "byReason": {
+            "rule:dog_bark": 1
+          },
+          "cleanReducedMs": 945,
+          "longestCleanDuckMs": 945,
+          "unresolvedStarts": 4,
+          "allInventoryPossibleFalseCount": [
+            1,
+            5
+          ],
+          "excludedClipStarts": {
+            "present": 0,
+            "unknown": 4
+          }
+        }
+      },
+      "candidateB": {
+        "on": {
+          "cleanFiles": 7,
+          "cleanMinutes": 2.089994791666667,
+          "cleanFalseStarts": 2,
+          "per10min": 9.569401837624197,
+          "cause": {
+            "guard": 1,
+            "classifier": 1,
+            "fault": 0
+          },
+          "byReason": {
+            "rule:dog_bark": 1,
+            "transient": 1
+          },
+          "cleanReducedMs": 2890,
+          "longestCleanDuckMs": 1945,
+          "unresolvedStarts": 4,
+          "allInventoryPossibleFalseCount": [
+            2,
+            6
+          ],
+          "excludedClipStarts": {
+            "present": 0,
+            "unknown": 4
+          }
+        },
+        "off": {
+          "cleanFiles": 7,
+          "cleanMinutes": 2.089994791666667,
+          "cleanFalseStarts": 1,
+          "per10min": 4.784700918812098,
+          "cause": {
+            "guard": 0,
+            "classifier": 1,
+            "fault": 0
+          },
+          "byReason": {
+            "rule:dog_bark": 1
+          },
+          "cleanReducedMs": 945,
+          "longestCleanDuckMs": 945,
+          "unresolvedStarts": 4,
+          "allInventoryPossibleFalseCount": [
+            1,
+            5
+          ],
+          "excludedClipStarts": {
+            "present": 0,
+            "unknown": 4
+          }
+        }
+      },
+      "candidateC": {
+        "on": {
+          "cleanFiles": 7,
+          "cleanMinutes": 2.089994791666667,
+          "cleanFalseStarts": 0,
+          "per10min": 0,
+          "cause": {
+            "guard": 0,
+            "classifier": 0,
+            "fault": 0
+          },
+          "byReason": {},
+          "cleanReducedMs": 0,
+          "longestCleanDuckMs": 0,
+          "unresolvedStarts": 4,
+          "allInventoryPossibleFalseCount": [
+            0,
+            4
+          ],
+          "excludedClipStarts": {
+            "present": 0,
+            "unknown": 4
+          }
+        },
+        "off": {
+          "cleanFiles": 7,
+          "cleanMinutes": 2.089994791666667,
+          "cleanFalseStarts": 0,
+          "per10min": 0,
+          "cause": {
+            "guard": 0,
+            "classifier": 0,
+            "fault": 0
+          },
+          "byReason": {},
+          "cleanReducedMs": 0,
+          "longestCleanDuckMs": 0,
+          "unresolvedStarts": 4,
+          "allInventoryPossibleFalseCount": [
+            0,
+            4
+          ],
+          "excludedClipStarts": {
+            "present": 0,
+            "unknown": 4
+          }
+        }
+      }
+    }
+  },
+  "all45": {
+    "strata": {
+      "clean": {
+        "clips": 15,
+        "seconds": 258.3646875
+      },
+      "present": {
+        "clips": 3,
+        "seconds": 48.8696875
+      },
+      "unknown": {
+        "clips": 27,
+        "seconds": 538.3574375
+      }
+    },
+    "summary": {
+      "r4": {
+        "on": {
+          "cleanFiles": 15,
+          "cleanMinutes": 4.306078125,
+          "cleanFalseStarts": 3,
+          "per10min": 6.966896356530921,
+          "cause": {
+            "guard": 1,
+            "classifier": 2,
+            "fault": 0
+          },
+          "byReason": {
+            "rule:scream": 1,
+            "rule:dog_bark": 1,
+            "transient": 1
+          },
+          "cleanReducedMs": 5030,
+          "longestCleanDuckMs": 2140,
+          "unresolvedStarts": 26,
+          "allInventoryPossibleFalseCount": [
+            3,
+            29
+          ],
+          "excludedClipStarts": {
+            "present": 5,
+            "unknown": 21
+          }
+        },
+        "off": {
+          "cleanFiles": 15,
+          "cleanMinutes": 4.306078125,
+          "cleanFalseStarts": 2,
+          "per10min": 4.644597571020614,
+          "cause": {
+            "guard": 0,
+            "classifier": 2,
+            "fault": 0
+          },
+          "byReason": {
+            "rule:scream": 1,
+            "rule:dog_bark": 1
+          },
+          "cleanReducedMs": 3085,
+          "longestCleanDuckMs": 2140,
+          "unresolvedStarts": 26,
+          "allInventoryPossibleFalseCount": [
+            2,
+            28
+          ],
+          "excludedClipStarts": {
+            "present": 5,
+            "unknown": 21
+          }
+        }
+      },
+      "candidateB": {
+        "on": {
+          "cleanFiles": 15,
+          "cleanMinutes": 4.306078125,
+          "cleanFalseStarts": 3,
+          "per10min": 6.966896356530921,
+          "cause": {
+            "guard": 1,
+            "classifier": 2,
+            "fault": 0
+          },
+          "byReason": {
+            "rule:scream": 1,
+            "rule:dog_bark": 1,
+            "transient": 1
+          },
+          "cleanReducedMs": 5030,
+          "longestCleanDuckMs": 2140,
+          "unresolvedStarts": 27,
+          "allInventoryPossibleFalseCount": [
+            3,
+            30
+          ],
+          "excludedClipStarts": {
+            "present": 5,
+            "unknown": 22
+          }
+        },
+        "off": {
+          "cleanFiles": 15,
+          "cleanMinutes": 4.306078125,
+          "cleanFalseStarts": 2,
+          "per10min": 4.644597571020614,
+          "cause": {
+            "guard": 0,
+            "classifier": 2,
+            "fault": 0
+          },
+          "byReason": {
+            "rule:scream": 1,
+            "rule:dog_bark": 1
+          },
+          "cleanReducedMs": 3085,
+          "longestCleanDuckMs": 2140,
+          "unresolvedStarts": 26,
+          "allInventoryPossibleFalseCount": [
+            2,
+            28
+          ],
+          "excludedClipStarts": {
+            "present": 5,
+            "unknown": 21
+          }
+        }
+      },
+      "candidateC": {
+        "on": {
+          "cleanFiles": 15,
+          "cleanMinutes": 4.306078125,
+          "cleanFalseStarts": 1,
+          "per10min": 2.322298785510307,
+          "cause": {
+            "guard": 0,
+            "classifier": 1,
+            "fault": 0
+          },
+          "byReason": {
+            "rule:scream": 1
+          },
+          "cleanReducedMs": 2045,
+          "longestCleanDuckMs": 2045,
+          "unresolvedStarts": 24,
+          "allInventoryPossibleFalseCount": [
+            1,
+            25
+          ],
+          "excludedClipStarts": {
+            "present": 5,
+            "unknown": 19
+          }
+        },
+        "off": {
+          "cleanFiles": 15,
+          "cleanMinutes": 4.306078125,
+          "cleanFalseStarts": 1,
+          "per10min": 2.322298785510307,
+          "cause": {
+            "guard": 0,
+            "classifier": 1,
+            "fault": 0
+          },
+          "byReason": {
+            "rule:scream": 1
+          },
+          "cleanReducedMs": 2045,
+          "longestCleanDuckMs": 2045,
+          "unresolvedStarts": 23,
+          "allInventoryPossibleFalseCount": [
+            1,
+            24
+          ],
+          "excludedClipStarts": {
+            "present": 5,
+            "unknown": 18
+          }
+        }
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "audio/conversation-9199.wav",
+      "status": "unknown",
+      "durationMs": 20884.1875,
+      "windows": 200,
+      "windowSha256": "0deae18ad709ac01d9a3e53aba6495c1a641363f3ad6086cfdb23199b024ab60",
+      "r4": {
+        "on": [],
+        "off": []
+      },
+      "candidateB": {
+        "on": [],
+        "off": []
+      },
+      "candidateC": {
+        "on": [],
+        "off": []
+      }
+    },
+    {
+      "file": "audio/conversation-26285.wav",
+      "status": "unknown",
+      "durationMs": 25250,
+      "windows": 243,
+      "windowSha256": "c1c2f49479e4cc246b98f89392fe432791db2ebc078af6cd3b1397fd61cef1a2",
+      "r4": {
+        "on": [],
+        "off": []
+      },
+      "candidateB": {
+        "on": [],
+        "off": []
+      },
+      "candidateC": {
+        "on": [
+          {
+            "onsetMs": 22835,
+            "offsetMs": 24780,
+            "reason": "transient",
+            "commandedAtMs": 22830
+          }
+        ],
+        "off": []
+      }
+    },
+    {
+      "file": "audio/conversation-31490.wav",
+      "status": "unknown",
+      "durationMs": 18347.0625,
+      "windows": 174,
+      "windowSha256": "3f41117965713a8793c3e19169ec86e3b3b7f98c75a20c234d4c5f66697d7776",
+      "r4": {
+        "on": [],
+        "off": []
+      },
+      "candidateB": {
+        "on": [],
+        "off": []
+      },
+      "candidateC": {
+        "on": [],
+        "off": []
+      }
+    },
+    {
+      "file": "audio/conversation-49520.wav",
+      "status": "unknown",
+      "durationMs": 16137.875,
+      "windows": 152,
+      "windowSha256": "7c2ef3bc5959622ad649fbfd4a226cf6355aeee8279087f1d4a3a38348fd6419",
+      "r4": {
+        "on": [
+          {
+            "onsetMs": 10990,
+            "offsetMs": 12735,
+            "reason": "rule:dog_bark",
+            "commandedAtMs": 10985
+          }
+        ],
+        "off": [
+          {
+            "onsetMs": 10990,
+            "offsetMs": 12735,
+            "reason": "rule:dog_bark",
+            "commandedAtMs": 10985
+          }
+        ]
+      },
+      "candidateB": {
+        "on": [
+          {
+            "onsetMs": 10990,
+            "offsetMs": 12735,
+            "reason": "rule:dog_bark",
+            "commandedAtMs": 10985
+          }
+        ],
+        "off": [
+          {
+            "onsetMs": 10990,
+            "offsetMs": 12735,
+            "reason": "rule:dog_bark",
+            "commandedAtMs": 10985
+          }
+        ]
+      },
+      "candidateC": {
+        "on": [
+          {
+            "onsetMs": 10990,
+            "offsetMs": 12735,
+            "reason": "rule:dog_bark",
+            "commandedAtMs": 10985
+          }
+        ],
+        "off": [
+          {
+            "onsetMs": 10990,
+            "offsetMs": 12735,
+            "reason": "rule:dog_bark",
+            "commandedAtMs": 10985
+          }
+        ]
+      }
+    },
+    {
+      "file": "audio/conversation-59586.wav",
+      "status": "present",
+      "durationMs": 27062.875,
+      "windows": 261,
+      "windowSha256": "7d3702463402242cdb411fe7adbb5fbd11255d5a83c484a4a8194581bfe4cfad",
+      "r4": {
+        "on": [
+          {
+            "onsetMs": 2100,
+            "offsetMs": 7335,
+            "reason": "rule:baby_cry",
+            "commandedAtMs": 2095
+          },
+          {
+            "onsetMs": 8890,
+            "offsetMs": 10235,
+            "reason": "rule:baby_cry",
+            "commandedAtMs": 8885
+          },
+          {
+            "onsetMs": 12890,
+            "offsetMs": 14665,
+            "reason": "rule:baby_cry",
+            "commandedAtMs": 12885
+          }
+        ],
+        "off": [
+          {
+            "onsetMs": 2100,
+            "offsetMs": 7335,
+            "reason": "rule:baby_cry",
+            "commandedAtMs": 2095
+          },
+          {
+            "onsetMs": 8890,
+            "offsetMs": 10235,
+            "reason": "rule:baby_cry",
+            "commandedAtMs": 8885
+          },
+          {
+            "onsetMs": 12890,
+            "offsetMs": 14665,
+            "reason": "rule:baby_cry",
+            "commandedAtMs": 12885
+          }
+        ]
+      },
+      "candidateB": {
+        "on": [
+          {
+            "onsetMs": 2100,
+            "offsetMs": 7535,
+            "reason": "rule:baby_cry",
+            "commandedAtMs": 2095
+          },
+          {
+            "onsetMs": 8890,
+            "offsetMs": 10235,
+            "reason": "rule:baby_cry",
+            "commandedAtMs": 8885
+          },
+          {
+            "onsetMs": 12890,
+            "offsetMs": 14665,
+            "reason": "rule:baby_cry",
+            "commandedAtMs": 12885
+          }
+        ],
+        "off": [
+          {
+            "onsetMs": 2100,
+            "offsetMs": 7535,
+            "reason": "rule:baby_cry",
+            "commandedAtMs": 2095
+          },
+          {
+            "onsetMs": 8890,
+            "offsetMs": 10235,
+            "reason": "rule:baby_cry",
+            "commandedAtMs": 8885
+          },
+          {
+            "onsetMs": 12890,
+            "offsetMs": 14665,
+            "reason": "rule:baby_cry",
+            "commandedAtMs": 12885
+          }
+        ]
+      },
+      "candidateC": {
+        "on": [
+          {
+            "onsetMs": 2100,
+            "offsetMs": 7535,
+            "reason": "rule:baby_cry",
+            "commandedAtMs": 2095
+          },
+          {
+            "onsetMs": 8890,
+            "offsetMs": 9835,
+            "reason": "rule:baby_cry",
+            "commandedAtMs": 8885
+          },
+          {
+            "onsetMs": 12890,
+            "offsetMs": 14665,
+            "reason": "rule:baby_cry",
+            "commandedAtMs": 12885
+          }
+        ],
+        "off": [
+          {
+            "onsetMs": 2100,
+            "offsetMs": 7535,
+            "reason": "rule:baby_cry",
+            "commandedAtMs": 2095
+          },
+          {
+            "onsetMs": 8890,
+            "offsetMs": 9835,
+            "reason": "rule:baby_cry",
+            "commandedAtMs": 8885
+          },
+          {
+            "onsetMs": 12890,
+            "offsetMs": 14665,
+            "reason": "rule:baby_cry",
+            "commandedAtMs": 12885
+          }
+        ]
+      }
+    },
+    {
+      "file": "audio/conversation-60164.wav",
+      "status": "unknown",
+      "durationMs": 23745.3125,
+      "windows": 228,
+      "windowSha256": "2ddd740c4c5360c0bdb3feb2a3f7e9eea1e0ae8bc382d63802dffd73ccf62508",
+      "r4": {
+        "on": [],
+        "off": []
+      },
+      "candidateB": {
+        "on": [],
+        "off": []
+      },
+      "candidateC": {
+        "on": [],
+        "off": []
+      }
+    },
+    {
+      "file": "audio/conversation-62333.wav",
+      "status": "clean",
+      "durationMs": 29207.8125,
+      "windows": 283,
+      "windowSha256": "71e304e4cc9580b907b09a7dd5c23c54ffc4aaf036cd685ebd03307faf94b549",
+      "r4": {
+        "on": [],
+        "off": []
+      },
+      "candidateB": {
+        "on": [],
+        "off": []
+      },
+      "candidateC": {
+        "on": [],
+        "off": []
+      }
+    },
+    {
+      "file": "audio/conversation-62457.wav",
+      "status": "unknown",
+      "durationMs": 7709.0625,
+      "windows": 68,
+      "windowSha256": "1f5681f09d6eeaadf1b2ec1bded7c404393ec145f19e433a95589e0da52b9ee2",
+      "r4": {
+        "on": [],
+        "off": []
+      },
+      "candidateB": {
+        "on": [
+          {
+            "onsetMs": 5205,
+            "offsetMs": 7150,
+            "reason": "transient",
+            "commandedAtMs": 5200
+          }
+        ],
+        "off": []
+      },
+      "candidateC": {
+        "on": [
+          {
+            "onsetMs": 5205,
+            "offsetMs": 7150,
+            "reason": "transient",
+            "commandedAtMs": 5200
+          }
+        ],
+        "off": []
+      }
+    },
+    {
+      "file": "audio/conversation-62478.wav",
+      "status": "clean",
+      "durationMs": 16251.0625,
+      "windows": 153,
+      "windowSha256": "e9adfab8bd9376445b68619f1461876fa75f70afa869ca5558ce4cedac89fd59",
+      "r4": {
+        "on": [],
+        "off": []
+      },
+      "candidateB": {
+        "on": [],
+        "off": []
+      },
+      "candidateC": {
+        "on": [],
+        "off": []
+      }
+    },
+    {
+      "file": "audio/conversation-62479.wav",
+      "status": "clean",
+      "durationMs": 16596.5,
+      "windows": 157,
+      "windowSha256": "dd4714d0b140bc1b76a56b7b007d18fbfd0b8715d7e620a30d9f97f94b62d1d7",
+      "r4": {
+        "on": [],
+        "off": []
+      },
+      "candidateB": {
+        "on": [],
+        "off": []
+      },
+      "candidateC": {
+        "on": [],
+        "off": []
+      }
+    },
+    {
+      "file": "audio/conversation-64557.wav",
+      "status": "unknown",
+      "durationMs": 4138.6875,
+      "windows": 32,
+      "windowSha256": "ab3a342b8e7ca452c5f47f06e05a4e67538a4edf38049d7d48615cd1e61c514d",
+      "r4": {
+        "on": [],
+        "off": []
+      },
+      "candidateB": {
+        "on": [],
+        "off": []
+      },
+      "candidateC": {
+        "on": [],
+        "off": []
+      }
+    },
+    {
+      "file": "audio/conversation-67307.wav",
+      "status": "clean",
+      "durationMs": 20108.25,
+      "windows": 192,
+      "windowSha256": "74c2dde03f328ea67f82ee14c5a962749a7e93932a714f474a2281ab2116867c",
+      "r4": {
+        "on": [
+          {
+            "onsetMs": 14595,
+            "offsetMs": 16735,
+            "reason": "rule:scream",
+            "commandedAtMs": 14590
+          }
+        ],
+        "off": [
+          {
+            "onsetMs": 14595,
+            "offsetMs": 16735,
+            "reason": "rule:scream",
+            "commandedAtMs": 14590
+          }
+        ]
+      },
+      "candidateB": {
+        "on": [
+          {
+            "onsetMs": 14595,
+            "offsetMs": 16735,
+            "reason": "rule:scream",
+            "commandedAtMs": 14590
+          }
+        ],
+        "off": [
+          {
+            "onsetMs": 14595,
+            "offsetMs": 16735,
+            "reason": "rule:scream",
+            "commandedAtMs": 14590
+          }
+        ]
+      },
+      "candidateC": {
+        "on": [
+          {
+            "onsetMs": 14690,
+            "offsetMs": 16735,
+            "reason": "rule:scream",
+            "commandedAtMs": 14685
+          }
+        ],
+        "off": [
+          {
+            "onsetMs": 14690,
+            "offsetMs": 16735,
+            "reason": "rule:scream",
+            "commandedAtMs": 14685
+          }
+        ]
+      }
+    },
+    {
+      "file": "audio/conversation-67308.wav",
+      "status": "clean",
+      "durationMs": 7571.9375,
+      "windows": 66,
+      "windowSha256": "348ea59bde97a3cf4a19c3ad354b6a0ae06d62ad78ced772916633707e7a1be3",
+      "r4": {
+        "on": [],
+        "off": []
+      },
+      "candidateB": {
+        "on": [],
+        "off": []
+      },
+      "candidateC": {
+        "on": [],
+        "off": []
+      }
+    },
+    {
+      "file": "audio/conversation-82322.wav",
+      "status": "unknown",
+      "durationMs": 24669.3125,
+      "windows": 237,
+      "windowSha256": "1152236791328a29e41fe04f9fec3498c2a55aea5ac063d270269837fb3b0def",
+      "r4": {
+        "on": [],
+        "off": []
+      },
+      "candidateB": {
+        "on": [],
+        "off": []
+      },
+      "candidateC": {
+        "on": [],
+        "off": []
+      }
+    },
+    {
+      "file": "audio/conversation-83521.wav",
+      "status": "clean",
+      "durationMs": 2247.4375,
+      "windows": 13,
+      "windowSha256": "53653a88147033890c3eb4141833158746caeb16c98191a0558e59b166f12435",
+      "r4": {
+        "on": [],
+        "off": []
+      },
+      "candidateB": {
+        "on": [],
+        "off": []
+      },
+      "candidateC": {
+        "on": [],
+        "off": []
+      }
+    },
+    {
+      "file": "audio/conversation-90421.wav",
+      "status": "clean",
+      "durationMs": 20166.5625,
+      "windows": 192,
+      "windowSha256": "05c7b63168d5aefd61b3b6fb4d19dbc32c68460e448c5e2bcd55c999b27bf3a0",
+      "r4": {
+        "on": [],
+        "off": []
+      },
+      "candidateB": {
+        "on": [],
+        "off": []
+      },
+      "candidateC": {
+        "on": [],
+        "off": []
+      }
+    },
+    {
+      "file": "audio/conversation-125717.wav",
+      "status": "unknown",
+      "durationMs": 7312.5,
+      "windows": 64,
+      "windowSha256": "c3bce0907cfa190795521bb4bcf7ab563630e09f2c80a066b3113c51f40fa81c",
+      "r4": {
+        "on": [],
+        "off": []
+      },
+      "candidateB": {
+        "on": [],
+        "off": []
+      },
+      "candidateC": {
+        "on": [],
+        "off": []
+      }
+    },
+    {
+      "file": "audio/conversation-155639.wav",
+      "status": "unknown",
+      "durationMs": 19373.375,
+      "windows": 184,
+      "windowSha256": "d6bd3d593a9d7a3ba84d81dd8c1503b3fa7e16ec1c2ea00bd6ee00fcd53a4f8c",
+      "r4": {
+        "on": [],
+        "off": []
+      },
+      "candidateB": {
+        "on": [],
+        "off": []
+      },
+      "candidateC": {
+        "on": [],
+        "off": []
+      }
+    },
+    {
+      "file": "audio/conversation-161686.wav",
+      "status": "unknown",
+      "durationMs": 21320.75,
+      "windows": 204,
+      "windowSha256": "d5326e58146c90a8e4a66947fc57f26a76ad51b1a080283038feb7cd2338b94e",
+      "r4": {
+        "on": [
+          {
+            "onsetMs": 1590,
+            "offsetMs": 2635,
+            "reason": "rule:explosion",
+            "commandedAtMs": 1585
+          },
+          {
+            "onsetMs": 4290,
+            "offsetMs": 5235,
+            "reason": "rule:explosion",
+            "commandedAtMs": 4285
+          },
+          {
+            "onsetMs": 5535,
+            "offsetMs": 9135,
+            "reason": "transient",
+            "commandedAtMs": 5530
+          },
+          {
+            "onsetMs": 17690,
+            "offsetMs": 18635,
+            "reason": "rule:explosion",
+            "commandedAtMs": 17685
+          }
+        ],
+        "off": [
+          {
+            "onsetMs": 1590,
+            "offsetMs": 2635,
+            "reason": "rule:explosion",
+            "commandedAtMs": 1585
+          },
+          {
+            "onsetMs": 4290,
+            "offsetMs": 5235,
+            "reason": "rule:explosion",
+            "commandedAtMs": 4285
+          },
+          {
+            "onsetMs": 5590,
+            "offsetMs": 9135,
+            "reason": "rule:gunshot",
+            "commandedAtMs": 5585
+          },
+          {
+            "onsetMs": 17690,
+            "offsetMs": 18635,
+            "reason": "rule:explosion",
+            "commandedAtMs": 17685
+          }
+        ]
+      },
+      "candidateB": {
+        "on": [
+          {
+            "onsetMs": 1590,
+            "offsetMs": 2635,
+            "reason": "rule:explosion",
+            "commandedAtMs": 1585
+          },
+          {
+            "onsetMs": 4290,
+            "offsetMs": 5235,
+            "reason": "rule:explosion",
+            "commandedAtMs": 4285
+          },
+          {
+            "onsetMs": 5535,
+            "offsetMs": 9135,
+            "reason": "transient",
+            "commandedAtMs": 5530
+          },
+          {
+            "onsetMs": 17690,
+            "offsetMs": 18635,
+            "reason": "rule:explosion",
+            "commandedAtMs": 17685
+          }
+        ],
+        "off": [
+          {
+            "onsetMs": 1590,
+            "offsetMs": 2635,
+            "reason": "rule:explosion",
+            "commandedAtMs": 1585
+          },
+          {
+            "onsetMs": 4290,
+            "offsetMs": 5235,
+            "reason": "rule:explosion",
+            "commandedAtMs": 4285
+          },
+          {
+            "onsetMs": 5590,
+            "offsetMs": 9135,
+            "reason": "rule:gunshot",
+            "commandedAtMs": 5585
+          },
+          {
+            "onsetMs": 17690,
+            "offsetMs": 18635,
+            "reason": "rule:explosion",
+            "commandedAtMs": 17685
+          }
+        ]
+      },
+      "candidateC": {
+        "on": [
+          {
+            "onsetMs": 1590,
+            "offsetMs": 2635,
+            "reason": "rule:explosion",
+            "commandedAtMs": 1585
+          },
+          {
+            "onsetMs": 4290,
+            "offsetMs": 5235,
+            "reason": "rule:explosion",
+            "commandedAtMs": 4285
+          },
+          {
+            "onsetMs": 5535,
+            "offsetMs": 9135,
+            "reason": "transient",
+            "commandedAtMs": 5530
+          }
+        ],
+        "off": [
+          {
+            "onsetMs": 1590,
+            "offsetMs": 2635,
+            "reason": "rule:explosion",
+            "commandedAtMs": 1585
+          },
+          {
+            "onsetMs": 4290,
+            "offsetMs": 5235,
+            "reason": "rule:explosion",
+            "commandedAtMs": 4285
+          },
+          {
+            "onsetMs": 5690,
+            "offsetMs": 9135,
+            "reason": "rule:explosion",
+            "commandedAtMs": 5685
+          }
+        ]
+      }
+    },
+    {
+      "file": "audio/conversation-162043.wav",
+      "status": "unknown",
+      "durationMs": 11694.75,
+      "windows": 108,
+      "windowSha256": "b94cc3ff9eef7768327668c9243ad1dcc13e524f80131566ea4a810c365a5b4b",
+      "r4": {
+        "on": [
+          {
+            "onsetMs": 1390,
+            "offsetMs": 3935,
+            "reason": "rule:siren",
+            "commandedAtMs": 1385
+          },
+          {
+            "onsetMs": 5290,
+            "offsetMs": 6235,
+            "reason": "rule:siren",
+            "commandedAtMs": 5285
+          },
+          {
+            "onsetMs": 6490,
+            "offsetMs": 7635,
+            "reason": "rule:siren",
+            "commandedAtMs": 6485
+          },
+          {
+            "onsetMs": 8290,
+            "offsetMs": 11694.75,
+            "reason": "rule:siren",
+            "commandedAtMs": 8285
+          }
+        ],
+        "off": [
+          {
+            "onsetMs": 1390,
+            "offsetMs": 3935,
+            "reason": "rule:siren",
+            "commandedAtMs": 1385
+          },
+          {
+            "onsetMs": 5290,
+            "offsetMs": 6235,
+            "reason": "rule:siren",
+            "commandedAtMs": 5285
+          },
+          {
+            "onsetMs": 6490,
+            "offsetMs": 7635,
+            "reason": "rule:siren",
+            "commandedAtMs": 6485
+          },
+          {
+            "onsetMs": 8290,
+            "offsetMs": 11694.75,
+            "reason": "rule:siren",
+            "commandedAtMs": 8285
+          }
+        ]
+      },
+      "candidateB": {
+        "on": [
+          {
+            "onsetMs": 1390,
+            "offsetMs": 3935,
+            "reason": "rule:siren",
+            "commandedAtMs": 1385
+          },
+          {
+            "onsetMs": 5290,
+            "offsetMs": 6235,
+            "reason": "rule:siren",
+            "commandedAtMs": 5285
+          },
+          {
+            "onsetMs": 6490,
+            "offsetMs": 7635,
+            "reason": "rule:siren",
+            "commandedAtMs": 6485
+          },
+          {
+            "onsetMs": 8290,
+            "offsetMs": 11694.75,
+            "reason": "rule:siren",
+            "commandedAtMs": 8285
+          }
+        ],
+        "off": [
+          {
+            "onsetMs": 1390,
+            "offsetMs": 3935,
+            "reason": "rule:siren",
+            "commandedAtMs": 1385
+          },
+          {
+            "onsetMs": 5290,
+            "offsetMs": 6235,
+            "reason": "rule:siren",
+            "commandedAtMs": 5285
+          },
+          {
+            "onsetMs": 6490,
+            "offsetMs": 7635,
+            "reason": "rule:siren",
+            "commandedAtMs": 6485
+          },
+          {
+            "onsetMs": 8290,
+            "offsetMs": 11694.75,
+            "reason": "rule:siren",
+            "commandedAtMs": 8285
+          }
+        ]
+      },
+      "candidateC": {
+        "on": [
+          {
+            "onsetMs": 1390,
+            "offsetMs": 2335,
+            "reason": "rule:siren",
+            "commandedAtMs": 1385
+          },
+          {
+            "onsetMs": 2690,
+            "offsetMs": 3935,
+            "reason": "rule:scream",
+            "commandedAtMs": 2685
+          },
+          {
+            "onsetMs": 8490,
+            "offsetMs": 11694.75,
+            "reason": "rule:siren",
+            "commandedAtMs": 8485
+          }
+        ],
+        "off": [
+          {
+            "onsetMs": 1390,
+            "offsetMs": 2335,
+            "reason": "rule:siren",
+            "commandedAtMs": 1385
+          },
+          {
+            "onsetMs": 2690,
+            "offsetMs": 3935,
+            "reason": "rule:scream",
+            "commandedAtMs": 2685
+          },
+          {
+            "onsetMs": 8490,
+            "offsetMs": 11694.75,
+            "reason": "rule:siren",
+            "commandedAtMs": 8485
+          }
+        ]
+      }
+    },
+    {
+      "file": "audio/conversation-166416.wav",
+      "status": "unknown",
+      "durationMs": 29494.5,
+      "windows": 286,
+      "windowSha256": "4bd62e963022235021787f7b4f91f6f3dbc75739fe4bc4f4e0514b6443b30e6d",
+      "r4": {
+        "on": [],
+        "off": []
+      },
+      "candidateB": {
+        "on": [],
+        "off": []
+      },
+      "candidateC": {
+        "on": [],
+        "off": []
+      }
+    },
+    {
+      "file": "audio/conversation-173946.wav",
+      "status": "unknown",
+      "durationMs": 28777.9375,
+      "windows": 279,
+      "windowSha256": "37e7b626a72d99b1ed012bddc0a7b9b8cfadc8ea4b37592bd5e669d94ab3a42b",
+      "r4": {
+        "on": [
+          {
+            "onsetMs": 1095,
+            "offsetMs": 4235,
+            "reason": "transient",
+            "commandedAtMs": 1090
+          },
+          {
+            "onsetMs": 5595,
+            "offsetMs": 10235,
+            "reason": "transient",
+            "commandedAtMs": 5590
+          },
+          {
+            "onsetMs": 12590,
+            "offsetMs": 14735,
+            "reason": "rule:gunshot",
+            "commandedAtMs": 12585
+          },
+          {
+            "onsetMs": 15790,
+            "offsetMs": 22335,
+            "reason": "rule:gunshot",
+            "commandedAtMs": 15785
+          },
+          {
+            "onsetMs": 23590,
+            "offsetMs": 28435,
+            "reason": "rule:gunshot",
+            "commandedAtMs": 23585
+          }
+        ],
+        "off": [
+          {
+            "onsetMs": 1690,
+            "offsetMs": 4235,
+            "reason": "rule:gunshot",
+            "commandedAtMs": 1685
+          },
+          {
+            "onsetMs": 5895,
+            "offsetMs": 10235,
+            "reason": "rule:gunshot",
+            "commandedAtMs": 5890
+          },
+          {
+            "onsetMs": 12590,
+            "offsetMs": 14735,
+            "reason": "rule:gunshot",
+            "commandedAtMs": 12585
+          },
+          {
+            "onsetMs": 15790,
+            "offsetMs": 17435,
+            "reason": "rule:gunshot",
+            "commandedAtMs": 15785
+          },
+          {
+            "onsetMs": 18590,
+            "offsetMs": 22335,
+            "reason": "rule:gunshot",
+            "commandedAtMs": 18585
+          },
+          {
+            "onsetMs": 23590,
+            "offsetMs": 28435,
+            "reason": "rule:gunshot",
+            "commandedAtMs": 23585
+          }
+        ]
+      },
+      "candidateB": {
+        "on": [
+          {
+            "onsetMs": 1095,
+            "offsetMs": 4235,
+            "reason": "transient",
+            "commandedAtMs": 1090
+          },
+          {
+            "onsetMs": 5595,
+            "offsetMs": 10235,
+            "reason": "transient",
+            "commandedAtMs": 5590
+          },
+          {
+            "onsetMs": 12495,
+            "offsetMs": 14735,
+            "reason": "transient",
+            "commandedAtMs": 12490
+          },
+          {
+            "onsetMs": 15475,
+            "offsetMs": 22335,
+            "reason": "transient",
+            "commandedAtMs": 15470
+          },
+          {
+            "onsetMs": 23125,
+            "offsetMs": 28435,
+            "reason": "transient",
+            "commandedAtMs": 23120
+          }
+        ],
+        "off": [
+          {
+            "onsetMs": 1690,
+            "offsetMs": 4235,
+            "reason": "rule:gunshot",
+            "commandedAtMs": 1685
+          },
+          {
+            "onsetMs": 5895,
+            "offsetMs": 10235,
+            "reason": "rule:gunshot",
+            "commandedAtMs": 5890
+          },
+          {
+            "onsetMs": 12590,
+            "offsetMs": 14735,
+            "reason": "rule:gunshot",
+            "commandedAtMs": 12585
+          },
+          {
+            "onsetMs": 15790,
+            "offsetMs": 17435,
+            "reason": "rule:gunshot",
+            "commandedAtMs": 15785
+          },
+          {
+            "onsetMs": 18590,
+            "offsetMs": 22335,
+            "reason": "rule:gunshot",
+            "commandedAtMs": 18585
+          },
+          {
+            "onsetMs": 23590,
+            "offsetMs": 28435,
+            "reason": "rule:gunshot",
+            "commandedAtMs": 23585
+          }
+        ]
+      },
+      "candidateC": {
+        "on": [
+          {
+            "onsetMs": 1095,
+            "offsetMs": 4235,
+            "reason": "transient",
+            "commandedAtMs": 1090
+          },
+          {
+            "onsetMs": 5595,
+            "offsetMs": 10235,
+            "reason": "transient",
+            "commandedAtMs": 5590
+          },
+          {
+            "onsetMs": 12495,
+            "offsetMs": 14735,
+            "reason": "transient",
+            "commandedAtMs": 12490
+          },
+          {
+            "onsetMs": 15475,
+            "offsetMs": 22335,
+            "reason": "transient",
+            "commandedAtMs": 15470
+          },
+          {
+            "onsetMs": 23075,
+            "offsetMs": 28777.9375,
+            "reason": "transient",
+            "commandedAtMs": 23070
+          }
+        ],
+        "off": [
+          {
+            "onsetMs": 1790,
+            "offsetMs": 4235,
+            "reason": "rule:gunshot",
+            "commandedAtMs": 1785
+          },
+          {
+            "onsetMs": 6090,
+            "offsetMs": 10235,
+            "reason": "rule:gunshot",
+            "commandedAtMs": 6085
+          },
+          {
+            "onsetMs": 12890,
+            "offsetMs": 14735,
+            "reason": "rule:gunshot",
+            "commandedAtMs": 12885
+          },
+          {
+            "onsetMs": 15790,
+            "offsetMs": 17435,
+            "reason": "rule:gunshot",
+            "commandedAtMs": 15785
+          },
+          {
+            "onsetMs": 18590,
+            "offsetMs": 20335,
+            "reason": "rule:gunshot",
+            "commandedAtMs": 18585
+          },
+          {
+            "onsetMs": 20390,
+            "offsetMs": 22335,
+            "reason": "rule:gunshot",
+            "commandedAtMs": 20385
+          },
+          {
+            "onsetMs": 23590,
+            "offsetMs": 28435,
+            "reason": "rule:gunshot",
+            "commandedAtMs": 23585
+          }
+        ]
+      }
+    },
+    {
+      "file": "audio/conversation-188058.wav",
+      "status": "clean",
+      "durationMs": 29980.9375,
+      "windows": 291,
+      "windowSha256": "026a1e4f09e1faa54f9f344571c723eb796bc8c29bf33623287de5f003805581",
+      "r4": {
+        "on": [],
+        "off": []
+      },
+      "candidateB": {
+        "on": [],
+        "off": []
+      },
+      "candidateC": {
+        "on": [],
+        "off": []
+      }
+    },
+    {
+      "file": "audio/conversation-209965.wav",
+      "status": "unknown",
+      "durationMs": 22838.1875,
+      "windows": 219,
+      "windowSha256": "128621e8356bbc72cface4703cd26a1eb59a951cd10bb87d68ed17e981ff3ff1",
+      "r4": {
+        "on": [
+          {
+            "onsetMs": 9890,
+            "offsetMs": 11435,
+            "reason": "rule:explosion",
+            "commandedAtMs": 9885
+          },
+          {
+            "onsetMs": 12490,
+            "offsetMs": 14735,
+            "reason": "rule:gunshot",
+            "commandedAtMs": 12485
+          }
+        ],
+        "off": [
+          {
+            "onsetMs": 9890,
+            "offsetMs": 11435,
+            "reason": "rule:explosion",
+            "commandedAtMs": 9885
+          },
+          {
+            "onsetMs": 12490,
+            "offsetMs": 14735,
+            "reason": "rule:gunshot",
+            "commandedAtMs": 12485
+          }
+        ]
+      },
+      "candidateB": {
+        "on": [
+          {
+            "onsetMs": 9890,
+            "offsetMs": 11435,
+            "reason": "rule:explosion",
+            "commandedAtMs": 9885
+          },
+          {
+            "onsetMs": 12490,
+            "offsetMs": 14735,
+            "reason": "rule:gunshot",
+            "commandedAtMs": 12485
+          }
+        ],
+        "off": [
+          {
+            "onsetMs": 9890,
+            "offsetMs": 11435,
+            "reason": "rule:explosion",
+            "commandedAtMs": 9885
+          },
+          {
+            "onsetMs": 12490,
+            "offsetMs": 14735,
+            "reason": "rule:gunshot",
+            "commandedAtMs": 12485
+          }
+        ]
+      },
+      "candidateC": {
+        "on": [
+          {
+            "onsetMs": 9890,
+            "offsetMs": 11435,
+            "reason": "rule:explosion",
+            "commandedAtMs": 9885
+          },
+          {
+            "onsetMs": 12490,
+            "offsetMs": 14735,
+            "reason": "rule:gunshot",
+            "commandedAtMs": 12485
+          }
+        ],
+        "off": [
+          {
+            "onsetMs": 9890,
+            "offsetMs": 11435,
+            "reason": "rule:explosion",
+            "commandedAtMs": 9885
+          },
+          {
+            "onsetMs": 12490,
+            "offsetMs": 14735,
+            "reason": "rule:gunshot",
+            "commandedAtMs": 12485
+          }
+        ]
+      }
+    },
+    {
+      "file": "audio/conversation-217806.wav",
+      "status": "unknown",
+      "durationMs": 29676,
+      "windows": 288,
+      "windowSha256": "cddf57a44339ce9850134e4ee90c0d2e42033756d938bc903c41c5dfa225febb",
+      "r4": {
+        "on": [
+          {
+            "onsetMs": 2090,
+            "offsetMs": 3035,
+            "reason": "rule:siren",
+            "commandedAtMs": 2085
+          }
+        ],
+        "off": [
+          {
+            "onsetMs": 2090,
+            "offsetMs": 3035,
+            "reason": "rule:siren",
+            "commandedAtMs": 2085
+          }
+        ]
+      },
+      "candidateB": {
+        "on": [
+          {
+            "onsetMs": 2090,
+            "offsetMs": 3035,
+            "reason": "rule:siren",
+            "commandedAtMs": 2085
+          }
+        ],
+        "off": [
+          {
+            "onsetMs": 2090,
+            "offsetMs": 3035,
+            "reason": "rule:siren",
+            "commandedAtMs": 2085
+          }
+        ]
+      },
+      "candidateC": {
+        "on": [],
+        "off": []
+      }
+    },
+    {
+      "file": "audio/conversation-220458.wav",
+      "status": "clean",
+      "durationMs": 25103.6875,
+      "windows": 242,
+      "windowSha256": "43d1f60978c2720746a5307a2e707aa2a7662886ff8cb68ea13ab1330a6fe835",
+      "r4": {
+        "on": [],
+        "off": []
+      },
+      "candidateB": {
+        "on": [],
+        "off": []
+      },
+      "candidateC": {
+        "on": [],
+        "off": []
+      }
+    },
+    {
+      "file": "audio/conversation-233261.wav",
+      "status": "clean",
+      "durationMs": 10007.8125,
+      "windows": 91,
+      "windowSha256": "be33a17c2d08a484b9975c9053fea787af703f8d00dc5a33199146c9f96d8759",
+      "r4": {
+        "on": [
+          {
+            "onsetMs": 6390,
+            "offsetMs": 7335,
+            "reason": "rule:dog_bark",
+            "commandedAtMs": 6385
+          }
+        ],
+        "off": [
+          {
+            "onsetMs": 6390,
+            "offsetMs": 7335,
+            "reason": "rule:dog_bark",
+            "commandedAtMs": 6385
+          }
+        ]
+      },
+      "candidateB": {
+        "on": [
+          {
+            "onsetMs": 6390,
+            "offsetMs": 7335,
+            "reason": "rule:dog_bark",
+            "commandedAtMs": 6385
+          }
+        ],
+        "off": [
+          {
+            "onsetMs": 6390,
+            "offsetMs": 7335,
+            "reason": "rule:dog_bark",
+            "commandedAtMs": 6385
+          }
+        ]
+      },
+      "candidateC": {
+        "on": [],
+        "off": []
+      }
+    },
+    {
+      "file": "audio/conversation-233514.wav",
+      "status": "clean",
+      "durationMs": 12430.6875,
+      "windows": 115,
+      "windowSha256": "9b36be53ec35895e520ec19bfe6f2e5023de5aaf1a03badddad13182ebbd8b0e",
+      "r4": {
+        "on": [],
+        "off": []
+      },
+      "candidateB": {
+        "on": [],
+        "off": []
+      },
+      "candidateC": {
+        "on": [],
+        "off": []
+      }
+    },
+    {
+      "file": "audio/conversation-238204.wav",
+      "status": "present",
+      "durationMs": 9141.4375,
+      "windows": 82,
+      "windowSha256": "c8d5b079fc1758be1eba36fe4a2b2f633c2ff1c65d7452c240fce7831a231bdc",
+      "r4": {
+        "on": [],
+        "off": []
+      },
+      "candidateB": {
+        "on": [],
+        "off": []
+      },
+      "candidateC": {
+        "on": [],
+        "off": []
+      }
+    },
+    {
+      "file": "audio/conversation-238211.wav",
+      "status": "clean",
+      "durationMs": 22941.5,
+      "windows": 220,
+      "windowSha256": "c10b067dd7d2cf165b422389a0f82532bfea0203fc179bc73483ff2deb1881e5",
+      "r4": {
+        "on": [],
+        "off": []
+      },
+      "candidateB": {
+        "on": [],
+        "off": []
+      },
+      "candidateC": {
+        "on": [],
+        "off": []
+      }
+    },
+    {
+      "file": "audio/conversation-238223.wav",
+      "status": "unknown",
+      "durationMs": 25721,
+      "windows": 248,
+      "windowSha256": "f2a2df4a4208a15bf5ed40d04cf8553fe941ba56d98a7ee4b09a837a9c6bfc33",
+      "r4": {
+        "on": [
+          {
+            "onsetMs": 10990,
+            "offsetMs": 12235,
+            "reason": "rule:glass_break",
+            "commandedAtMs": 10985
+          },
+          {
+            "onsetMs": 18390,
+            "offsetMs": 19735,
+            "reason": "rule:baby_cry",
+            "commandedAtMs": 18385
+          }
+        ],
+        "off": [
+          {
+            "onsetMs": 10990,
+            "offsetMs": 12235,
+            "reason": "rule:glass_break",
+            "commandedAtMs": 10985
+          },
+          {
+            "onsetMs": 18390,
+            "offsetMs": 19735,
+            "reason": "rule:baby_cry",
+            "commandedAtMs": 18385
+          }
+        ]
+      },
+      "candidateB": {
+        "on": [
+          {
+            "onsetMs": 10990,
+            "offsetMs": 12235,
+            "reason": "rule:glass_break",
+            "commandedAtMs": 10985
+          },
+          {
+            "onsetMs": 18390,
+            "offsetMs": 19735,
+            "reason": "rule:baby_cry",
+            "commandedAtMs": 18385
+          }
+        ],
+        "off": [
+          {
+            "onsetMs": 10990,
+            "offsetMs": 12235,
+            "reason": "rule:glass_break",
+            "commandedAtMs": 10985
+          },
+          {
+            "onsetMs": 18390,
+            "offsetMs": 19735,
+            "reason": "rule:baby_cry",
+            "commandedAtMs": 18385
+          }
+        ]
+      },
+      "candidateC": {
+        "on": [
+          {
+            "onsetMs": 11090,
+            "offsetMs": 12235,
+            "reason": "rule:glass_break",
+            "commandedAtMs": 11085
+          },
+          {
+            "onsetMs": 18390,
+            "offsetMs": 19435,
+            "reason": "rule:baby_cry",
+            "commandedAtMs": 18385
+          }
+        ],
+        "off": [
+          {
+            "onsetMs": 11090,
+            "offsetMs": 12235,
+            "reason": "rule:glass_break",
+            "commandedAtMs": 11085
+          },
+          {
+            "onsetMs": 18390,
+            "offsetMs": 19435,
+            "reason": "rule:baby_cry",
+            "commandedAtMs": 18385
+          }
+        ]
+      }
+    },
+    {
+      "file": "audio/conversation-250383.wav",
+      "status": "unknown",
+      "durationMs": 25132.6875,
+      "windows": 242,
+      "windowSha256": "69acc7ae9eab4bf460ec33575c3f7577c7a3601b9772ba198f426afb325eea7e",
+      "r4": {
+        "on": [],
+        "off": []
+      },
+      "candidateB": {
+        "on": [],
+        "off": []
+      },
+      "candidateC": {
+        "on": [],
+        "off": []
+      }
+    },
+    {
+      "file": "audio/conversation-266184.wav",
+      "status": "unknown",
+      "durationMs": 21713.375,
+      "windows": 208,
+      "windowSha256": "20d0dfee218545f1af5a9e30e2b7965f9a867c99c4c930f080f0c3d728b74394",
+      "r4": {
+        "on": [],
+        "off": []
+      },
+      "candidateB": {
+        "on": [],
+        "off": []
+      },
+      "candidateC": {
+        "on": [],
+        "off": []
+      }
+    },
+    {
+      "file": "audio/conversation-330846.wav",
+      "status": "clean",
+      "durationMs": 3500,
+      "windows": 26,
+      "windowSha256": "0762da7ccf3642da248deabfb5a39f577b35d8ad0f5cc5ac34f31edc3cdde214",
+      "r4": {
+        "on": [
+          {
+            "onsetMs": 1215,
+            "offsetMs": 3160,
+            "reason": "transient",
+            "commandedAtMs": 1210
+          }
+        ],
+        "off": []
+      },
+      "candidateB": {
+        "on": [
+          {
+            "onsetMs": 1215,
+            "offsetMs": 3160,
+            "reason": "transient",
+            "commandedAtMs": 1210
+          }
+        ],
+        "off": []
+      },
+      "candidateC": {
+        "on": [],
+        "off": []
+      }
+    },
+    {
+      "file": "audio/conversation-330847.wav",
+      "status": "clean",
+      "durationMs": 14125,
+      "windows": 132,
+      "windowSha256": "579d42329a7f5e6961fe0da184d9379e9ac2c46c2ff93504f42c054cc576bea9",
+      "r4": {
+        "on": [],
+        "off": []
+      },
+      "candidateB": {
+        "on": [],
+        "off": []
+      },
+      "candidateC": {
+        "on": [],
+        "off": []
+      }
+    },
+    {
+      "file": "audio/conversation-334980.wav",
+      "status": "unknown",
+      "durationMs": 21133.0625,
+      "windows": 202,
+      "windowSha256": "28be45af8cb643653b11dbe72bc4cf7e9443b00b12cdfc2666ff19fe1754d2d1",
+      "r4": {
+        "on": [],
+        "off": []
+      },
+      "candidateB": {
+        "on": [],
+        "off": []
+      },
+      "candidateC": {
+        "on": [],
+        "off": []
+      }
+    },
+    {
+      "file": "audio/conversation-338329.wav",
+      "status": "unknown",
+      "durationMs": 11438.875,
+      "windows": 105,
+      "windowSha256": "956d56a4e6b0f4b1b80c19a67dfb15828d3b38d374f8f10861c2e14cec3c5796",
+      "r4": {
+        "on": [],
+        "off": []
+      },
+      "candidateB": {
+        "on": [],
+        "off": []
+      },
+      "candidateC": {
+        "on": [],
+        "off": []
+      }
+    },
+    {
+      "file": "audio/conversation-339990.wav",
+      "status": "unknown",
+      "durationMs": 29000,
+      "windows": 281,
+      "windowSha256": "405b952362174fabff2bfc40d60d1857edbf06043996a2b26057d5a970f70b3f",
+      "r4": {
+        "on": [
+          {
+            "onsetMs": 21790,
+            "offsetMs": 22735,
+            "reason": "rule:dog_bark",
+            "commandedAtMs": 21785
+          }
+        ],
+        "off": [
+          {
+            "onsetMs": 21790,
+            "offsetMs": 22735,
+            "reason": "rule:dog_bark",
+            "commandedAtMs": 21785
+          }
+        ]
+      },
+      "candidateB": {
+        "on": [
+          {
+            "onsetMs": 21790,
+            "offsetMs": 22735,
+            "reason": "rule:dog_bark",
+            "commandedAtMs": 21785
+          }
+        ],
+        "off": [
+          {
+            "onsetMs": 21790,
+            "offsetMs": 22735,
+            "reason": "rule:dog_bark",
+            "commandedAtMs": 21785
+          }
+        ]
+      },
+      "candidateC": {
+        "on": [],
+        "off": []
+      }
+    },
+    {
+      "file": "audio/conversation-340038.wav",
+      "status": "unknown",
+      "durationMs": 13000,
+      "windows": 121,
+      "windowSha256": "5a4dbdba4da33d98c3ba6972e8cca4470e1cdc9984b100a56ac3990b9618a5e6",
+      "r4": {
+        "on": [],
+        "off": []
+      },
+      "candidateB": {
+        "on": [],
+        "off": []
+      },
+      "candidateC": {
+        "on": [],
+        "off": []
+      }
+    },
+    {
+      "file": "audio/conversation-340048.wav",
+      "status": "unknown",
+      "durationMs": 28000,
+      "windows": 271,
+      "windowSha256": "9706ef6ad4c99a1ffddd9dda5e09e85f7654a339b1e83bda6865ea7abe33ce97",
+      "r4": {
+        "on": [
+          {
+            "onsetMs": 7895,
+            "offsetMs": 9950,
+            "reason": "transient",
+            "commandedAtMs": 7890
+          }
+        ],
+        "off": []
+      },
+      "candidateB": {
+        "on": [
+          {
+            "onsetMs": 7895,
+            "offsetMs": 9950,
+            "reason": "transient",
+            "commandedAtMs": 7890
+          }
+        ],
+        "off": []
+      },
+      "candidateC": {
+        "on": [
+          {
+            "onsetMs": 7895,
+            "offsetMs": 9950,
+            "reason": "transient",
+            "commandedAtMs": 7890
+          }
+        ],
+        "off": []
+      }
+    },
+    {
+      "file": "audio/conversation-346960.wav",
+      "status": "unknown",
+      "durationMs": 12258.6875,
+      "windows": 113,
+      "windowSha256": "e5800136adb070bc9395fae3c505ee3c3b3f260f8052514d5e2f88efe7be114e",
+      "r4": {
+        "on": [],
+        "off": []
+      },
+      "candidateB": {
+        "on": [],
+        "off": []
+      },
+      "candidateC": {
+        "on": [],
+        "off": []
+      }
+    },
+    {
+      "file": "audio/conversation-348324.wav",
+      "status": "unknown",
+      "durationMs": 19058,
+      "windows": 181,
+      "windowSha256": "1d5eef3a4992bfd4b7b375ca8ad19edb2e73233e2def1512cdfd3a7683b8e96e",
+      "r4": {
+        "on": [],
+        "off": []
+      },
+      "candidateB": {
+        "on": [],
+        "off": []
+      },
+      "candidateC": {
+        "on": [],
+        "off": []
+      }
+    },
+    {
+      "file": "audio/conversation-378252.wav",
+      "status": "present",
+      "durationMs": 12665.375,
+      "windows": 117,
+      "windowSha256": "56f23d29d699a95491f4c1386d2f5c7f18496a81a87bc7ea9f6070d24ce180ad",
+      "r4": {
+        "on": [
+          {
+            "onsetMs": 7790,
+            "offsetMs": 10035,
+            "reason": "rule:siren",
+            "commandedAtMs": 7785
+          },
+          {
+            "onsetMs": 12090,
+            "offsetMs": 12665.375,
+            "reason": "rule:siren",
+            "commandedAtMs": 12085
+          }
+        ],
+        "off": [
+          {
+            "onsetMs": 7790,
+            "offsetMs": 10035,
+            "reason": "rule:siren",
+            "commandedAtMs": 7785
+          },
+          {
+            "onsetMs": 12090,
+            "offsetMs": 12665.375,
+            "reason": "rule:siren",
+            "commandedAtMs": 12085
+          }
+        ]
+      },
+      "candidateB": {
+        "on": [
+          {
+            "onsetMs": 7790,
+            "offsetMs": 10035,
+            "reason": "rule:siren",
+            "commandedAtMs": 7785
+          },
+          {
+            "onsetMs": 12090,
+            "offsetMs": 12665.375,
+            "reason": "rule:siren",
+            "commandedAtMs": 12085
+          }
+        ],
+        "off": [
+          {
+            "onsetMs": 7790,
+            "offsetMs": 10035,
+            "reason": "rule:siren",
+            "commandedAtMs": 7785
+          },
+          {
+            "onsetMs": 12090,
+            "offsetMs": 12665.375,
+            "reason": "rule:siren",
+            "commandedAtMs": 12085
+          }
+        ]
+      },
+      "candidateC": {
+        "on": [
+          {
+            "onsetMs": 7790,
+            "offsetMs": 10035,
+            "reason": "rule:siren",
+            "commandedAtMs": 7785
+          },
+          {
+            "onsetMs": 12090,
+            "offsetMs": 12665.375,
+            "reason": "rule:siren",
+            "commandedAtMs": 12085
+          }
+        ],
+        "off": [
+          {
+            "onsetMs": 7790,
+            "offsetMs": 10035,
+            "reason": "rule:siren",
+            "commandedAtMs": 7785
+          },
+          {
+            "onsetMs": 12090,
+            "offsetMs": 12665.375,
+            "reason": "rule:siren",
+            "commandedAtMs": 12085
+          }
+        ]
+      }
+    },
+    {
+      "file": "audio/conversation-382575.wav",
+      "status": "unknown",
+      "durationMs": 20532.25,
+      "windows": 196,
+      "windowSha256": "bf9ad2c5e466ba15b6eb3fbcc214533ea2e5fd76707a8b2f1580ed9dd2c71e5e",
+      "r4": {
+        "on": [],
+        "off": []
+      },
+      "candidateB": {
+        "on": [],
+        "off": []
+      },
+      "candidateC": {
+        "on": [],
+        "off": []
+      }
+    },
+    {
+      "file": "audio/conversation-389993.wav",
+      "status": "clean",
+      "durationMs": 28125.5,
+      "windows": 272,
+      "windowSha256": "bb4ed1c6d9939dac20d50a2f30d3dfeed900cf565f9ec22bb6bf1e56a876988b",
+      "r4": {
+        "on": [],
+        "off": []
+      },
+      "candidateB": {
+        "on": [],
+        "off": []
+      },
+      "candidateC": {
+        "on": [],
+        "off": []
+      }
+    }
+  ]
+}

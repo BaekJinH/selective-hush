@@ -1,0 +1,249 @@
+{
+  "sampleRate": 48000,
+  "frame": 512,
+  "hop": 256,
+  "registeredSettings": [
+    -1.2,
+    0,
+    0.9
+  ],
+  "trainSeed": 18112026,
+  "validationSeed": 202611187,
+  "mixedDevelopmentCasesPerClass": 24,
+  "gain": 0.15,
+  "calibration": "Author-held-apart development, overlapping selected/unselected and protected background. Focal classes weighted twice in count of joint target <= -6 dB and background +/-1 dB successes. Prioritize clean-background median >=-1 dB. First 20 ms starts at 1.5 percent peak. No Chrome QA scoring for model selection.",
+  "candidates": [
+    {
+      "backgroundLogitOffset": -1.2,
+      "byClass": {
+        "gunshot": {
+          "backgroundDb": -1.598,
+          "targetDb": -2.2747,
+          "first20msDb": -3.587,
+          "n": 24,
+          "joint": 0
+        },
+        "explosion": {
+          "backgroundDb": -4.0729,
+          "targetDb": -4.841,
+          "first20msDb": -2.7969,
+          "n": 24,
+          "joint": 0
+        },
+        "fragment": {
+          "backgroundDb": -1.1826,
+          "targetDb": -14.0976,
+          "first20msDb": -13.432,
+          "n": 24,
+          "joint": 9
+        },
+        "glass_break": {
+          "backgroundDb": -0.791,
+          "targetDb": -1.878,
+          "first20msDb": -0.5957,
+          "n": 24,
+          "joint": 0
+        },
+        "dog_bark": {
+          "backgroundDb": -0.1856,
+          "targetDb": -0.4615,
+          "first20msDb": -0.3663,
+          "n": 24,
+          "joint": 0
+        },
+        "scream": {
+          "backgroundDb": -0.2566,
+          "targetDb": -1.7281,
+          "first20msDb": -1.4096,
+          "n": 24,
+          "joint": 0
+        },
+        "chewing": {
+          "backgroundDb": -0.8558,
+          "targetDb": -1.4363,
+          "first20msDb": -0.9442,
+          "n": 24,
+          "joint": 0
+        },
+        "siren": {
+          "backgroundDb": -0.4745,
+          "targetDb": -0.3429,
+          "first20msDb": -0.3872,
+          "n": 24,
+          "joint": 0
+        },
+        "baby_cry": {
+          "backgroundDb": -0.2008,
+          "targetDb": -0.623,
+          "first20msDb": -0.2427,
+          "n": 24,
+          "joint": 0
+        },
+        "clean": {
+          "backgroundDb": -0.0636,
+          "n": 24
+        }
+      },
+      "rank": [
+        1,
+        18,
+        -0.0636
+      ]
+    },
+    {
+      "backgroundLogitOffset": 0,
+      "byClass": {
+        "gunshot": {
+          "backgroundDb": -1.3086,
+          "targetDb": -1.9719,
+          "first20msDb": -3.1739,
+          "n": 24,
+          "joint": 0
+        },
+        "explosion": {
+          "backgroundDb": -2.7039,
+          "targetDb": -3.7082,
+          "first20msDb": -1.9739,
+          "n": 24,
+          "joint": 0
+        },
+        "fragment": {
+          "backgroundDb": -0.653,
+          "targetDb": -13.2918,
+          "first20msDb": -12.7205,
+          "n": 24,
+          "joint": 11
+        },
+        "glass_break": {
+          "backgroundDb": -0.4739,
+          "targetDb": -1.6623,
+          "first20msDb": -0.5755,
+          "n": 24,
+          "joint": 3
+        },
+        "dog_bark": {
+          "backgroundDb": -0.1041,
+          "targetDb": -0.3178,
+          "first20msDb": -0.2081,
+          "n": 24,
+          "joint": 0
+        },
+        "scream": {
+          "backgroundDb": -0.135,
+          "targetDb": -1.3053,
+          "first20msDb": -0.875,
+          "n": 24,
+          "joint": 0
+        },
+        "chewing": {
+          "backgroundDb": -0.544,
+          "targetDb": -1.2463,
+          "first20msDb": -0.744,
+          "n": 24,
+          "joint": 0
+        },
+        "siren": {
+          "backgroundDb": -0.2605,
+          "targetDb": -0.2176,
+          "first20msDb": -0.2259,
+          "n": 24,
+          "joint": 0
+        },
+        "baby_cry": {
+          "backgroundDb": -0.1291,
+          "targetDb": -0.4405,
+          "first20msDb": -0.1873,
+          "n": 24,
+          "joint": 0
+        },
+        "clean": {
+          "backgroundDb": -0.0262,
+          "n": 24
+        }
+      },
+      "rank": [
+        1,
+        25,
+        -0.0262
+      ]
+    },
+    {
+      "backgroundLogitOffset": 0.9,
+      "byClass": {
+        "gunshot": {
+          "backgroundDb": -1.0153,
+          "targetDb": -1.6032,
+          "first20msDb": -2.6878,
+          "n": 24,
+          "joint": 0
+        },
+        "explosion": {
+          "backgroundDb": -1.6294,
+          "targetDb": -2.8204,
+          "first20msDb": -1.6323,
+          "n": 24,
+          "joint": 0
+        },
+        "fragment": {
+          "backgroundDb": -0.3787,
+          "targetDb": -12.5401,
+          "first20msDb": -11.4943,
+          "n": 24,
+          "joint": 14
+        },
+        "glass_break": {
+          "backgroundDb": -0.2892,
+          "targetDb": -1.3791,
+          "first20msDb": -0.546,
+          "n": 24,
+          "joint": 4
+        },
+        "dog_bark": {
+          "backgroundDb": -0.06,
+          "targetDb": -0.1847,
+          "first20msDb": -0.1305,
+          "n": 24,
+          "joint": 0
+        },
+        "scream": {
+          "backgroundDb": -0.0791,
+          "targetDb": -0.8176,
+          "first20msDb": -0.4977,
+          "n": 24,
+          "joint": 0
+        },
+        "chewing": {
+          "backgroundDb": -0.3543,
+          "targetDb": -1.0309,
+          "first20msDb": -0.4781,
+          "n": 24,
+          "joint": 0
+        },
+        "siren": {
+          "backgroundDb": -0.1448,
+          "targetDb": -0.1628,
+          "first20msDb": -0.1451,
+          "n": 24,
+          "joint": 0
+        },
+        "baby_cry": {
+          "backgroundDb": -0.0758,
+          "targetDb": -0.3077,
+          "first20msDb": -0.1411,
+          "n": 24,
+          "joint": 0
+        },
+        "clean": {
+          "backgroundDb": -0.012,
+          "n": 24
+        }
+      },
+      "rank": [
+        1,
+        32,
+        -0.012
+      ]
+    }
+  ],
+  "selectedOffset": 0.9
+}

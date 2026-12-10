@@ -1,0 +1,131 @@
+{
+  "method": "Use the same frozen native takes and stem-registration exclusion as the Chrome comparison. Ideal output is the actual dry capture minus (1 - selected level) times each aligned known target. Compare total output error to the error of leaving the recording untouched. Negative indicates closer to the desired output. Includes surviving target, time/phase errors and collateral changes.",
+  "rows": [
+    {
+      "build": "baseline",
+      "scene": "burst",
+      "mode": "reduce",
+      "sourceRegistrationAccepted": false
+    },
+    {
+      "build": "baseline",
+      "scene": "isolated-burst",
+      "mode": "reduce",
+      "sourceRegistrationAccepted": true,
+      "first20IdealErrorVsUntreatedErrorDb": -0.14248730333048418,
+      "activeIdealErrorVsUntreatedErrorDb": -0.4165464892207788
+    },
+    {
+      "build": "baseline",
+      "scene": "artillery",
+      "mode": "reduce",
+      "sourceRegistrationAccepted": true,
+      "first20IdealErrorVsUntreatedErrorDb": -3.8481245592279487,
+      "activeIdealErrorVsUntreatedErrorDb": -0.3979085402693139
+    },
+    {
+      "build": "baseline",
+      "scene": "isolated-cannon",
+      "mode": "reduce",
+      "sourceRegistrationAccepted": true,
+      "first20IdealErrorVsUntreatedErrorDb": -6.701324914647335,
+      "activeIdealErrorVsUntreatedErrorDb": -1.4760490527040373
+    },
+    {
+      "build": "baseline",
+      "scene": "casings",
+      "mode": "reduce",
+      "sourceRegistrationAccepted": true,
+      "first20IdealErrorVsUntreatedErrorDb": -0.0011162947685049432,
+      "activeIdealErrorVsUntreatedErrorDb": -0.2299236501123375
+    },
+    {
+      "build": "candidate",
+      "scene": "burst",
+      "mode": "reduce",
+      "sourceRegistrationAccepted": true,
+      "first20IdealErrorVsUntreatedErrorDb": -0.0002134789968022643,
+      "activeIdealErrorVsUntreatedErrorDb": -0.6428305272476578
+    },
+    {
+      "build": "candidate",
+      "scene": "isolated-burst",
+      "mode": "reduce",
+      "sourceRegistrationAccepted": true,
+      "first20IdealErrorVsUntreatedErrorDb": -63.21236845977644,
+      "activeIdealErrorVsUntreatedErrorDb": -8.07528014991242
+    },
+    {
+      "build": "candidate",
+      "scene": "artillery",
+      "mode": "reduce",
+      "sourceRegistrationAccepted": true,
+      "first20IdealErrorVsUntreatedErrorDb": -12.354167186468095,
+      "activeIdealErrorVsUntreatedErrorDb": 0.2615655857730403
+    },
+    {
+      "build": "candidate",
+      "scene": "isolated-cannon",
+      "mode": "reduce",
+      "sourceRegistrationAccepted": true,
+      "first20IdealErrorVsUntreatedErrorDb": -75.82166750258685,
+      "activeIdealErrorVsUntreatedErrorDb": -19.842645517023453
+    },
+    {
+      "build": "candidate",
+      "scene": "casings",
+      "mode": "reduce",
+      "sourceRegistrationAccepted": true,
+      "first20IdealErrorVsUntreatedErrorDb": -1.8200868609639238e-05,
+      "activeIdealErrorVsUntreatedErrorDb": -0.15952160000425186
+    },
+    {
+      "build": "candidate",
+      "scene": "burst",
+      "mode": "mute",
+      "sourceRegistrationAccepted": true,
+      "first20IdealErrorVsUntreatedErrorDb": -0.0011089233278792762,
+      "activeIdealErrorVsUntreatedErrorDb": -0.7095590832625552
+    },
+    {
+      "build": "candidate",
+      "scene": "isolated-burst",
+      "mode": "mute",
+      "sourceRegistrationAccepted": true,
+      "first20IdealErrorVsUntreatedErrorDb": -63.25218119432985,
+      "activeIdealErrorVsUntreatedErrorDb": -8.428901636290231
+    },
+    {
+      "build": "candidate",
+      "scene": "artillery",
+      "mode": "mute",
+      "sourceRegistrationAccepted": true,
+      "first20IdealErrorVsUntreatedErrorDb": -12.354166912519794,
+      "activeIdealErrorVsUntreatedErrorDb": 0.26156542874514643
+    },
+    {
+      "build": "candidate",
+      "scene": "isolated-cannon",
+      "mode": "mute",
+      "sourceRegistrationAccepted": true,
+      "first20IdealErrorVsUntreatedErrorDb": -75.82164188341294,
+      "activeIdealErrorVsUntreatedErrorDb": -19.84264521494252
+    },
+    {
+      "build": "candidate",
+      "scene": "casings",
+      "mode": "mute",
+      "sourceRegistrationAccepted": true,
+      "first20IdealErrorVsUntreatedErrorDb": -0.00010141892860298925,
+      "activeIdealErrorVsUntreatedErrorDb": -0.0019328173354437985
+    },
+    {
+      "build": "candidate",
+      "scene": "burst",
+      "mode": "gun-only",
+      "sourceRegistrationAccepted": true,
+      "first20IdealErrorVsUntreatedErrorDb": -0.000515658793391061,
+      "activeIdealErrorVsUntreatedErrorDb": 0.06524588182083528
+    }
+  ]
+}

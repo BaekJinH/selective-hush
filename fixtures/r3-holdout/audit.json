@@ -1,0 +1,51 @@
+{
+  "policy": "r3-source-only",
+  "seed": "hush-r3-sealed-1",
+  "positives": 159,
+  "positiveCounts": {
+    "scream": 20,
+    "gunshot": 20,
+    "explosion": 20,
+    "chewing": 20,
+    "dog_bark": 20,
+    "siren": 20,
+    "baby_cry": 19,
+    "glass_break": 20
+  },
+  "priorFreesoundIds": 168,
+  "priorFreesoundUploaders": 160,
+  "priorWavCredits": 204,
+  "negatives": 24,
+  "negativeSourceWorks": 12,
+  "negativeMinutes": 24.0,
+  "minutesByGenre": {
+    "talk": 4.0,
+    "music": 4.0,
+    "vlog": 4.0,
+    "lecture": 4.0,
+    "game": 4.0,
+    "korean-talk": 4.0
+  },
+  "positiveUniqueRecordists": 146,
+  "perClassRecordists": {
+    "scream": 20,
+    "gunshot": 20,
+    "explosion": 20,
+    "chewing": 20,
+    "dog_bark": 20,
+    "siren": 20,
+    "baby_cry": 15,
+    "glass_break": 20
+  },
+  "overlapWithPrior": {
+    "positiveFreesoundIds": [],
+    "positiveRecordists": [],
+    "sourceIdentities": [],
+    "fixtureSha256": [],
+    "devNegativeOriginalSha1": []
+  },
+  "labelsSha256": "aef65156df4138469e2a79b817827e4196e0d9f8d18511ad97f545bfa6940278",
+  "waveManifestSha256": "a27f2faf493423d0235b1b006fbced997dbf485f5573515b14b3be1dda4a5365",
+  "provenanceSha256LF": "992a993fa32b8232c1ac541ed4a34c3ad84117d69a321d451a6b7951c2244051",
+  "note": "Prior test comparisons use published source listings and fixture hashes, with no previous test audio reads. The negative works have distinct metadata, original titles and IDs. Broad genre negatives are weak labels."
+}

@@ -1,0 +1,1291 @@
+{
+  "archiveSha256": "f9149d2f5fad2926a0713dad5a413189a2898f07fe082000419bb47db6d1b262",
+  "caseManifestSha256": "0c61b5bbadde737f83adc7c8454897922ca1d17ebe13c79f007e219b0518f101",
+  "browser": {
+    "protocolVersion": "1.3",
+    "product": "Chrome/157.0.8103.50",
+    "revision": "@049750111b1e5c11565c792b2aeed5541f332bad",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+    "jsVersion": "15.7.112.23"
+  },
+  "algorithmDelaySamples": 3192,
+  "offlineDuringCapture": true,
+  "rows": [
+    {
+      "scene": "rifle-linked",
+      "group": "compound",
+      "mode": "original",
+      "requestedGain": 1,
+      "peak": 0.38256919384002686,
+      "saturatedSampleCount": 0,
+      "referenceCorrelation": 0.9999690770519214,
+      "frames": 384000,
+      "maxAbsWetDry": 0.0,
+      "tapFile": "work\\context-chrome\\capture\\contextv4\\original-rifle-linked-1.npz",
+      "tapSha256": "72eb20d464cc128aa866b510c2fb9e331d536ecaf42ead283accd5e0ed1574f7",
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "dryReferenceBandCorrelation": {
+        "below2k": 0.9999997906850726,
+        "2to8k": 0.999999577255662,
+        "above8k": 0.9994808420083118
+      },
+      "bandCorrelationMap": "time-varying-dry-offset",
+      "targetActiveProjectionDb": {
+        "body": 0.0,
+        "debris": 0.0,
+        "blast": 0.0,
+        "independentBlast": null,
+        "speech": 0.0,
+        "music": 0.0,
+        "combinedTarget": 0.0
+      },
+      "residualVsBedDb": -41.05801810517359,
+      "bandError": {
+        "below2k": {
+          "errorDbfs": -240.0,
+          "changeVsDryErrorDb": null,
+          "debrisProjectionDb": 0.0
+        },
+        "2to8k": {
+          "errorDbfs": -240.0,
+          "changeVsDryErrorDb": null,
+          "debrisProjectionDb": 0.0
+        },
+        "above8k": {
+          "errorDbfs": -240.0,
+          "changeVsDryErrorDb": null,
+          "debrisProjectionDb": 0.0
+        }
+      }
+    },
+    {
+      "scene": "rifle-linked-without-report",
+      "group": "counterfactual",
+      "mode": "original",
+      "requestedGain": 1,
+      "peak": 0.3660951256752014,
+      "saturatedSampleCount": 0,
+      "referenceCorrelation": 0.9999739295234582,
+      "frames": 384000,
+      "maxAbsWetDry": 0.0,
+      "tapFile": "work\\context-chrome\\capture\\contextv4\\original-rifle-linked-without-report-1.npz",
+      "tapSha256": "8f720ecb57b622c75bf368d9f3171bcb491087f1038406589e8ba79519ee871b",
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "dryReferenceBandCorrelation": {
+        "below2k": 0.9999998609168297,
+        "2to8k": 0.9999998685453494,
+        "above8k": 0.9992784988055837
+      },
+      "bandCorrelationMap": "constant-dry-offset",
+      "projectionDb": 0.0,
+      "sourceProjectionDb": {
+        "body": null,
+        "debris": 0.0,
+        "blast": 0.0,
+        "independentBlast": null,
+        "speech": 0.0,
+        "music": 0.0
+      },
+      "audibleFrames": 800,
+      "over3Db": 0,
+      "dropOver20Db": 0
+    },
+    {
+      "scene": "burst-and-independent",
+      "group": "compound",
+      "mode": "original",
+      "requestedGain": 1,
+      "peak": 0.3837963938713074,
+      "saturatedSampleCount": 0,
+      "referenceCorrelation": 0.9999733661989135,
+      "frames": 384000,
+      "maxAbsWetDry": 0.0,
+      "tapFile": "work\\context-chrome\\capture\\contextv4\\original-burst-and-independent-1.npz",
+      "tapSha256": "fe44cc2d8186fe3c0f3c66af838a590a0fbfe25922940f5b95498b3e03d40a74",
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "dryReferenceBandCorrelation": {
+        "below2k": 0.9999994420188693,
+        "2to8k": 0.9999549897578816,
+        "above8k": 0.9989951552370808
+      },
+      "bandCorrelationMap": "time-varying-dry-offset",
+      "targetActiveProjectionDb": {
+        "body": 0.0,
+        "debris": 0.0,
+        "blast": 0.0,
+        "independentBlast": null,
+        "speech": 0.0,
+        "music": 0.0,
+        "combinedTarget": 0.0
+      },
+      "residualVsBedDb": -38.60155349414362,
+      "bandError": {
+        "below2k": {
+          "errorDbfs": -240.0,
+          "changeVsDryErrorDb": null,
+          "debrisProjectionDb": 0.0
+        },
+        "2to8k": {
+          "errorDbfs": -240.0,
+          "changeVsDryErrorDb": null,
+          "debrisProjectionDb": 0.0
+        },
+        "above8k": {
+          "errorDbfs": -240.0,
+          "changeVsDryErrorDb": null,
+          "debrisProjectionDb": 0.0
+        }
+      },
+      "independentEventProjectionDb": {
+        "body": null,
+        "debris": null,
+        "blast": null,
+        "independentBlast": 0.0,
+        "speech": 0.0,
+        "music": 0.0
+      }
+    },
+    {
+      "scene": "burst-and-independent-without-report",
+      "group": "counterfactual",
+      "mode": "original",
+      "requestedGain": 1,
+      "peak": 0.29105427861213684,
+      "saturatedSampleCount": 0,
+      "referenceCorrelation": 0.9999507775989027,
+      "frames": 384000,
+      "maxAbsWetDry": 0.0,
+      "tapFile": "work\\context-chrome\\capture\\contextv4\\original-burst-and-independent-without-report-1.npz",
+      "tapSha256": "3f5cfe083663054da42805fff76aa12356af224a4467451c156102ce28faa477",
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "dryReferenceBandCorrelation": {
+        "below2k": 0.9999998422217837,
+        "2to8k": 0.9999969100315351,
+        "above8k": 0.9986386662982335
+      },
+      "bandCorrelationMap": "time-varying-dry-offset",
+      "projectionDb": 0.0,
+      "sourceProjectionDb": {
+        "body": null,
+        "debris": 0.0,
+        "blast": 0.0,
+        "independentBlast": 0.0,
+        "speech": 0.0,
+        "music": 0.0
+      },
+      "audibleFrames": 800,
+      "over3Db": 0,
+      "dropOver20Db": 0
+    },
+    {
+      "scene": "only-body",
+      "group": "control",
+      "mode": "original",
+      "requestedGain": 1,
+      "peak": 0.14258438348770142,
+      "saturatedSampleCount": 0,
+      "referenceCorrelation": 0.9999999896383824,
+      "frames": 384000,
+      "maxAbsWetDry": 0.0,
+      "tapFile": "work\\context-chrome\\capture\\contextv4\\original-only-body-1.npz",
+      "tapSha256": "bff12868d187adbb7552674c60e0108b28522413e4030f32ea845422b9411960",
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "dryReferenceBandCorrelation": {
+        "below2k": 0.999999996983852,
+        "2to8k": 0.9999999935214002,
+        "above8k": 0.9999999609884425
+      },
+      "bandCorrelationMap": "constant-dry-offset",
+      "projectionDb": 0.0,
+      "sourceProjectionDb": {
+        "body": 0.0
+      },
+      "audibleFrames": 166,
+      "over3Db": 0,
+      "dropOver20Db": 0
+    },
+    {
+      "scene": "only-debris",
+      "group": "control",
+      "mode": "original",
+      "requestedGain": 1,
+      "peak": 0.06594258546829224,
+      "saturatedSampleCount": 0,
+      "referenceCorrelation": 0.9999999872346271,
+      "frames": 384000,
+      "maxAbsWetDry": 0.0,
+      "tapFile": "work\\context-chrome\\capture\\contextv4\\original-only-debris-1.npz",
+      "tapSha256": "bec541a6eb8f5be76103b068f4bb89c988cccd7cee3f1d49d7e39642ee6f3847",
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "dryReferenceBandCorrelation": {
+        "below2k": 0.9999998707451232,
+        "2to8k": 0.9999999986971945,
+        "above8k": 0.9999999795451973
+      },
+      "bandCorrelationMap": "constant-dry-offset",
+      "projectionDb": 0.0,
+      "sourceProjectionDb": {
+        "debris": 0.0
+      },
+      "audibleFrames": 128,
+      "over3Db": 0,
+      "dropOver20Db": 0
+    },
+    {
+      "scene": "only-speech",
+      "group": "control",
+      "mode": "original",
+      "requestedGain": 1,
+      "peak": 0.35252225399017334,
+      "saturatedSampleCount": 0,
+      "referenceCorrelation": 0.9999831762097925,
+      "frames": 384000,
+      "maxAbsWetDry": 0.0,
+      "tapFile": "work\\context-chrome\\capture\\contextv4\\original-only-speech-1.npz",
+      "tapSha256": "0d95ce1d029e3dff57befaaef41e68f5c1e1cd6b87558b341877e82eaaffc555",
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "dryReferenceBandCorrelation": {
+        "below2k": 0.9999890523630675,
+        "2to8k": 0.999904343559475,
+        "above8k": 0.9983148938075683
+      },
+      "bandCorrelationMap": "constant-dry-offset",
+      "projectionDb": 0.0,
+      "sourceProjectionDb": {
+        "speech": 0.0
+      },
+      "audibleFrames": 509,
+      "over3Db": 0,
+      "dropOver20Db": 0
+    },
+    {
+      "scene": "only-music",
+      "group": "control",
+      "mode": "original",
+      "requestedGain": 1,
+      "peak": 0.06881849467754364,
+      "saturatedSampleCount": 0,
+      "referenceCorrelation": 0.9978416124372717,
+      "frames": 384000,
+      "maxAbsWetDry": 0.0,
+      "tapFile": "work\\context-chrome\\capture\\contextv4\\original-only-music-1.npz",
+      "tapSha256": "716cdc646316311f46b488e29f2c8a511ac5deca1a2487b79cc78318c031973a",
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "dryReferenceBandCorrelation": {
+        "below2k": 0.9997331767606452,
+        "2to8k": 0.9811659831433429,
+        "above8k": 0.6737421881315733
+      },
+      "bandCorrelationMap": "constant-dry-offset",
+      "projectionDb": 0.0,
+      "sourceProjectionDb": {
+        "music": 0.0
+      },
+      "audibleFrames": 783,
+      "over3Db": 0,
+      "dropOver20Db": 0
+    },
+    {
+      "scene": "only-unrelated-explosion",
+      "group": "control",
+      "mode": "original",
+      "requestedGain": 1,
+      "peak": 0.28102508187294006,
+      "saturatedSampleCount": 0,
+      "referenceCorrelation": 0.9999999871903021,
+      "frames": 384000,
+      "maxAbsWetDry": 0.0,
+      "tapFile": "work\\context-chrome\\capture\\contextv4\\original-only-unrelated-explosion-1.npz",
+      "tapSha256": "404bdc1e2018422e4738fd7b723f1d6cf265c75574b9a3d00c94d86fbcfa4312",
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "dryReferenceBandCorrelation": {
+        "below2k": 0.9999999928036329,
+        "2to8k": 0.9999999729299117,
+        "above8k": 0.9999989039430904
+      },
+      "bandCorrelationMap": "constant-dry-offset",
+      "projectionDb": 0.0,
+      "sourceProjectionDb": {
+        "independentBlast": 0.0
+      },
+      "audibleFrames": 177,
+      "over3Db": 0,
+      "dropOver20Db": 0
+    },
+    {
+      "scene": "rifle-linked",
+      "group": "compound",
+      "mode": "reduce",
+      "requestedGain": 0.15,
+      "peak": 0.36875125765800476,
+      "saturatedSampleCount": 0,
+      "referenceCorrelation": 0.9999595811274063,
+      "frames": 384000,
+      "maxAbsWetDry": 0.12432898581027985,
+      "tapFile": "work\\context-chrome\\capture\\contextv4\\reduce-rifle-linked-1.npz",
+      "tapSha256": "4a52de57911c8e82ff434a7cd9e5d2221d02df9b747d5d929eabd6e478081721",
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "dryReferenceBandCorrelation": {
+        "below2k": 0.9999999985250643,
+        "2to8k": 0.9999999972434462,
+        "above8k": 0.9993168268698259
+      },
+      "bandCorrelationMap": "constant-dry-offset",
+      "targetActiveProjectionDb": {
+        "body": -2.7582646452889743,
+        "debris": -2.513401548069987,
+        "blast": -1.077715478821578,
+        "independentBlast": null,
+        "speech": -1.1231298386544484,
+        "music": -1.1915949075033063,
+        "combinedTarget": -2.3380644383452602
+      },
+      "residualVsBedDb": -12.38721110990107,
+      "bandError": {
+        "below2k": {
+          "errorDbfs": -34.70264678818491,
+          "changeVsDryErrorDb": -1.9332719901605646,
+          "debrisProjectionDb": 1.3941867907582692
+        },
+        "2to8k": {
+          "errorDbfs": -38.64833494820792,
+          "changeVsDryErrorDb": -2.7486906486949216,
+          "debrisProjectionDb": -2.514089151378055
+        },
+        "above8k": {
+          "errorDbfs": -42.35941505943237,
+          "changeVsDryErrorDb": -3.041012839543162,
+          "debrisProjectionDb": -2.5161884945719493
+        }
+      },
+      "reduceGate": {
+        "targetAtLeast6Db": false,
+        "debrisAtLeast6Db": false,
+        "debrisAbove8kAtLeast6Db": false,
+        "speechAndMusicWithin1Db": false
+      }
+    },
+    {
+      "scene": "rifle-linked-without-report",
+      "group": "counterfactual",
+      "mode": "reduce",
+      "requestedGain": 0.15,
+      "peak": 0.36742472648620605,
+      "saturatedSampleCount": 0,
+      "referenceCorrelation": 0.9999413145453898,
+      "frames": 384000,
+      "maxAbsWetDry": 0.07230272889137268,
+      "tapFile": "work\\context-chrome\\capture\\contextv4\\reduce-rifle-linked-without-report-1.npz",
+      "tapSha256": "cebbb69351eeecd85e4926c121bc81540d1ecf088aedac4f38e8e41a289aa46a",
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "dryReferenceBandCorrelation": {
+        "below2k": 0.9999999984406314,
+        "2to8k": 0.9999999973093122,
+        "above8k": 0.9983702590955722
+      },
+      "bandCorrelationMap": "constant-dry-offset",
+      "projectionDb": -0.7741805291864235,
+      "sourceProjectionDb": {
+        "body": null,
+        "debris": -0.8543898062998861,
+        "blast": -2.3127804744610536,
+        "independentBlast": null,
+        "speech": -0.5921662273655756,
+        "music": -0.37941006704418995
+      },
+      "audibleFrames": 800,
+      "over3Db": 21,
+      "dropOver20Db": 0,
+      "preservationWithin1Db": false
+    },
+    {
+      "scene": "burst-and-independent",
+      "group": "compound",
+      "mode": "reduce",
+      "requestedGain": 0.15,
+      "peak": 0.3656992018222809,
+      "saturatedSampleCount": 0,
+      "referenceCorrelation": 0.9999658865805315,
+      "frames": 384000,
+      "maxAbsWetDry": 0.13566361740231514,
+      "tapFile": "work\\context-chrome\\capture\\contextv4\\reduce-burst-and-independent-1.npz",
+      "tapSha256": "7eeea2726aa7ddea9bd1409cbdeaecd8e7dd35d8b21fc3580c4b079a365cbbeb",
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "dryReferenceBandCorrelation": {
+        "below2k": 0.9999999983679686,
+        "2to8k": 0.9999999970265193,
+        "above8k": 0.9985895163230138
+      },
+      "bandCorrelationMap": "constant-dry-offset",
+      "targetActiveProjectionDb": {
+        "body": -0.36421458011207875,
+        "debris": -0.43566359479938593,
+        "blast": -0.5627317322993637,
+        "independentBlast": null,
+        "speech": -0.11218480459377565,
+        "music": -0.21176640720262377,
+        "combinedTarget": -0.4036553376071999
+      },
+      "residualVsBedDb": -26.15869237207157,
+      "bandError": {
+        "below2k": {
+          "errorDbfs": -28.045844092864797,
+          "changeVsDryErrorDb": -0.4639638353983565,
+          "debrisProjectionDb": -1.073999736959501
+        },
+        "2to8k": {
+          "errorDbfs": -41.60232576718243,
+          "changeVsDryErrorDb": -0.5174648198648731,
+          "debrisProjectionDb": -0.43500396769914546
+        },
+        "above8k": {
+          "errorDbfs": -40.67967890674689,
+          "changeVsDryErrorDb": -0.5049804398394188,
+          "debrisProjectionDb": -0.4344780142099047
+        }
+      },
+      "independentEventProjectionDb": {
+        "body": null,
+        "debris": null,
+        "blast": null,
+        "independentBlast": -1.1622560520350456,
+        "speech": -0.42978207283510844,
+        "music": -0.2777630907361466
+      },
+      "reduceGate": {
+        "targetAtLeast6Db": false,
+        "debrisAtLeast6Db": false,
+        "debrisAbove8kAtLeast6Db": false,
+        "speechAndMusicWithin1Db": true,
+        "independentExplosionWithin1Db": false
+      }
+    },
+    {
+      "scene": "burst-and-independent-without-report",
+      "group": "counterfactual",
+      "mode": "reduce",
+      "requestedGain": 0.15,
+      "peak": 0.26007509231567383,
+      "saturatedSampleCount": 0,
+      "referenceCorrelation": 0.9999489234571869,
+      "frames": 384000,
+      "maxAbsWetDry": 0.12091308832168579,
+      "tapFile": "work\\context-chrome\\capture\\contextv4\\reduce-burst-and-independent-without-report-1.npz",
+      "tapSha256": "3ebc7ef02dc339c68634873cd5cd4cbfc3916bb1d7e1542c27c8b8c59f2412d3",
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "dryReferenceBandCorrelation": {
+        "below2k": 0.9999999981914612,
+        "2to8k": 0.9999999970221655,
+        "above8k": 0.9985783491025355
+      },
+      "bandCorrelationMap": "constant-dry-offset",
+      "projectionDb": -0.5730513769276795,
+      "sourceProjectionDb": {
+        "body": null,
+        "debris": -0.38876491381583117,
+        "blast": -1.200356401998496,
+        "independentBlast": -1.2207124817664186,
+        "speech": -0.3211338839939626,
+        "music": -0.40420999465133434
+      },
+      "audibleFrames": 800,
+      "over3Db": 17,
+      "dropOver20Db": 0,
+      "preservationWithin1Db": false
+    },
+    {
+      "scene": "only-body",
+      "group": "control",
+      "mode": "reduce",
+      "requestedGain": 0.15,
+      "peak": 0.10666990280151367,
+      "saturatedSampleCount": 0,
+      "referenceCorrelation": 0.9999999929659049,
+      "frames": 384000,
+      "maxAbsWetDry": 0.11564203724265099,
+      "tapFile": "work\\context-chrome\\capture\\contextv4\\reduce-only-body-1.npz",
+      "tapSha256": "1fe936ed36cfd89c7a8d0c022b836d50b776cfc810866be2c04f719f63aff248",
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "dryReferenceBandCorrelation": {
+        "below2k": 0.9999999987933212,
+        "2to8k": 0.9999999972179502,
+        "above8k": 0.9999999704887318
+      },
+      "bandCorrelationMap": "constant-dry-offset",
+      "projectionDb": -10.562778320546887,
+      "sourceProjectionDb": {
+        "body": -10.562757590204757
+      },
+      "audibleFrames": 166,
+      "over3Db": 120,
+      "dropOver20Db": 0
+    },
+    {
+      "scene": "only-debris",
+      "group": "control",
+      "mode": "reduce",
+      "requestedGain": 0.15,
+      "peak": 0.06627028435468674,
+      "saturatedSampleCount": 0,
+      "referenceCorrelation": 0.9999999879278193,
+      "frames": 384000,
+      "maxAbsWetDry": 0.0011136019602417946,
+      "tapFile": "work\\context-chrome\\capture\\contextv4\\reduce-only-debris-1.npz",
+      "tapSha256": "3054a5ae26c06683a715d4348717f3b5463c7c1a2c0a8e2f96ee80324a86ebc3",
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "dryReferenceBandCorrelation": {
+        "below2k": 0.9999998715223573,
+        "2to8k": 0.999999999523434,
+        "above8k": 0.9999999801497974
+      },
+      "bandCorrelationMap": "constant-dry-offset",
+      "projectionDb": -0.014212935886149376,
+      "sourceProjectionDb": {
+        "debris": -0.014212945898243803
+      },
+      "audibleFrames": 128,
+      "over3Db": 0,
+      "dropOver20Db": 0,
+      "preservationWithin1Db": true
+    },
+    {
+      "scene": "only-speech",
+      "group": "control",
+      "mode": "reduce",
+      "requestedGain": 0.15,
+      "peak": 0.3524993658065796,
+      "saturatedSampleCount": 0,
+      "referenceCorrelation": 0.9999999923227496,
+      "frames": 384000,
+      "maxAbsWetDry": 0.005455955862998962,
+      "tapFile": "work\\context-chrome\\capture\\contextv4\\reduce-only-speech-1.npz",
+      "tapSha256": "aab2023a55e9f00781c68b0c5e8a0fb43949eca2d82c26f87b6ba555776bd812",
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "dryReferenceBandCorrelation": {
+        "below2k": 0.9999999982914728,
+        "2to8k": 0.999999998406482,
+        "above8k": 0.9999382134617502
+      },
+      "bandCorrelationMap": "constant-dry-offset",
+      "projectionDb": -0.021910944957642748,
+      "sourceProjectionDb": {
+        "speech": -0.021910806832720325
+      },
+      "audibleFrames": 509,
+      "over3Db": 0,
+      "dropOver20Db": 0,
+      "preservationWithin1Db": true
+    },
+    {
+      "scene": "only-music",
+      "group": "control",
+      "mode": "reduce",
+      "requestedGain": 0.15,
+      "peak": 0.06693661212921143,
+      "saturatedSampleCount": 0,
+      "referenceCorrelation": 0.9997735516498069,
+      "frames": 384000,
+      "maxAbsWetDry": 0.007788218557834625,
+      "tapFile": "work\\context-chrome\\capture\\contextv4\\reduce-only-music-1.npz",
+      "tapSha256": "b62871932c90f7a162c189293ee14f2342a39b8a6626d37e2616e55a61661d76",
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "dryReferenceBandCorrelation": {
+        "below2k": 0.9999999982878648,
+        "2to8k": 0.9999999976586559,
+        "above8k": 0.9542069040828371
+      },
+      "bandCorrelationMap": "constant-dry-offset",
+      "projectionDb": -0.22200035084046033,
+      "sourceProjectionDb": {
+        "music": -0.22198736562391125
+      },
+      "audibleFrames": 783,
+      "over3Db": 0,
+      "dropOver20Db": 0,
+      "preservationWithin1Db": true
+    },
+    {
+      "scene": "only-unrelated-explosion",
+      "group": "control",
+      "mode": "reduce",
+      "requestedGain": 0.15,
+      "peak": 0.18842710554599762,
+      "saturatedSampleCount": 0,
+      "referenceCorrelation": 0.9999999941711492,
+      "frames": 384000,
+      "maxAbsWetDry": 0.16910146176815033,
+      "tapFile": "work\\context-chrome\\capture\\contextv4\\reduce-only-unrelated-explosion-1.npz",
+      "tapSha256": "28983f6aa017503c4f832cbec44b291f9b5bcec4bb500494a747bc133d788338",
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "dryReferenceBandCorrelation": {
+        "below2k": 0.9999999992040236,
+        "2to8k": 0.9999999974603961,
+        "above8k": 0.9999988275375261
+      },
+      "bandCorrelationMap": "constant-dry-offset",
+      "projectionDb": -3.201176378400339,
+      "sourceProjectionDb": {
+        "independentBlast": -3.20117935258448
+      },
+      "audibleFrames": 177,
+      "over3Db": 24,
+      "dropOver20Db": 0,
+      "preservationWithin1Db": false
+    },
+    {
+      "scene": "rifle-linked",
+      "group": "compound",
+      "mode": "mute",
+      "requestedGain": 0,
+      "peak": 0.3659308850765228,
+      "saturatedSampleCount": 0,
+      "referenceCorrelation": 0.9999595811274063,
+      "frames": 384000,
+      "maxAbsWetDry": 0.1506556123495102,
+      "tapFile": "work\\context-chrome\\capture\\contextv4\\mute-rifle-linked-1.npz",
+      "tapSha256": "f3fc8b046685e6c8f8129e1c108e7c0aee179e5a0cbcf54ace8ecd34bc0d2776",
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "dryReferenceBandCorrelation": {
+        "below2k": 0.9999999985250643,
+        "2to8k": 0.9999999972434462,
+        "above8k": 0.9993168268698259
+      },
+      "bandCorrelationMap": "constant-dry-offset",
+      "targetActiveProjectionDb": {
+        "body": -3.3666414112118845,
+        "debris": -3.332651155611155,
+        "blast": -1.4249568065161173,
+        "independentBlast": null,
+        "speech": -1.6400820975505654,
+        "music": -1.4835073515304031,
+        "combinedTarget": -2.8970644398065595
+      },
+      "residualVsBedDb": -10.116882795342203,
+      "bandError": {
+        "below2k": {
+          "errorDbfs": -33.20879654692637,
+          "changeVsDryErrorDb": -1.8510432346161712,
+          "debrisProjectionDb": 2.4018078943213244
+        },
+        "2to8k": {
+          "errorDbfs": -37.237553524817,
+          "changeVsDryErrorDb": -2.7495307110181546,
+          "debrisProjectionDb": -3.3293890733429174
+        },
+        "above8k": {
+          "errorDbfs": -40.99348237780555,
+          "changeVsDryErrorDb": -3.08670164363049,
+          "debrisProjectionDb": -3.3396138761872303
+        }
+      }
+    },
+    {
+      "scene": "rifle-linked-without-report",
+      "group": "counterfactual",
+      "mode": "mute",
+      "requestedGain": 0,
+      "peak": 0.36723268032073975,
+      "saturatedSampleCount": 0,
+      "referenceCorrelation": 0.9999413145453898,
+      "frames": 384000,
+      "maxAbsWetDry": 0.07703667134046555,
+      "tapFile": "work\\context-chrome\\capture\\contextv4\\mute-rifle-linked-without-report-1.npz",
+      "tapSha256": "f67123965bcad2c0e9c9b753330d69efd93018502dd52ff64049125bf4283923",
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "dryReferenceBandCorrelation": {
+        "below2k": 0.9999999984406314,
+        "2to8k": 0.9999999973093122,
+        "above8k": 0.9983702590955722
+      },
+      "bandCorrelationMap": "constant-dry-offset",
+      "projectionDb": -0.862095181530465,
+      "sourceProjectionDb": {
+        "body": null,
+        "debris": -1.0571875192914708,
+        "blast": -2.715955888085281,
+        "independentBlast": null,
+        "speech": -0.6310231833583231,
+        "music": -0.4085090650589252
+      },
+      "audibleFrames": 800,
+      "over3Db": 28,
+      "dropOver20Db": 0,
+      "preservationWithin1Db": false
+    },
+    {
+      "scene": "burst-and-independent",
+      "group": "compound",
+      "mode": "mute",
+      "requestedGain": 0,
+      "peak": 0.3632465600967407,
+      "saturatedSampleCount": 0,
+      "referenceCorrelation": 0.9999658726975099,
+      "frames": 384000,
+      "maxAbsWetDry": 0.1596042551100254,
+      "tapFile": "work\\context-chrome\\capture\\contextv4\\mute-burst-and-independent-1.npz",
+      "tapSha256": "d4406828798e7ea0ded8e75918976e124b591a625724adb7ab3f18802de573b1",
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "dryReferenceBandCorrelation": {
+        "below2k": 0.999999993811706,
+        "2to8k": 0.9999997829854813,
+        "above8k": 0.9985894330582656
+      },
+      "bandCorrelationMap": "time-varying-dry-offset",
+      "targetActiveProjectionDb": {
+        "body": -0.4301036044292168,
+        "debris": -0.5148661672766147,
+        "blast": -0.665935489275743,
+        "independentBlast": null,
+        "speech": -0.13213341365760609,
+        "music": -0.24967883884379244,
+        "combinedTarget": -0.4768775428276956
+      },
+      "residualVsBedDb": -24.819294911244437,
+      "bandError": {
+        "below2k": {
+          "errorDbfs": -26.634222824648432,
+          "changeVsDryErrorDb": -0.46396384510532807,
+          "debrisProjectionDb": -1.2781242411493254
+        },
+        "2to8k": {
+          "errorDbfs": -40.19070425871263,
+          "changeVsDryErrorDb": -0.5174647981339227,
+          "debrisProjectionDb": -0.5140830359588491
+        },
+        "above8k": {
+          "errorDbfs": -39.26805751709131,
+          "changeVsDryErrorDb": -0.5049804434467365,
+          "debrisProjectionDb": -0.51345860700883
+        }
+      },
+      "independentEventProjectionDb": {
+        "body": null,
+        "debris": null,
+        "blast": null,
+        "independentBlast": -1.3845356660463117,
+        "speech": -0.507883786980901,
+        "music": -0.3277156096040795
+      }
+    },
+    {
+      "scene": "burst-and-independent-without-report",
+      "group": "counterfactual",
+      "mode": "mute",
+      "requestedGain": 0,
+      "peak": 0.26160934567451477,
+      "saturatedSampleCount": 0,
+      "referenceCorrelation": 0.999949955660589,
+      "frames": 384000,
+      "maxAbsWetDry": 0.14136530831456184,
+      "tapFile": "work\\context-chrome\\capture\\contextv4\\mute-burst-and-independent-without-report-1.npz",
+      "tapSha256": "df48b7f27406fada262cefa5f3abb81cfd121e799238c3c306934cdf83346fe9",
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "dryReferenceBandCorrelation": {
+        "below2k": 0.9999999963495891,
+        "2to8k": 0.9999999948897986,
+        "above8k": 0.9986070753657498
+      },
+      "bandCorrelationMap": "constant-dry-offset",
+      "projectionDb": -0.6777664497117153,
+      "sourceProjectionDb": {
+        "body": null,
+        "debris": -0.4604658902413621,
+        "blast": -1.431584780236446,
+        "independentBlast": -1.4508614718024662,
+        "speech": -0.378939511639056,
+        "music": -0.47750238049105614
+      },
+      "audibleFrames": 800,
+      "over3Db": 18,
+      "dropOver20Db": 0,
+      "preservationWithin1Db": false
+    },
+    {
+      "scene": "only-body",
+      "group": "control",
+      "mode": "mute",
+      "requestedGain": 0,
+      "peak": 0.10435955226421356,
+      "saturatedSampleCount": 0,
+      "referenceCorrelation": 0.9999999901173346,
+      "frames": 384000,
+      "maxAbsWetDry": 0.13516167178750038,
+      "tapFile": "work\\context-chrome\\capture\\contextv4\\mute-only-body-1.npz",
+      "tapSha256": "4070e2edf3b572272a6da5ef0f6b0a1d0bb784266fe3249019c23ce240543585",
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "dryReferenceBandCorrelation": {
+        "below2k": 0.9999999972101938,
+        "2to8k": 0.9999999938644637,
+        "above8k": 0.9999999621176839
+      },
+      "bandCorrelationMap": "constant-dry-offset",
+      "projectionDb": -15.763382659003952,
+      "sourceProjectionDb": {
+        "body": -15.763356094809787
+      },
+      "audibleFrames": 166,
+      "over3Db": 121,
+      "dropOver20Db": 83
+    },
+    {
+      "scene": "only-debris",
+      "group": "control",
+      "mode": "mute",
+      "requestedGain": 0,
+      "peak": 0.06851252913475037,
+      "saturatedSampleCount": 0,
+      "referenceCorrelation": 0.9999999872970624,
+      "frames": 384000,
+      "maxAbsWetDry": 0.0014185523614287376,
+      "tapFile": "work\\context-chrome\\capture\\contextv4\\mute-only-debris-1.npz",
+      "tapSha256": "1b881b1dbeb4c3f4deda61871172330126935a62ab9e733692332ca439cd1590",
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "dryReferenceBandCorrelation": {
+        "below2k": 0.9999998701534735,
+        "2to8k": 0.9999999987341721,
+        "above8k": 0.9999999796262373
+      },
+      "bandCorrelationMap": "constant-dry-offset",
+      "projectionDb": -0.015990468532927026,
+      "sourceProjectionDb": {
+        "debris": -0.015990506752455797
+      },
+      "audibleFrames": 128,
+      "over3Db": 0,
+      "dropOver20Db": 0,
+      "preservationWithin1Db": true
+    },
+    {
+      "scene": "only-speech",
+      "group": "control",
+      "mode": "mute",
+      "requestedGain": 0,
+      "peak": 0.35258257389068604,
+      "saturatedSampleCount": 0,
+      "referenceCorrelation": 0.9999999888976125,
+      "frames": 384000,
+      "maxAbsWetDry": 0.006407067179679871,
+      "tapFile": "work\\context-chrome\\capture\\contextv4\\mute-only-speech-1.npz",
+      "tapSha256": "0300d8a98b390f8f42466568c0866c1cd97f55ef6380214cc8a768b17759f9ae",
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "dryReferenceBandCorrelation": {
+        "below2k": 0.9999999947036504,
+        "2to8k": 0.999999995055895,
+        "above8k": 0.9999394624191145
+      },
+      "bandCorrelationMap": "constant-dry-offset",
+      "projectionDb": -0.02571179160057814,
+      "sourceProjectionDb": {
+        "speech": -0.025711492100650386
+      },
+      "audibleFrames": 509,
+      "over3Db": 0,
+      "dropOver20Db": 0,
+      "preservationWithin1Db": true
+    },
+    {
+      "scene": "only-music",
+      "group": "control",
+      "mode": "mute",
+      "requestedGain": 0,
+      "peak": 0.06652136892080307,
+      "saturatedSampleCount": 0,
+      "referenceCorrelation": 0.9997782188732918,
+      "frames": 384000,
+      "maxAbsWetDry": 0.009746894240379333,
+      "tapFile": "work\\context-chrome\\capture\\contextv4\\mute-only-music-1.npz",
+      "tapSha256": "1a694c16e792632b01bb12cbe6e40505560d5e4cb460bdfd40f35c1c0ef09acb",
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "dryReferenceBandCorrelation": {
+        "below2k": 0.9999999968050959,
+        "2to8k": 0.9999999944618022,
+        "above8k": 0.9550904433775449
+      },
+      "bandCorrelationMap": "constant-dry-offset",
+      "projectionDb": -0.251480873655655,
+      "sourceProjectionDb": {
+        "music": -0.25146742446481846
+      },
+      "audibleFrames": 783,
+      "over3Db": 0,
+      "dropOver20Db": 0,
+      "preservationWithin1Db": true
+    },
+    {
+      "scene": "only-unrelated-explosion",
+      "group": "control",
+      "mode": "mute",
+      "requestedGain": 0,
+      "peak": 0.19182603061199188,
+      "saturatedSampleCount": 0,
+      "referenceCorrelation": 0.9999999933888837,
+      "frames": 384000,
+      "maxAbsWetDry": 0.19896383956074715,
+      "tapFile": "work\\context-chrome\\capture\\contextv4\\mute-only-unrelated-explosion-1.npz",
+      "tapSha256": "de1b3fd0ca2de289e84dd489258f585c506c680069f403d25a1a22f3730d74c5",
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "dryReferenceBandCorrelation": {
+        "below2k": 0.9999999985052492,
+        "2to8k": 0.9999999940634801,
+        "above8k": 0.9999988400786269
+      },
+      "bandCorrelationMap": "constant-dry-offset",
+      "projectionDb": -3.714395968530209,
+      "sourceProjectionDb": {
+        "independentBlast": -3.714401026208508
+      },
+      "audibleFrames": 177,
+      "over3Db": 24,
+      "dropOver20Db": 0,
+      "preservationWithin1Db": false
+    },
+    {
+      "scene": "rifle-linked",
+      "group": "compound",
+      "mode": "boost",
+      "requestedGain": 2,
+      "peak": 0.4732510447502136,
+      "saturatedSampleCount": 0,
+      "referenceCorrelation": 0.999960413070543,
+      "frames": 384000,
+      "maxAbsWetDry": 0.15307193994522095,
+      "tapFile": "work\\context-chrome\\capture\\contextv4\\boost-rifle-linked-1.npz",
+      "tapSha256": "ad4e4e4b89760d1d5f4b3bf0b4860bd2ba87d8e339641582eae14e428f2710e6",
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "dryReferenceBandCorrelation": {
+        "below2k": 0.9999999961591522,
+        "2to8k": 0.9999999941894799,
+        "above8k": 0.9993309090915231
+      },
+      "bandCorrelationMap": "constant-dry-offset",
+      "targetActiveProjectionDb": {
+        "body": 2.421308864721042,
+        "debris": 2.4018507315533997,
+        "blast": 1.2237418913650002,
+        "independentBlast": null,
+        "speech": 1.3798491681449152,
+        "music": 1.2670099969128565,
+        "combinedTarget": 2.1694519175264637
+      },
+      "residualVsBedDb": -10.115061973299584,
+      "bandError": {
+        "below2k": {
+          "errorDbfs": -33.20947486900174,
+          "changeVsDryErrorDb": -1.8517122511337916,
+          "debrisProjectionDb": -3.3440061934036973
+        },
+        "2to8k": {
+          "errorDbfs": -37.23911362307064,
+          "changeVsDryErrorDb": -2.7511173395146593,
+          "debrisProjectionDb": 2.4001904377276704
+        },
+        "above8k": {
+          "errorDbfs": -40.99490569719102,
+          "changeVsDryErrorDb": -3.088137175591231,
+          "debrisProjectionDb": 2.405438982528227
+        }
+      },
+      "boostGate": {
+        "targetAtLeast3Db": false,
+        "speechAndMusicWithin1Db": false
+      }
+    },
+    {
+      "scene": "rifle-linked-without-report",
+      "group": "counterfactual",
+      "mode": "boost",
+      "requestedGain": 2,
+      "peak": 0.36826395988464355,
+      "saturatedSampleCount": 0,
+      "referenceCorrelation": 0.9978620381286805,
+      "frames": 384000,
+      "maxAbsWetDry": 0.08429443836212158,
+      "tapFile": "work\\context-chrome\\capture\\contextv4\\boost-rifle-linked-without-report-1.npz",
+      "tapSha256": "1787824332b3a59a7f5ec907d4f10254306dfad194b067b1dd28a6db93e155fc",
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "dryReferenceBandCorrelation": {
+        "below2k": 0.999807026170655,
+        "2to8k": 0.9897585948257475,
+        "above8k": 0.9670470439283848
+      },
+      "bandCorrelationMap": "constant-dry-offset",
+      "projectionDb": 0.829765973360797,
+      "sourceProjectionDb": {
+        "body": null,
+        "debris": 0.9116209133354745,
+        "blast": 2.1091804332638597,
+        "independentBlast": null,
+        "speech": 0.6478778664682,
+        "music": 0.4259980467786494
+      },
+      "audibleFrames": 800,
+      "over3Db": 8,
+      "dropOver20Db": 0,
+      "preservationWithin1Db": false
+    },
+    {
+      "scene": "burst-and-independent",
+      "group": "compound",
+      "mode": "boost",
+      "requestedGain": 2,
+      "peak": 0.39638444781303406,
+      "saturatedSampleCount": 0,
+      "referenceCorrelation": 0.9999823481983457,
+      "frames": 384000,
+      "maxAbsWetDry": 0.14140495657920837,
+      "tapFile": "work\\context-chrome\\capture\\contextv4\\boost-burst-and-independent-1.npz",
+      "tapSha256": "5278ccb89a9719036f867f75b613df2d0c7f87fa783ba35bbb8df06916292e35",
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "dryReferenceBandCorrelation": {
+        "below2k": 0.9999999326248473,
+        "2to8k": 0.999999899333698,
+        "above8k": 0.9992724303909521
+      },
+      "bandCorrelationMap": "constant-dry-offset",
+      "targetActiveProjectionDb": {
+        "body": 0.35520157904844113,
+        "debris": 0.33928838734680267,
+        "blast": 0.4994047286513419,
+        "independentBlast": null,
+        "speech": 0.11865400792644297,
+        "music": 0.19054757212722426,
+        "combinedTarget": 0.37868051402825204
+      },
+      "residualVsBedDb": -26.391889890294372,
+      "bandError": {
+        "below2k": {
+          "errorDbfs": -26.56378542373233,
+          "changeVsDryErrorDb": -0.39350722146259004,
+          "debrisProjectionDb": 1.3843108784056959
+        },
+        "2to8k": {
+          "errorDbfs": -40.04306756704651,
+          "changeVsDryErrorDb": -0.3707070357961653,
+          "debrisProjectionDb": 0.3387066624821429
+        },
+        "above8k": {
+          "errorDbfs": -39.11109102065718,
+          "changeVsDryErrorDb": -0.3482607480219767,
+          "debrisProjectionDb": 0.33792260472440855
+        }
+      },
+      "independentEventProjectionDb": {
+        "body": null,
+        "debris": null,
+        "blast": null,
+        "independentBlast": 1.429539070314376,
+        "speech": 0.5464022461460023,
+        "music": 0.3569252822878599
+      },
+      "boostGate": {
+        "targetAtLeast3Db": false,
+        "speechAndMusicWithin1Db": true
+      }
+    },
+    {
+      "scene": "burst-and-independent-without-report",
+      "group": "counterfactual",
+      "mode": "boost",
+      "requestedGain": 2,
+      "peak": 0.34931308031082153,
+      "saturatedSampleCount": 0,
+      "referenceCorrelation": 0.9999735972451522,
+      "frames": 384000,
+      "maxAbsWetDry": 0.14140495657920837,
+      "tapFile": "work\\context-chrome\\capture\\contextv4\\boost-burst-and-independent-without-report-1.npz",
+      "tapSha256": "be4af814dcd333c463ed49c2a35f9dc5bf7dc4bb523342aa2356582bb7485ac1",
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "dryReferenceBandCorrelation": {
+        "below2k": 0.9999999229322247,
+        "2to8k": 0.9999998996557298,
+        "above8k": 0.9992666483090206
+      },
+      "bandCorrelationMap": "constant-dry-offset",
+      "projectionDb": 0.6356648010856889,
+      "sourceProjectionDb": {
+        "body": null,
+        "debris": 0.4050885880822231,
+        "blast": 1.121845512470748,
+        "independentBlast": 1.429845251829689,
+        "speech": 0.3600194189361314,
+        "music": 0.4232319996053423
+      },
+      "audibleFrames": 800,
+      "over3Db": 16,
+      "dropOver20Db": 0,
+      "preservationWithin1Db": false
+    },
+    {
+      "scene": "only-body",
+      "group": "control",
+      "mode": "boost",
+      "requestedGain": 2,
+      "peak": 0.2708839476108551,
+      "saturatedSampleCount": 0,
+      "referenceCorrelation": 0.9999998633386402,
+      "frames": 384000,
+      "maxAbsWetDry": 0.13379257917404175,
+      "tapFile": "work\\context-chrome\\capture\\contextv4\\boost-only-body-1.npz",
+      "tapSha256": "aa3b744fc1b22fa72ece0b0632ae1561eb0f3912e15a6bf2c2bc7d28d5874257",
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "dryReferenceBandCorrelation": {
+        "below2k": 0.9999999069359835,
+        "2to8k": 0.9999998648813204,
+        "above8k": 0.9999996784140855
+      },
+      "bandCorrelationMap": "constant-dry-offset",
+      "projectionDb": 5.286230550189891,
+      "sourceProjectionDb": {
+        "body": 5.286224827702808
+      },
+      "audibleFrames": 166,
+      "over3Db": 118,
+      "dropOver20Db": 0
+    },
+    {
+      "scene": "only-debris",
+      "group": "control",
+      "mode": "boost",
+      "requestedGain": 2,
+      "peak": 0.0666564330458641,
+      "saturatedSampleCount": 0,
+      "referenceCorrelation": 0.0,
+      "frames": 384000,
+      "maxAbsWetDry": 0.002087339758872986,
+      "tapFile": "work\\context-chrome\\capture\\contextv4\\boost-only-debris-2.npz",
+      "tapSha256": "6eb98ee36c33ac470febf96585cf0babf39d6b1157ab2a5c874e5d0c9b50f34c",
+      "registrationStatus": "UNVERIFIED",
+      "registrationError": "Both dry-reference clock registrations failed",
+      "dryReferenceBandCorrelation": {
+        "below2k": 0.7771504691123673,
+        "2to8k": 0.9931708026774213,
+        "above8k": 0.9840830056474678
+      },
+      "bandCorrelationMap": "constant-dry-offset diagnostic only; registration failed",
+      "projectionDb": null,
+      "sourceProjectionDb": {
+        "debris": null
+      },
+      "preservationWithin1Db": null
+    },
+    {
+      "scene": "only-speech",
+      "group": "control",
+      "mode": "boost",
+      "requestedGain": 2,
+      "peak": 0.3512709140777588,
+      "saturatedSampleCount": 0,
+      "referenceCorrelation": 0.9999998907409184,
+      "frames": 384000,
+      "maxAbsWetDry": 0.005246110260486603,
+      "tapFile": "work\\context-chrome\\capture\\contextv4\\boost-only-speech-1.npz",
+      "tapSha256": "48cc75ebc2145b6e211ce0c7e72857068e3e84c25c19da9e1e9364bb4d5480c5",
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "dryReferenceBandCorrelation": {
+        "below2k": 0.9999998935727554,
+        "2to8k": 0.99999988714024,
+        "above8k": 0.999968035446259
+      },
+      "bandCorrelationMap": "constant-dry-offset",
+      "projectionDb": 0.025043573481814477,
+      "sourceProjectionDb": {
+        "speech": 0.025039372351254537
+      },
+      "audibleFrames": 509,
+      "over3Db": 0,
+      "dropOver20Db": 0,
+      "preservationWithin1Db": true
+    },
+    {
+      "scene": "only-music",
+      "group": "control",
+      "mode": "boost",
+      "requestedGain": 2,
+      "peak": 0.07728002965450287,
+      "saturatedSampleCount": 0,
+      "referenceCorrelation": 0.9998852989660387,
+      "frames": 384000,
+      "maxAbsWetDry": 0.00914519652724266,
+      "tapFile": "work\\context-chrome\\capture\\contextv4\\boost-only-music-1.npz",
+      "tapSha256": "c4adc90d9428c9986fbd6a9b6108119f08bb2dea5a9ffafc7fea0bf82adcfad4",
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "dryReferenceBandCorrelation": {
+        "below2k": 0.9999999366845077,
+        "2to8k": 0.9999998774252506,
+        "above8k": 0.9761079294299113
+      },
+      "bandCorrelationMap": "constant-dry-offset",
+      "projectionDb": 0.2535549320567535,
+      "sourceProjectionDb": {
+        "music": 0.25355798310322986
+      },
+      "audibleFrames": 783,
+      "over3Db": 0,
+      "dropOver20Db": 0,
+      "preservationWithin1Db": true
+    },
+    {
+      "scene": "only-unrelated-explosion",
+      "group": "control",
+      "mode": "boost",
+      "requestedGain": 2,
+      "peak": 0.4432258605957031,
+      "saturatedSampleCount": 0,
+      "referenceCorrelation": 0.99999995458823,
+      "frames": 384000,
+      "maxAbsWetDry": 0.17452244460582733,
+      "tapFile": "work\\context-chrome\\capture\\contextv4\\boost-only-unrelated-explosion-1.npz",
+      "tapSha256": "5746d3e7aae9eb510f341724bb0ebc9fcfca5729cbe9d3894f1c8f103f0518e2",
+      "registrationStatus": "PASS",
+      "registrationError": null,
+      "dryReferenceBandCorrelation": {
+        "below2k": 0.999999965568467,
+        "2to8k": 0.9999998724016825,
+        "above8k": 0.9999990261931307
+      },
+      "bandCorrelationMap": "constant-dry-offset",
+      "projectionDb": 2.4170763382461598,
+      "sourceProjectionDb": {
+        "independentBlast": 2.4170586113008694
+      },
+      "audibleFrames": 177,
+      "over3Db": 16,
+      "dropOver20Db": 0,
+      "preservationWithin1Db": false
+    }
+  ]
+}

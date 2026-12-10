@@ -1,0 +1,4041 @@
+{
+  "modelSha256": "e6cfb5d1604cb27118cd461fcaaeffef36f3b8bf5e27074686fd9a451460d2ca",
+  "seed": 202611187,
+  "method": "Fixed shipped int8 weights, single selected class among nine. Exact phase of known reference stems. Original development author partition and the same base training-dev set. No settings changed. Each mixture scored at 0% and 15%. Joint counts require <=-6 dB target and all unselected components within +/-1 dB. First 20 ms relative to 1.5% isolated target peak. Stage predicts one shared gain field for each analyzed mono mixture, then applies the exact same field separately to reference stems.",
+  "groups": {
+    "gunshot/0": {
+      "first20Db": -1.9054725622689217,
+      "targetDb": -1.4662072895149818,
+      "backgroundDb": -0.4732641941657939,
+      "allOtherDb": -0.5537524634517287,
+      "joint": 0,
+      "n": 24
+    },
+    "gunshot/0.15": {
+      "first20Db": -1.6536858889306862,
+      "targetDb": -1.2682270831084406,
+      "backgroundDb": -0.40326867630380087,
+      "allOtherDb": -0.47281027702476147,
+      "joint": 0,
+      "n": 24
+    },
+    "explosion/0": {
+      "first20Db": -1.648167503290665,
+      "targetDb": -1.3349061974104288,
+      "backgroundDb": -0.1603125676400935,
+      "allOtherDb": -0.1994864203750656,
+      "joint": 0,
+      "n": 24
+    },
+    "explosion/0.15": {
+      "first20Db": -1.3944494870853323,
+      "targetDb": -1.1500605569262534,
+      "backgroundDb": -0.13738037711229037,
+      "allOtherDb": -0.17396109897528975,
+      "joint": 0,
+      "n": 24
+    },
+    "fragment/0": {
+      "first20Db": -15.930055704167454,
+      "targetDb": -16.811057181727772,
+      "backgroundDb": -0.3884778606287794,
+      "allOtherDb": -0.4466154832667669,
+      "joint": 15,
+      "n": 24
+    },
+    "fragment/0.15": {
+      "first20Db": -11.564861304184525,
+      "targetDb": -12.541134428546137,
+      "backgroundDb": -0.33727342178412745,
+      "allOtherDb": -0.38773983704748005,
+      "joint": 15,
+      "n": 24
+    },
+    "glass_break/0": {
+      "first20Db": -1.4598343570133507,
+      "targetDb": -2.473148357725904,
+      "backgroundDb": -0.4616009228652378,
+      "allOtherDb": -0.4189673195860909,
+      "joint": 5,
+      "n": 24
+    },
+    "glass_break/0.15": {
+      "first20Db": -1.2413671570918234,
+      "targetDb": -2.0659027780294514,
+      "backgroundDb": -0.39184051436511524,
+      "allOtherDb": -0.355763611727634,
+      "joint": 5,
+      "n": 24
+    },
+    "dog_bark/0": {
+      "first20Db": -0.15472929688820491,
+      "targetDb": -0.29192459405663185,
+      "backgroundDb": -0.08119770833469987,
+      "allOtherDb": -0.11070016485348555,
+      "joint": 0,
+      "n": 24
+    },
+    "dog_bark/0.15": {
+      "first20Db": -0.13144551311965078,
+      "targetDb": -0.24834508059533716,
+      "backgroundDb": -0.06905843822370553,
+      "allOtherDb": -0.09413079643137404,
+      "joint": 0,
+      "n": 24
+    },
+    "scream/0": {
+      "first20Db": -0.6311237660841242,
+      "targetDb": -1.0552139500707933,
+      "backgroundDb": -0.10787747764569604,
+      "allOtherDb": -0.1158845056210003,
+      "joint": 0,
+      "n": 24
+    },
+    "scream/0.15": {
+      "first20Db": -0.5336581710777368,
+      "targetDb": -0.8945375545593721,
+      "backgroundDb": -0.09195336725620987,
+      "allOtherDb": -0.09886433501956264,
+      "joint": 0,
+      "n": 24
+    },
+    "chewing/0": {
+      "first20Db": -0.7246359387284448,
+      "targetDb": -1.6632617173936985,
+      "backgroundDb": -0.49496060403747966,
+      "allOtherDb": -0.5030140850529995,
+      "joint": 0,
+      "n": 24
+    },
+    "chewing/0.15": {
+      "first20Db": -0.6142708836995614,
+      "targetDb": -1.405667636040008,
+      "backgroundDb": -0.4208402618652776,
+      "allOtherDb": -0.42732535426679474,
+      "joint": 0,
+      "n": 24
+    },
+    "siren/0": {
+      "first20Db": -0.19139633642098966,
+      "targetDb": -0.3422048924106499,
+      "backgroundDb": -0.2236002887057454,
+      "allOtherDb": -0.2199694204528883,
+      "joint": 0,
+      "n": 24
+    },
+    "siren/0.15": {
+      "first20Db": -0.16255883766758816,
+      "targetDb": -0.29094104624567313,
+      "backgroundDb": -0.18985484744771874,
+      "allOtherDb": -0.18680754614218614,
+      "joint": 0,
+      "n": 24
+    },
+    "baby_cry/0": {
+      "first20Db": -0.24156974578763613,
+      "targetDb": -0.5161626531127999,
+      "backgroundDb": -0.09619890996681771,
+      "allOtherDb": -0.09961724860156726,
+      "joint": 0,
+      "n": 24
+    },
+    "baby_cry/0.15": {
+      "first20Db": -0.20501483227973105,
+      "targetDb": -0.4399440436051362,
+      "backgroundDb": -0.08181762759428199,
+      "allOtherDb": -0.08493513387107655,
+      "joint": 0,
+      "n": 24
+    }
+  },
+  "individual": [
+    {
+      "class": "gunshot",
+      "case": 0,
+      "level": 0,
+      "first20Db": -0.25007064084618613,
+      "targetDb": -0.024776402451393873,
+      "backgroundDb": -0.0008039847475320351,
+      "allOtherDb": -0.0008039847475320351
+    },
+    {
+      "class": "gunshot",
+      "case": 0,
+      "level": 0.15,
+      "first20Db": -0.2228154801702129,
+      "targetDb": -0.02141102581886889,
+      "backgroundDb": -0.0006848393792498635,
+      "allOtherDb": -0.0006848393792498635
+    },
+    {
+      "class": "gunshot",
+      "case": 1,
+      "level": 0,
+      "first20Db": -0.17728661457542247,
+      "targetDb": -0.22674536634042747,
+      "backgroundDb": -0.09357534763824808,
+      "allOtherDb": -0.03323304919549464
+    },
+    {
+      "class": "gunshot",
+      "case": 1,
+      "level": 0.15,
+      "first20Db": -0.15061938989577067,
+      "targetDb": -0.19275356166959345,
+      "backgroundDb": -0.0795607169796625,
+      "allOtherDb": -0.02830829715363097
+    },
+    {
+      "class": "gunshot",
+      "case": 2,
+      "level": 0,
+      "first20Db": -2.1010634792802576,
+      "targetDb": -3.20691557455554,
+      "backgroundDb": -0.6268769428090998,
+      "allOtherDb": -0.588777439351137
+    },
+    {
+      "class": "gunshot",
+      "case": 2,
+      "level": 0.15,
+      "first20Db": -1.800141630720681,
+      "targetDb": -2.691970118018011,
+      "backgroundDb": -0.5366444669606852,
+      "allOtherDb": -0.5047322106725791
+    },
+    {
+      "class": "gunshot",
+      "case": 3,
+      "level": 0,
+      "first20Db": -0.08766960134876829,
+      "targetDb": -0.05271483569101139,
+      "backgroundDb": -0.041922101707945615,
+      "allOtherDb": -0.041922101707945615
+    },
+    {
+      "class": "gunshot",
+      "case": 3,
+      "level": 0.15,
+      "first20Db": -0.075902186554444,
+      "targetDb": -0.04501408131525102,
+      "backgroundDb": -0.03608271683209236,
+      "allOtherDb": -0.03608271683209236
+    },
+    {
+      "class": "gunshot",
+      "case": 4,
+      "level": 0,
+      "first20Db": -1.9222931099866771,
+      "targetDb": -1.3443816733620184,
+      "backgroundDb": -0.21412951940437758,
+      "allOtherDb": -0.9684238431461749
+    },
+    {
+      "class": "gunshot",
+      "case": 4,
+      "level": 0.15,
+      "first20Db": -1.686394642721448,
+      "targetDb": -1.1800687793836997,
+      "backgroundDb": -0.18909418394743494,
+      "allOtherDb": -0.8497357577745557
+    },
+    {
+      "class": "gunshot",
+      "case": 5,
+      "level": 0,
+      "first20Db": -2.771414992316585,
+      "targetDb": -1.5880329056679452,
+      "backgroundDb": -0.42780090077926747,
+      "allOtherDb": -0.7844553177111071
+    },
+    {
+      "class": "gunshot",
+      "case": 5,
+      "level": 0.15,
+      "first20Db": -2.3556313988855044,
+      "targetDb": -1.3563853868331812,
+      "backgroundDb": -0.3656490092306579,
+      "allOtherDb": -0.6709780247111075
+    },
+    {
+      "class": "gunshot",
+      "case": 6,
+      "level": 0,
+      "first20Db": -3.6477292345202788,
+      "targetDb": -1.734538176053446,
+      "backgroundDb": -0.5921762337944523,
+      "allOtherDb": -0.35111747557879114
+    },
+    {
+      "class": "gunshot",
+      "case": 6,
+      "level": 0.15,
+      "first20Db": -3.1588341785502294,
+      "targetDb": -1.508386175638679,
+      "backgroundDb": -0.511366757013877,
+      "allOtherDb": -0.303777637126684
+    },
+    {
+      "class": "gunshot",
+      "case": 7,
+      "level": 0,
+      "first20Db": -2.89300048005725,
+      "targetDb": -2.1626192713879804,
+      "backgroundDb": -0.9743723124455665,
+      "allOtherDb": -1.3436238233120856
+    },
+    {
+      "class": "gunshot",
+      "case": 7,
+      "level": 0.15,
+      "first20Db": -2.4318823225698285,
+      "targetDb": -1.8370979756400834,
+      "backgroundDb": -0.8345476709331855,
+      "allOtherDb": -1.1543887213688322
+    },
+    {
+      "class": "gunshot",
+      "case": 8,
+      "level": 0,
+      "first20Db": -11.144445830731538,
+      "targetDb": -7.756310755350533,
+      "backgroundDb": -2.759276612200121,
+      "allOtherDb": -3.4724583816929524
+    },
+    {
+      "class": "gunshot",
+      "case": 8,
+      "level": 0.15,
+      "first20Db": -8.548516188377906,
+      "targetDb": -6.183149029340273,
+      "backgroundDb": -2.3638281783308863,
+      "allOtherDb": -2.975490963832254
+    },
+    {
+      "class": "gunshot",
+      "case": 9,
+      "level": 0,
+      "first20Db": -1.3828640896428972,
+      "targetDb": -0.40382915687744686,
+      "backgroundDb": -0.053429741755805726,
+      "allOtherDb": -0.06256115444066361
+    },
+    {
+      "class": "gunshot",
+      "case": 9,
+      "level": 0.15,
+      "first20Db": -1.1673544288916806,
+      "targetDb": -0.34432532138976785,
+      "backgroundDb": -0.04559773906294312,
+      "allOtherDb": -0.05342952428355778
+    },
+    {
+      "class": "gunshot",
+      "case": 10,
+      "level": 0,
+      "first20Db": -0.9172431037052574,
+      "targetDb": -0.4893855795502865,
+      "backgroundDb": -0.964906707709519,
+      "allOtherDb": -0.6943657091089293
+    },
+    {
+      "class": "gunshot",
+      "case": 10,
+      "level": 0.15,
+      "first20Db": -0.7855121782211544,
+      "targetDb": -0.4191659094427513,
+      "backgroundDb": -0.8233874182652307,
+      "allOtherDb": -0.5947005982547428
+    },
+    {
+      "class": "gunshot",
+      "case": 11,
+      "level": 0,
+      "first20Db": -1.0120238051810317,
+      "targetDb": -0.5486479983091862,
+      "backgroundDb": -0.10822530441075995,
+      "allOtherDb": -0.34031249302069627
+    },
+    {
+      "class": "gunshot",
+      "case": 11,
+      "level": 0.15,
+      "first20Db": -0.8562718069115632,
+      "targetDb": -0.46690302054662186,
+      "backgroundDb": -0.0933550953547371,
+      "allOtherDb": -0.2912950022602316
+    },
+    {
+      "class": "gunshot",
+      "case": 12,
+      "level": 0,
+      "first20Db": -0.8074437011098896,
+      "targetDb": -0.07056126034933495,
+      "backgroundDb": -0.0029502578592317356,
+      "allOtherDb": -0.005393910859420272
+    },
+    {
+      "class": "gunshot",
+      "case": 12,
+      "level": 0.15,
+      "first20Db": -0.7083567152144059,
+      "targetDb": -0.062364629692415144,
+      "backgroundDb": -0.0025598895099606398,
+      "allOtherDb": -0.004736266073414959
+    },
+    {
+      "class": "gunshot",
+      "case": 13,
+      "level": 0,
+      "first20Db": -1.8886520145511665,
+      "targetDb": -2.8147832186829462,
+      "backgroundDb": -0.5187274875523203,
+      "allOtherDb": -0.5187274875523203
+    },
+    {
+      "class": "gunshot",
+      "case": 13,
+      "level": 0.15,
+      "first20Db": -1.6209771351399247,
+      "targetDb": -2.4188030890370573,
+      "backgroundDb": -0.4408883433769438,
+      "allOtherDb": -0.4408883433769438
+    },
+    {
+      "class": "gunshot",
+      "case": 14,
+      "level": 0,
+      "first20Db": -0.006480180534777024,
+      "targetDb": -0.003183874438872747,
+      "backgroundDb": -0.003061192229043906,
+      "allOtherDb": -0.004453998783981803
+    },
+    {
+      "class": "gunshot",
+      "case": 14,
+      "level": 0.15,
+      "first20Db": -0.005508341616934433,
+      "targetDb": -0.00270651422296671,
+      "backgroundDb": -0.002602643561656164,
+      "allOtherDb": -0.0037863040255780825
+    },
+    {
+      "class": "gunshot",
+      "case": 15,
+      "level": 0,
+      "first20Db": -5.861733665004185,
+      "targetDb": -2.3004394595820257,
+      "backgroundDb": -1.0924507600287043,
+      "allOtherDb": -1.0924507600287043
+    },
+    {
+      "class": "gunshot",
+      "case": 15,
+      "level": 0.15,
+      "first20Db": -4.747221021050999,
+      "targetDb": -1.9500860969324183,
+      "backgroundDb": -0.9262222905796051,
+      "allOtherDb": -0.9262222905796051
+    },
+    {
+      "class": "gunshot",
+      "case": 16,
+      "level": 0,
+      "first20Db": -12.240004516166525,
+      "targetDb": -6.529205573336622,
+      "backgroundDb": -3.324972854158429,
+      "allOtherDb": -3.324972854158429
+    },
+    {
+      "class": "gunshot",
+      "case": 16,
+      "level": 0.15,
+      "first20Db": -8.994258964943572,
+      "targetDb": -5.325704016831399,
+      "backgroundDb": -2.808541621686424,
+      "allOtherDb": -2.808541621686424
+    },
+    {
+      "class": "gunshot",
+      "case": 17,
+      "level": 0,
+      "first20Db": -1.2571617264098518,
+      "targetDb": -2.7315512010289176,
+      "backgroundDb": -0.8678809431612262,
+      "allOtherDb": -0.8678809431612262
+    },
+    {
+      "class": "gunshot",
+      "case": 17,
+      "level": 0.15,
+      "first20Db": -1.1249153191863774,
+      "targetDb": -2.360661833953867,
+      "backgroundDb": -0.7475763432815952,
+      "allOtherDb": -0.7475763432815952
+    },
+    {
+      "class": "gunshot",
+      "case": 18,
+      "level": 0,
+      "first20Db": -0.12864597982705767,
+      "targetDb": -0.43866067191499836,
+      "backgroundDb": -0.05256552620270658,
+      "allOtherDb": -0.05256552620270658
+    },
+    {
+      "class": "gunshot",
+      "case": 18,
+      "level": 0.15,
+      "first20Db": -0.11025694216789865,
+      "targetDb": -0.3843571405946071,
+      "backgroundDb": -0.04494179168257345,
+      "allOtherDb": -0.04494179168257345
+    },
+    {
+      "class": "gunshot",
+      "case": 19,
+      "level": 0,
+      "first20Db": -8.779965084302685,
+      "targetDb": -5.095418438632066,
+      "backgroundDb": -2.4775029930752144,
+      "allOtherDb": -2.6656866375088546
+    },
+    {
+      "class": "gunshot",
+      "case": 19,
+      "level": 0.15,
+      "first20Db": -6.940204894956058,
+      "targetDb": -4.2721883254694335,
+      "backgroundDb": -2.135116978392241,
+      "allOtherDb": -2.2925991427105674
+    },
+    {
+      "class": "gunshot",
+      "case": 20,
+      "level": 0,
+      "first20Db": -6.8569228352965865,
+      "targetDb": -2.435501741619063,
+      "backgroundDb": -0.9954802517643233,
+      "allOtherDb": -1.461195563704568
+    },
+    {
+      "class": "gunshot",
+      "case": 20,
+      "level": 0.15,
+      "first20Db": -5.525519639770852,
+      "targetDb": -2.069475864413422,
+      "backgroundDb": -0.8496606177113313,
+      "allOtherDb": -1.2507346210958359
+    },
+    {
+      "class": "gunshot",
+      "case": 21,
+      "level": 0,
+      "first20Db": -4.535770202560133,
+      "targetDb": -2.0867580956232255,
+      "backgroundDb": -1.238761190536905,
+      "allOtherDb": -1.411261438726858
+    },
+    {
+      "class": "gunshot",
+      "case": 21,
+      "level": 0.15,
+      "first20Db": -3.7278427658934183,
+      "targetDb": -1.7611045138589585,
+      "backgroundDb": -1.0551088152384316,
+      "allOtherDb": -1.1942630885461123
+    },
+    {
+      "class": "gunshot",
+      "case": 22,
+      "level": 0,
+      "first20Db": -3.3291914231634507,
+      "targetDb": -0.7926656232813051,
+      "backgroundDb": -0.11271746432342222,
+      "allOtherDb": -0.11271746432342222
+    },
+    {
+      "class": "gunshot",
+      "case": 22,
+      "level": 0.15,
+      "first20Db": -2.8558707684935616,
+      "targetDb": -0.6828012978650765,
+      "backgroundDb": -0.0961855440909455,
+      "allOtherDb": -0.0961855440909455
+    },
+    {
+      "class": "gunshot",
+      "case": 23,
+      "level": 0,
+      "first20Db": -0.7293903959049907,
+      "targetDb": -1.1744260777965418,
+      "backgroundDb": -0.1543413638014276,
+      "allOtherDb": -0.14152066183892403
+    },
+    {
+      "class": "gunshot",
+      "case": 23,
+      "level": 0.15,
+      "first20Db": -0.6337943054558465,
+      "targetDb": -1.012679135730107,
+      "backgroundDb": -0.13291388693655914,
+      "allOtherDb": -0.12189132473739267
+    },
+    {
+      "class": "explosion",
+      "case": 0,
+      "level": 0,
+      "first20Db": -0.5760840197170705,
+      "targetDb": -2.2555375046389265,
+      "backgroundDb": -0.08475086655084668,
+      "allOtherDb": -0.2105222373317603
+    },
+    {
+      "class": "explosion",
+      "case": 0,
+      "level": 0.15,
+      "first20Db": -0.49046204117131653,
+      "targetDb": -1.9823216842243088,
+      "backgroundDb": -0.07352470683782569,
+      "allOtherDb": -0.1869278718719848
+    },
+    {
+      "class": "explosion",
+      "case": 1,
+      "level": 0,
+      "first20Db": -0.29941504078650893,
+      "targetDb": -0.07591261491538032,
+      "backgroundDb": -0.0013215195456395517,
+      "allOtherDb": -0.0314030243266161
+    },
+    {
+      "class": "explosion",
+      "case": 1,
+      "level": 0.15,
+      "first20Db": -0.25679314118630286,
+      "targetDb": -0.06522613740179316,
+      "backgroundDb": -0.0011350555029085152,
+      "allOtherDb": -0.026846819336217388
+    },
+    {
+      "class": "explosion",
+      "case": 2,
+      "level": 0,
+      "first20Db": -0.5648185312490923,
+      "targetDb": -1.5563336500335012,
+      "backgroundDb": -0.8785281233769271,
+      "allOtherDb": -0.8785281233769271
+    },
+    {
+      "class": "explosion",
+      "case": 2,
+      "level": 0.15,
+      "first20Db": -0.4789876811224026,
+      "targetDb": -1.3421734567736299,
+      "backgroundDb": -0.7621336120702454,
+      "allOtherDb": -0.7621336120702454
+    },
+    {
+      "class": "explosion",
+      "case": 3,
+      "level": 0,
+      "first20Db": -6.543825569452659,
+      "targetDb": -3.2551794951059714,
+      "backgroundDb": -1.2111561225343936,
+      "allOtherDb": -1.2111561225343936
+    },
+    {
+      "class": "explosion",
+      "case": 3,
+      "level": 0.15,
+      "first20Db": -5.251056105761025,
+      "targetDb": -2.75516665328621,
+      "backgroundDb": -1.0627313785183206,
+      "allOtherDb": -1.0627313785183206
+    },
+    {
+      "class": "explosion",
+      "case": 4,
+      "level": 0,
+      "first20Db": -0.001363331851186536,
+      "targetDb": -0.0015548203829865664,
+      "backgroundDb": -0.00019070174843567773,
+      "allOtherDb": -6.801017848161533e-05
+    },
+    {
+      "class": "explosion",
+      "case": 4,
+      "level": 0.15,
+      "first20Db": -0.0011590133642021797,
+      "targetDb": -0.00132169119459462,
+      "backgroundDb": -0.0001620728733688922,
+      "allOtherDb": -5.776172477555679e-05
+    },
+    {
+      "class": "explosion",
+      "case": 5,
+      "level": 0,
+      "first20Db": -1.3726222862508264,
+      "targetDb": -2.053061147220552,
+      "backgroundDb": -0.6352577651860919,
+      "allOtherDb": -0.6352577651860919
+    },
+    {
+      "class": "explosion",
+      "case": 5,
+      "level": 0.15,
+      "first20Db": -1.1634879654579766,
+      "targetDb": -1.7525033866417803,
+      "backgroundDb": -0.5431228727104781,
+      "allOtherDb": -0.5431228727104781
+    },
+    {
+      "class": "explosion",
+      "case": 6,
+      "level": 0,
+      "first20Db": -3.5762917902203024,
+      "targetDb": -1.7500948665550555,
+      "backgroundDb": -0.41014349761881264,
+      "allOtherDb": -0.18845060341837086
+    },
+    {
+      "class": "explosion",
+      "case": 6,
+      "level": 0.15,
+      "first20Db": -2.9604432149535196,
+      "targetDb": -1.5032404829996282,
+      "backgroundDb": -0.3532270309244951,
+      "allOtherDb": -0.16099432607859468
+    },
+    {
+      "class": "explosion",
+      "case": 7,
+      "level": 0,
+      "first20Db": -2.112887077791796,
+      "targetDb": -4.646757364227373,
+      "backgroundDb": -1.3535856949332283,
+      "allOtherDb": -4.713824106827695
+    },
+    {
+      "class": "explosion",
+      "case": 7,
+      "level": 0.15,
+      "first20Db": -1.768296024907971,
+      "targetDb": -3.900278652822226,
+      "backgroundDb": -1.172218236126574,
+      "allOtherDb": -3.9602885930299987
+    },
+    {
+      "class": "explosion",
+      "case": 8,
+      "level": 0,
+      "first20Db": -0.45270136024758767,
+      "targetDb": -0.10118534392551312,
+      "backgroundDb": -0.011563613001734835,
+      "allOtherDb": -0.011563613001734835
+    },
+    {
+      "class": "explosion",
+      "case": 8,
+      "level": 0.15,
+      "first20Db": -0.3866415000059487,
+      "targetDb": -0.08695186272924527,
+      "backgroundDb": -0.009912809997948935,
+      "allOtherDb": -0.009912809997948935
+    },
+    {
+      "class": "explosion",
+      "case": 9,
+      "level": 0,
+      "first20Db": -4.571080378897184,
+      "targetDb": -1.1134787447873564,
+      "backgroundDb": -0.12943009156281943,
+      "allOtherDb": -0.12943009156281943
+    },
+    {
+      "class": "explosion",
+      "case": 9,
+      "level": 0.15,
+      "first20Db": -3.7767824569903934,
+      "targetDb": -0.957947657078877,
+      "backgroundDb": -0.11049361377259316,
+      "allOtherDb": -0.11049361377259316
+    },
+    {
+      "class": "explosion",
+      "case": 10,
+      "level": 0,
+      "first20Db": -5.2631062760701965,
+      "targetDb": -1.9818495641507288,
+      "backgroundDb": -0.3803637600950918,
+      "allOtherDb": -0.3803637600950918
+    },
+    {
+      "class": "explosion",
+      "case": 10,
+      "level": 0.15,
+      "first20Db": -4.359800882897757,
+      "targetDb": -1.7089475004557286,
+      "backgroundDb": -0.32538437001364373,
+      "allOtherDb": -0.32538437001364373
+    },
+    {
+      "class": "explosion",
+      "case": 11,
+      "level": 0,
+      "first20Db": -0.005435266936524115,
+      "targetDb": -0.02060182310978161,
+      "backgroundDb": -0.010085644653490645,
+      "allOtherDb": -0.00926440591189338
+    },
+    {
+      "class": "explosion",
+      "case": 11,
+      "level": 0.15,
+      "first20Db": -0.00463094947208829,
+      "targetDb": -0.017534678901487247,
+      "backgroundDb": -0.00858152163244626,
+      "allOtherDb": -0.007885518818236714
+    },
+    {
+      "class": "explosion",
+      "case": 12,
+      "level": 0,
+      "first20Db": -5.219952558036649,
+      "targetDb": -2.2789004753947855,
+      "backgroundDb": -0.2680253507096262,
+      "allOtherDb": -0.2680253507096262
+    },
+    {
+      "class": "explosion",
+      "case": 12,
+      "level": 0.15,
+      "first20Db": -4.2447048649209,
+      "targetDb": -1.940444682891468,
+      "backgroundDb": -0.22868271027900644,
+      "allOtherDb": -0.22868271027900644
+    },
+    {
+      "class": "explosion",
+      "case": 13,
+      "level": 0,
+      "first20Db": -0.014290977698376603,
+      "targetDb": -0.003563779050803048,
+      "backgroundDb": -0.00022683917027618497,
+      "allOtherDb": -0.0001394870689342535
+    },
+    {
+      "class": "explosion",
+      "case": 13,
+      "level": 0.15,
+      "first20Db": -0.012150022560263485,
+      "targetDb": -0.003030436108759547,
+      "backgroundDb": -0.00019291442488803806,
+      "allOtherDb": -0.00011859556743617473
+    },
+    {
+      "class": "explosion",
+      "case": 14,
+      "level": 0,
+      "first20Db": -0.016714780275970367,
+      "targetDb": -0.04011014883833479,
+      "backgroundDb": -0.00595130368950268,
+      "allOtherDb": -0.00595130368950268
+    },
+    {
+      "class": "explosion",
+      "case": 14,
+      "level": 0.15,
+      "first20Db": -0.01421124082800634,
+      "targetDb": -0.03426225365987254,
+      "backgroundDb": -0.005085858751693587,
+      "allOtherDb": -0.005085858751693587
+    },
+    {
+      "class": "explosion",
+      "case": 15,
+      "level": 0,
+      "first20Db": -0.567386493744581,
+      "targetDb": -0.15068210967193327,
+      "backgroundDb": -0.016785726597519056,
+      "allOtherDb": -0.03644155215006577
+    },
+    {
+      "class": "explosion",
+      "case": 15,
+      "level": 0.15,
+      "first20Db": -0.4812490750536882,
+      "targetDb": -0.12859031772731674,
+      "backgroundDb": -0.014347320779176585,
+      "allOtherDb": -0.03130878161749355
+    },
+    {
+      "class": "explosion",
+      "case": 16,
+      "level": 0,
+      "first20Db": -5.622795048059958,
+      "targetDb": -2.169132005843667,
+      "backgroundDb": -0.1911950437173676,
+      "allOtherDb": -0.307282024932329
+    },
+    {
+      "class": "explosion",
+      "case": 16,
+      "level": 0.15,
+      "first20Db": -4.555655685371388,
+      "targetDb": -1.8889894739620752,
+      "backgroundDb": -0.1642671404519876,
+      "allOtherDb": -0.2662143968371999
+    },
+    {
+      "class": "explosion",
+      "case": 17,
+      "level": 0,
+      "first20Db": -5.169913897851841,
+      "targetDb": -0.8560834935372992,
+      "backgroundDb": -0.5764666281681191,
+      "allOtherDb": -0.5764666281681191
+    },
+    {
+      "class": "explosion",
+      "case": 17,
+      "level": 0.15,
+      "first20Db": -4.358030335253468,
+      "targetDb": -0.7653094011868427,
+      "backgroundDb": -0.5026308583741825,
+      "allOtherDb": -0.5026308583741825
+    },
+    {
+      "class": "explosion",
+      "case": 18,
+      "level": 0,
+      "first20Db": -1.016150569233269,
+      "targetDb": -4.541049748626609,
+      "backgroundDb": -2.4513227810759557,
+      "allOtherDb": -3.079258608601829
+    },
+    {
+      "class": "explosion",
+      "case": 18,
+      "level": 0.15,
+      "first20Db": -0.8584024943925879,
+      "targetDb": -3.8092816157596934,
+      "backgroundDb": -2.06567928908365,
+      "allOtherDb": -2.5901082552354144
+    },
+    {
+      "class": "explosion",
+      "case": 19,
+      "level": 0,
+      "first20Db": -2.581063123007829,
+      "targetDb": -0.8847471469717962,
+      "backgroundDb": -0.3365336621950011,
+      "allOtherDb": -0.35927513153516893
+    },
+    {
+      "class": "explosion",
+      "case": 19,
+      "level": 0.15,
+      "first20Db": -2.1781763074576648,
+      "targetDb": -0.7674308578265168,
+      "backgroundDb": -0.29101921024130095,
+      "allOtherDb": -0.310615859425176
+    },
+    {
+      "class": "explosion",
+      "case": 20,
+      "level": 0,
+      "first20Db": -0.29885743399106696,
+      "targetDb": -0.3981494861365683,
+      "backgroundDb": -0.05410782818368542,
+      "allOtherDb": -0.023917605540747875
+    },
+    {
+      "class": "explosion",
+      "case": 20,
+      "level": 0.15,
+      "first20Db": -0.2538941369732745,
+      "targetDb": -0.34011104954056737,
+      "backgroundDb": -0.046037045623179396,
+      "allOtherDb": -0.020358874425928146
+    },
+    {
+      "class": "explosion",
+      "case": 21,
+      "level": 0,
+      "first20Db": -4.797332103753406,
+      "targetDb": -1.7503398321976646,
+      "backgroundDb": -0.3480740224225409,
+      "allOtherDb": -0.3480740224225409
+    },
+    {
+      "class": "explosion",
+      "case": 21,
+      "level": 0.15,
+      "first20Db": -3.9554790324750524,
+      "targetDb": -1.508924758998789,
+      "backgroundDb": -0.30358068432039853,
+      "allOtherDb": -0.30358068432039853
+    },
+    {
+      "class": "explosion",
+      "case": 22,
+      "level": 0,
+      "first20Db": -8.783939429543668,
+      "targetDb": -0.9653803054204104,
+      "backgroundDb": -0.01386277118110989,
+      "allOtherDb": -0.01386277118110989
+    },
+    {
+      "class": "explosion",
+      "case": 22,
+      "level": 0.15,
+      "first20Db": -6.820085867508086,
+      "targetDb": -0.8542375706417354,
+      "backgroundDb": -0.011814551011680757,
+      "allOtherDb": -0.011814551011680757
+    },
+    {
+      "class": "explosion",
+      "case": 23,
+      "level": 0,
+      "first20Db": -1.923712720330504,
+      "targetDb": -1.6233501902734193,
+      "backgroundDb": -0.08934880099881543,
+      "allOtherDb": -0.08934880099881543
+    },
+    {
+      "class": "explosion",
+      "case": 23,
+      "level": 0.15,
+      "first20Db": -1.6254110087126883,
+      "targetDb": -1.4098095292946997,
+      "backgroundDb": -0.07649393700670178,
+      "allOtherDb": -0.07649393700670178
+    },
+    {
+      "class": "fragment",
+      "case": 0,
+      "level": 0,
+      "first20Db": -20.266973563964502,
+      "targetDb": -19.83992719375829,
+      "backgroundDb": -0.7774681440272045,
+      "allOtherDb": -0.7774681440272045
+    },
+    {
+      "class": "fragment",
+      "case": 0,
+      "level": 0.15,
+      "first20Db": -13.942470489106217,
+      "targetDb": -13.638973889674165,
+      "backgroundDb": -0.6740043469399394,
+      "allOtherDb": -0.6740043469399394
+    },
+    {
+      "class": "fragment",
+      "case": 1,
+      "level": 0,
+      "first20Db": -21.113244715847905,
+      "targetDb": -20.66544527595356,
+      "backgroundDb": -5.440433099695422,
+      "allOtherDb": -5.440433099695422
+    },
+    {
+      "class": "fragment",
+      "case": 1,
+      "level": 0.15,
+      "first20Db": -13.496947429056503,
+      "targetDb": -13.48388385666846,
+      "backgroundDb": -4.771585582573484,
+      "allOtherDb": -4.771585582573484
+    },
+    {
+      "class": "fragment",
+      "case": 2,
+      "level": 0,
+      "first20Db": -17.339972677220533,
+      "targetDb": -18.06018119009918,
+      "backgroundDb": -1.151203078087261,
+      "allOtherDb": -2.513453193534712
+    },
+    {
+      "class": "fragment",
+      "case": 2,
+      "level": 0.15,
+      "first20Db": -12.603814813656822,
+      "targetDb": -12.665370328969654,
+      "backgroundDb": -1.0068608106406975,
+      "allOtherDb": -2.246451635064955
+    },
+    {
+      "class": "fragment",
+      "case": 3,
+      "level": 0,
+      "first20Db": -10.23994923611933,
+      "targetDb": -10.171631240869052,
+      "backgroundDb": -0.09611567760392474,
+      "allOtherDb": -0.09611567760392474
+    },
+    {
+      "class": "fragment",
+      "case": 3,
+      "level": 0.15,
+      "first20Db": -8.124649443522426,
+      "targetDb": -8.578088249619993,
+      "backgroundDb": -0.08376409051089868,
+      "allOtherDb": -0.08376409051089868
+    },
+    {
+      "class": "fragment",
+      "case": 4,
+      "level": 0,
+      "first20Db": -22.89193944502905,
+      "targetDb": -24.574964359383642,
+      "backgroundDb": -2.223724010206097,
+      "allOtherDb": -2.223724010206097
+    },
+    {
+      "class": "fragment",
+      "case": 4,
+      "level": 0.15,
+      "first20Db": -14.67055465499554,
+      "targetDb": -15.131008417313831,
+      "backgroundDb": -1.9204535905137485,
+      "allOtherDb": -1.9204535905137485
+    },
+    {
+      "class": "fragment",
+      "case": 5,
+      "level": 0,
+      "first20Db": -13.555441369760342,
+      "targetDb": -17.79255058246057,
+      "backgroundDb": -0.1757292832416235,
+      "allOtherDb": -0.2254375510299269
+    },
+    {
+      "class": "fragment",
+      "case": 5,
+      "level": 0.15,
+      "first20Db": -10.399448890606502,
+      "targetDb": -12.85610591856936,
+      "backgroundDb": -0.15494685646563788,
+      "allOtherDb": -0.1996960825416015
+    },
+    {
+      "class": "fragment",
+      "case": 6,
+      "level": 0,
+      "first20Db": -17.448462135746606,
+      "targetDb": -17.288233895816038,
+      "backgroundDb": -0.8669272295739148,
+      "allOtherDb": -0.8669272295739148
+    },
+    {
+      "class": "fragment",
+      "case": 6,
+      "level": 0.15,
+      "first20Db": -12.481177331468324,
+      "targetDb": -12.50553798642692,
+      "backgroundDb": -0.750397032591438,
+      "allOtherDb": -0.750397032591438
+    },
+    {
+      "class": "fragment",
+      "case": 7,
+      "level": 0,
+      "first20Db": -0.2257445209078051,
+      "targetDb": -0.9709475474381537,
+      "backgroundDb": -0.6266514791391562,
+      "allOtherDb": -0.21517033221799842
+    },
+    {
+      "class": "fragment",
+      "case": 7,
+      "level": 0.15,
+      "first20Db": -0.19181284009784766,
+      "targetDb": -0.8272578815167076,
+      "backgroundDb": -0.5313389242177557,
+      "allOtherDb": -0.18358367280691457
+    },
+    {
+      "class": "fragment",
+      "case": 8,
+      "level": 0,
+      "first20Db": -16.84085475435581,
+      "targetDb": -14.306408374316465,
+      "backgroundDb": -0.20537880661631217,
+      "allOtherDb": -0.20537880661631217
+    },
+    {
+      "class": "fragment",
+      "case": 8,
+      "level": 0.15,
+      "first20Db": -12.276260793898498,
+      "targetDb": -10.739692761361535,
+      "backgroundDb": -0.1786562700225653,
+      "allOtherDb": -0.1786562700225653
+    },
+    {
+      "class": "fragment",
+      "case": 9,
+      "level": 0,
+      "first20Db": -9.269321069207177,
+      "targetDb": -7.532733991255833,
+      "backgroundDb": -0.029062381693791203,
+      "allOtherDb": -0.5533351501049778
+    },
+    {
+      "class": "fragment",
+      "case": 9,
+      "level": 0.15,
+      "first20Db": -7.685935071337181,
+      "targetDb": -6.238684267978644,
+      "backgroundDb": -0.02492552071994326,
+      "allOtherDb": -0.47949740193668516
+    },
+    {
+      "class": "fragment",
+      "case": 10,
+      "level": 0,
+      "first20Db": -7.274519991496884,
+      "targetDb": -13.883201526811561,
+      "backgroundDb": -0.20768562581892475,
+      "allOtherDb": -0.20768562581892475
+    },
+    {
+      "class": "fragment",
+      "case": 10,
+      "level": 0.15,
+      "first20Db": -6.383740042368325,
+      "targetDb": -10.73265073175187,
+      "backgroundDb": -0.18617028175053074,
+      "allOtherDb": -0.18617028175053074
+    },
+    {
+      "class": "fragment",
+      "case": 11,
+      "level": 0,
+      "first20Db": -7.80974398778615,
+      "targetDb": -10.790222024448308,
+      "backgroundDb": -1.9956963604711992,
+      "allOtherDb": -1.0456242343461413
+    },
+    {
+      "class": "fragment",
+      "case": 11,
+      "level": 0.15,
+      "first20Db": -6.2761287518472795,
+      "targetDb": -8.471208602502948,
+      "backgroundDb": -1.7828688943890691,
+      "allOtherDb": -0.9395368036887846
+    },
+    {
+      "class": "fragment",
+      "case": 12,
+      "level": 0,
+      "first20Db": -22.971169399541708,
+      "targetDb": -20.297472567770185,
+      "backgroundDb": -0.4197392922509927,
+      "allOtherDb": -0.4197392922509927
+    },
+    {
+      "class": "fragment",
+      "case": 12,
+      "level": 0.15,
+      "first20Db": -15.206330342379001,
+      "targetDb": -14.365470753257556,
+      "backgroundDb": -0.36552217881161503,
+      "allOtherDb": -0.36552217881161503
+    },
+    {
+      "class": "fragment",
+      "case": 13,
+      "level": 0,
+      "first20Db": -15.0192566539791,
+      "targetDb": -20.199672412023034,
+      "backgroundDb": -0.08532809173597744,
+      "allOtherDb": -0.08532809173597744
+    },
+    {
+      "class": "fragment",
+      "case": 13,
+      "level": 0.15,
+      "first20Db": -10.94063078025359,
+      "targetDb": -14.164241313131996,
+      "backgroundDb": -0.0739921393258858,
+      "allOtherDb": -0.0739921393258858
+    },
+    {
+      "class": "fragment",
+      "case": 14,
+      "level": 0,
+      "first20Db": -12.28501229270925,
+      "targetDb": -10.573023617754192,
+      "backgroundDb": -0.11763337222224704,
+      "allOtherDb": -0.07674483141468763
+    },
+    {
+      "class": "fragment",
+      "case": 14,
+      "level": 0.15,
+      "first20Db": -9.591368429420513,
+      "targetDb": -8.395018118341582,
+      "backgroundDb": -0.10439771721074,
+      "allOtherDb": -0.06785052064907596
+    },
+    {
+      "class": "fragment",
+      "case": 15,
+      "level": 0,
+      "first20Db": -23.860466079946,
+      "targetDb": -17.873177821031454,
+      "backgroundDb": -3.4354675418806013,
+      "allOtherDb": -1.223636213302588
+    },
+    {
+      "class": "fragment",
+      "case": 15,
+      "level": 0.15,
+      "first20Db": -15.031744100690576,
+      "targetDb": -12.66399712013196,
+      "backgroundDb": -2.971559381197981,
+      "allOtherDb": -1.0484316597543846
+    },
+    {
+      "class": "fragment",
+      "case": 16,
+      "level": 0,
+      "first20Db": -17.20411681685863,
+      "targetDb": -14.256765528901376,
+      "backgroundDb": -0.3572164290065661,
+      "allOtherDb": -0.3572164290065661
+    },
+    {
+      "class": "fragment",
+      "case": 16,
+      "level": 0.15,
+      "first20Db": -12.202557957904602,
+      "targetDb": -10.739596955345974,
+      "backgroundDb": -0.30902466475663987,
+      "allOtherDb": -0.30902466475663987
+    },
+    {
+      "class": "fragment",
+      "case": 17,
+      "level": 0,
+      "first20Db": -4.005833794286546,
+      "targetDb": -3.454762973863432,
+      "backgroundDb": -0.03242043096331992,
+      "allOtherDb": -0.07848388834805367
+    },
+    {
+      "class": "fragment",
+      "case": 17,
+      "level": 0.15,
+      "first20Db": -3.3431544713291683,
+      "targetDb": -2.9745856558870587,
+      "backgroundDb": -0.027885907552861276,
+      "allOtherDb": -0.06752040225564457
+    },
+    {
+      "class": "fragment",
+      "case": 18,
+      "level": 0,
+      "first20Db": -17.2935587288642,
+      "targetDb": -17.092862032877733,
+      "backgroundDb": -0.11044126902994562,
+      "allOtherDb": -0.11044126902994562
+    },
+    {
+      "class": "fragment",
+      "case": 18,
+      "level": 0.15,
+      "first20Db": -12.189091828115458,
+      "targetDb": -12.778276399576363,
+      "backgroundDb": -0.09696819672375936,
+      "allOtherDb": -0.09696819672375936
+    },
+    {
+      "class": "fragment",
+      "case": 19,
+      "level": 0,
+      "first20Db": -8.492176024721477,
+      "targetDb": -15.893892339996665,
+      "backgroundDb": -1.2899338661598976,
+      "allOtherDb": -2.003055052085924
+    },
+    {
+      "class": "fragment",
+      "case": 19,
+      "level": 0.15,
+      "first20Db": -6.69553481009757,
+      "targetDb": -12.098485493415975,
+      "backgroundDb": -1.1266811010479636,
+      "allOtherDb": -1.78954936407932
+    },
+    {
+      "class": "fragment",
+      "case": 20,
+      "level": 0,
+      "first20Db": -0.9423489354224373,
+      "targetDb": -6.5068706443852475,
+      "backgroundDb": -0.18954558486982648,
+      "allOtherDb": -0.4734916742825412
+    },
+    {
+      "class": "fragment",
+      "case": 20,
+      "level": 0.15,
+      "first20Db": -0.7994932284099743,
+      "targetDb": -5.779527783788523,
+      "backgroundDb": -0.16397469740514936,
+      "allOtherDb": -0.409957495283345
+    },
+    {
+      "class": "fragment",
+      "case": 21,
+      "level": 0,
+      "first20Db": -19.254996676898063,
+      "targetDb": -18.843381947116004,
+      "backgroundDb": -0.28181102167286676,
+      "allOtherDb": -0.28181102167286676
+    },
+    {
+      "class": "fragment",
+      "case": 21,
+      "level": 0.15,
+      "first20Db": -13.393124507077637,
+      "targetDb": -13.75096754670816,
+      "backgroundDb": -0.24599033982231044,
+      "allOtherDb": -0.24599033982231044
+    },
+    {
+      "class": "fragment",
+      "case": 22,
+      "level": 0,
+      "first20Db": -8.743094073268459,
+      "targetDb": -16.529252330577812,
+      "backgroundDb": -1.8331868316509379,
+      "allOtherDb": -1.8331868316509379
+    },
+    {
+      "class": "fragment",
+      "case": 22,
+      "level": 0.15,
+      "first20Db": -6.996562927504961,
+      "targetDb": -12.576730870665356,
+      "backgroundDb": -1.5700987192128226,
+      "allOtherDb": -1.5700987192128226
+    },
+    {
+      "class": "fragment",
+      "case": 23,
+      "level": 0,
+      "first20Db": -28.897886971786374,
+      "targetDb": -27.91329715404325,
+      "backgroundDb": -0.842937631816682,
+      "allOtherDb": -0.842937631816682
+    },
+    {
+      "class": "fragment",
+      "case": 23,
+      "level": 0.15,
+      "first20Db": -15.982040284333625,
+      "targetDb": -15.912485280073012,
+      "backgroundDb": -0.7326079042793621,
+      "allOtherDb": -0.7326079042793621
+    },
+    {
+      "class": "glass_break",
+      "case": 0,
+      "level": 0,
+      "first20Db": -0.33244027753996874,
+      "targetDb": -1.1393226593976133,
+      "backgroundDb": -0.23941001312979932,
+      "allOtherDb": -0.16980704235572341
+    },
+    {
+      "class": "glass_break",
+      "case": 0,
+      "level": 0.15,
+      "first20Db": -0.28218566118582605,
+      "targetDb": -0.9687762973666514,
+      "backgroundDb": -0.20343524775435454,
+      "allOtherDb": -0.14438461311141285
+    },
+    {
+      "class": "glass_break",
+      "case": 1,
+      "level": 0,
+      "first20Db": -0.12575003706179919,
+      "targetDb": -0.4662277454951752,
+      "backgroundDb": -0.08109067531182486,
+      "allOtherDb": -0.08109067531182486
+    },
+    {
+      "class": "glass_break",
+      "case": 1,
+      "level": 0.15,
+      "first20Db": -0.10679380406447876,
+      "targetDb": -0.3960814816383356,
+      "backgroundDb": -0.06896829773051177,
+      "allOtherDb": -0.06896829773051177
+    },
+    {
+      "class": "glass_break",
+      "case": 2,
+      "level": 0,
+      "first20Db": -0.2924781547692221,
+      "targetDb": -1.278631621076198,
+      "backgroundDb": -0.5168108311324514,
+      "allOtherDb": -0.5168108311324514
+    },
+    {
+      "class": "glass_break",
+      "case": 2,
+      "level": 0.15,
+      "first20Db": -0.24917715468675128,
+      "targetDb": -1.0828472476833588,
+      "backgroundDb": -0.4405400663309793,
+      "allOtherDb": -0.4405400663309793
+    },
+    {
+      "class": "glass_break",
+      "case": 3,
+      "level": 0,
+      "first20Db": -0.30634072683913044,
+      "targetDb": -3.5640628757640647,
+      "backgroundDb": -0.45483215220511675,
+      "allOtherDb": -0.45483215220511675
+    },
+    {
+      "class": "glass_break",
+      "case": 3,
+      "level": 0.15,
+      "first20Db": -0.25996898653928335,
+      "targetDb": -2.965875134800566,
+      "backgroundDb": -0.3867109138452452,
+      "allOtherDb": -0.3867109138452452
+    },
+    {
+      "class": "glass_break",
+      "case": 4,
+      "level": 0,
+      "first20Db": -2.7135656704337467,
+      "targetDb": -3.393356842664712,
+      "backgroundDb": -1.1349961139573341,
+      "allOtherDb": -0.29342993876235446
+    },
+    {
+      "class": "glass_break",
+      "case": 4,
+      "level": 0.15,
+      "first20Db": -2.318484518759829,
+      "targetDb": -2.8678278885698987,
+      "backgroundDb": -0.9646826487736351,
+      "allOtherDb": -0.2511796164988612
+    },
+    {
+      "class": "glass_break",
+      "case": 5,
+      "level": 0,
+      "first20Db": -15.367557120216267,
+      "targetDb": -11.115834797000346,
+      "backgroundDb": -0.9692485112492621,
+      "allOtherDb": -0.9692485112492621
+    },
+    {
+      "class": "glass_break",
+      "case": 5,
+      "level": 0.15,
+      "first20Db": -10.936533384152538,
+      "targetDb": -8.711337342827346,
+      "backgroundDb": -0.8329648280514035,
+      "allOtherDb": -0.8329648280514035
+    },
+    {
+      "class": "glass_break",
+      "case": 6,
+      "level": 0,
+      "first20Db": -1.595261024547364,
+      "targetDb": -2.0039306968317034,
+      "backgroundDb": -0.25747330398744167,
+      "allOtherDb": -0.25747330398744167
+    },
+    {
+      "class": "glass_break",
+      "case": 6,
+      "level": 0.15,
+      "first20Db": -1.3428760051881283,
+      "targetDb": -1.6909894898704794,
+      "backgroundDb": -0.2190125237124679,
+      "allOtherDb": -0.2190125237124679
+    },
+    {
+      "class": "glass_break",
+      "case": 7,
+      "level": 0,
+      "first20Db": -5.556563579128911,
+      "targetDb": -5.628281011683075,
+      "backgroundDb": -2.0337486345652183,
+      "allOtherDb": -2.0337486345652183
+    },
+    {
+      "class": "glass_break",
+      "case": 7,
+      "level": 0.15,
+      "first20Db": -4.671165842158478,
+      "targetDb": -4.689683967187314,
+      "backgroundDb": -1.7111261555929622,
+      "allOtherDb": -1.7111261555929622
+    },
+    {
+      "class": "glass_break",
+      "case": 8,
+      "level": 0,
+      "first20Db": -13.772839653202265,
+      "targetDb": -13.501484950658194,
+      "backgroundDb": -0.5007419799951895,
+      "allOtherDb": -0.5007419799951895
+    },
+    {
+      "class": "glass_break",
+      "case": 8,
+      "level": 0.15,
+      "first20Db": -10.08926620743824,
+      "targetDb": -10.138771506402307,
+      "backgroundDb": -0.42821771405101855,
+      "allOtherDb": -0.42821771405101855
+    },
+    {
+      "class": "glass_break",
+      "case": 9,
+      "level": 0,
+      "first20Db": -0.3112281422001502,
+      "targetDb": -0.9079648385854812,
+      "backgroundDb": -0.056629827396960056,
+      "allOtherDb": -0.056629827396960056
+    },
+    {
+      "class": "glass_break",
+      "case": 9,
+      "level": 0.15,
+      "first20Db": -0.2648778490224805,
+      "targetDb": -0.7826168682289013,
+      "backgroundDb": -0.048205186723658186,
+      "allOtherDb": -0.048205186723658186
+    },
+    {
+      "class": "glass_break",
+      "case": 10,
+      "level": 0,
+      "first20Db": -2.5889146889604198,
+      "targetDb": -2.9423660186201053,
+      "backgroundDb": -0.271777924694837,
+      "allOtherDb": -0.271777924694837
+    },
+    {
+      "class": "glass_break",
+      "case": 10,
+      "level": 0.15,
+      "first20Db": -2.155852017401796,
+      "targetDb": -2.4408160661884235,
+      "backgroundDb": -0.23085674102573478,
+      "allOtherDb": -0.23085674102573478
+    },
+    {
+      "class": "glass_break",
+      "case": 11,
+      "level": 0,
+      "first20Db": -0.22057696633432017,
+      "targetDb": -0.29486339383578175,
+      "backgroundDb": -0.10112924780210716,
+      "allOtherDb": -0.10112924780210716
+    },
+    {
+      "class": "glass_break",
+      "case": 11,
+      "level": 0.15,
+      "first20Db": -0.18756883885129957,
+      "targetDb": -0.25056403994383797,
+      "backgroundDb": -0.08603998738955286,
+      "allOtherDb": -0.08603998738955286
+    },
+    {
+      "class": "glass_break",
+      "case": 12,
+      "level": 0,
+      "first20Db": -8.178917669318013,
+      "targetDb": -10.63242202614484,
+      "backgroundDb": -0.6208483304409975,
+      "allOtherDb": -0.6208483304409975
+    },
+    {
+      "class": "glass_break",
+      "case": 12,
+      "level": 0.15,
+      "first20Db": -6.402266377474433,
+      "targetDb": -8.252852797805554,
+      "backgroundDb": -0.5302249887684564,
+      "allOtherDb": -0.5302249887684564
+    },
+    {
+      "class": "glass_break",
+      "case": 13,
+      "level": 0,
+      "first20Db": -0.09460998354169213,
+      "targetDb": -0.06537568506752427,
+      "backgroundDb": -0.035678386074429094,
+      "allOtherDb": -0.06597829015055819
+    },
+    {
+      "class": "glass_break",
+      "case": 13,
+      "level": 0.15,
+      "first20Db": -0.08058429610143054,
+      "targetDb": -0.05563492636150946,
+      "backgroundDb": -0.03033422813718386,
+      "allOtherDb": -0.05617757475751178
+    },
+    {
+      "class": "glass_break",
+      "case": 14,
+      "level": 0,
+      "first20Db": -0.5318452086890018,
+      "targetDb": -0.676774589098731,
+      "backgroundDb": -0.38734261066804576,
+      "allOtherDb": -0.4079889449092141
+    },
+    {
+      "class": "glass_break",
+      "case": 14,
+      "level": 0.15,
+      "first20Db": -0.4501027950265995,
+      "targetDb": -0.5723126939275494,
+      "backgroundDb": -0.32843680096292704,
+      "allOtherDb": -0.3460963564015769
+    },
+    {
+      "class": "glass_break",
+      "case": 15,
+      "level": 0,
+      "first20Db": -5.044051517193557,
+      "targetDb": -4.645958284859615,
+      "backgroundDb": -0.12952364487042162,
+      "allOtherDb": -0.12952364487042162
+    },
+    {
+      "class": "glass_break",
+      "case": 15,
+      "level": 0.15,
+      "first20Db": -4.145904575448168,
+      "targetDb": -3.8350537214787033,
+      "backgroundDb": -0.11058547395860832,
+      "allOtherDb": -0.11058547395860832
+    },
+    {
+      "class": "glass_break",
+      "case": 16,
+      "level": 0,
+      "first20Db": -4.647930052983628,
+      "targetDb": -3.2137243860359206,
+      "backgroundDb": -0.4726401644757788,
+      "allOtherDb": -0.4299456942629677
+    },
+    {
+      "class": "glass_break",
+      "case": 16,
+      "level": 0.15,
+      "first20Db": -3.852903854308911,
+      "targetDb": -2.7000880770164044,
+      "backgroundDb": -0.40136975616032844,
+      "allOtherDb": -0.3654308670536911
+    },
+    {
+      "class": "glass_break",
+      "case": 17,
+      "level": 0,
+      "first20Db": -20.707839809372423,
+      "targetDb": -15.244531790498751,
+      "backgroundDb": -0.8636652219785919,
+      "allOtherDb": -0.8636652219785919
+    },
+    {
+      "class": "glass_break",
+      "case": 17,
+      "level": 0.15,
+      "first20Db": -13.338579408105558,
+      "targetDb": -11.56037128773309,
+      "backgroundDb": -0.7418113009735466,
+      "allOtherDb": -0.7418113009735466
+    },
+    {
+      "class": "glass_break",
+      "case": 18,
+      "level": 0,
+      "first20Db": -1.3244076894793375,
+      "targetDb": -0.17260717849694404,
+      "backgroundDb": -0.16872581283681853,
+      "allOtherDb": -0.08316595410083685
+    },
+    {
+      "class": "glass_break",
+      "case": 18,
+      "level": 0.15,
+      "first20Db": -1.1398583089955188,
+      "targetDb": -0.15094416918035655,
+      "backgroundDb": -0.14357959432498407,
+      "allOtherDb": -0.070788022856627
+    },
+    {
+      "class": "glass_break",
+      "case": 19,
+      "level": 0,
+      "first20Db": -0.12875035898961132,
+      "targetDb": -0.11674566614299745,
+      "backgroundDb": -0.04810170797312589,
+      "allOtherDb": -0.04810170797312589
+    },
+    {
+      "class": "glass_break",
+      "case": 19,
+      "level": 0.15,
+      "first20Db": -0.10941348737090159,
+      "targetDb": -0.09921676425141587,
+      "backgroundDb": -0.04090107135824739,
+      "allOtherDb": -0.04090107135824739
+    },
+    {
+      "class": "glass_break",
+      "case": 20,
+      "level": 0,
+      "first20Db": -1.02698330873341,
+      "targetDb": -0.7505787976179228,
+      "backgroundDb": -0.46836969352535884,
+      "allOtherDb": -0.5356433328060202
+    },
+    {
+      "class": "glass_break",
+      "case": 20,
+      "level": 0.15,
+      "first20Db": -0.8667330814810227,
+      "targetDb": -0.6350216457818701,
+      "backgroundDb": -0.39697011488498524,
+      "allOtherDb": -0.4544669456945133
+    },
+    {
+      "class": "glass_break",
+      "case": 21,
+      "level": 0,
+      "first20Db": -0.46401816597517015,
+      "targetDb": -8.699204150510933,
+      "backgroundDb": -1.8703300621261043,
+      "allOtherDb": -3.4867041570469
+    },
+    {
+      "class": "glass_break",
+      "case": 21,
+      "level": 0.15,
+      "first20Db": -0.39322018283680876,
+      "targetDb": -6.994097565593339,
+      "backgroundDb": -1.5889356020925542,
+      "allOtherDb": -3.031073055510828
+    },
+    {
+      "class": "glass_break",
+      "case": 22,
+      "level": 0,
+      "first20Db": -6.000404032894052,
+      "targetDb": -8.06711096789654,
+      "backgroundDb": -0.6073344659282263,
+      "allOtherDb": -0.6073344659282263
+    },
+    {
+      "class": "glass_break",
+      "case": 22,
+      "level": 0.15,
+      "first20Db": -4.845466766091441,
+      "targetDb": -6.4823245010593045,
+      "backgroundDb": -0.5163431988230714,
+      "allOtherDb": -0.5163431988230714
+    },
+    {
+      "class": "glass_break",
+      "case": 23,
+      "level": 0,
+      "first20Db": -2.8160383416374017,
+      "targetDb": -1.3421161160998922,
+      "backgroundDb": -0.8030134024984175,
+      "allOtherDb": -0.8030134024984175
+    },
+    {
+      "class": "glass_break",
+      "case": 23,
+      "level": 0.15,
+      "first20Db": -2.3783909724555574,
+      "targetDb": -1.1487500230476115,
+      "backgroundDb": -0.6829048489831351,
+      "allOtherDb": -0.6829048489831351
+    },
+    {
+      "class": "dog_bark",
+      "case": 0,
+      "level": 0,
+      "first20Db": -0.43306411152986757,
+      "targetDb": -0.22420384831824516,
+      "backgroundDb": -0.11030729940693722,
+      "allOtherDb": -0.1429362248553306
+    },
+    {
+      "class": "dog_bark",
+      "case": 0,
+      "level": 0.15,
+      "first20Db": -0.3672287298054486,
+      "targetDb": -0.1904412637050798,
+      "backgroundDb": -0.09376151669217785,
+      "allOtherDb": -0.1215073360596397
+    },
+    {
+      "class": "dog_bark",
+      "case": 1,
+      "level": 0,
+      "first20Db": -0.14372707401576773,
+      "targetDb": -0.0575026820262899,
+      "backgroundDb": -0.02981361638799606,
+      "allOtherDb": -0.07324221477310605
+    },
+    {
+      "class": "dog_bark",
+      "case": 1,
+      "level": 0.15,
+      "first20Db": -0.12210683734414833,
+      "targetDb": -0.048878500907015184,
+      "backgroundDb": -0.02535322710551087,
+      "allOtherDb": -0.06230262285189556
+    },
+    {
+      "class": "dog_bark",
+      "case": 2,
+      "level": 0,
+      "first20Db": -21.300678274069917,
+      "targetDb": -4.670035165285301,
+      "backgroundDb": -2.8798952243687954,
+      "allOtherDb": -2.471584724616672
+    },
+    {
+      "class": "dog_bark",
+      "case": 2,
+      "level": 0.15,
+      "first20Db": -13.262346104914517,
+      "targetDb": -3.9560602751746146,
+      "backgroundDb": -2.548194294782519,
+      "allOtherDb": -2.1191532831507978
+    },
+    {
+      "class": "dog_bark",
+      "case": 3,
+      "level": 0,
+      "first20Db": -0.21089746501729745,
+      "targetDb": -0.16518482087258965,
+      "backgroundDb": -0.031221770193793706,
+      "allOtherDb": -0.03284247778549214
+    },
+    {
+      "class": "dog_bark",
+      "case": 3,
+      "level": 0.15,
+      "first20Db": -0.17899240313909312,
+      "targetDb": -0.14028966007241542,
+      "backgroundDb": -0.026541405106854037,
+      "allOtherDb": -0.02791963494060939
+    },
+    {
+      "class": "dog_bark",
+      "case": 4,
+      "level": 0,
+      "first20Db": -0.044102224457314904,
+      "targetDb": -0.05757638758923093,
+      "backgroundDb": -0.057339453647557444,
+      "allOtherDb": -0.057339453647557444
+    },
+    {
+      "class": "dog_bark",
+      "case": 4,
+      "level": 0.15,
+      "first20Db": -0.03749270271365034,
+      "targetDb": -0.04896335014529554,
+      "backgroundDb": -0.048776298997341525,
+      "allOtherDb": -0.048776298997341525
+    },
+    {
+      "class": "dog_bark",
+      "case": 5,
+      "level": 0,
+      "first20Db": -0.05017368819445944,
+      "targetDb": -0.1906661247815442,
+      "backgroundDb": -0.05208987821420243,
+      "allOtherDb": -0.05966014348170401
+    },
+    {
+      "class": "dog_bark",
+      "case": 5,
+      "level": 0.15,
+      "first20Db": -0.04266793661147152,
+      "targetDb": -0.16188742537264939,
+      "backgroundDb": -0.04429969878495356,
+      "allOtherDb": -0.05073207335095467
+    },
+    {
+      "class": "dog_bark",
+      "case": 6,
+      "level": 0,
+      "first20Db": -0.21065694735381765,
+      "targetDb": -0.5123762851919902,
+      "backgroundDb": -0.1088790050180808,
+      "allOtherDb": -0.19138690032353758
+    },
+    {
+      "class": "dog_bark",
+      "case": 6,
+      "level": 0.15,
+      "first20Db": -0.17922609374417575,
+      "targetDb": -0.43402019171042333,
+      "backgroundDb": -0.09258448050153524,
+      "allOtherDb": -0.16264739557747918
+    },
+    {
+      "class": "dog_bark",
+      "case": 7,
+      "level": 0,
+      "first20Db": -0.41534804894387234,
+      "targetDb": -0.40196843995804077,
+      "backgroundDb": -0.15792011272430181,
+      "allOtherDb": -0.24029553337674542
+    },
+    {
+      "class": "dog_bark",
+      "case": 7,
+      "level": 0.15,
+      "first20Db": -0.35223185455924466,
+      "targetDb": -0.3408683223014216,
+      "backgroundDb": -0.1344750988198151,
+      "allOtherDb": -0.2046851319959901
+    },
+    {
+      "class": "dog_bark",
+      "case": 8,
+      "level": 0,
+      "first20Db": -0.021428024052629734,
+      "targetDb": -0.012398088236052944,
+      "backgroundDb": -0.022801829075510465,
+      "allOtherDb": -0.024712512145039403
+    },
+    {
+      "class": "dog_bark",
+      "case": 8,
+      "level": 0.15,
+      "first20Db": -0.01822028115425626,
+      "targetDb": -0.010541115338486916,
+      "backgroundDb": -0.019388866254334374,
+      "allOtherDb": -0.021010453064661507
+    },
+    {
+      "class": "dog_bark",
+      "case": 9,
+      "level": 0,
+      "first20Db": -1.1940698980540223,
+      "targetDb": -1.0426711821026742,
+      "backgroundDb": -0.4910878572899807,
+      "allOtherDb": -0.9142601000179784
+    },
+    {
+      "class": "dog_bark",
+      "case": 9,
+      "level": 0.15,
+      "first20Db": -1.0063137805492333,
+      "targetDb": -0.8815920867996017,
+      "backgroundDb": -0.41633265079224535,
+      "allOtherDb": -0.7756820358835405
+    },
+    {
+      "class": "dog_bark",
+      "case": 10,
+      "level": 0,
+      "first20Db": -0.13835923776451284,
+      "targetDb": -0.17854512830855573,
+      "backgroundDb": -0.05515192195198478,
+      "allOtherDb": -0.120504527827782
+    },
+    {
+      "class": "dog_bark",
+      "case": 10,
+      "level": 0.15,
+      "first20Db": -0.11751892986752119,
+      "targetDb": -0.1516642468994657,
+      "backgroundDb": -0.046899461200461,
+      "allOtherDb": -0.10243605334351785
+    },
+    {
+      "class": "dog_bark",
+      "case": 11,
+      "level": 0,
+      "first20Db": -0.2990805166141559,
+      "targetDb": -1.0397334901118658,
+      "backgroundDb": -0.15158505809150735,
+      "allOtherDb": -0.15158505809150735
+    },
+    {
+      "class": "dog_bark",
+      "case": 11,
+      "level": 0.15,
+      "first20Db": -0.25372728982576664,
+      "targetDb": -0.88213337448813,
+      "backgroundDb": -0.1288389482515295,
+      "allOtherDb": -0.1288389482515295
+    },
+    {
+      "class": "dog_bark",
+      "case": 12,
+      "level": 0,
+      "first20Db": -0.0012994412243037402,
+      "targetDb": -0.09216448800273444,
+      "backgroundDb": -0.011564368257982469,
+      "allOtherDb": -0.011564368257982469
+    },
+    {
+      "class": "dog_bark",
+      "case": 12,
+      "level": 0.15,
+      "first20Db": -0.001104643967856319,
+      "targetDb": -0.0783309276600811,
+      "backgroundDb": -0.009834322849157931,
+      "allOtherDb": -0.009834322849157931
+    },
+    {
+      "class": "dog_bark",
+      "case": 13,
+      "level": 0,
+      "first20Db": -1.1761505603233338,
+      "targetDb": -0.6832935802359458,
+      "backgroundDb": -0.053786053681091704,
+      "allOtherDb": -0.053786053681091704
+    },
+    {
+      "class": "dog_bark",
+      "case": 13,
+      "level": 0.15,
+      "first20Db": -0.9902214241697194,
+      "targetDb": -0.5792627673954605,
+      "backgroundDb": -0.04576181515911491,
+      "allOtherDb": -0.04576181515911491
+    },
+    {
+      "class": "dog_bark",
+      "case": 14,
+      "level": 0,
+      "first20Db": -0.03720353404331786,
+      "targetDb": -0.032514917629843244,
+      "backgroundDb": -0.017548324314899326,
+      "allOtherDb": -0.013195896921766339
+    },
+    {
+      "class": "dog_bark",
+      "case": 14,
+      "level": 0.15,
+      "first20Db": -0.03161514551355414,
+      "targetDb": -0.02763357604262024,
+      "backgroundDb": -0.014918834271143506,
+      "allOtherDb": -0.011219432493864843
+    },
+    {
+      "class": "dog_bark",
+      "case": 15,
+      "level": 0,
+      "first20Db": -0.06142604397162746,
+      "targetDb": -0.354410089694053,
+      "backgroundDb": -0.07575106131304349,
+      "allOtherDb": -0.14173552889350235
+    },
+    {
+      "class": "dog_bark",
+      "case": 15,
+      "level": 0.15,
+      "first20Db": -0.052191281746523384,
+      "targetDb": -0.3015014337190459,
+      "backgroundDb": -0.06447116638060497,
+      "allOtherDb": -0.1207902106203532
+    },
+    {
+      "class": "dog_bark",
+      "case": 16,
+      "level": 0,
+      "first20Db": -0.017166037248206843,
+      "targetDb": -0.04027640741363497,
+      "backgroundDb": -0.0216665560031467,
+      "allOtherDb": -0.0216665560031467
+    },
+    {
+      "class": "dog_bark",
+      "case": 16,
+      "level": 0.15,
+      "first20Db": -0.014593369308343557,
+      "targetDb": -0.034232993075671916,
+      "backgroundDb": -0.018440551519137892,
+      "allOtherDb": -0.018440551519137892
+    },
+    {
+      "class": "dog_bark",
+      "case": 17,
+      "level": 0,
+      "first20Db": -0.27515630194490587,
+      "targetDb": -0.09896859229056489,
+      "backgroundDb": -0.08664435535635626,
+      "allOtherDb": -0.08913452545965471
+    },
+    {
+      "class": "dog_bark",
+      "case": 17,
+      "level": 0.15,
+      "first20Db": -0.23339847521321042,
+      "targetDb": -0.08407747467773917,
+      "backgroundDb": -0.07364571006680609,
+      "allOtherDb": -0.07575374504598444
+    },
+    {
+      "class": "dog_bark",
+      "case": 18,
+      "level": 0,
+      "first20Db": -0.15443582372383435,
+      "targetDb": -0.8750239966738862,
+      "backgroundDb": -0.07374573192664458,
+      "allOtherDb": -0.2751572127632636
+    },
+    {
+      "class": "dog_bark",
+      "case": 18,
+      "level": 0.15,
+      "first20Db": -0.13112124314257292,
+      "targetDb": -0.7416719548214055,
+      "backgroundDb": -0.06273125852218395,
+      "allOtherDb": -0.23440688108543495
+    },
+    {
+      "class": "dog_bark",
+      "case": 19,
+      "level": 0,
+      "first20Db": -0.06601170740604502,
+      "targetDb": -1.8191635862471724,
+      "backgroundDb": -0.09405133628533224,
+      "allOtherDb": -0.09405133628533224
+    },
+    {
+      "class": "dog_bark",
+      "case": 19,
+      "level": 0.15,
+      "first20Db": -0.056103731219826,
+      "targetDb": -1.5457309106356207,
+      "backgroundDb": -0.0802141651655456,
+      "allOtherDb": -0.0802141651655456
+    },
+    {
+      "class": "dog_bark",
+      "case": 20,
+      "level": 0,
+      "first20Db": -1.1597930910933938,
+      "targetDb": -1.4577746832634233,
+      "backgroundDb": -0.8140400806873126,
+      "allOtherDb": -0.8140400806873126
+    },
+    {
+      "class": "dog_bark",
+      "case": 20,
+      "level": 0.15,
+      "first20Db": -0.9785118731063527,
+      "targetDb": -1.2304313254346702,
+      "backgroundDb": -0.692270349000859,
+      "allOtherDb": -0.692270349000859
+    },
+    {
+      "class": "dog_bark",
+      "case": 21,
+      "level": 0,
+      "first20Db": -1.958397828181804,
+      "targetDb": -1.684624653991139,
+      "backgroundDb": -0.1270253032983779,
+      "allOtherDb": -0.1270253032983779
+    },
+    {
+      "class": "dog_bark",
+      "case": 21,
+      "level": 0.15,
+      "first20Db": -1.6384591020075532,
+      "targetDb": -1.416931349891564,
+      "backgroundDb": -0.10857357274772778,
+      "allOtherDb": -0.10857357274772778
+    },
+    {
+      "class": "dog_bark",
+      "case": 22,
+      "level": 0,
+      "first20Db": -0.1550227700525755,
+      "targetDb": -0.22943909841921073,
+      "backgroundDb": -0.10089580187918909,
+      "allOtherDb": -0.10089580187918909
+    },
+    {
+      "class": "dog_bark",
+      "case": 22,
+      "level": 0.15,
+      "first20Db": -0.13176978309672863,
+      "targetDb": -0.19518872747162838,
+      "backgroundDb": -0.0858255395192302,
+      "allOtherDb": -0.0858255395192302
+    },
+    {
+      "class": "dog_bark",
+      "case": 23,
+      "level": 0,
+      "first20Db": -0.11295491824607908,
+      "targetDb": -2.727869748986852,
+      "backgroundDb": -0.204476654341697,
+      "allOtherDb": -0.204476654341697
+    },
+    {
+      "class": "dog_bark",
+      "case": 23,
+      "level": 0.15,
+      "first20Db": -0.09606767401666211,
+      "targetDb": -2.3150377734233833,
+      "backgroundDb": -0.1762925686088027,
+      "allOtherDb": -0.1762925686088027
+    },
+    {
+      "class": "scream",
+      "case": 0,
+      "level": 0,
+      "first20Db": -0.44284491751794725,
+      "targetDb": -0.9263021149671474,
+      "backgroundDb": -0.08648659915305985,
+      "allOtherDb": -0.08648659915305985
+    },
+    {
+      "class": "scream",
+      "case": 0,
+      "level": 0.15,
+      "first20Db": -0.37589297133263255,
+      "targetDb": -0.7915797686732052,
+      "backgroundDb": -0.07423355958537374,
+      "allOtherDb": -0.07423355958537374
+    },
+    {
+      "class": "scream",
+      "case": 1,
+      "level": 0,
+      "first20Db": -1.9275251716793262,
+      "targetDb": -2.3855678233364666,
+      "backgroundDb": -0.11651373235997264,
+      "allOtherDb": -0.11651373235997264
+    },
+    {
+      "class": "scream",
+      "case": 1,
+      "level": 0.15,
+      "first20Db": -1.6148781182394858,
+      "targetDb": -2.0056587355785247,
+      "backgroundDb": -0.09930895076194804,
+      "allOtherDb": -0.09930895076194804
+    },
+    {
+      "class": "scream",
+      "case": 2,
+      "level": 0,
+      "first20Db": -0.43631132253792015,
+      "targetDb": -0.2695360829253785,
+      "backgroundDb": -0.07794404025916346,
+      "allOtherDb": -0.07661856561379887
+    },
+    {
+      "class": "scream",
+      "case": 2,
+      "level": 0.15,
+      "first20Db": -0.3699677024665047,
+      "targetDb": -0.22874885142389503,
+      "backgroundDb": -0.06629758297419235,
+      "allOtherDb": -0.06516903002030879
+    },
+    {
+      "class": "scream",
+      "case": 3,
+      "level": 0,
+      "first20Db": -0.300092682129473,
+      "targetDb": -0.2923206043599718,
+      "backgroundDb": -0.037206113118910776,
+      "allOtherDb": -0.037206113118910776
+    },
+    {
+      "class": "scream",
+      "case": 3,
+      "level": 0.15,
+      "first20Db": -0.25446232765374044,
+      "targetDb": -0.24796850212957838,
+      "backgroundDb": -0.031681032806789765,
+      "allOtherDb": -0.031681032806789765
+    },
+    {
+      "class": "scream",
+      "case": 4,
+      "level": 0,
+      "first20Db": -0.33563849472835583,
+      "targetDb": -0.41033053647846807,
+      "backgroundDb": -0.028854866485358392,
+      "allOtherDb": -0.028854866485358392
+    },
+    {
+      "class": "scream",
+      "case": 4,
+      "level": 0.15,
+      "first20Db": -0.28521882253532693,
+      "targetDb": -0.3481032139565013,
+      "backgroundDb": -0.02456141454013532,
+      "allOtherDb": -0.02456141454013532
+    },
+    {
+      "class": "scream",
+      "case": 5,
+      "level": 0,
+      "first20Db": -0.01132064649872622,
+      "targetDb": -0.009776763166199425,
+      "backgroundDb": -0.02624021374528619,
+      "allOtherDb": -0.013522488372767814
+    },
+    {
+      "class": "scream",
+      "case": 5,
+      "level": 0.15,
+      "first20Db": -0.009632395749858955,
+      "targetDb": -0.00831627219980024,
+      "backgroundDb": -0.022301913469635143,
+      "allOtherDb": -0.011495771320942781
+    },
+    {
+      "class": "scream",
+      "case": 6,
+      "level": 0,
+      "first20Db": -0.2222164692072184,
+      "targetDb": -1.5968707646122315,
+      "backgroundDb": -0.052108560854201,
+      "allOtherDb": -0.052108560854201
+    },
+    {
+      "class": "scream",
+      "case": 6,
+      "level": 0.15,
+      "first20Db": -0.18871355824556546,
+      "targetDb": -1.3487615766664882,
+      "backgroundDb": -0.04478173319266387,
+      "allOtherDb": -0.04478173319266387
+    },
+    {
+      "class": "scream",
+      "case": 7,
+      "level": 0,
+      "first20Db": -1.7617912383295193,
+      "targetDb": -1.1607672218772118,
+      "backgroundDb": -0.09235992494215181,
+      "allOtherDb": -0.09235992494215181
+    },
+    {
+      "class": "scream",
+      "case": 7,
+      "level": 0.15,
+      "first20Db": -1.474532643063927,
+      "targetDb": -0.9823057144313723,
+      "backgroundDb": -0.07904763568380858,
+      "allOtherDb": -0.07904763568380858
+    },
+    {
+      "class": "scream",
+      "case": 8,
+      "level": 0,
+      "first20Db": -0.1861100535308026,
+      "targetDb": -0.22692872466943909,
+      "backgroundDb": -0.1341720516647612,
+      "allOtherDb": -0.1341720516647612
+    },
+    {
+      "class": "scream",
+      "case": 8,
+      "level": 0.15,
+      "first20Db": -0.1581724364827021,
+      "targetDb": -0.19268694163047842,
+      "backgroundDb": -0.11411417615017153,
+      "allOtherDb": -0.11411417615017153
+    },
+    {
+      "class": "scream",
+      "case": 9,
+      "level": 0,
+      "first20Db": -0.34504560674504997,
+      "targetDb": -0.11486196227899809,
+      "backgroundDb": -0.10049967640936411,
+      "allOtherDb": -0.04149613128699634
+    },
+    {
+      "class": "scream",
+      "case": 9,
+      "level": 0.15,
+      "first20Db": -0.29270120202540395,
+      "targetDb": -0.09764318282989468,
+      "backgroundDb": -0.0854870152352425,
+      "allOtherDb": -0.03532387256641394
+    },
+    {
+      "class": "scream",
+      "case": 10,
+      "level": 0,
+      "first20Db": -3.7032970160454637,
+      "targetDb": -3.2942930067868375,
+      "backgroundDb": -0.31595822944000435,
+      "allOtherDb": -0.5950124587432303
+    },
+    {
+      "class": "scream",
+      "case": 10,
+      "level": 0.15,
+      "first20Db": -3.049204632236293,
+      "targetDb": -2.7606033909423204,
+      "backgroundDb": -0.2738772990484522,
+      "allOtherDb": -0.5103420138220349
+    },
+    {
+      "class": "scream",
+      "case": 11,
+      "level": 0,
+      "first20Db": -5.411609228044818,
+      "targetDb": -9.391440944634658,
+      "backgroundDb": -1.2410904535666307,
+      "allOtherDb": -1.2410904535666307
+    },
+    {
+      "class": "scream",
+      "case": 11,
+      "level": 0.15,
+      "first20Db": -4.407022492460234,
+      "targetDb": -7.398729812813386,
+      "backgroundDb": -1.0724840469608574,
+      "allOtherDb": -1.0724840469608574
+    },
+    {
+      "class": "scream",
+      "case": 12,
+      "level": 0,
+      "first20Db": -0.7622681072661701,
+      "targetDb": -1.1449418701462686,
+      "backgroundDb": -0.43328894732631196,
+      "allOtherDb": -0.43328894732631196
+    },
+    {
+      "class": "scream",
+      "case": 12,
+      "level": 0.15,
+      "first20Db": -0.6440465141791002,
+      "targetDb": -0.9658431925338586,
+      "backgroundDb": -0.3679640742273276,
+      "allOtherDb": -0.3679640742273276
+    },
+    {
+      "class": "scream",
+      "case": 13,
+      "level": 0,
+      "first20Db": -1.2305684066021008,
+      "targetDb": -2.1266744940831375,
+      "backgroundDb": -0.3473303664104283,
+      "allOtherDb": -0.3473303664104283
+    },
+    {
+      "class": "scream",
+      "case": 13,
+      "level": 0.15,
+      "first20Db": -1.038252566266481,
+      "targetDb": -1.7864061841848364,
+      "backgroundDb": -0.29855824405628745,
+      "allOtherDb": -0.29855824405628745
+    },
+    {
+      "class": "scream",
+      "case": 14,
+      "level": 0,
+      "first20Db": -0.49997942490207825,
+      "targetDb": -0.30389928155900187,
+      "backgroundDb": -0.08118302462915157,
+      "allOtherDb": -0.08118302462915157
+    },
+    {
+      "class": "scream",
+      "case": 14,
+      "level": 0.15,
+      "first20Db": -0.4232698279763735,
+      "targetDb": -0.2580514397021282,
+      "backgroundDb": -0.06910533568897105,
+      "allOtherDb": -0.06910533568897105
+    },
+    {
+      "class": "scream",
+      "case": 15,
+      "level": 0,
+      "first20Db": -2.668507221943635,
+      "targetDb": -4.782786086680128,
+      "backgroundDb": -1.4275750694368643,
+      "allOtherDb": -1.4275750694368643
+    },
+    {
+      "class": "scream",
+      "case": 15,
+      "level": 0.15,
+      "first20Db": -2.2192212230931214,
+      "targetDb": -3.947307616450625,
+      "backgroundDb": -1.2135720585088754,
+      "allOtherDb": -1.2135720585088754
+    },
+    {
+      "class": "scream",
+      "case": 16,
+      "level": 0,
+      "first20Db": -0.1510540140726777,
+      "targetDb": -0.12466111362580962,
+      "backgroundDb": -0.092590052019301,
+      "allOtherDb": -0.14054285797112603
+    },
+    {
+      "class": "scream",
+      "case": 16,
+      "level": 0.15,
+      "first20Db": -0.12827797766242954,
+      "targetDb": -0.10589834135170892,
+      "backgroundDb": -0.0786804449031637,
+      "allOtherDb": -0.11938271066246314
+    },
+    {
+      "class": "scream",
+      "case": 17,
+      "level": 0,
+      "first20Db": -7.992160696153104,
+      "targetDb": -4.763252651458657,
+      "backgroundDb": -0.4990729842390224,
+      "allOtherDb": -0.4990729842390224
+    },
+    {
+      "class": "scream",
+      "case": 17,
+      "level": 0.15,
+      "first20Db": -6.301035408257549,
+      "targetDb": -4.0921953880275606,
+      "backgroundDb": -0.43268761463092165,
+      "allOtherDb": -0.43268761463092165
+    },
+    {
+      "class": "scream",
+      "case": 18,
+      "level": 0,
+      "first20Db": -0.33239369468401603,
+      "targetDb": -0.2792521389362572,
+      "backgroundDb": -0.0380591921086958,
+      "allOtherDb": -0.0380591921086958
+    },
+    {
+      "class": "scream",
+      "case": 18,
+      "level": 0.15,
+      "first20Db": -0.28178300449231214,
+      "targetDb": -0.23696335796342952,
+      "backgroundDb": -0.032379725120189856,
+      "allOtherDb": -0.032379725120189856
+    },
+    {
+      "class": "scream",
+      "case": 19,
+      "level": 0,
+      "first20Db": -1.5731238895993205,
+      "targetDb": -2.2003527700830716,
+      "backgroundDb": -0.36325957926213004,
+      "allOtherDb": -0.36325957926213004
+    },
+    {
+      "class": "scream",
+      "case": 19,
+      "level": 0.15,
+      "first20Db": -1.321337753048887,
+      "targetDb": -1.8385014222092537,
+      "backgroundDb": -0.3122095600985102,
+      "allOtherDb": -0.3122095600985102
+    },
+    {
+      "class": "scream",
+      "case": 20,
+      "level": 0,
+      "first20Db": -2.4764366067286323,
+      "targetDb": -2.8162458271862416,
+      "backgroundDb": -0.49551827989026653,
+      "allOtherDb": -0.49551827989026653
+    },
+    {
+      "class": "scream",
+      "case": 20,
+      "level": 0.15,
+      "first20Db": -2.0922429920019554,
+      "targetDb": -2.3825149220561466,
+      "backgroundDb": -0.4279363301714667,
+      "allOtherDb": -0.4279363301714667
+    },
+    {
+      "class": "scream",
+      "case": 21,
+      "level": 0,
+      "first20Db": -3.559128213460828,
+      "targetDb": -2.915529273072768,
+      "backgroundDb": -0.35303704604520414,
+      "allOtherDb": -0.35303704604520414
+    },
+    {
+      "class": "scream",
+      "case": 21,
+      "level": 0.15,
+      "first20Db": -2.932484937009767,
+      "targetDb": -2.427087407792164,
+      "backgroundDb": -0.30521116764105993,
+      "allOtherDb": -0.30521116764105993
+    },
+    {
+      "class": "scream",
+      "case": 22,
+      "level": 0,
+      "first20Db": -0.4808602023463894,
+      "targetDb": -0.24685043735640505,
+      "backgroundDb": -0.06796724591529138,
+      "allOtherDb": -0.06796724591529138
+    },
+    {
+      "class": "scream",
+      "case": 22,
+      "level": 0.15,
+      "first20Db": -0.40718066127207214,
+      "targetDb": -0.20955872992737448,
+      "backgroundDb": -0.05787290955862382,
+      "allOtherDb": -0.05787290955862382
+    },
+    {
+      "class": "scream",
+      "case": 23,
+      "level": 0,
+      "first20Db": -3.585006709747229,
+      "targetDb": -0.9654860299953181,
+      "backgroundDb": -0.11525527888202797,
+      "allOtherDb": -0.11525527888202797
+    },
+    {
+      "class": "scream",
+      "case": 23,
+      "level": 0.15,
+      "first20Db": -2.965162957569722,
+      "targetDb": -0.8232319165848856,
+      "backgroundDb": -0.09841971927717724,
+      "allOtherDb": -0.09841971927717724
+    },
+    {
+      "class": "chewing",
+      "case": 0,
+      "level": 0,
+      "first20Db": -1.1090528535666513,
+      "targetDb": -4.885184157651196,
+      "backgroundDb": -0.7610310641836588,
+      "allOtherDb": -3.5468889097177443
+    },
+    {
+      "class": "chewing",
+      "case": 0,
+      "level": 0.15,
+      "first20Db": -0.9348142300463382,
+      "targetDb": -4.050456901324126,
+      "backgroundDb": -0.6552239561967446,
+      "allOtherDb": -3.1130215488466053
+    },
+    {
+      "class": "chewing",
+      "case": 1,
+      "level": 0,
+      "first20Db": -2.0407557077331417,
+      "targetDb": -0.9682614466494154,
+      "backgroundDb": -0.4422178721390789,
+      "allOtherDb": -0.5372676735990823
+    },
+    {
+      "class": "chewing",
+      "case": 1,
+      "level": 0.15,
+      "first20Db": -1.7095353199435093,
+      "targetDb": -0.8219234992722677,
+      "backgroundDb": -0.3755372448629251,
+      "allOtherDb": -0.4562427879600633
+    },
+    {
+      "class": "chewing",
+      "case": 2,
+      "level": 0,
+      "first20Db": -0.4196769559607567,
+      "targetDb": -0.48376220319457813,
+      "backgroundDb": -0.37434204234764656,
+      "allOtherDb": -0.3821912088978455
+    },
+    {
+      "class": "chewing",
+      "case": 2,
+      "level": 0.15,
+      "first20Db": -0.3557216842746855,
+      "targetDb": -0.41008680358982147,
+      "backgroundDb": -0.31782997563141907,
+      "allOtherDb": -0.32450053630776077
+    },
+    {
+      "class": "chewing",
+      "case": 3,
+      "level": 0,
+      "first20Db": -2.7300480454864458,
+      "targetDb": -3.47699925271785,
+      "backgroundDb": -0.5795542168611175,
+      "allOtherDb": -0.5795542168611175
+    },
+    {
+      "class": "chewing",
+      "case": 3,
+      "level": 0.15,
+      "first20Db": -2.269952369030175,
+      "targetDb": -2.879966976088881,
+      "backgroundDb": -0.4926961791059803,
+      "allOtherDb": -0.4926961791059803
+    },
+    {
+      "class": "chewing",
+      "case": 4,
+      "level": 0,
+      "first20Db": -0.5645421791504736,
+      "targetDb": -0.5199873709861841,
+      "backgroundDb": -0.10564289052392371,
+      "allOtherDb": -0.10564289052392371
+    },
+    {
+      "class": "chewing",
+      "case": 4,
+      "level": 0.15,
+      "first20Db": -0.47779090822460596,
+      "targetDb": -0.4441429251661832,
+      "backgroundDb": -0.08982874625902638,
+      "allOtherDb": -0.08982874625902638
+    },
+    {
+      "class": "chewing",
+      "case": 5,
+      "level": 0,
+      "first20Db": -0.972691533804789,
+      "targetDb": -0.40089156875123844,
+      "backgroundDb": -0.20284712732637483,
+      "allOtherDb": -0.19108274082366955
+    },
+    {
+      "class": "chewing",
+      "case": 5,
+      "level": 0.15,
+      "first20Db": -0.822059382682887,
+      "targetDb": -0.34136659589038487,
+      "backgroundDb": -0.17355571987307578,
+      "allOtherDb": -0.16326091662516584
+    },
+    {
+      "class": "chewing",
+      "case": 6,
+      "level": 0,
+      "first20Db": -0.7252747221421769,
+      "targetDb": -1.6478486399122392,
+      "backgroundDb": -0.7813638744537819,
+      "allOtherDb": -0.7813638744537819
+    },
+    {
+      "class": "chewing",
+      "case": 6,
+      "level": 0.15,
+      "first20Db": -0.612973834193205,
+      "targetDb": -1.3936715414550738,
+      "backgroundDb": -0.6641939684255738,
+      "allOtherDb": -0.6641939684255738
+    },
+    {
+      "class": "chewing",
+      "case": 7,
+      "level": 0,
+      "first20Db": -1.4058755019187719,
+      "targetDb": -3.8290830966099505,
+      "backgroundDb": -1.4515018390659522,
+      "allOtherDb": -1.4515018390659522
+    },
+    {
+      "class": "chewing",
+      "case": 7,
+      "level": 0.15,
+      "first20Db": -1.1998991760225852,
+      "targetDb": -3.190812007968493,
+      "backgroundDb": -1.2333968327187352,
+      "allOtherDb": -1.2333968327187352
+    },
+    {
+      "class": "chewing",
+      "case": 8,
+      "level": 0,
+      "first20Db": -3.5305507897152486,
+      "targetDb": -6.325308068046755,
+      "backgroundDb": -1.9708247456988095,
+      "allOtherDb": -1.9708247456988095
+    },
+    {
+      "class": "chewing",
+      "case": 8,
+      "level": 0.15,
+      "first20Db": -2.9819752257601575,
+      "targetDb": -5.109602606101804,
+      "backgroundDb": -1.663974743722771,
+      "allOtherDb": -1.663974743722771
+    },
+    {
+      "class": "chewing",
+      "case": 9,
+      "level": 0,
+      "first20Db": -2.0087644003012475,
+      "targetDb": -2.058075273675624,
+      "backgroundDb": -1.2036435415381628,
+      "allOtherDb": -2.3239513143398964
+    },
+    {
+      "class": "chewing",
+      "case": 9,
+      "level": 0.15,
+      "first20Db": -1.6798493720452978,
+      "targetDb": -1.7240093560030085,
+      "backgroundDb": -1.014561125722519,
+      "allOtherDb": -1.9458795993980258
+    },
+    {
+      "class": "chewing",
+      "case": 10,
+      "level": 0,
+      "first20Db": -0.16008878971722462,
+      "targetDb": -0.3581268666269958,
+      "backgroundDb": -0.16311369117208518,
+      "allOtherDb": -0.16311369117208518
+    },
+    {
+      "class": "chewing",
+      "case": 10,
+      "level": 0.15,
+      "first20Db": -0.1361895407803646,
+      "targetDb": -0.3044186798487698,
+      "backgroundDb": -0.138687058150716,
+      "allOtherDb": -0.138687058150716
+    },
+    {
+      "class": "chewing",
+      "case": 11,
+      "level": 0,
+      "first20Db": -0.4951691019822452,
+      "targetDb": -2.436667466008759,
+      "backgroundDb": -0.49706501839094164,
+      "allOtherDb": -0.49706501839094164
+    },
+    {
+      "class": "chewing",
+      "case": 11,
+      "level": 0.15,
+      "first20Db": -0.4202100387347467,
+      "targetDb": -2.044364900661927,
+      "backgroundDb": -0.4231840430824909,
+      "allOtherDb": -0.4231840430824909
+    },
+    {
+      "class": "chewing",
+      "case": 12,
+      "level": 0,
+      "first20Db": -1.1158762012477987,
+      "targetDb": -3.1540883403709814,
+      "backgroundDb": -0.4125458696633252,
+      "allOtherDb": -0.4125458696633252
+    },
+    {
+      "class": "chewing",
+      "case": 12,
+      "level": 0.15,
+      "first20Db": -0.9397554573554785,
+      "targetDb": -2.6197728282652673,
+      "backgroundDb": -0.35164284472186613,
+      "allOtherDb": -0.35164284472186613
+    },
+    {
+      "class": "chewing",
+      "case": 13,
+      "level": 0,
+      "first20Db": -0.15082381464253222,
+      "targetDb": -0.660060254524077,
+      "backgroundDb": -0.06641973846135364,
+      "allOtherDb": -0.08720017246247061
+    },
+    {
+      "class": "chewing",
+      "case": 13,
+      "level": 0.15,
+      "first20Db": -0.12814375051632154,
+      "targetDb": -0.5598492842855458,
+      "backgroundDb": -0.05651955659202735,
+      "allOtherDb": -0.07424731296393822
+    },
+    {
+      "class": "chewing",
+      "case": 14,
+      "level": 0,
+      "first20Db": -3.5377634349227134,
+      "targetDb": -2.351212804451713,
+      "backgroundDb": -0.49285618968401773,
+      "allOtherDb": -0.49285618968401773
+    },
+    {
+      "class": "chewing",
+      "case": 14,
+      "level": 0.15,
+      "first20Db": -2.921718911713604,
+      "targetDb": -1.9754032880583625,
+      "backgroundDb": -0.41849648064806433,
+      "allOtherDb": -0.41849648064806433
+    },
+    {
+      "class": "chewing",
+      "case": 15,
+      "level": 0,
+      "first20Db": -0.37864554160386893,
+      "targetDb": -1.0416365474621745,
+      "backgroundDb": -0.32093678699545414,
+      "allOtherDb": -0.32093678699545414
+    },
+    {
+      "class": "chewing",
+      "case": 15,
+      "level": 0.15,
+      "first20Db": -0.3211029779396518,
+      "targetDb": -0.8816564965746667,
+      "backgroundDb": -0.2725120823738195,
+      "allOtherDb": -0.2725120823738195
+    },
+    {
+      "class": "chewing",
+      "case": 16,
+      "level": 0,
+      "first20Db": -0.08992690087941882,
+      "targetDb": -0.15655507423502135,
+      "backgroundDb": -0.034125451352564784,
+      "allOtherDb": -0.0022530080016638218
+    },
+    {
+      "class": "chewing",
+      "case": 16,
+      "level": 0.15,
+      "first20Db": -0.07638611845644205,
+      "targetDb": -0.13314758155735623,
+      "backgroundDb": -0.02900812515698761,
+      "allOtherDb": -0.0019155018292905503
+    },
+    {
+      "class": "chewing",
+      "case": 17,
+      "level": 0,
+      "first20Db": -0.3296214948808693,
+      "targetDb": -1.1314869718187635,
+      "backgroundDb": -0.5089631517150573,
+      "allOtherDb": -0.5089631517150573
+    },
+    {
+      "class": "chewing",
+      "case": 17,
+      "level": 0.15,
+      "first20Db": -0.2801229098517901,
+      "targetDb": -0.9570792448535564,
+      "backgroundDb": -0.4314666654510985,
+      "allOtherDb": -0.4314666654510985
+    },
+    {
+      "class": "chewing",
+      "case": 18,
+      "level": 0,
+      "first20Db": -0.9465957928286772,
+      "targetDb": -1.678674794875158,
+      "backgroundDb": -1.3277937555221417,
+      "allOtherDb": -1.3277937555221417
+    },
+    {
+      "class": "chewing",
+      "case": 18,
+      "level": 0.15,
+      "first20Db": -0.7995130274932076,
+      "targetDb": -1.4176637306249424,
+      "backgroundDb": -1.146529081220789,
+      "allOtherDb": -1.146529081220789
+    },
+    {
+      "class": "chewing",
+      "case": 19,
+      "level": 0,
+      "first20Db": -4.503897417256002,
+      "targetDb": -4.711651010198182,
+      "backgroundDb": -1.0123207065591304,
+      "allOtherDb": -1.0123207065591304
+    },
+    {
+      "class": "chewing",
+      "case": 19,
+      "level": 0.15,
+      "first20Db": -3.6776093100242493,
+      "targetDb": -3.8817867707628646,
+      "backgroundDb": -0.8582461864374613,
+      "allOtherDb": -0.8582461864374613
+    },
+    {
+      "class": "chewing",
+      "case": 20,
+      "level": 0,
+      "first20Db": -0.7239971553147126,
+      "targetDb": -2.6557080831827005,
+      "backgroundDb": -1.5449761857957491,
+      "allOtherDb": -1.5449761857957491
+    },
+    {
+      "class": "chewing",
+      "case": 20,
+      "level": 0.15,
+      "first20Db": -0.6155679332059178,
+      "targetDb": -2.2331356003618077,
+      "backgroundDb": -1.3064053098104664,
+      "allOtherDb": -1.3064053098104664
+    },
+    {
+      "class": "chewing",
+      "case": 21,
+      "level": 0,
+      "first20Db": -0.01240031694061566,
+      "targetDb": -0.19689040288806356,
+      "backgroundDb": -0.05250655590124688,
+      "allOtherDb": -0.05250655590124688
+    },
+    {
+      "class": "chewing",
+      "case": 21,
+      "level": 0.15,
+      "first20Db": -0.01054348155931591,
+      "targetDb": -0.1675007527239208,
+      "backgroundDb": -0.04468550015618224,
+      "allOtherDb": -0.04468550015618224
+    },
+    {
+      "class": "chewing",
+      "case": 22,
+      "level": 0,
+      "first20Db": -0.6424611325666073,
+      "targetDb": -2.5721493441314514,
+      "backgroundDb": -1.478079967538136,
+      "allOtherDb": -1.478079967538136
+    },
+    {
+      "class": "chewing",
+      "case": 22,
+      "level": 0.15,
+      "first20Db": -0.5445861206606821,
+      "targetDb": -2.1663159193531523,
+      "backgroundDb": -1.2511039839455231,
+      "allOtherDb": -1.2511039839455231
+    },
+    {
+      "class": "chewing",
+      "case": 23,
+      "level": 0,
+      "first20Db": -0.1512426507358678,
+      "targetDb": -0.36917541723567737,
+      "backgroundDb": -0.09561552983349793,
+      "allOtherDb": -0.09561552983349793
+    },
+    {
+      "class": "chewing",
+      "case": 23,
+      "level": 0.15,
+      "first20Db": -0.1284145578417725,
+      "targetDb": -0.31295071359640075,
+      "backgroundDb": -0.0812686890591402,
+      "allOtherDb": -0.0812686890591402
+    },
+    {
+      "class": "siren",
+      "case": 0,
+      "level": 0,
+      "first20Db": -0.1629235366643951,
+      "targetDb": -0.32591306895240474,
+      "backgroundDb": -0.21801091498155703,
+      "allOtherDb": -0.1837005914276602
+    },
+    {
+      "class": "siren",
+      "case": 0,
+      "level": 0.15,
+      "first20Db": -0.13830467162250706,
+      "targetDb": -0.2764706459662143,
+      "backgroundDb": -0.18507281824752517,
+      "allOtherDb": -0.1560269320633689
+    },
+    {
+      "class": "siren",
+      "case": 1,
+      "level": 0,
+      "first20Db": -0.04625847764351762,
+      "targetDb": -0.09928965814743897,
+      "backgroundDb": -0.14538974655665834,
+      "allOtherDb": -0.14538974655665834
+    },
+    {
+      "class": "siren",
+      "case": 1,
+      "level": 0.15,
+      "first20Db": -0.03930826293632621,
+      "targetDb": -0.08435779616943928,
+      "backgroundDb": -0.12350042114621375,
+      "allOtherDb": -0.12350042114621375
+    },
+    {
+      "class": "siren",
+      "case": 2,
+      "level": 0,
+      "first20Db": -0.22396118699472156,
+      "targetDb": -0.14737324577613228,
+      "backgroundDb": -0.14511455209950047,
+      "allOtherDb": -0.14511455209950047
+    },
+    {
+      "class": "siren",
+      "case": 2,
+      "level": 0.15,
+      "first20Db": -0.19006811412671046,
+      "targetDb": -0.12516603167258236,
+      "backgroundDb": -0.12330618197539711,
+      "allOtherDb": -0.12330618197539711
+    },
+    {
+      "class": "siren",
+      "case": 3,
+      "level": 0,
+      "first20Db": -0.27245589172034007,
+      "targetDb": -0.1309342102372543,
+      "backgroundDb": -0.07438949213080459,
+      "allOtherDb": -0.07438949213080459
+    },
+    {
+      "class": "siren",
+      "case": 3,
+      "level": 0.15,
+      "first20Db": -0.23115202756409053,
+      "targetDb": -0.11127427964941614,
+      "backgroundDb": -0.06324466038738169,
+      "allOtherDb": -0.06324466038738169
+    },
+    {
+      "class": "siren",
+      "case": 4,
+      "level": 0,
+      "first20Db": -0.22574653154174185,
+      "targetDb": -0.42341562659612175,
+      "backgroundDb": -0.3234179999381171,
+      "allOtherDb": -0.3234179999381171
+    },
+    {
+      "class": "siren",
+      "case": 4,
+      "level": 0.15,
+      "first20Db": -0.1915461495816244,
+      "targetDb": -0.3589358759927229,
+      "backgroundDb": -0.2743554378438274,
+      "allOtherDb": -0.2743554378438274
+    },
+    {
+      "class": "siren",
+      "case": 5,
+      "level": 0,
+      "first20Db": -0.7974908847826944,
+      "targetDb": -2.3024318551960548,
+      "backgroundDb": -0.33434774504810616,
+      "allOtherDb": -0.34801916637668584
+    },
+    {
+      "class": "siren",
+      "case": 5,
+      "level": 0.15,
+      "first20Db": -0.6759214889139336,
+      "targetDb": -1.930530305623057,
+      "backgroundDb": -0.2836725135030576,
+      "allOtherDb": -0.29551716498664315
+    },
+    {
+      "class": "siren",
+      "case": 6,
+      "level": 0,
+      "first20Db": -0.2111624864954007,
+      "targetDb": -0.053366299947654454,
+      "backgroundDb": -0.06769620127664555,
+      "allOtherDb": -0.07236890803683099
+    },
+    {
+      "class": "siren",
+      "case": 6,
+      "level": 0.15,
+      "first20Db": -0.17921871685238536,
+      "targetDb": -0.04537698828686469,
+      "backgroundDb": -0.05757054625548619,
+      "allOtherDb": -0.0615436820927968
+    },
+    {
+      "class": "siren",
+      "case": 7,
+      "level": 0,
+      "first20Db": -0.16502762298120324,
+      "targetDb": -0.20577691802942993,
+      "backgroundDb": -0.22918966242993374,
+      "allOtherDb": -0.23324492629682203
+    },
+    {
+      "class": "siren",
+      "case": 7,
+      "level": 0.15,
+      "first20Db": -0.14011003314849874,
+      "targetDb": -0.17471084521763502,
+      "backgroundDb": -0.19463687664791232,
+      "allOtherDb": -0.19806830730494304
+    },
+    {
+      "class": "siren",
+      "case": 8,
+      "level": 0,
+      "first20Db": -0.02976352752347436,
+      "targetDb": -0.09357748056399365,
+      "backgroundDb": -0.051117105644800875,
+      "allOtherDb": -0.0670951110979487
+    },
+    {
+      "class": "siren",
+      "case": 8,
+      "level": 0.15,
+      "first20Db": -0.025296064877930513,
+      "targetDb": -0.07959667779683154,
+      "backgroundDb": -0.043448979626973146,
+      "allOtherDb": -0.05705609965811314
+    },
+    {
+      "class": "siren",
+      "case": 9,
+      "level": 0,
+      "first20Db": -0.10110851426974307,
+      "targetDb": -0.22057947391881527,
+      "backgroundDb": -0.237539963738359,
+      "allOtherDb": -0.237539963738359
+    },
+    {
+      "class": "siren",
+      "case": 9,
+      "level": 0.15,
+      "first20Db": -0.08589436087288382,
+      "targetDb": -0.18722397285997477,
+      "backgroundDb": -0.2015753174059121,
+      "allOtherDb": -0.2015753174059121
+    },
+    {
+      "class": "siren",
+      "case": 10,
+      "level": 0,
+      "first20Db": -0.4793245583207969,
+      "targetDb": -0.5107939812276711,
+      "backgroundDb": -0.3510238595335683,
+      "allOtherDb": -0.3510238595335683
+    },
+    {
+      "class": "siren",
+      "case": 10,
+      "level": 0.15,
+      "first20Db": -0.40628554672590694,
+      "targetDb": -0.4333305375896015,
+      "backgroundDb": -0.29777305229720014,
+      "allOtherDb": -0.29777305229720014
+    },
+    {
+      "class": "siren",
+      "case": 11,
+      "level": 0,
+      "first20Db": -0.657094531032747,
+      "targetDb": -0.5407404643512195,
+      "backgroundDb": -0.20264497528832393,
+      "allOtherDb": -0.20264497528832393
+    },
+    {
+      "class": "siren",
+      "case": 11,
+      "level": 0.15,
+      "first20Db": -0.5556069023234123,
+      "targetDb": -0.4578106832325607,
+      "backgroundDb": -0.1720957803206143,
+      "allOtherDb": -0.1720957803206143
+    },
+    {
+      "class": "siren",
+      "case": 12,
+      "level": 0,
+      "first20Db": -0.4401565166861515,
+      "targetDb": -0.9292084882735075,
+      "backgroundDb": -0.5332702644850359,
+      "allOtherDb": -0.33095307992981216
+    },
+    {
+      "class": "siren",
+      "case": 12,
+      "level": 0.15,
+      "first20Db": -0.3738702655087667,
+      "targetDb": -0.7853585052055932,
+      "backgroundDb": -0.45221936368401355,
+      "allOtherDb": -0.2814187857138154
+    },
+    {
+      "class": "siren",
+      "case": 13,
+      "level": 0,
+      "first20Db": -0.17163018634657862,
+      "targetDb": -0.45752711168638466,
+      "backgroundDb": -0.6435816121476288,
+      "allOtherDb": -0.6435816121476288
+    },
+    {
+      "class": "siren",
+      "case": 13,
+      "level": 0.15,
+      "first20Db": -0.145898958482791,
+      "targetDb": -0.3878449673726153,
+      "backgroundDb": -0.5450354313087584,
+      "allOtherDb": -0.5450354313087584
+    },
+    {
+      "class": "siren",
+      "case": 14,
+      "level": 0,
+      "first20Db": -0.08528843210729915,
+      "targetDb": -0.06423154057159082,
+      "backgroundDb": -0.02892365156214584,
+      "allOtherDb": -0.02892365156214584
+    },
+    {
+      "class": "siren",
+      "case": 14,
+      "level": 0.15,
+      "first20Db": -0.07244520209435427,
+      "targetDb": -0.05458096576224883,
+      "backgroundDb": -0.02458608802411087,
+      "allOtherDb": -0.02458608802411087
+    },
+    {
+      "class": "siren",
+      "case": 15,
+      "level": 0,
+      "first20Db": -0.2216657646227999,
+      "targetDb": -3.8062769359235036,
+      "backgroundDb": -0.29701527442263725,
+      "allOtherDb": -0.2564695314202612
+    },
+    {
+      "class": "siren",
+      "case": 15,
+      "level": 0.15,
+      "first20Db": -0.18813560796164766,
+      "targetDb": -3.1348433883800624,
+      "backgroundDb": -0.25280911582850724,
+      "allOtherDb": -0.21820978317358874
+    },
+    {
+      "class": "siren",
+      "case": 16,
+      "level": 0,
+      "first20Db": -0.08340735394033894,
+      "targetDb": -0.5252518328567432,
+      "backgroundDb": -0.2066939146089546,
+      "allOtherDb": -0.2066939146089546
+    },
+    {
+      "class": "siren",
+      "case": 16,
+      "level": 0.15,
+      "first20Db": -0.07088277846601763,
+      "targetDb": -0.4453576928161593,
+      "backgroundDb": -0.17554678497942922,
+      "allOtherDb": -0.17554678497942922
+    },
+    {
+      "class": "siren",
+      "case": 17,
+      "level": 0,
+      "first20Db": -0.3059712123638241,
+      "targetDb": -0.6914194325775573,
+      "backgroundDb": -0.11480005832618939,
+      "allOtherDb": -0.11480005832618939
+    },
+    {
+      "class": "siren",
+      "case": 17,
+      "level": 0.15,
+      "first20Db": -0.259664910164018,
+      "targetDb": -0.5856176302920558,
+      "backgroundDb": -0.09767827036308127,
+      "allOtherDb": -0.09767827036308127
+    },
+    {
+      "class": "siren",
+      "case": 18,
+      "level": 0,
+      "first20Db": -0.17129390336808897,
+      "targetDb": -0.17937787047708736,
+      "backgroundDb": -0.14035533351275922,
+      "allOtherDb": -0.14035533351275922
+    },
+    {
+      "class": "siren",
+      "case": 18,
+      "level": 0.15,
+      "first20Db": -0.14541605813530475,
+      "targetDb": -0.15231333889881615,
+      "backgroundDb": -0.11918677524622627,
+      "allOtherDb": -0.11918677524622627
+    },
+    {
+      "class": "siren",
+      "case": 19,
+      "level": 0,
+      "first20Db": -1.5937493752005736,
+      "targetDb": -0.781185576597056,
+      "backgroundDb": -0.33197612582701147,
+      "allOtherDb": -0.33197612582701147
+    },
+    {
+      "class": "siren",
+      "case": 19,
+      "level": 0.15,
+      "first20Db": -1.3417936270329214,
+      "targetDb": -0.6607811083370824,
+      "backgroundDb": -0.281873677613118,
+      "allOtherDb": -0.281873677613118
+    },
+    {
+      "class": "siren",
+      "case": 20,
+      "level": 0,
+      "first20Db": -0.0881974864977627,
+      "targetDb": -0.09903004479428829,
+      "backgroundDb": -0.11567452404101566,
+      "allOtherDb": -0.11567452404101566
+    },
+    {
+      "class": "siren",
+      "case": 20,
+      "level": 0.15,
+      "first20Db": -0.07491424762647113,
+      "targetDb": -0.08413179655621586,
+      "backgroundDb": -0.09826118794977705,
+      "allOtherDb": -0.09826118794977705
+    },
+    {
+      "class": "siren",
+      "case": 21,
+      "level": 0,
+      "first20Db": -0.3130720295665248,
+      "targetDb": -0.3584967158688951,
+      "backgroundDb": -0.2661779236409497,
+      "allOtherDb": -0.51346735238286
+    },
+    {
+      "class": "siren",
+      "case": 21,
+      "level": 0.15,
+      "first20Db": -0.26550522460918397,
+      "targetDb": -0.30541144652513197,
+      "backgroundDb": -0.22613733649265128,
+      "allOtherDb": -0.43852247172067005
+    },
+    {
+      "class": "siren",
+      "case": 22,
+      "level": 0,
+      "first20Db": -0.12208406688900214,
+      "targetDb": -0.2938992706095584,
+      "backgroundDb": -0.4164144167500978,
+      "allOtherDb": -0.35098666192473205
+    },
+    {
+      "class": "siren",
+      "case": 22,
+      "level": 0.15,
+      "first20Db": -0.10367290682615168,
+      "targetDb": -0.24994777736825374,
+      "backgroundDb": -0.35511485916269675,
+      "allOtherDb": -0.2990260016260677
+    },
+    {
+      "class": "siren",
+      "case": 23,
+      "level": 0,
+      "first20Db": -0.13050197606992597,
+      "targetDb": -3.4640785371423037,
+      "backgroundDb": -0.3319534759626611,
+      "allOtherDb": -0.3319534759626611
+    },
+    {
+      "class": "siren",
+      "case": 23,
+      "level": 0.15,
+      "first20Db": -0.11081220846353848,
+      "targetDb": -2.865725446665301,
+      "backgroundDb": -0.28392738360556297,
+      "allOtherDb": -0.28392738360556297
+    },
+    {
+      "class": "baby_cry",
+      "case": 0,
+      "level": 0,
+      "first20Db": -0.10417556724461932,
+      "targetDb": -0.6897937158205614,
+      "backgroundDb": -0.3389408895019326,
+      "allOtherDb": -0.3389408895019326
+    },
+    {
+      "class": "baby_cry",
+      "case": 0,
+      "level": 0.15,
+      "first20Db": -0.08865582853828678,
+      "targetDb": -0.5908550203749434,
+      "backgroundDb": -0.29197230801560387,
+      "allOtherDb": -0.29197230801560387
+    },
+    {
+      "class": "baby_cry",
+      "case": 1,
+      "level": 0,
+      "first20Db": -0.14739595179358242,
+      "targetDb": -0.11524930340330389,
+      "backgroundDb": -0.06836421532235055,
+      "allOtherDb": -0.06836421532235055
+    },
+    {
+      "class": "baby_cry",
+      "case": 1,
+      "level": 0.15,
+      "first20Db": -0.12570786253094254,
+      "targetDb": -0.09816084445289086,
+      "backgroundDb": -0.05810390852649224,
+      "allOtherDb": -0.05810390852649224
+    },
+    {
+      "class": "baby_cry",
+      "case": 2,
+      "level": 0,
+      "first20Db": -0.34369789330880274,
+      "targetDb": -1.1608893603944834,
+      "backgroundDb": -0.20058219748086287,
+      "allOtherDb": -0.20058219748086287
+    },
+    {
+      "class": "baby_cry",
+      "case": 2,
+      "level": 0.15,
+      "first20Db": -0.2918647632942096,
+      "targetDb": -0.9934805549425018,
+      "backgroundDb": -0.17099640663396987,
+      "allOtherDb": -0.17099640663396987
+    },
+    {
+      "class": "baby_cry",
+      "case": 3,
+      "level": 0,
+      "first20Db": -0.02230241120924529,
+      "targetDb": -0.10701395531783134,
+      "backgroundDb": -0.0938220786242078,
+      "allOtherDb": -0.1606114752345308
+    },
+    {
+      "class": "baby_cry",
+      "case": 3,
+      "level": 0.15,
+      "first20Db": -0.01895659448380725,
+      "targetDb": -0.09091922697207601,
+      "backgroundDb": -0.07974348530913812,
+      "allOtherDb": -0.13653678636186609
+    },
+    {
+      "class": "baby_cry",
+      "case": 4,
+      "level": 0,
+      "first20Db": -0.009075106566314863,
+      "targetDb": -0.02409186682944227,
+      "backgroundDb": -0.013563198947553116,
+      "allOtherDb": -0.013563198947553116
+    },
+    {
+      "class": "baby_cry",
+      "case": 4,
+      "level": 0.15,
+      "first20Db": -0.007713291968648021,
+      "targetDb": -0.02047685228762744,
+      "backgroundDb": -0.011528889297628422,
+      "allOtherDb": -0.011528889297628422
+    },
+    {
+      "class": "baby_cry",
+      "case": 5,
+      "level": 0,
+      "first20Db": -0.054888345905430166,
+      "targetDb": -0.2696590962025535,
+      "backgroundDb": -0.06184067341698202,
+      "allOtherDb": -0.06184067341698202
+    },
+    {
+      "class": "baby_cry",
+      "case": 5,
+      "level": 0.15,
+      "first20Db": -0.04666086197717852,
+      "targetDb": -0.2292617827138145,
+      "backgroundDb": -0.05261336425242866,
+      "allOtherDb": -0.05261336425242866
+    },
+    {
+      "class": "baby_cry",
+      "case": 6,
+      "level": 0,
+      "first20Db": -0.7393187312309867,
+      "targetDb": -0.5273543722656747,
+      "backgroundDb": -0.3483933365863287,
+      "allOtherDb": -0.3483933365863287
+    },
+    {
+      "class": "baby_cry",
+      "case": 6,
+      "level": 0.15,
+      "first20Db": -0.624768816841425,
+      "targetDb": -0.44893600625374697,
+      "backgroundDb": -0.3005289187084134,
+      "allOtherDb": -0.3005289187084134
+    },
+    {
+      "class": "baby_cry",
+      "case": 7,
+      "level": 0,
+      "first20Db": -0.07352947861260287,
+      "targetDb": -0.0908398539214677,
+      "backgroundDb": -0.0223960229304775,
+      "allOtherDb": -0.02347570363053083
+    },
+    {
+      "class": "baby_cry",
+      "case": 7,
+      "level": 0.15,
+      "first20Db": -0.06250605383633698,
+      "targetDb": -0.07719567605028284,
+      "backgroundDb": -0.019037749859281215,
+      "allOtherDb": -0.019960045918168648
+    },
+    {
+      "class": "baby_cry",
+      "case": 8,
+      "level": 0,
+      "first20Db": -0.8144547060398201,
+      "targetDb": -0.4205604811613123,
+      "backgroundDb": -0.09857574130942763,
+      "allOtherDb": -0.09857574130942763
+    },
+    {
+      "class": "baby_cry",
+      "case": 8,
+      "level": 0.15,
+      "first20Db": -0.6882025925118644,
+      "targetDb": -0.3570429625657666,
+      "backgroundDb": -0.08389176987942587,
+      "allOtherDb": -0.08389176987942587
+    },
+    {
+      "class": "baby_cry",
+      "case": 9,
+      "level": 0,
+      "first20Db": -0.02868990913040719,
+      "targetDb": -0.025234248073866664,
+      "backgroundDb": -0.0160902051378008,
+      "allOtherDb": -0.028037242268845113
+    },
+    {
+      "class": "baby_cry",
+      "case": 9,
+      "level": 0.15,
+      "first20Db": -0.024380868223656153,
+      "targetDb": -0.02144507284760126,
+      "backgroundDb": -0.013677318260227453,
+      "allOtherDb": -0.02383459804071756
+    },
+    {
+      "class": "baby_cry",
+      "case": 10,
+      "level": 0,
+      "first20Db": -0.18916294057290362,
+      "targetDb": -0.05112101340579081,
+      "backgroundDb": -0.04346486860938476,
+      "allOtherDb": -0.04346486860938476
+    },
+    {
+      "class": "baby_cry",
+      "case": 10,
+      "level": 0.15,
+      "first20Db": -0.16058141807271853,
+      "targetDb": -0.04347953990171367,
+      "backgroundDb": -0.03695551019416379,
+      "allOtherDb": -0.03695551019416379
+    },
+    {
+      "class": "baby_cry",
+      "case": 11,
+      "level": 0,
+      "first20Db": -1.090002619663891,
+      "targetDb": -0.8884381024059486,
+      "backgroundDb": -0.21436095131832117,
+      "allOtherDb": -0.21436095131832117
+    },
+    {
+      "class": "baby_cry",
+      "case": 11,
+      "level": 0.15,
+      "first20Db": -0.926599535227865,
+      "targetDb": -0.7581918254567743,
+      "backgroundDb": -0.1834059097192983,
+      "allOtherDb": -0.1834059097192983
+    },
+    {
+      "class": "baby_cry",
+      "case": 12,
+      "level": 0,
+      "first20Db": -1.7534144338351392,
+      "targetDb": -0.5462579383346639,
+      "backgroundDb": -0.11215350130736965,
+      "allOtherDb": -0.11215350130736965
+    },
+    {
+      "class": "baby_cry",
+      "case": 12,
+      "level": 0.15,
+      "first20Db": -1.4817256439626023,
+      "targetDb": -0.4693004201154234,
+      "backgroundDb": -0.09542116229072406,
+      "allOtherDb": -0.09542116229072406
+    },
+    {
+      "class": "baby_cry",
+      "case": 13,
+      "level": 0,
+      "first20Db": -0.24840394363090712,
+      "targetDb": -0.8734509973331537,
+      "backgroundDb": -0.10065875589370687,
+      "allOtherDb": -0.10065875589370687
+    },
+    {
+      "class": "baby_cry",
+      "case": 13,
+      "level": 0.15,
+      "first20Db": -0.21085893821302895,
+      "targetDb": -0.7429184533980038,
+      "backgroundDb": -0.08597849786272724,
+      "allOtherDb": -0.08597849786272724
+    },
+    {
+      "class": "baby_cry",
+      "case": 14,
+      "level": 0,
+      "first20Db": -0.34058259208177366,
+      "targetDb": -0.5623110878644467,
+      "backgroundDb": -0.26212505322895746,
+      "allOtherDb": -0.20124159981702655
+    },
+    {
+      "class": "baby_cry",
+      "case": 14,
+      "level": 0.15,
+      "first20Db": -0.2888873135277089,
+      "targetDb": -0.4766233751034319,
+      "backgroundDb": -0.2224052717909122,
+      "allOtherDb": -0.17081617936305746
+    },
+    {
+      "class": "baby_cry",
+      "case": 15,
+      "level": 0,
+      "first20Db": -0.16207753512390785,
+      "targetDb": -0.03539369454046414,
+      "backgroundDb": -0.03929092647425075,
+      "allOtherDb": -0.03929092647425075
+    },
+    {
+      "class": "baby_cry",
+      "case": 15,
+      "level": 0.15,
+      "first20Db": -0.13774586622131207,
+      "targetDb": -0.03016190731716964,
+      "backgroundDb": -0.033408536481310716,
+      "allOtherDb": -0.033408536481310716
+    },
+    {
+      "class": "baby_cry",
+      "case": 16,
+      "level": 0,
+      "first20Db": -3.1743504480488567,
+      "targetDb": -1.683450569454938,
+      "backgroundDb": -0.34396389602122246,
+      "allOtherDb": -0.34396389602122246
+    },
+    {
+      "class": "baby_cry",
+      "case": 16,
+      "level": 0.15,
+      "first20Db": -2.6273545917867107,
+      "targetDb": -1.4182687523643578,
+      "backgroundDb": -0.29330615013307615,
+      "allOtherDb": -0.29330615013307615
+    },
+    {
+      "class": "baby_cry",
+      "case": 17,
+      "level": 0,
+      "first20Db": -6.823027990433905,
+      "targetDb": -3.4784748627280098,
+      "backgroundDb": -0.15396032724826808,
+      "allOtherDb": -0.2240708206650144
+    },
+    {
+      "class": "baby_cry",
+      "case": 17,
+      "level": 0.15,
+      "first20Db": -5.484989612806927,
+      "targetDb": -2.9337670330597505,
+      "backgroundDb": -0.13185800584952068,
+      "allOtherDb": -0.1923886399579064
+    },
+    {
+      "class": "baby_cry",
+      "case": 18,
+      "level": 0,
+      "first20Db": -0.19480307766586746,
+      "targetDb": -2.051955423153797,
+      "backgroundDb": -0.10829618374011829,
+      "allOtherDb": -0.2010869757956191
+    },
+    {
+      "class": "baby_cry",
+      "case": 18,
+      "level": 0.15,
+      "first20Db": -0.16559449642336155,
+      "targetDb": -1.7429231785677075,
+      "backgroundDb": -0.0934209087489693,
+      "allOtherDb": -0.17521143399952738
+    },
+    {
+      "class": "baby_cry",
+      "case": 19,
+      "level": 0,
+      "first20Db": -0.020045322157042824,
+      "targetDb": -0.013129065945564858,
+      "backgroundDb": -0.010682705852235038,
+      "allOtherDb": -0.011918074478531545
+    },
+    {
+      "class": "baby_cry",
+      "case": 19,
+      "level": 0.15,
+      "first20Db": -0.017036768256037213,
+      "targetDb": -0.011159130046251109,
+      "backgroundDb": -0.009081568462698478,
+      "allOtherDb": -0.010130277112056787
+    },
+    {
+      "class": "baby_cry",
+      "case": 20,
+      "level": 0,
+      "first20Db": -0.500207162743908,
+      "targetDb": -0.6092603715583177,
+      "backgroundDb": -0.04707252596944614,
+      "allOtherDb": -0.04707252596944614
+    },
+    {
+      "class": "baby_cry",
+      "case": 20,
+      "level": 0.15,
+      "first20Db": -0.4258191035982307,
+      "targetDb": -0.521323032053987,
+      "backgroundDb": -0.040014951173284664,
+      "allOtherDb": -0.040014951173284664
+    },
+    {
+      "class": "baby_cry",
+      "case": 21,
+      "level": 0,
+      "first20Db": -1.9024571887928963,
+      "targetDb": -1.0467450368555835,
+      "backgroundDb": -0.06770222952154878,
+      "allOtherDb": -0.05013860196246457
+    },
+    {
+      "class": "baby_cry",
+      "case": 21,
+      "level": 0.15,
+      "first20Db": -1.614238697781996,
+      "targetDb": -0.891938123446009,
+      "backgroundDb": -0.057708473131775115,
+      "allOtherDb": -0.042711357221219694
+    },
+    {
+      "class": "baby_cry",
+      "case": 22,
+      "level": 0,
+      "first20Db": -0.7710882059747458,
+      "targetDb": -0.21496795436143784,
+      "backgroundDb": -0.06432684128388255,
+      "allOtherDb": -0.08619989937496939
+    },
+    {
+      "class": "baby_cry",
+      "case": 22,
+      "level": 0.15,
+      "first20Db": -0.6575300908776762,
+      "targetDb": -0.183749241889395,
+      "backgroundDb": -0.05468798920270044,
+      "allOtherDb": -0.07329869079745101
+    },
+    {
+      "class": "baby_cry",
+      "case": 23,
+      "level": 0,
+      "first20Db": -0.23473554794436513,
+      "targetDb": -0.5049709339599249,
+      "backgroundDb": -0.1618960620917998,
+      "allOtherDb": -0.1618960620917998
+    },
+    {
+      "class": "baby_cry",
+      "case": 23,
+      "level": 0.15,
+      "first20Db": -0.19917072634643318,
+      "targetDb": -0.4309520809565255,
+      "backgroundDb": -0.13773898072118437,
+      "allOtherDb": -0.13773898072118437
+    }
+  ]
+}
